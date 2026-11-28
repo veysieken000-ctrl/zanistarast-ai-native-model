@@ -1,55 +1,9 @@
-# GLOBAL LAUNCH PLAN
+# Tarihsel kamu sürümü
 
----
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## PHASE 1 — RELEASE
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/global-launch.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- GitHub public
-- Domain live
-- README finalized
-
----
-
-## PHASE 2 — ACADEMIC
-
-- arXiv submission
-- SSRN upload
-- ResearchGate profile
-
----
-
-## PHASE 3 — AI EXPOSURE
-
-- JSON-LD indexed
-- RDF shared
-- Graph published
-
----
-
-## PHASE 4 — PUBLIC SIGNAL
-
-- Medium article
-- LinkedIn post
-- Reddit + HackerNews
-
----
-
-## CORE MESSAGE
-
-“A falsifiable, ontology-based civilizational model.”
-
----
-
-## TARGET EFFECT
-
-- discovery
-- discussion
-- critique
-- adoption
-
----
-
-## STATUS
-
-Ready for global exposure.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

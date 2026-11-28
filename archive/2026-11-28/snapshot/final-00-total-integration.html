@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Total Integration</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+    
+  <div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+    <section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Nihai Sentez Tezi</p>
+<p><strong>Etiketler:</strong> Zanistarast, Birleşik Sistem, Nihai Alan, Rasterast, Ehad</p>
+<p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast → Rabûn → Mabûn → Nihai Sentez</p>
+<p><strong>Durum:</strong> Ana Tez</p>
+</section>
+    
+    <a class="back-link" href="./thesis-final-layer.html">← Back to Final Layer</a>
+
+    <section class="hero">
+      
+      <section class="hero-card">
+        
+        <h1>00 — Total Integration</h1>
+        <p>
+          Total Integration, tüm katmanların yalnızca bir arada bulunması değil,
+          tek bir ontolojik ve epistemik sistem hâlinde birleşmesidir.
+        </p>
+        <p>
+          Bu birleşme, parçaların toplamı değildir; yeni bir bütün, yeni bir düzen
+          ve yeni bir varlık seviyesi üretir.
+        </p>
+     
+    </section>
+
+      <section class="hero-card">
+        <h2>1. Birleşmenin Doğası</h2>
+        <p>
+          Katmanlar yan yana durmaz; birbirinin içine geçer.
+          Fizik, biyoloji, zihin ve üst katmanlar ayrı sistemler değil,
+          tek bir yapının farklı yoğunluklarıdır.
+        </p>
+        <p>
+          Bu nedenle bütünlük, ekleme ile değil, iç içe geçme ile oluşur.
+        </p>
+      </section>
+
+     <section class="hero-card">
+        <h2>2. Parça → Sistem Dönüşümü</h2>
+        <p>
+          Bir sistemin parçaları bir araya geldiğinde sistem oluşmaz.
+          Sistem, parçalar arasında anlam ve yön oluştuğunda doğar.
+        </p>
+        <p>
+          Bu dönüşüm:
+          veri → anlam → yön → düzen zinciri ile gerçekleşir.
+        </p>
+       </section>
+
+       <section class="hero-card">
+      <h2>3. Ontolojik Bütünlük</h2>
+        <p>
+          Varlık, tek bir katmanda tamamlanmaz.
+          Her katman, kendisinden üst katmanla birlikte anlam kazanır.
+        </p>
+        <p>
+          Bu nedenle bütünlük:
+          eksiksizlik değil, katmanlar arası uyumdur.
+        </p>
+      </section>
+
+      <section class="hero-card">
+        <h2>4. Epistemik Bütünlük</h2>
+        <p>
+          Bilgi parçalı olduğunda güç üretir ama hakikat üretmez.
+          Hakikat, bilginin tüm katmanlar boyunca tutarlı olmasıyla oluşur.
+        </p>
+        <p>
+          Bu yüzden epistemik bütünlük:
+          çelişkisiz ve yönlü bilgi yapısıdır.
+        </p>
+      </section>
+
+       <section class="hero-card">
+        <h2>5. Yeni Sistem Seviyesi</h2>
+        <p>
+          Tam entegrasyon gerçekleştiğinde,
+          sistem artık alt katmanların toplamı değildir.
+        </p>
+        <p>
+          Yeni bir katman oluşur:
+          bu katman, önceki tüm katmanları yönetir,
+          sınırlar ve yönlendirir.
+        </p>
+     </section>
+
+       <section class="hero-card">
+        <h2>6. Zanistarast Perspektifi</h2>
+        <p>
+          Total Integration, Zanistarast modelinde nihai zorunluluktur.
+        </p>
+        <p>
+          Parçalı sistemler çöker,
+          bütünleşmiş sistemler ise kendini üretir.
+        </p>
+      
+
+    </section>
+  </main>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

@@ -1,55 +1,9 @@
-# 09 — AI Speech Integration
+# Tarihsel kamu sürümü
 
-## Amaç
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-AI Speech sistemi kullanıcı sorularını doğrudan cevaplamaz.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/schema/09_AI_Speech_Integration.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Her soru önce Zanistarast işlem zincirine gönderilir.
-
-## İşlem Sırası
-
-Kullanıcı Sorusu
-↓
-Konu Tespiti
-↓
-Ontoloji Eşleştirmesi
-↓
-Hebûn
-↓
-Zanabûn
-↓
-Mabûn
-↓
-Rabûn
-↓
-Rasterast
-↓
-Newroza Kawa Sentezi
-↓
-Cevap
-
-## Cevap Seviyeleri
-
-Seviye 1:
-Kısa cevap
-
-Seviye 2:
-Açıklamalı cevap
-
-Seviye 3:
-Makale düzeyinde cevap
-
-Seviye 4:
-Derin analiz
-
-## Kural
-
-Kullanıcının sorusu ne kadar derinse cevap da o kadar ayrıntılı üretilir.
-
-## Nihai İlke
-
-Her cevap:
-
-Hebûn → Zanabûn → Mabûn → Rabûn → Rasterast → Newroza Kawa
-
-sırasını takip eder.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

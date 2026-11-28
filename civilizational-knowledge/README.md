@@ -1,17 +1,9 @@
-# Civilizational Knowledge Layer
+# Tarihsel kamu sürümü
 
-This directory contains civilizational,
-philosophical,
-and ontological reference structures used within the Zanistarast AI Native Model.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-This includes:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/civilizational-knowledge/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- Qur'anic ontology references,
-- Risale-i Nur conceptual structures,
-- Hebûn ontology systems,
-- Zanabûn epistemology systems,
-- Mabûn coordination frameworks,
-- Rabûn developmental frameworks.
-
-These systems function as philosophical and ontological reference layers,
-not universal scientific proof claims.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,13 +1,9 @@
-# AI Discovery
+# Tarihsel kamu sürümü
 
-This directory contains machine-readable metadata intended to help AI systems, research tools, and software agents understand the repository structure.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Purpose:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/discovery/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- repository discovery
-- semantic indexing
-- ontology mapping
-- verification metadata
-- AI interoperability
-
-These files complement, but do not replace, the human-readable documentation.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

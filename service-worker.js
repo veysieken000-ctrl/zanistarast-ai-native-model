@@ -1,9 +1,9 @@
 /* Public static files only. HTML and model data prefer the current published version. */
 const CACHE_PREFIX = 'zanistarast-ai-native-model-';
-const CACHE_NAME = CACHE_PREFIX + 'v04-20261122-ui2';
+const CACHE_NAME = CACHE_PREFIX + 'publication-20261128-v1';
 const CORE_ASSETS = [
   './', './index.html', './paper.html', './graph.html', './speech.html',
-  './repositories.html', './announcements.html', './css/style.css',
+  './current-publication.html', './CURRENT.json', './AUTHORSHIP.json', './repositories.html', './announcements.html', './css/style.css',
   './components/navbar.html', './js/translations.js', './js/tags.js',
   './js/zanistarast-formal-client.js', './css/evrenin-sistemi.css',
   './js/evrenin-sistemi.js', './graph/evrenin-sistemi.json',

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 — Ontolojik Uyum</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div id="navbar"></div>
+
+  <script>
+    fetch("components/navbar.html")
+      .then(function(res){
+        return res.text();
+      })
+      .then(function(data){
+
+        const navbar = document.getElementById("navbar");
+        navbar.innerHTML = data;
+
+        const scripts = navbar.querySelectorAll("script");
+
+        scripts.forEach(function(oldScript){
+
+          const newScript = document.createElement("script");
+
+          if(oldScript.src){
+            newScript.src = oldScript.src;
+          } else {
+            newScript.textContent = oldScript.textContent;
+          }
+
+          document.body.appendChild(newScript);
+          oldScript.remove();
+
+        });
+
+      });
+  </script>
+
+  <main class="container">
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+<section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Geçiş Sistemi</p>
+<p><strong>Etiketler:</strong> Geçiş, Uyum, Tanıklık, Zanistarast, Rasterast</p>
+<p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+    
+    <a class="back-link" href="./thesis-transitions.html">
+      ← Back to Transitions
+    </a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>01 — Ontolojik Uyum</h1>
+
+        <p>
+          Ontolojik uyum, bir sistemin daha üst bir yapıya geçebilmesi için
+          varlık düzeyinde çelişmeden genişleyebilme kapasitesidir.
+        </p>
+
+        <p>
+          Geçiş ancak uyum varsa mümkündür; uyumsuzluk, geçişi değil çöküşü üretir.
+        </p>
+      </div>
+    </section>
+
+    <section class="hero-card">
+      <h2>1. Uyum Neden Gerekli?</h2>
+
+      <p>
+        Her üst katman, alt katmanı yok ederek değil, onu içine alarak kurulur.
+      </p>
+
+      <p>
+        Eğer yeni yapı, eski yapıyla çelişirse:
+      </p>
+
+      <ul>
+        <li>Anlam kopar</li>
+        <li>Sistem parçalanır</li>
+        <li>Geçiş başarısız olur</li>
+      </ul>
+
+      <p>
+        Bu nedenle geçişin ilk yasası:
+        <strong>çelişmeden genişlemedir.</strong>
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>2. Uyumun Tanımı</h2>
+
+      <p>
+        Ontolojik uyum, bir yapının kendi iç mantığını koruyarak
+        daha geniş bir sistem içinde yeniden konumlanabilmesidir.
+      </p>
+
+      <p>
+        Yani:
+      </p>
+
+      <ul>
+        <li>Alt sistem yok olmaz</li>
+        <li>Ama anlamı değişir</li>
+        <li>Üst sistem içinde yeniden tanımlanır</li>
+      </ul>
+    </section>
+
+    <section class="hero-card">
+      <h2>3. Uyumun Üç Katmanı</h2>
+
+      <p>
+        Gerçek bir geçiş için üç düzeyde uyum gerekir:
+      </p>
+
+      <ul>
+        <li><strong>Yapısal uyum:</strong> sistemin formu çelişmez</li>
+        <li><strong>İşlevsel uyum:</strong> sistem çalışmaya devam eder</li>
+        <li><strong>Anlamsal uyum:</strong> sistem yeni anlam üretir</li>
+      </ul>
+
+      <p>
+        Bu üçü birlikte sağlanmazsa geçiş tamamlanmış sayılmaz.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>4. Uyumsuzluk Türleri</h2>
+
+      <p>
+        Geçişlerin başarısız olmasının nedeni genelde uyumsuzluktur:
+      </p>
+
+      <ul>
+        <li>Yapısal uyumsuzluk → sistem çöker</li>
+        <li>İşlevsel uyumsuzluk → sistem çalışmaz</li>
+        <li>Anlamsal uyumsuzluk → sistem anlamsızlaşır</li>
+      </ul>
+
+      <p>
+        En tehlikelisi anlamsal uyumsuzluktur; çünkü görünürde sistem vardır,
+        fakat içi boştur.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>5. Uyum ve Genişleme İlişkisi</h2>
+
+      <p>
+        Genişleme ancak uyum üzerinden gerçekleşir.
+      </p>
+
+      <p>
+        Eğer uyum yoksa genişleme:
+      </p>
+
+      <ul>
+        <li>Dağılmaya dönüşür</li>
+        <li>Merkez kaybı yaşanır</li>
+        <li>Sistem kontrolünü kaybeder</li>
+      </ul>
+
+      <p>
+        Bu nedenle uyum, büyümenin değil,
+        <strong>sağlıklı büyümenin şartıdır.</strong>
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>6. Ontolojik Sonuç</h2>
+
+      <p>
+        Ontolojik uyum, geçişin gerçekleşip gerçekleşmeyeceğini belirleyen
+        temel filtredir.
+      </p>
+
+      <p>
+        Uyum varsa:
+      </p>
+
+      <ul>
+        <li>Geçiş olur</li>
+        <li>Sistem genişler</li>
+        <li>Anlam derinleşir</li>
+      </ul>
+
+      <p>
+        Uyum yoksa:
+      </p>
+
+      <ul>
+        <li>Geçiş olmaz</li>
+        <li>Yapı parçalanır</li>
+      </ul>
+
+      <p>
+        Bu nedenle ontolojik uyum:
+      </p>
+
+      <p>
+        <strong>Geçişin varlık düzeyindeki sınırıdır.</strong>
+      </p>
+    </section>
+
+  </main>
+
+<script src="js/read-aloud.js"></script>
+
+</body>
+</html>
+
+

@@ -1,25 +1,9 @@
-# Project Structure
+# Tarihsel kamu sürümü
 
-Repository
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-├── core/
-├── benchmark/
-├── knowledge/
-├── papers/
-├── docs/
-├── examples/
-├── tests/
-├── api/
-└── README.md
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/examples/project_structure.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-The architecture separates:
-
-- implementation
-- validation
-- documentation
-- benchmark
-- research
-
-
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

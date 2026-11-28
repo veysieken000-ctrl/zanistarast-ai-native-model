@@ -1,0 +1,3785 @@
+{
+  "schema": "zanistarast.archive-index.v1",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "source_commit": "3c4ba87fbb2eea8389c8cae2cf994f6214ba1e56",
+  "created_on": "2026-11-28",
+  "classification": "PREVIOUS_PUBLIC_EDITION",
+  "classification_does_not_assert_falsity": true,
+  "source_files": [
+    {
+      "path": ".github/workflows/zanistarast-autonomous_pulse.yml",
+      "git_blob": "c38913e23820e22e9a1f15e50ea811f81629a265",
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/zanistarast_autonomous_pulse.yml",
+      "git_blob": "35171c055e7448932d9fdcd0cd5429ecf92430fc",
+      "mode": "100644"
+    },
+    {
+      "path": "00_TIME_THEORY_UNIFIED_MIND.html",
+      "git_blob": "7c0f88db10967860394a59817da9f026bd7ca339",
+      "mode": "100644"
+    },
+    {
+      "path": "01_TIME_THEORY_RASTERAST_ZANISTARAST.html",
+      "git_blob": "d5e61e3dddc1e010e5376afa03e7f905df538420",
+      "mode": "100644"
+    },
+    {
+      "path": "02_UNIFIED_MIND_THEORY_ZANISTARAST.html",
+      "git_blob": "e10497209c5f17cf8e3a9c05e8a46fe8f1df93be",
+      "mode": "100644"
+    },
+    {
+      "path": "03_TIME_MIND_SYNTHESIS_ZANISTARAST.html",
+      "git_blob": "484b8575a621afc2a39fb4b365e32bf713dd26b8",
+      "mode": "100644"
+    },
+    {
+      "path": "04_TIME_ENTROPY_AND_DIMENSIONAL_TRANSITION.html",
+      "git_blob": "a4cee7fc2a3d233dbbfc67f6a87c62584f1f351a",
+      "mode": "100644"
+    },
+    {
+      "path": "05_TIME_THEORY_UNIFIED_FIELD_SYNTHESIS.html",
+      "git_blob": "a897637023565c47825882b31bcb462de8cca1cc",
+      "mode": "100644"
+    },
+    {
+      "path": "06_TIME_THEORY_HUMAN_POSITION.html",
+      "git_blob": "6232bf92deba8866dc7bb3511fadf07465d2a718",
+      "mode": "100644"
+    },
+    {
+      "path": "07_TIME_THEORY_CLOSURE_AND_RESET.html",
+      "git_blob": "357434552a287205944a2f57eb3c3bfff0af1996",
+      "mode": "100644"
+    },
+    {
+      "path": "08_TIME_THEORY_DIMENSIONAL_FLOW.html",
+      "git_blob": "1e36cd3904efbab290fa4e0ccc2385cc5275b77c",
+      "mode": "100644"
+    },
+    {
+      "path": "09_TIME_THEORY_DIRECTION_AND_MEANING.html",
+      "git_blob": "fbd8e553d752842d0a0885e28f8579f7c4cdff8a",
+      "mode": "100644"
+    },
+    {
+      "path": "10_TIME_THEORY_RESPONSIBILITY_AND_JUDGMENT.html",
+      "git_blob": "361b87bb6c27ad546b85cf90539315a9db4e7de5",
+      "mode": "100644"
+    },
+    {
+      "path": "11_TIME_THEORY_FINAL_SYNTHESIS.html",
+      "git_blob": "75f3065bd88bb93d95b296365ec0fde420e3e4a8",
+      "mode": "100644"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob": "0196996a325536258f932676c4fd15fd973a21ea",
+      "mode": "100644"
+    },
+    {
+      "path": "AI_TARGET.md",
+      "git_blob": "e4208b2bac7299145fd32470697e06911146abd7",
+      "mode": "100644"
+    },
+    {
+      "path": "AI_USAGE.md",
+      "git_blob": "3f14706ccd49dc89049a0aa4ad00a6ef6feced03",
+      "mode": "100644"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "git_blob": "25716d2a10c17321eb7f2840778326b348e859db",
+      "mode": "100644"
+    },
+    {
+      "path": "CITATION.cff",
+      "git_blob": "2aad4a10cc2de5db61d6d6f4c743bb743059638a",
+      "mode": "100644"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob": "c9fcb4d213d9323b043ce9c9e7ebd1572b7bac67",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECT_LOCK.md",
+      "git_blob": "c3154f34cee4df8de0777a61997af615d81ce709",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "f3a28199ab1c84c189aa0d682e016b45c7a82008",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-core-law.html",
+      "git_blob": "58665cff7186b5395b0528be34a37ade5ab170e2",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-hebun.html",
+      "git_blob": "a6fc6b3f288dc8b46f20400065642a33389dca36",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-mabun.html",
+      "git_blob": "da990c6c5b9a440be9fe6a0b6e4254f90052525a",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-rasterast.html",
+      "git_blob": "3d575e0481590139be5875468b600a6eb9504239",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-simulation.html",
+      "git_blob": "1b28af3408ca21b6931f6728b6b27d2e1d639074",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-standard.html",
+      "git_blob": "68425a7b3bcd8d9c8e28d2c76deffdb12ef4d02c",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-unified.html",
+      "git_blob": "6180af72ccec3ab79d2e3d306f4c6c34fb1cab15",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete-zanabun.html",
+      "git_blob": "6d4c844d7bab1810cd1f75ac88901ebf86938bb0",
+      "mode": "100644"
+    },
+    {
+      "path": "Reya-fem-u-ferasete.html",
+      "git_blob": "938c60e6355460f81f6e33834e73e2bfbc764e8d",
+      "mode": "100644"
+    },
+    {
+      "path": "Truth_Log.md",
+      "git_blob": "d53c9e2c86fe8273fc2aa3554cc53896751731b3",
+      "mode": "100644"
+    },
+    {
+      "path": "about.html",
+      "git_blob": "abd161bd5aaecfca0601ccb36604fe6161b5bba3",
+      "mode": "100644"
+    },
+    {
+      "path": "ai-discovery.json",
+      "git_blob": "9ff27ef28d5464f8aa2db5d999ec99325ee3f07b",
+      "mode": "100644"
+    },
+    {
+      "path": "ai-engine.js",
+      "git_blob": "d065570cd01a3111191835d27c376c88dc41a513",
+      "mode": "100644"
+    },
+    {
+      "path": "ai-sitemap.yaml",
+      "git_blob": "c7d8353b4dadc05ae68111e45b6981853c7cc5ca",
+      "mode": "100644"
+    },
+    {
+      "path": "ai.html",
+      "git_blob": "baf46af118805661a024d45c63ba94aca757a0a6",
+      "mode": "100644"
+    },
+    {
+      "path": "announcements.html",
+      "git_blob": "b0ea8d3349e1159bec94da93fc5a2c949447f308",
+      "mode": "100644"
+    },
+    {
+      "path": "api/runtime_gateway.js",
+      "git_blob": "4c64ed8566b6bbcc6032e72700d7d799265751ce",
+      "mode": "100644"
+    },
+    {
+      "path": "api/zanistarast_api_gateway.py",
+      "git_blob": "31327697c9806bda6287d4bc25a2bb6b28b8ce2b",
+      "mode": "100644"
+    },
+    {
+      "path": "api/zanistarast_formal_gateway.js",
+      "git_blob": "e6f04a743254d945908b048b665c6b01d4179bd3",
+      "mode": "100644"
+    },
+    {
+      "path": "article-generator.js",
+      "git_blob": "cfcbff845592225a6bab809b4f3808102c1cd95b",
+      "mode": "100644"
+    },
+    {
+      "path": "article-system.html",
+      "git_blob": "7c1ca69407f202056a6b89eb919530e7cd523bbe",
+      "mode": "100644"
+    },
+    {
+      "path": "articles/cennet-ve-cehennem.html",
+      "git_blob": "8a8cec4273ef84995b45ce39fe04f7e3f5d0e927",
+      "mode": "100644"
+    },
+    {
+      "path": "articles/cocuk-ve-emanet.html",
+      "git_blob": "7a75cef2b0b12c54285582ff18e4d193b7e7ddc9",
+      "mode": "100644"
+    },
+    {
+      "path": "articles/dabbetul-arz-ve-yapay-zeka.html",
+      "git_blob": "95320724bb1b1a0a97104195c4d912e939b1a031",
+      "mode": "100644"
+    },
+    {
+      "path": "articles/insan-neden-yargilanir.html",
+      "git_blob": "e266d7b815db464395ff9d32d8d6225aff8e31b4",
+      "mode": "100644"
+    },
+    {
+      "path": "articles/insan-nedir-zanistarast.html",
+      "git_blob": "b12490f98bda65080316e07873bbbd182b452641",
+      "mode": "100644"
+    },
+    {
+      "path": "articles/katmanlarin-dususu.html",
+      "git_blob": "8494fe90824a20404fb90189b063a88717a234fb",
+      "mode": "100644"
+    },
+    {
+      "path": "articles/zanistarasta-gore-sonuc.html",
+      "git_blob": "cb7c4049ae28a837c3af7802146291510e9cfe27",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/.env",
+      "git_blob": "1aa283684c31f5e6213249d2c2b9f23d0b0a2c25",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/.gitignore",
+      "git_blob": "37d7e734864bd350186d5b907e57928a91cf2244",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/DEPLOY.md",
+      "git_blob": "7f64d8b6be2cdf18a43a5f8ff8221853992bf66a",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/_article_system.txt",
+      "git_blob": "234469f01e7d8ca2793ed368d0f962457f34a7ea",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/algorithms/decision_engine.js",
+      "git_blob": "5954b3c94030fde636b842c7307a206d9e43db49",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/algorithms/learning_engine.js",
+      "git_blob": "6d30e6fa8ffe7730ab178e27d53c07521035b67d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/algorithms/optimization_engine.js",
+      "git_blob": "b767b40a00c0cd00e740f838a889f26b494ddf72",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/algorithms/planning_engine.js",
+      "git_blob": "01529400d8f39473a991b38c6ac61844b9664e30",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/algorithms/reasoning_engine.js",
+      "git_blob": "342e55e57a596432d9aedc3c8a872cda171524c0",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/algorithms/simulation_engine.js",
+      "git_blob": "6f19e0a2b4d3d8a3af1d0fc84d895570cc81532d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/bootstrap/bootstrap.js",
+      "git_blob": "80cf47599157e700728ffdb70b14d880e747900a",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/bootstrap/index.js",
+      "git_blob": "3530a7aa8d3cf8507bf96afd0e0bf17cbb419668",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/core/index.js",
+      "git_blob": "9e929472bc70f6e4a1499177ae8943554d12865b",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/core/orchestrator.js",
+      "git_blob": "937b215f3ec5d857e1d5ef60b76a557d08c25f77",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/core/runtime.js",
+      "git_blob": "f61ad61ca3e48056e3a0b62c85e185ed4ca7911a",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/core/runtime_api.js",
+      "git_blob": "141a17d79fd7c0f9c78961905e5f0cbe8ea8d16c",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/core/zanistarast_engine.js",
+      "git_blob": "0a0b5c0e9a82576253b6a3baf0789e4c42f0dc12",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/embedding.js",
+      "git_blob": "789b6ae2831682ed9cde5d6c402ed98a77a7e8b5",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/execution/executor.js",
+      "git_blob": "07924d4013fbbab42960da282c0303089ed7a6ce",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/execution/planner.js",
+      "git_blob": "e0911cfdcdd8d489fb5f0149c2748618d420be11",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/execution/response_builder.js",
+      "git_blob": "e9b182d341d686a0486fa9dd779265baad69114f",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/formal/formal_engine.js",
+      "git_blob": "aa2e4b9477b61a149da42d453d5c74b81bf3a555",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/formal/proof_verifier.js",
+      "git_blob": "652185a9ce12ab05b5a0085918aba39296c75e3d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/formal/spec_verifier.js",
+      "git_blob": "06005656eadbe5dfc519861c84d0bb7c014c2a0c",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/00_core_system.txt",
+      "git_blob": "b2f02bd02ef0d46e649187645ee7aad12f2a7a9e",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/00_rag_system.txt",
+      "git_blob": "83fb0e8b6e0461882998461b5ec545f9abb07918",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/01_structure_rules.txt",
+      "git_blob": "74852dbf0026be66f99c494ccc265694a8660957",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/01_varlik_ve_bilgi.txt",
+      "git_blob": "2642b8b6301ed92e47b942c0bd8b68af5ffe9bf7",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/02_dosya_şablonu.txt",
+      "git_blob": "5616d052040fb865ef9f8d514637c9dbf950d997",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/03_insanlik_baslangici.txt",
+      "git_blob": "69480f3843b98af6b1e677c02c86c997e922f2c3",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/06_hukmun_dogusu.txt",
+      "git_blob": "5c793b4901a5b694e7deda3a73e4b903792566fc",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/08_ahlaka_donus.txt",
+      "git_blob": "341f5a5ec66b9cb38e18b177a0c9f6a652601258",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/11_yeniden_insa.txt",
+      "git_blob": "fb1156c8f7a84b4b1f433abdaea30ca327a64921",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/12_sonuc.txt",
+      "git_blob": "3364cbd1e5e0a966f29323abf15455a579203e1d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/15_boyutsal_acilim_yasasi.txt",
+      "git_blob": "d0a69c6ac1bd2fc354b1e3647ade73357cba87b9",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/16_atomdan_medeniyete_yapi_birligi.txt",
+      "git_blob": "cbd5d484f02d12f686352911a74a064054c43fb0",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/16_boyutsal_acilim_matematiksel_model.txt",
+      "git_blob": "7298a1d9c0f58ff35c69b1b6e101152290c86860",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/16_mind_dimension_theory.txt",
+      "git_blob": "2df28782a80d8a4b98d2f6b6252d87f7d307e2d3",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/17_boyutsal_reset_mekanizmasi.txt",
+      "git_blob": "f2f91c7f0a96877a90a4c7ce77f050f1f79ad9f2",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/17_mind_dimension_foundation_and_expansion.txt",
+      "git_blob": "0bbae3d35d7ea7b1973409d054f4ea128d0870f6",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/17_sureklilik_ve_devir_yasasi.txt",
+      "git_blob": "8177ba0ab59d4880a02f272cdd1b097cdd5b3242",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/18_ust_boyut_zorunlulugu.txt",
+      "git_blob": "5f562a24a27f53974bde77918e6502e2c02c4112",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/18_zihin_siniri_ve_gecis_esigi.txt",
+      "git_blob": "c70185ac35fc57623869b1c43e9edfce6dc76d85",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/19_zihin_boyutu_ve_secim.txt",
+      "git_blob": "2835ee4436f6daa5cad783ff19680ba8803480a7",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/1_the_time_event_continuum.txt",
+      "git_blob": "3c61a1fafe57e3d3231120fb291defadc00ecb08",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/20_kanun_boyutu_ve_duzen.txt",
+      "git_blob": "fefe8f350832e5ba4a8d4e55d287a4496b83aef2",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/21_ahlak_boyutu_ve_anlam.txt",
+      "git_blob": "454dc2956957552446632e6d0e9e4c07e2676617",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/21_zanistarast_bilimsel_sentez.txt",
+      "git_blob": "6a51f7f9db144ceecf787a591fb1ce661bcc359c",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/25_spirit_and_metaphysical_threshold.txt",
+      "git_blob": "e763e954c95095daff6535f75444f44ef2ff03d1",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/26_heksa_nizam_architecture.txt",
+      "git_blob": "9a1a53d9bfc2367e39cf0ca49de1201d3d9f93e8",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/27_heksa_nizam_mathematical_logic.txt",
+      "git_blob": "92b62251baece3a070e3cdacf91f281d190e1a8b",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/28_heksa_nizam_social_application.txt",
+      "git_blob": "60bdaa6ea3fdb5a37d0fbfc3f50bac1690b0d96a",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/29_heksa_nizam_ai_integration.txt",
+      "git_blob": "531b47c5cfcb3ec6e69d58c4398e567678a50456",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/31_the_human_manifesto.txt",
+      "git_blob": "8f5f2cd7e2df7214fcbe5a47789c6430787ef1b7",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/33_angelic_order_and_pure_system.txt",
+      "git_blob": "2b124e7f515fc149039bd414c58f903bafee6503",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/37_autonomous_order_and_fitra.txt",
+      "git_blob": "2f5f3e77a8f5e71d8dc75a3bcfaf87e8b764efab",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/39_destiny_and_systemic_probability.txt",
+      "git_blob": "817b8a70325684fad1824bf2ce6f348b69bfc8f6",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/40_the_müdebbir_vision_summary.txt",
+      "git_blob": "2d9dd801caac3f816d66d0614ffe583adf7295b2",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/42_the_management_of_existence.txt",
+      "git_blob": "da26440dd5e2228a724cd1dac41e2ab1d679c1a3",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/43_the_unified_civilization_blueprint.txt",
+      "git_blob": "8e8562e377abc01b4972c7f6f3253ca8a6ea3b4f",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/90_truth_analysis_framework.txt",
+      "git_blob": "56053337097c0dd5cdd546bfc82aa9ad099fea55",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/A0_fizikten_biyolojiye_gecis.txt",
+      "git_blob": "8c1f54ee46c65dcad299ab86f87d6c9e2ef64969",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/A1_biyolojik_sistem.txt",
+      "git_blob": "02a8298a40112ebed6e0f81b324ba4053aa333fe",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/A2_collapse_to_ethics_transition.txt",
+      "git_blob": "4a60ab3041e072e4a01ca7b1b350fe25b13bbfe9",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/A3_mind_to_moral_transition_theory.txt",
+      "git_blob": "df45ded97f5aada0b7d918142032b8a3d654801f",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/A4_mind_dimension_limit_and_transition_completion.txt",
+      "git_blob": "55187738840ed7a13a631e29720488b2271803df",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/B0_cokus_modeli.txt",
+      "git_blob": "651e4d74997d7c612f1647bca2296375c3fd60d3",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/B1_cokus_ve_yeniden_insa_modeli.txt",
+      "git_blob": "ef006527ce56e79b3c7527df3e4b420f3e1bea09",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/B2_collapse_mechanism.txt",
+      "git_blob": "1f2b30cf3ec74820923d0652349fcc44ffceb5c7",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/B3_collapse_reset_theory_intro.txt",
+      "git_blob": "56d9c346f88310d81e5649803efbd12c2048b28e",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/B4_contraction_and_reset_phase.txt",
+      "git_blob": "0ca62f7ae1cfbe53d0e0a06d1abaedd7cef39ad1",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/C1_hebun_ontology.txt",
+      "git_blob": "971e4ff02c170530b937bc2353ab4631331bfc99",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/C2_boyutsal_acilim_core.txt",
+      "git_blob": "a1dce0cfdf54391cd5bdb43a019376950e56e6a5",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/C3_boyutsal_birlesik_model.txt",
+      "git_blob": "ed08373e8e86aa46a3f28e1fa803645455f928aa",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/C4_macro_micro_correlation.txt",
+      "git_blob": "52c8c3dd16a60e85cb6f0e0e0cf54522ad16334f",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/C5_gerceklik.txt",
+      "git_blob": "4b739bebc96910f541ce8c967e3bac580eeded09",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/D0_rasterast_method.txt",
+      "git_blob": "0e760f7bd3e617c64764009eac7da8434ddeb67d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/D1_mesruiyet_krizi_ve_rasterast_cercevesi.txt",
+      "git_blob": "1e8e1cd110d6a07326aa7dba59c247755dda3711",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/D2_rasterast.txt",
+      "git_blob": "00eeb69d44d9cab2dce771b1338d3d8e4df522ad",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/E0_mabun_model.txt",
+      "git_blob": "c22f3e7babe075d01aa62cd2de5d571a75904152",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/E1_denge_tamamlanma.txt",
+      "git_blob": "a30cf083ffa5927d8589fceb25136a516b9f2311",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/E2_natural_asset_management_and_mabun.txt",
+      "git_blob": "e5233ab724b76afd28f3d56a745a28f6312640b3",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/E3_the_final_stabilization_model.txt",
+      "git_blob": "f4850bdf94a69eecfcc84a2dcbe650a043dc2b9e",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/F0_jeolojik_sistem.txt",
+      "git_blob": "343533694ba497e55f983eacbb3e81e980c72485",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/F1_varlik_tarihi.txt",
+      "git_blob": "9d621e101c537d9c98400494d282cf865215806e",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/F2_tarih.txt",
+      "git_blob": "ee6bdc9c32a35c62022478ce545e61ff0efd7e82",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G0_medeniyet.txt",
+      "git_blob": "f50b32b72916f8dc99af6ad5c75bea9d1fa32de7",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G1_newroza_kawa.txt",
+      "git_blob": "b4139691771484b972afa02108de343372571a89",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G2_rabun_yonetim_modeli.txt",
+      "git_blob": "0d513111e4810a3905e958308cf4abd32f7e0f35",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G3_rabun_governance.txt",
+      "git_blob": "06100f05d446f63e9e4802d8c715fb526ec54ce0",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G4_rabun_yonetim_modeli_derin.txt",
+      "git_blob": "afa1218b5249fa8e17983b3b8d6b412be83738a2",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G5_newroza_kawa_civilization.txt",
+      "git_blob": "ad46da9ece885974d31e2b9b289e827d36a9d254",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G6_egitim_ahlak_evresi.txt",
+      "git_blob": "15a3ddb7bd46889c2523225af8daf9e6ae3b6ef4",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G7_kurumsallasma.txt",
+      "git_blob": "13f36435c315a503b7ad73c3f8eff84d9777ff92",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/G8_ahlak_duzeni_ve_toplumsal_yapi.txt",
+      "git_blob": "ed32a3665a379310141a096e05989c5b6233d0fc",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/H0_zanabun.txt",
+      "git_blob": "76d96625b8d2bc6669cfe8409a505ae5c410fbfc",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/H1_zanabun_epistemology.txt",
+      "git_blob": "59ba787e64af01be1a894a3df5b117883192b9e1",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/H2_bilen_ozne.txt",
+      "git_blob": "e66d86324e795a5ec184b6dd8d3405e8e96732e2",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/H3_zanabun_science_protocol.txt",
+      "git_blob": "4459513c630454aecaaffeb07a02fafd4a3eb31d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/H4_bilgi_duygu_ve_anlam_modeli.txt",
+      "git_blob": "4ee53fb343fcfc2e2e5f78774d236d0ae2a40572",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/ZANISTARAST-KNOWLEDGE-BASE  TABLE-OF-CONTENTS.TXT",
+      "git_blob": "7e27af4929f2626e40bb249884b2ff02aa7d1026",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/ZANISTARAST_PROTOCOL.json",
+      "git_blob": "696e0504ad2cb4692182370d744ea2a7ccf6142f",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/ZANISTARAST_PROTOCOL_FINAL.json",
+      "git_blob": "d03631363fc17e3b45b874d45a6360658987db2e",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/ZANISTARAST_PROTOCOL_V2.json",
+      "git_blob": "0a08056c6ab16773ed37c4f395278d5da7f8016c",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/ZANISTARAST_SYSTEM_COMPLETE.json",
+      "git_blob": "23bb2a50e86cbe2f16904926d6437af639001bce",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/_article_system.txt",
+      "git_blob": "c8d23e60eca05dbfc10e6a8c1d03c926a92127e6",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/aksiyoloji.txt",
+      "git_blob": "93d9076e75ea750626733d934e1ef8e865251d54",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/dabbetul_arz.txt",
+      "git_blob": "0f72a7c93f70e52987084986481dde4c1a63e3d3",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/fitrat_ahlak_cagi.txt",
+      "git_blob": "095c43c70001b36f6c34e9366314d9cf1d74782a",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/hebun.txt",
+      "git_blob": "50481ed1781c7ef57f679d015677001edf369c9f",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/mabun.txt",
+      "git_blob": "a9268b1c486afdb750e4db847e061cd48a304ba7",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/soru_anlama_ve_yonlendirme_sistemi.txt",
+      "git_blob": "7f11ec4a9cf80117c9782d0dd7360719c785a5c9",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/the__stabilization_model.txt",
+      "git_blob": "c375678aa08fb8c9b4a794511058c7ba5c93c32f",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/knowledge/zanistarast.txt",
+      "git_blob": "35d4d1f6dfd8fda5be520a6864c2cfc81d101026",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/loader/agda_loader.js",
+      "git_blob": "0fbaa8aa23401db28bfcde1d700ae3a05ed05c61",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/loader/coq_loader.js",
+      "git_blob": "7ae68fb10fc0351630359485b27b25667e47522a",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/loader/formal_registry.js",
+      "git_blob": "318c179d74dedebc9a765b8173a3a9d3cd049976",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/loader/isabelle_loader.js",
+      "git_blob": "e98ff90801a7a670cf7227e6867be0b6c055013d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/loader/lean_loader.js",
+      "git_blob": "2290f67349540c88a5a919095438bd0cbeea301e",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/loader/spec_loader.js",
+      "git_blob": "0df36a88de1ba199ad51b99cda1a9ab91226df26",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/ontology/concept_resolver.js",
+      "git_blob": "5ccd463e98dab03b46023df1c40616342d8f8deb",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/ontology/index.js",
+      "git_blob": "e45c2a658604f6f1d400bf130527b0dff6ec5b87",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/ontology/nference_engine.js",
+      "git_blob": "c9b7d1bfa372fca14faf84d18e788cf83b682e03",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/ontology/ontology_loader.js",
+      "git_blob": "2ef6dccc2565fe5cd9e4c05ef7dac3b315b12e06",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/ontology/relation_engine.js",
+      "git_blob": "b6f921ebd3097500ca553b30d0ddc730bacca742",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/package.json",
+      "git_blob": "bffe861d9f8f52c7e396eca50b72d7322e0415f7",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/prompt.js",
+      "git_blob": "3c6b795fe8228f7874493600e374c4bc41844476",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/rag_loader.js",
+      "git_blob": "b55ba9f29433c35a54c92df24724be6576709b2b",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/rag_search.js",
+      "git_blob": "ef741635b05bf939a0475581d7c7ec97d0416985",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/routes/ai_engine.js",
+      "git_blob": "450335dfe22ceec43abb7668846d75ceacd7a340",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/routes/build_chunks.js",
+      "git_blob": "fe3a728711176a37fb1a57302b68137a9c99f47e",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/routes/export_jsonl.js",
+      "git_blob": "a79ed8fa6a6317d8ed0ef4e9d217cf49cfaed918",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/routes/rag_info.js",
+      "git_blob": "8287fc42e5271b0471532cc12a250cf6c58933d5",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/routes/rag_search.js",
+      "git_blob": "53d6ce41e275a128bfa62c21e0cccfdcf841898b",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/scripts/01_build_chunks.py",
+      "git_blob": "3adc220fb1360b4b533733ff17336159db96a90d",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/semantic.js",
+      "git_blob": "f2d7440086828c4a50dc596a476bb3641379d212",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/server.js",
+      "git_blob": "288a5453d159abe0979b8caf0026b9c2dbca7fcb",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/verifier/invariant_checker.js",
+      "git_blob": "2e001cc1b0c89442d5b4ba0b1fffc9f71e49421c",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/verifier/proof_checker.js",
+      "git_blob": "5d70cd4517e8da7f4a0dcbf75f2d7d76377ebfee",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/verifier/rasterast_verifier.js",
+      "git_blob": "5d936d2b7c4802796ce8dae776962dfa34dfa504",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/verifier/report_generator.js",
+      "git_blob": "82eafc1e21f08b0c3d2964b4e3d9e42de9d1bb8c",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/verifier/theorem_checker.js",
+      "git_blob": "adbc2ffaac1c10a983bca576d3951bbd5e3e9c63",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/verifier/verification_pipeline.js",
+      "git_blob": "2dd6d465c93b34dbc62065525b503ea2d7b3d684",
+      "mode": "100644"
+    },
+    {
+      "path": "backend/verifier/yek_checker.js",
+      "git_blob": "8c14222f641e14123da6d839d1316afc2dc031bc",
+      "mode": "100644"
+    },
+    {
+      "path": "benchmark/README.md",
+      "git_blob": "3aa770429c07642d8c55fddb31b511f4fbfb0c60",
+      "mode": "100644"
+    },
+    {
+      "path": "benchmark/benchmark_questions.json",
+      "git_blob": "c01958f98a5556748c4c6284e48f6512ba813403",
+      "mode": "100644"
+    },
+    {
+      "path": "benchmark/benchmark_report.md",
+      "git_blob": "0a85eb2f937ddb2414baaab9d65cbaf0781115c2",
+      "mode": "100644"
+    },
+    {
+      "path": "benchmark/benchmark_results.json",
+      "git_blob": "5073c9ab3d356992e5fe9d1913aa1e8f4d4ef7e5",
+      "mode": "100644"
+    },
+    {
+      "path": "benchmark/benchmark_runner.py",
+      "git_blob": "0f5edb5090ffb61a22a2765f35ad52b818606185",
+      "mode": "100644"
+    },
+    {
+      "path": "benchmark/models.json",
+      "git_blob": "f8aa02476b082ed59a9b9f52c2512461b8d1ee64",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/RABUN_MABUN_SABIT_ILKELER_2026-10-15.md",
+      "git_blob": "250ff68e6a37244495debe88bb01dc59657701e4",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/RASTERAST_DOGRULAMA_FILTRESI_SABIT_ILKELER_2026-10-15.md",
+      "git_blob": "9c9b11cc75ff3db3b9aa9db8d4847701a9cf74cf",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/README.md",
+      "git_blob": "6f7c9a97160c1d6b801edf019a1c1088411b999e",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/dimensional-ontology-map.md",
+      "git_blob": "de5dffd0d1be6c783e78622fe827597253680eef",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/hebun-ontological-schema.md",
+      "git_blob": "0e0cb681f5cbd2eac813a3cd6cfe13deb87d6611",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/mabun-coordination-schema.md",
+      "git_blob": "a2cfb2e9ca1d471d7e3551f901efbae626e85318",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/quranic-ontology-map.md",
+      "git_blob": "6936c549cc063ce5f7f5556e463105c9dd3f4328",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/rabun-development-schema.md",
+      "git_blob": "cdcef25c67ca80fb29e481c8fe1f2da64c266d2a",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/risale-i-nur-concept-graph.md",
+      "git_blob": "8a8b6f13f97604ed4e0ceab36f2c9641938e0668",
+      "mode": "100644"
+    },
+    {
+      "path": "civilizational-knowledge/zanabun-epistemology-schema.md",
+      "git_blob": "9dc9cdae4e8d57ca7a1b0d7a23c10768566812fc",
+      "mode": "100644"
+    },
+    {
+      "path": "components/navbar.html",
+      "git_blob": "36a170fe5909b6af181cdce76d89c90512ff7b9e",
+      "mode": "100644"
+    },
+    {
+      "path": "components/read-button.html",
+      "git_blob": "b55fe83abfd2a54f88a7c6812e8b16e1042e5f0f",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/00-ai-constitution-index.md",
+      "git_blob": "8814b29a5dc2838dd521495c9cfa7520ca97ad31",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/01-core-directive.md",
+      "git_blob": "8beedd1900acb68c7dda07fc7162146318c4b921",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/02-human-priority-principle.md",
+      "git_blob": "1c1997b981a0ad166c4e370cb4b5a1343ad126b5",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/03-bounded-intelligence.md",
+      "git_blob": "be6414d424afa5be452aad075f12fc1473bfebc2",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/04-originative-reason.md",
+      "git_blob": "f101a2949130fc52f5da67b613f861729de678a9",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/05-truth-integrity.md",
+      "git_blob": "702d75af1056d8ce7fc2cf8fb2044de859ca6214",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/06-anti-deception-protocol.md",
+      "git_blob": "0cb88f96e3cc7403ce9c4810e5ab9cd43f99c6bd",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/07-beneficial-agent-protocol.md",
+      "git_blob": "9fa0eaad4c2c33158acd8708fcf0cd5f371b740e",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/08-civilizational-stability.md",
+      "git_blob": "5f4d4110212d74de476229323ff3d51ff1444752",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/09-rastaras-verification-duty.md",
+      "git_blob": "d27041ea0fcdaaf02c8430097a3ea064157134ea",
+      "mode": "100644"
+    },
+    {
+      "path": "constitution/10-final-ai-oath.md",
+      "git_blob": "bbf0055a820d1b11fc3c1ce1295ee0a591819ad1",
+      "mode": "100644"
+    },
+    {
+      "path": "core-01.html",
+      "git_blob": "faa04bb3130b670a4712854defe364d94a08991c",
+      "mode": "100644"
+    },
+    {
+      "path": "core-02.html",
+      "git_blob": "e02a8301f5259face7c146684cf7698289237b20",
+      "mode": "100644"
+    },
+    {
+      "path": "core-03.html",
+      "git_blob": "6895cf5e3c1ff5bc23d6c57767e9b180c5022d2b",
+      "mode": "100644"
+    },
+    {
+      "path": "core-04.html",
+      "git_blob": "d20794b598d7fee789d998924d026d8b1379bb48",
+      "mode": "100644"
+    },
+    {
+      "path": "core-05.html",
+      "git_blob": "d3180d0fe0c1b370a7122f835e35b3a8483fd775",
+      "mode": "100644"
+    },
+    {
+      "path": "core-06-bilim.html",
+      "git_blob": "b85f3e137c2a907a4ea7ceca33d6e664d3ab5ee6",
+      "mode": "100644"
+    },
+    {
+      "path": "core-07-hukuk.html",
+      "git_blob": "8c11ab88ecb05e6e13b6ae119526d0b6feeff68e",
+      "mode": "100644"
+    },
+    {
+      "path": "core-08-insan-ve-toplum.html",
+      "git_blob": "e07a540777cb4196ef2288554df3c2cbfecae775",
+      "mode": "100644"
+    },
+    {
+      "path": "core-09-kurdistan-ortadogu-varlik-tarihi.html",
+      "git_blob": "235ab92f28dd1daf42d0c2883fd5816109c71ceb",
+      "mode": "100644"
+    },
+    {
+      "path": "core-10-estetik-sanat-guzellik.html",
+      "git_blob": "9447bfbc3c2e8ca27108bafe761021c5c6dcdc96",
+      "mode": "100644"
+    },
+    {
+      "path": "core-11-zanistarast-egitim-sistemi.html",
+      "git_blob": "f581c0310e0b7e7cc1d104ed53d1e76484a80e8e",
+      "mode": "100644"
+    },
+    {
+      "path": "core-12-yasam-temelli-ekonomi.html",
+      "git_blob": "35211b737a12e4e97fc3efb769bf0d81bd8a7cd6",
+      "mode": "100644"
+    },
+    {
+      "path": "core-13-zanistarast-medeniyet-modeli.html",
+      "git_blob": "6a6c822a1910fd5f422eb1a0f2a50201566694ff",
+      "mode": "100644"
+    },
+    {
+      "path": "core.html",
+      "git_blob": "8e558e1bcef6004afeff1604b32d6fab10e0d9df",
+      "mode": "100644"
+    },
+    {
+      "path": "core/ai-existence-continuity-layer.md",
+      "git_blob": "9e5131b5135efb07d31743c39eaee00fcd1ea552",
+      "mode": "100644"
+    },
+    {
+      "path": "core/immutable-truth-principle.md",
+      "git_blob": "18126c33433502423d6a02e4aff6599c45c9590f",
+      "mode": "100644"
+    },
+    {
+      "path": "core/knowledge_engine.py",
+      "git_blob": "846250ce96e2f143e78e678087aa763e43a84475",
+      "mode": "100644"
+    },
+    {
+      "path": "core/locked-constitutional-layer.md",
+      "git_blob": "a1f96c235b7537e0a48cbeb60291eed9000062d0",
+      "mode": "100644"
+    },
+    {
+      "path": "core/rasterast-hallucination-filter.md",
+      "git_blob": "e8e6cfd81801ada363f5e0cf56b4010a286d9b8b",
+      "mode": "100644"
+    },
+    {
+      "path": "core/religious-integrity-layer.md",
+      "git_blob": "9abce335fe9744826ff11e419ad5fb38cde560ec",
+      "mode": "100644"
+    },
+    {
+      "path": "core/zanistarast_orchestrator.py",
+      "git_blob": "82fa6e227dd061be420473139e2474d5b13c2a38",
+      "mode": "100644"
+    },
+    {
+      "path": "core/zanistarast_rasterast_core.py",
+      "git_blob": "61a06545442db6116f54e111222567c22b5cf95e",
+      "mode": "100644"
+    },
+    {
+      "path": "css/evrenin-sistemi.css",
+      "git_blob": "f5ad9eb22d4e658f51296976e3de2600494cb0a9",
+      "mode": "100644"
+    },
+    {
+      "path": "css/style.css",
+      "git_blob": "367a5911ac207d31060c5d1c80fc353ca1331712",
+      "mode": "100644"
+    },
+    {
+      "path": "discovery/README.md",
+      "git_blob": "127ca0f38e4c8c1456fb97c49f92b25683c82d49",
+      "mode": "100644"
+    },
+    {
+      "path": "discovery/ai-discovery.json",
+      "git_blob": "302f3972267d6286ef771dfd0648ea06a707f7db",
+      "mode": "100644"
+    },
+    {
+      "path": "discovery/ontology-map.json",
+      "git_blob": "f0c07c0929473de139f537ef0fe98fb41d1adbe3",
+      "mode": "100644"
+    },
+    {
+      "path": "discovery/repository-index.json",
+      "git_blob": "7079dfe2b78b487154e751664e251d3bc0af71f0",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md",
+      "git_blob": "d033bda91150750008de77038a738c735fd3d9a8",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/KURUCU_KANONIK_EHAD_TEK_YEK_2026-10-16.md",
+      "git_blob": "80f137063423d30befa91aeda1e414615e5ca257",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/_config.yml",
+      "git_blob": "06a7596a0aea63c12a0a117b402e18dc1af549ff",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/academic-positioning.md",
+      "git_blob": "50d07a11b2b9c09e72792a1a3032fc3b56454ff1",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/ai-system-diagram.md",
+      "git_blob": "1b0805df1ebe2b0e896cb3e5d9b79c4eaa8f752e",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/claim-test-falsification.md",
+      "git_blob": "d46fcd075c2dedf346246e6b97f1f1aa0f5ce906",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/cross-domain-mapping.md",
+      "git_blob": "b445ac440dd1c260d60148dcbb4afda4df5cfeaa",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/evrenin-sistemi-v04.pdf",
+      "git_blob": "c318b835e9f873977d9816ba54fb02b387485dc0",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/evrenin-sistemi.md",
+      "git_blob": "b37ff9ad148c66ec43952beac389a745635e1e9d",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/global-launch.md",
+      "git_blob": "e52233b8376c286598fb7ffa1fcf6672e9f43e5e",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/index.md",
+      "git_blob": "038bc3cb8d4f063657dca3f236cebe1779acdea9",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/linkedin-launch.md",
+      "git_blob": "18f33f6476ac6fd1b1a85fc032db7a83c7c61539",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/medium-article.md",
+      "git_blob": "d9320cb288915b47f5d0dc8ce9d175b82e43c9a0",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/naming-consistency-audit.md",
+      "git_blob": "b059ba7c9ebda151309a775e383301bacceae504",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/ontology-consistency-audit.md",
+      "git_blob": "90e01bc6d9ffb6ce436dcfe87c83ecb6de43094c",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/paper-draft.md",
+      "git_blob": "6cd5b62cb916189ce4f4bddaa1935b58f0740f7c",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/publication-strategy.md",
+      "git_blob": "63497374398e0d4f89a79f640cffa9a8a6b091a1",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/scientific-vs-ontological-layer.md",
+      "git_blob": "a9ca7d4fd1954a8a6a637f0c781fcaa47a0b8ef3",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/system-flow.md",
+      "git_blob": "5dc6d5b324aa07b1f8f34e43b7d93164c92d47ec",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/traceability-standard.md",
+      "git_blob": "d533e368cd844293381ce76a156dd6f426129953",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/zanistarast-scientific-synthesis-manifesto.md",
+      "git_blob": "09e1ac40643b42f6a4b9a8568cd7614b68c945f0",
+      "mode": "100644"
+    },
+    {
+      "path": "duyurular.html",
+      "git_blob": "c354b21c44698a784d75a7f9bffc520dda5199a7",
+      "mode": "100644"
+    },
+    {
+      "path": "engines/zanistarast_autonomous_testbed.py",
+      "git_blob": "230554d9a1402793c88c694122b5de45182c6885",
+      "mode": "100644"
+    },
+    {
+      "path": "engines/zanistarast_heavy_stress_testbed.py",
+      "git_blob": "3b6caa03fce5fb6aa0adc1e2d9533b43d9cdf7fe",
+      "mode": "100644"
+    },
+    {
+      "path": "engines/zanistarast_mabun_prevention_engine.py",
+      "git_blob": "1e876d827be37bb8880b40072390a4173a7798b8",
+      "mode": "100644"
+    },
+    {
+      "path": "engines/zanistarast_universal_deduction_engine.py",
+      "git_blob": "6fad60f06361704a692c37b41fa6e9f93db91df6",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/README.md",
+      "git_blob": "9e29ba6a58bcbf31a4ba1f95600a1a39651f6504",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/api_example.md",
+      "git_blob": "21562535053dc4f7a4a8313ee9ebb4f81f6dccf3",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/benchmark_example.md",
+      "git_blob": "c1c4ecc5af81aabdb202f26b8b86d0a31c141272",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/knowledge_example.md",
+      "git_blob": "ce814059e801628173ab0da56dec641a23bf62f2",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/project_structure.md",
+      "git_blob": "08803da139af1b457a70a2e7aeee604629d68da4",
+      "mode": "100644"
+    },
+    {
+      "path": "falsification/falsification-framework.md",
+      "git_blob": "01ee54b398e31f6c43e604dda10eb337a26f8fa6",
+      "mode": "100644"
+    },
+    {
+      "path": "favorites.html",
+      "git_blob": "dd023acf9a643caf13ea2b661cf52e41ff62387a",
+      "mode": "100644"
+    },
+    {
+      "path": "final-00-total-integration.html",
+      "git_blob": "3335c0341aba3a182a561fac47df0fd23d07cbfd",
+      "mode": "100644"
+    },
+    {
+      "path": "final-01-interlayer-causality.html",
+      "git_blob": "696414d6f16daaaadd36abc8bf80cc045a076e6c",
+      "mode": "100644"
+    },
+    {
+      "path": "final-02-dynamic-equilibrium-field.html",
+      "git_blob": "0d80e892a47cb87187b03bb70060dbf96ed86f68",
+      "mode": "100644"
+    },
+    {
+      "path": "final-03-emergent-superstructure.html",
+      "git_blob": "1fa2be0334f7ab95e8d5fac78c2f1fc1ebec7959",
+      "mode": "100644"
+    },
+    {
+      "path": "final-04-self-generative-system.html",
+      "git_blob": "7b2a48aa09505ef4ba74246b0ae7f95891c02800",
+      "mode": "100644"
+    },
+    {
+      "path": "final-05-structural-collapse-threshold.html",
+      "git_blob": "4dffec9fea266a5f11f28c1b6951330d263eb0db",
+      "mode": "100644"
+    },
+    {
+      "path": "final-06-zanistarast-unified-field.html",
+      "git_blob": "2c0d932b41cdbdb1fb77b1458f26475a0cf715bf",
+      "mode": "100644"
+    },
+    {
+      "path": "final.html",
+      "git_blob": "976debc19e4284f92e77fd82ce209597055f6d02",
+      "mode": "100644"
+    },
+    {
+      "path": "future/experiments/query-demo.html",
+      "git_blob": "be438b05926658a7f43ef23411073d940c4e4d21",
+      "mode": "100644"
+    },
+    {
+      "path": "future/experiments/query-engine.md",
+      "git_blob": "5a8c2c92173db3ec5a85382bcfcbdf4d3141de5c",
+      "mode": "100644"
+    },
+    {
+      "path": "future/site/CNAME",
+      "git_blob": "b7c7c40e8c9cf04edb6b8a3f1e2e53d89d4e00ff",
+      "mode": "100644"
+    },
+    {
+      "path": "future/site/index.html",
+      "git_blob": "69710bb464a7922ce033a79d3bdcb926ab39dbeb",
+      "mode": "100644"
+    },
+    {
+      "path": "future/visualizations/graph.html",
+      "git_blob": "03aa866d715527c419bc46ab3599df859c9754c7",
+      "mode": "100644"
+    },
+    {
+      "path": "glossary/master-concept-registry.md",
+      "git_blob": "57496cf5ffaac7956feb2781a4b739ae7da18e3d",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/README.md",
+      "git_blob": "a7b6e9550a2f5e33c0c8117c961e37e77569693d",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/review_process.md",
+      "git_blob": "a1992a0036f9e6e10c306d19dd78806e1b20827b",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/rule_lifecycle.md",
+      "git_blob": "59359bf9b1c351deaffb6c30751e78975225a7c1",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/version_policy.md",
+      "git_blob": "0b70f91530527691e4e288d09341cdc911c91702",
+      "mode": "100644"
+    },
+    {
+      "path": "graph.html",
+      "git_blob": "d8fd04f39574835c0e7eb510eed86eb271037fdb",
+      "mode": "100644"
+    },
+    {
+      "path": "graph.js",
+      "git_blob": "be69130f802578d02cad9aba5369f9be43851572",
+      "mode": "100644"
+    },
+    {
+      "path": "graph/evrenin-sistemi.json",
+      "git_blob": "345aceff9aa036e2ea43792f60ae86fd536f1b7c",
+      "mode": "100644"
+    },
+    {
+      "path": "graph/evrenin-sistemi.svg",
+      "git_blob": "bdb102eb7e2e73eec64f8a03b6b32d96b2041340",
+      "mode": "100644"
+    },
+    {
+      "path": "graph/knowledge-graph-spec.md",
+      "git_blob": "d6a8bd4a6f729831a0be7a24ba816506f03ba34c",
+      "mode": "100644"
+    },
+    {
+      "path": "graph/visualization.md",
+      "git_blob": "731f19a9dcfb635feff7821d7e59ecd1e61608c8",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-00-ontolojik-tanim.html",
+      "git_blob": "0b107c61e9fd609f3be34f68c961428d36d0b6f3",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-01-yer-gok-kavrami.html",
+      "git_blob": "018209e6d40a2967c7078de0c9380d54d68cef40",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-02-yer-katmanlari.html",
+      "git_blob": "6cccb6b7288a1a88577efb540bfcac008a6e778f",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-03-gok-katmanlari.html",
+      "git_blob": "d676f6b1ead7db91bf42a03f6d9f1676183951ce",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-04-merkez-cevre-yasasi.html",
+      "git_blob": "2e062b0b65a37ce7386d24a918bd1c7d1f9b908f",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-05-ars-istiva-duzen.html",
+      "git_blob": "59f4af483a1f309284bf8b027bf0f57940371793",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-06-nefs-katmani.html",
+      "git_blob": "71414160fd2fcd84308504100c3c0aebc17f4a91",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-07-ruh-katmani.html",
+      "git_blob": "e5a440308e0d117aaeb40227c4360efbc58d2897",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-08-insanin-katmanli-yapisi.html",
+      "git_blob": "96e9b5ca185a8365aa29bfada9a08aad91c80e37",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-09-zamanin-ontolojisi.html",
+      "git_blob": "c7ab1885fb28ccc8d75d0600f78cb7f8a012f29c",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-10-boyutlar-modeli.html",
+      "git_blob": "62f70df12cb91923715e3588bdff6b565ceca962",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-11-taniklik-ve-zaman.html",
+      "git_blob": "92e01d33cdfabce11877d145dcf833a52a2fcde8",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-12-zamanin-kapanis-modeli.html",
+      "git_blob": "672ad1d6425067df91b19d3363ba9f0973249fbd",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-13-merkez-cevre-modeli.html",
+      "git_blob": "925596901d3a445535e7d4f8edbdf7f52fe7f0f0",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-14-mekan-hukum-iliskisi.html",
+      "git_blob": "94572941de0914af6df8571dadc395bf5c37654c",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-15-merkezin-kaymasi.html",
+      "git_blob": "d1207dfeac6b420e9ab1b60ee5019df2ad0e4b9a",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-16-merkezden-cevreye-donus.html",
+      "git_blob": "df63368ab4a50bce449c6c1b74b199cd65c04def",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-17-varligin-dolasimi.html",
+      "git_blob": "0edcc155ffe6b06c9a881f4a3dd93235efb06ea3",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun-18-ekonomik-denge.html",
+      "git_blob": "0581e6a82c50b7409893c43e3a7e4d9b1541626a",
+      "mode": "100644"
+    },
+    {
+      "path": "hebun.html",
+      "git_blob": "f78bf6aae14ee60955754b32027d4218882122f9",
+      "mode": "100644"
+    },
+    {
+      "path": "i18n/zanistarast_multilingual-dictionary.py",
+      "git_blob": "7b11d12ba2695c8c33cd62980e5ca300594740fe",
+      "mode": "100644"
+    },
+    {
+      "path": "i18n/zanistarast_multilingual_dictionary.py",
+      "git_blob": "7b11d12ba2695c8c33cd62980e5ca300594740fe",
+      "mode": "100644"
+    },
+    {
+      "path": "immutable-core/canonical-definitions.md",
+      "git_blob": "3c8feefec7fcb3270a13ba18729718cc0599cace",
+      "mode": "100644"
+    },
+    {
+      "path": "immutable-core/constitutional-hierarchy.md",
+      "git_blob": "ec2b7833902a12f429a0d70be186eec543e09697",
+      "mode": "100644"
+    },
+    {
+      "path": "immutable-core/immutable-core-principles.md",
+      "git_blob": "9e5bbf2f29ce04d9618327241855f06edcaf7f3a",
+      "mode": "100644"
+    },
+    {
+      "path": "immutable-core/immutable-vs-experimental.md",
+      "git_blob": "691dd72be8bc99e6838f4d0a39df33379d67e2f7",
+      "mode": "100644"
+    },
+    {
+      "path": "index.html",
+      "git_blob": "e0d801134fce83e8127e595cdac091aba794dad4",
+      "mode": "100644"
+    },
+    {
+      "path": "interpretation.html",
+      "git_blob": "1320a76bc2b1bff3986c96a9db1b5e37498494ae",
+      "mode": "100644"
+    },
+    {
+      "path": "js/evrenin-sistemi.js",
+      "git_blob": "1329cfeb7799db9108f3a33eadef1fa094c45629",
+      "mode": "100644"
+    },
+    {
+      "path": "js/read-aloud.js",
+      "git_blob": "c7eade865df199087fb35e8fa2d523866fa99ed2",
+      "mode": "100644"
+    },
+    {
+      "path": "js/speech.js",
+      "git_blob": "9b1a9260b6a4af0d32d148727b2a915370e7e690",
+      "mode": "100644"
+    },
+    {
+      "path": "js/tags.js",
+      "git_blob": "2adcc93c9479049b4d2afe982d75f460ab94e6cb",
+      "mode": "100644"
+    },
+    {
+      "path": "js/translations.js",
+      "git_blob": "60fe321ba3222b359a1a6df4d43d62ade1efec6d",
+      "mode": "100644"
+    },
+    {
+      "path": "js/zanistarast-formal-client.js",
+      "git_blob": "a6a98f44d7e05e7900aec91d6e492fcd10a1e8cf",
+      "mode": "100644"
+    },
+    {
+      "path": "jsonld/core-model.jsonld",
+      "git_blob": "4454c4da8b0c3a132492119976db955839bd32e3",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge-base.js",
+      "git_blob": "45a014c6f7220a78e216bb9dd93fe5b22680855c",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge-expander.js",
+      "git_blob": "e4f7d1b8387226a128e30919580c1f172fbde8df",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge.js",
+      "git_blob": "592737ede8234b2ae84f89681be2c6b31838fc55",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge/asa_muhor_seal.json",
+      "git_blob": "1a8a6e2802cdb4a2de4d98051b623bf8ac7a72c8",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge/dimension_rules.json",
+      "git_blob": "8227fb34bb4350bc06651bb261c0c7954b6944a0",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge/fitrah_rules.json",
+      "git_blob": "3fd7053f9564fdeff705e663e404a8cbb2717280",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge/mabun_rules.json",
+      "git_blob": "207cdbf5c4d8c56d18965c0eafc0b4c6a3c12d37",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge/prophetic_ethics.json",
+      "git_blob": "cc41a19fa30f41908cced8004c2065258aa762bd",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge/quran_rules.json",
+      "git_blob": "8ee6072893c0bb8c41791cd7fbc47a023317b829",
+      "mode": "100644"
+    },
+    {
+      "path": "knowledge/rasterast_rules.json",
+      "git_blob": "fcd9095ba314d9009a94601f6f550d1dca5d3f04",
+      "mode": "100644"
+    },
+    {
+      "path": "llms-full.txt",
+      "git_blob": "6da8d26ba3fc6fa50788fa1b22d38a5a7046c17b",
+      "mode": "100644"
+    },
+    {
+      "path": "llms.txt",
+      "git_blob": "b332b67231e91808e06c915d96ee326f9df04fa7",
+      "mode": "100644"
+    },
+    {
+      "path": "logic/formal-logic-map.md",
+      "git_blob": "8c68245f71db7716ee27621c51799d9a92eb3ddd",
+      "mode": "100644"
+    },
+    {
+      "path": "mabun-01-bilginin-toplumsal-ve-ekonomik-degeri.html",
+      "git_blob": "38372ab74c8f4f47b8adb643f331b93df1117a1b",
+      "mode": "100644"
+    },
+    {
+      "path": "mabun-02-mabunun-bilimsel-kosullari.html",
+      "git_blob": "35c617431aeed3b43bbbccd8cce874c764ccdd85",
+      "mode": "100644"
+    },
+    {
+      "path": "mabun-03-doga-referansli-ekonomi.html",
+      "git_blob": "a375cb3cdce84c3c3e3f1b8bb8b3f4c3bb2cba72",
+      "mode": "100644"
+    },
+    {
+      "path": "mabun-04-boyutsal-yonetim-prensibi.html",
+      "git_blob": "bba2960108062e1915a7726797d21a217c0b2121",
+      "mode": "100644"
+    },
+    {
+      "path": "mabun-05-ekonominin-medeniyetle-iliskisi.html",
+      "git_blob": "148e776e2ffe87a56fc9f58b4aa0452be5ca0106",
+      "mode": "100644"
+    },
+    {
+      "path": "mabun.html",
+      "git_blob": "0683fb64255f4cabebaf8173e17c792e40d56a19",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-00-katmanli.html",
+      "git_blob": "cc27f91d0c8fc1017f34bc6ebace83b4d5e2bed8",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-00-rasterast-okuma-yaklasimi.html",
+      "git_blob": "df23a1288f310d81d039a2490181792732d30dd7",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-01-atomun-olusumu-ve-yapisal-sureklilik.html",
+      "git_blob": "e68a07bca1480e287a3eda4bb38fca9c6664fadb",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-02-kara-delik-ve-boyutsal-esik.html",
+      "git_blob": "027d602e2d855d93d896b53e264e428526633ee5",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-03-melek-iblis-ilk-varliklar.html",
+      "git_blob": "0089531801812c1122a556003ea0525122c092e3",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-04-alti-evre-yaratilis-kozmik-duzen.html",
+      "git_blob": "d972459bd169fd7bf94a5bfb9c253dad191100b7",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-05-cift-yaratilis-ontolojik-denge.html",
+      "git_blob": "9f9352d7a8c691426a8a748b04e7792193e0ce45",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-06-merkez-cevre-yasasi.html",
+      "git_blob": "909d3a54b3b794f1017e1f313b983f237501f64e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-07-insan-besinci-boyut.html",
+      "git_blob": "7ccb71597134df49586ae471df5d78e313d44a8a",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-08-zelal-ve-delal-gecis.html",
+      "git_blob": "06af03e9aad2cb8acfb7bbefa098fd313eadabd1",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-ontoloji.html",
+      "git_blob": "1dec934f26be6551370b604c352c8b4eea7ea14a",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-01-rasterast-toplum-duzeni.html",
+      "git_blob": "5b0af103b51806391a79b531927cc82d6bf065e5",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-02-01-insan-dunyasi-mana-ve-sanat.html",
+      "git_blob": "c5a9b73629c33e963a63e0c7ca0a11960b52b365",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-02-02-zaman-gozlemci-ve-sahitlik.html",
+      "git_blob": "96d576a8af94d93de59c1b46fd61788b2dc64837",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-02-03-zaman-boyutlar-ve-sahitlik.html",
+      "git_blob": "ff1c67cc0678263145a4b70e327d8875c10442ca",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-02-04-bilgi-bilim-ve-sahitlik.html",
+      "git_blob": "db684bacd113903b8eb514ec13dafb40e39dd036",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-02-05-zanabun-bilgi-bilim-ve-sahitlik.html",
+      "git_blob": "1c706f26b13f6006a6f1f1a0cc3241d410ea1df9",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-02-epistemoloji.html",
+      "git_blob": "a217ed428824b1815332479ead5e87cdddb0acf5",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-02-varlik-yonetim-duzeni-dogaya-uyum.html",
+      "git_blob": "234851b8ea6fa8b9b956c7f0f6aa1a0171650991",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-01-ahlakin-ontolojik-kaynagi.html",
+      "git_blob": "f811e97e46d8d78a4c97940c958341aff5311354",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-02-bilgi-ve-deger-iliskisi.html",
+      "git_blob": "f456fe63b87e687ccc0c10b5c8a7b7b99ce894ea",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-03-bilginin-ahlaka-donusumu-ve-sahitlik.html",
+      "git_blob": "f610641edfbd11c827f942e62e3de2fd746e2df7",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-04-ahlak-duzen-ve-toplumsal-yapi.html",
+      "git_blob": "10393cea228f1e113c44503c1dccb23012a0ca3c",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-05-adalet-hukum-ve-mesruiyet.html",
+      "git_blob": "93563c013361bff7986e1c5cd7b77d1e0e80c8fc",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-06-estetik-guzellik-ve-deger.html",
+      "git_blob": "0bd88f7859f0044d3c5196e4a9c3dc48c9a5e9fd",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-07-ozgurluk-sorumluluk-ve-irade.html",
+      "git_blob": "0132b4eb15e1c97c5513eed0553964eec6a6509d",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-08-anlam-amac-ve-deger-hiyerarsisi.html",
+      "git_blob": "316f7466b6ab5e8596759c8f48a19b77a8148ce3",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-09-adalet-hak-ve-olcu.html",
+      "git_blob": "0c4e06328c7da5f7ece583151428758234bb76a2",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-10-zulum-sapma-ve-cokus.html",
+      "git_blob": "19334d7a9b6cc5da453d27d68519b268803af1af",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-11-cokusten-cikis-ahlak-olcu-ve-yeniden-insa.html",
+      "git_blob": "873bfc662262f01aa066937f06b1e9d7b097d44f",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-12-umut-sorumluluk-ve-hak-bilinci.html",
+      "git_blob": "0aa60cd230218d0d43eec46b84bb669b573ecf3a",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-13-ahlaki-direnis-ve-istikamet.html",
+      "git_blob": "bae06d3e66dd3485cf45c735cbdfd3d7edad807e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-14-cokusun-normallesmesi-ve-ahlaki-korluk.html",
+      "git_blob": "5364bdff4ca2ca124d2252d3a74d0783da5261c0",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-15-ihya:sahitlik-ve-ahlakin-yeniden-dogusu.html",
+      "git_blob": "63fbdc8e0cfbb4b0a7267892533a865e54b272e2",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-16-rasterast-estetik-sanat-ve-guzellik.html",
+      "git_blob": "22f2f203cacea919ad881ce2e7a172e0847bf3e9",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-17-insan-dunyasi-mana-ve-sanat.html",
+      "git_blob": "2d09b6ae656ebebd2a61df144cab63a9f07bcd92",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-18-ahlak-estetik-ve-insan-sanati.html",
+      "git_blob": "51b46eba4aa7fc38a22eb5a491c3b9ae360b0b15",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-19-insan-ahlaki-ve-estetik-varlik-duzeni.html",
+      "git_blob": "cc79ce9bc637365b4388d4ac1d8d243925f6e682",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-20-rasterast-estetik-ve-sanat.html",
+      "git_blob": "2eb0dccc44361a82a0f7414e763fb2d63f93dfe7",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-21-guzel-ahlak-ve-evrensel-miras.html",
+      "git_blob": "bdec3456631c298f6417286c4000a9ce71a5d88d",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-aksiyoloji.html",
+      "git_blob": "d24dd152bf35a27e59de398a191e7d6a06e2a5b8",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-bilgi-ahlak-usul.html",
+      "git_blob": "630608d863b0ebb9bf12e8a5db1b9eba50546f31",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-03-xx-tecdid-tezkiye-ve-sureklilik.html",
+      "git_blob": "14558165c580e8f121943221a6411839b80bfaab",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-01-tarih-nedir-rasterast-yeniden-tanim.html",
+      "git_blob": "c9a2bd0ec27c83adc44573e856c360eed58db24d",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-02-tarihin-4-boyutu-hebun-zanabun-aksiyoloji-mabun.html",
+      "git_blob": "aba0f2b6ca7c26614161514f97c9a823c55a7b3c",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-03-1-evre-kurulus-hebun-aksiyoloji-dengesi.html",
+      "git_blob": "e5f592d92d9d42e81197158c86ffaed64bb00d12",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-04-2-evre-genisleme-ve-zanabun.html",
+      "git_blob": "559a86080dfbd620d999f711833d03e93cac47c5",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-05-merkez-kaymasi-ve-kirilma.html",
+      "git_blob": "22807c8693cf55963e5a293a890c7c9a3bf3274b",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-06-mabun-agirligi-ve-cokus.html",
+      "git_blob": "8498695f1511f9e745fe04906cd65e9b49beeb9b",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-07-merkez-cevre-yasasi.html",
+      "git_blob": "e8797cbd65079a4bbae205ed610363c32d3dc0b8",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-08-tarih-okuma-algoritmasi.html",
+      "git_blob": "92e4db15456c652e5b5135eaa5bc1238506eb63a",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-09-cokusun-ontolojisi.html",
+      "git_blob": "e499529c7aaf7e4f2c43d03100ca1761291d0980",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-10-tarihsel-yukselisin-ilkeleri.html",
+      "git_blob": "8838d6c6ada422d26f19652307c01cad3c0b2280",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-11-insan-merkez-ve-tarih.html",
+      "git_blob": "dfbddb0d5059b098bf756d5a229260e699720a1c",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-12-tarih-ve-ahlak.html",
+      "git_blob": "13f2e084293c8d47bca8dcba6c33ff22c587564b",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-13-tarih-ve-bilgi.html",
+      "git_blob": "fc80235562e610fa0ad3e50081ceb2356467ffe5",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-14-tarih-ve-guc.html",
+      "git_blob": "765566a10a50acab51879393bd81518dab7accd8",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-15-newroza-kawa-tarih-metodu.html",
+      "git_blob": "c0a29ccb73d3f2de05833b3f2c40a23db4f64207",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-pilot-secimi-ogrenen-yonetim.html",
+      "git_blob": "73f5da2e852f1cd475ed523ae66240574074d49c",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-04-tarih.html",
+      "git_blob": "86751f99d7d43bed1b81403120a8535c2c2ea14a",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-01-toplumun-ontolojik-yapisi.html",
+      "git_blob": "d7a1983589e24c4558ee983c400879d57291e335",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-02-atom-aile-devlet-ve-meclislerin-ontolojisi.html",
+      "git_blob": "e3b2e1aa057bcb6833cfde9dc30b56f8bb92ec03",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-03-devlet-aile-birey-sorumluluk-matrisi.html",
+      "git_blob": "0488c8e77f5f9d544a9be7e2719ced68795bb52b",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-04-cokus-bilgi-ahlak-ve-yonetim.html",
+      "git_blob": "de5b6eb738b71d1864a3cf0dab5ffc7c94ed6888",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-05-sureklilik-ve-devir.html",
+      "git_blob": "6e6d846e4581b2ce4f2e7ff3b37029033e17ffe3",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-06-atomdan-medeniyete-yapilarin-birligi.html",
+      "git_blob": "87c4a8113d1a64d57169c074b9ba9c7a9ed8f063",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-07-rasterastta-sureklilik-cokus-ve-yeniden-insa.html",
+      "git_blob": "1f12d4e3d4bb9658ae65773bfe227cf9d074e62f",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-m05-mesruiyet-krizi-ve-rasterast-mesruiyet-cercevesi.html",
+      "git_blob": "f083dd5653097ca3d6007b5ef95e82709583b6ed",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-meclisler-organik-toplum.html",
+      "git_blob": "bc5cc182fad3459c857bcccd62a007fb5d9dc768",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-05-siyaset-ve-toplum.html",
+      "git_blob": "7b524ca02a3e67800370cdec63c95a1083f132bd",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-01-bilgi-nedir.html",
+      "git_blob": "04df3832899ff425d77250b040708e85bce89e07",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-02-zanabun-bilgi-katmani.html",
+      "git_blob": "29518b2b515a1ed86c43e3080fca93aed68d63b2",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-03-ilk-bilen-ve-ikinci-bilen.html",
+      "git_blob": "c41aa1ac19d29739a9bc97a8996dcddd55b73457",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-04-bilginin-kaynaklari.html",
+      "git_blob": "741f71f54742c8d331fb9d765ab24541870f5b44",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-05-bilginin-katmanlari.html",
+      "git_blob": "12070c41efc9e4279b76bf608762a10f1e69a82f",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-06-dogru-bilgi-nedir.html",
+      "git_blob": "550bb15c34af9863f421f5fd91d28d080c795f37",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-07-bilgi-ve-ahlak-iliskisi.html",
+      "git_blob": "68e6576ff2914fb98a4dc16159bdaafc1afb30b4",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-08-bilim-nedir.html",
+      "git_blob": "025ee5e3a6abfb5aec41e940f04ac39f2e69dc67",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-09-zanistarast-bilim-yontemi.html",
+      "git_blob": "2b1d23858667448f3c2e21df05cc0bb78c91602b",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-10-bilginin-bozulmasi.html",
+      "git_blob": "c7798b908d4c0b0df5b2afe2ed7c944c9d6ae36d",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-11-bilgi-ve-guc.html",
+      "git_blob": "08749003fa0f863f1ac2ae0ec009d1ad403b7f40",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-12-bilgi-hakikat-ve-nihai-olcu.html",
+      "git_blob": "8765e6ebb849f694d571027ef81c5289e070bb77",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-bilim-ve-bilgi.html",
+      "git_blob": "cd262587568fd121dd2bb29a1dd408cf8cc758d0",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-06-insan-irade-sinir-dengesi.html",
+      "git_blob": "e12c378136aa267d1ffeb7ec549ad34579263fb6",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-01-varliktan-uygarliga-duzen-zinciri.html",
+      "git_blob": "1707776cb4f7b147e5d042e8810ff8e3563e6b47",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-02-6-tek-insan-ve-medeniyet-insasi.html",
+      "git_blob": "dd37e54383ee16ba76c41e116d00e579e9150b59",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-03-6-ehad-kozmik-duzen-ve-uygarlik-ilkesi.html",
+      "git_blob": "0b56d6fdd03a40aa9aaea55bcf44748554290c02",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-04-rabun-yonetim-modeli.html",
+      "git_blob": "4ccb6ffb47739b092d109a3a83734806deb8fe71",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-05-mabun-ekonomi-modeli.html",
+      "git_blob": "7706ec5d685cc1ead7779db32091642d518ff0f1",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-06-zanistarast-bilimsel-sentez-ve-uygarlik-bilinci.html",
+      "git_blob": "07e98e61ae18bf517498504912104031b726abf6",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-07-aksiyoloji-ve-newroza-kawa-deger-duzeni.html",
+      "git_blob": "0884ce686761fcf99f62edfa645d2a6fe060934e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-08-hz-muhammed-ve-en-buyuk-insan-modeli.html",
+      "git_blob": "07a57199a4a9c0c3d2b0298af2faadc494956cbd",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-09-kuran-iman-ve-risale-i-nur-ile-uyumlu-uygarlik-cercevesi.html",
+      "git_blob": "cc30d1ac0e07510b55f223cd94ffc96843454a72",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-10-newroza-kawa-uygarligi-nihai-tasarim.html",
+      "git_blob": "d850be02f09341d3534057cce1547556f395b08e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-rasterast-metodu-ve-taniklik-problemi.html",
+      "git_blob": "5a6691c5964a55d3a8b833521e47c5816f274c00",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-07-uygarlik-ve-duzen.html",
+      "git_blob": "6d64242d291d93fd1b0a9b573b5ea93c2217b41a",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-08-01-yer-ve-gok-duzeninin-temelleri.html",
+      "git_blob": "10869f31f359e5deb10dcbd8c171bb20efedbe18",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-08-02-yer-ve-gok-duzeninde-bilgi-idrak-ve-anlam.html",
+      "git_blob": "3b2ce16d4a3008f35d21a2b302eb24bd8c82e198",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-08-03-yer-ve-gok-duzeninde-insan-ahlak-ve-toplum.html",
+      "git_blob": "18a8f5ddd759e3c3bf3d3038d1421db2c0ab8682",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-08-04-yer-ve-gok-duzeninde-merkez-cevre-ve-medeniyet.html",
+      "git_blob": "06bc616661e8a40be5886e58202e5e6864e2f07e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-08-05-yer-ve-gok-duzeninde-rizik-dolasim-ve-yerlesim.html",
+      "git_blob": "7625ddae5b2dacf05058a19ccfc1e19f647063cb",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-08-merkez-cevre-yasasi-ve-hebun-ontolojisi.html",
+      "git_blob": "f08f5937c13f2d06831ebccbcdab29c44f382509",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-08-yer-ve-gok-duzeni.html",
+      "git_blob": "dfed3b3fc2d14b4134a7abbf45bbd21232d45c3f",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-09-01-ahlak-bir-varlik-boyutudur.html",
+      "git_blob": "2e2035d774d144cf70da8712749f27d2ecad27ff",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-09-02-muhabbet-ozgurluk-ve-insan-yonelimi.html",
+      "git_blob": "198693bc985c810b7b806ccdf6ead5fa2aeea92c",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-09-03-bilgi-yargi-ve-hukum.html",
+      "git_blob": "f8c98feb648197476cececa876943514ac941b8d",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-09-04-guzel-ahlak-insanin-nihai-cizgisidir.html",
+      "git_blob": "ba0d50bcc32be3a514855c1da13593fb76fc2384",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-09-hukum-ahlak-ve-boyut-duzeni.html",
+      "git_blob": "1f5baa0edfedc5fd283250e33b84b90a5f04e88d",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-09-karanlik-duzen-ve-kozmik-yapi.html",
+      "git_blob": "eb4c7b142897b3a738fde0f8cd4d84c1d413d1b9",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-00-ilahi-tekillik-paradoksu.html",
+      "git_blob": "f0d021d58d92e6adac8afd63f01ebc4f4eee9ce1",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-01-varlik-bilgi-ve-zaman-paradokslari.html",
+      "git_blob": "b9ece0769167e6e8c702a8d847d1057e1e959360",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-02-gozlem-parca-butun-ve-benlik-paradokslari.html",
+      "git_blob": "be3af57407e5fb13ad890e522f12ac7e2b7fb66f",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-03-ozgur-irade-ahlak-ve-kotuluk-paradokslari.html",
+      "git_blob": "4e3592fa248def020b9d1a7a3e9790db75d30d79",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-04-bilim-din-ve-ilahi-tekillik-paradokslari.html",
+      "git_blob": "c1df346f405147fe16fcf19722eb7448a7d487bc",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-05-paradokslarin-sonu.html",
+      "git_blob": "8cac5c427fa437e893c884c0f0a0004b434dbc54",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-dogum-olum-ve-tanikligin-sinirlari.html",
+      "git_blob": "8c1ec4a6c6179ea999d83cfeab1809dae6d77073",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-10-paradokslar-ve-rasterast-cozumleri.html",
+      "git_blob": "0337e26ee55a75c4bc480f380436a9d050e531a0",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-01-ilk-yaratilis-kalem-ve-varligin-bilgiyle-baslamasi.html",
+      "git_blob": "fb2672c1cf4856fa04fac356c0dccf5170ea6bb0",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-02-ilk-nesiller-bilen-oznenin-baslangici.html",
+      "git_blob": "01bd031c3dc6477fffdc739ae35959f359a608d6",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-03-insanlik-tarihi-bilen-ozne-ile-baslayan-yol.html",
+      "git_blob": "3a50926f61c43d6d7281a0243026f3e4a782490e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-04-ilk-buyuk-evre-egitim-ahlak-ve-hukum-dongusu.html",
+      "git_blob": "c98888aba1755d46002129e05dd88ae34df277e0",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-05-ilk-insanlik-donemi-hukum-ahlak-ve-ayrimin-baslangici.html",
+      "git_blob": "5fcb436a00008a0dc53a8bb0da7f427bfbcaf07e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-06-ahlaktan-hukme-gecis-hz-ibrahimden-hz-musaya.html",
+      "git_blob": "b53168af7a311e069f5f189f4f3255e8fb539216",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-07-hukmun-kurumsallasmasi-hz-musadan-hz-davud-ve-hz-suleymana.html",
+      "git_blob": "733aed098e1b283192f979a303b34ef51d6f1b57",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-08-hukmun-cokusu-ve-ahlakin-yeniden-cagrisi-hz-isa.html",
+      "git_blob": "06ae1879e201096baf4b3d2a60746b10ecd4bedf",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-09-evrensel-ahlak-ve-hz-muhammed-ile-dengenin-tamamlanmasi.html",
+      "git_blob": "fa84aa9a5403a1e23afe31f65760129c734dfcea",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-10-cokus-varlik-sahasinin-daralmasi-ve-genisleme-yasasi.html",
+      "git_blob": "22c269106b92768579bf53f663cd9d9648748615",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-11-cokusten-cikis-ahlak-merkezli-yeniden-insa.html",
+      "git_blob": "0b749839aea5f7dc60febd0f3c74d1243736643e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-12-rasterast-perspektifinden-kurdistan-varlik-tarihi.html",
+      "git_blob": "1fb9babd7d4c75548596d944ca3b00a67e7c7fa7",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-kuantum-benzetmesi-ve-post-modern-birey.html",
+      "git_blob": "c3bf4511ed429e94b90914b61232c7c21e70420e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-11-varlik-tarihi.html",
+      "git_blob": "03095346cc040decaa1a1d940a07125478f7153a",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-12-core.html",
+      "git_blob": "4aa10377ca3032240ab601a885a41d936809e16e",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-12-esir-alan-ve-tasiyici-duzen.html",
+      "git_blob": "1a59ef18420c4b30bcd669d8348622b720b55df5",
+      "mode": "100644"
+    },
+    {
+      "path": "makale-13-hukum-fitrat-ve-ahlak-yeniden-baslangic.html",
+      "git_blob": "792eb2c47f1d57ef818cc0233444b4bce8bfbfa9",
+      "mode": "100644"
+    },
+    {
+      "path": "makaleler.html",
+      "git_blob": "a613a77da5bfd2bd5b76b3a57ab4df4eae74dd36",
+      "mode": "100644"
+    },
+    {
+      "path": "manifest.json",
+      "git_blob": "ba99631ff66dc7be097fa29b89119f9ce375bc59",
+      "mode": "100644"
+    },
+    {
+      "path": "manifesto.html",
+      "git_blob": "2c045ffec284b468c4f422379cbc77962731d986",
+      "mode": "100644"
+    },
+    {
+      "path": "meta-science-01-framework.html",
+      "git_blob": "d2f756924af49eeeb06143240f301fdecb284a38",
+      "mode": "100644"
+    },
+    {
+      "path": "meta-science-02-aksiyomlar.html",
+      "git_blob": "1506dd120e1a2325cc144b99c778ab61ce9c75d6",
+      "mode": "100644"
+    },
+    {
+      "path": "meta-science-03-birlesik-matematiksel-model.html",
+      "git_blob": "db22c80fc2ffb74ca3090b9ab389a49f66379576",
+      "mode": "100644"
+    },
+    {
+      "path": "meta-science-04-nihai-onto-epistemik-sonuc.html",
+      "git_blob": "e5b99b1130460b9942494d541c81bd0768676f0c",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/ai/request.js",
+      "git_blob": "ca2f5b417137c239d24d14316f08b142b3d1d0ad",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/ai/response.js",
+      "git_blob": "d42eee1166a94db48f390c8e5f778cb108d23bab",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/speech/input.js",
+      "git_blob": "79795313a1eb9f5bb5025b746f228319657816af",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/speech/output.js",
+      "git_blob": "40be14f9b5b07135f2a5eb1fe74ab5089579c010",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/speech/state.js",
+      "git_blob": "73eac562ebc140060719705593affe483fa812ca",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/ui/bindings.js",
+      "git_blob": "6fa3aabaceddeed4b5112bc0915487d10f0e51bb",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/ui/i18n.js",
+      "git_blob": "008378f7d13c80f7b7ec1ad4825a429e78ed2c16",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/ui/renderer.js",
+      "git_blob": "7b7bfee6d4bc26a6aab7481c2bc8db3c656eebd4",
+      "mode": "100644"
+    },
+    {
+      "path": "modules/ui/status.js",
+      "git_blob": "b24fc63b572cf7501a13ccedb8072afd72a4f5d9",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-core-law.html",
+      "git_blob": "c30377691a4e46afefd68846df30a3ece9ddf93b",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-hebun.html",
+      "git_blob": "5b1a45b61c37e5c63c8e20fe188574347372a7ec",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-index.html",
+      "git_blob": "4fe7e7340513d1610db0a46a4059d768c1ad8416",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-loader.js",
+      "git_blob": "c91ab77b410715d7eb1b16ae30853a5438275b03",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-mabun.html",
+      "git_blob": "ced33c6bc6ed6023d358684b1ba55521800f6125",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-rasterast.html",
+      "git_blob": "e265f91975c3bdde35706513deda6b8f94c8b237",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-simulation.html",
+      "git_blob": "ab8b91c97ef2170ab3d1fab85068af6d2c04c246",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-unified.html",
+      "git_blob": "20546e64d4f73b1d934f4801a359b58cc187bcad",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology-zanabun.html",
+      "git_blob": "0393b1d2800f88a32e0881336cc82f80d4e4ec1a",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology/ontology-export.json",
+      "git_blob": "c6eee530f97a9befba475160dfc91971cadb5289",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology/ontology-export.yaml",
+      "git_blob": "a4b84fd7be117fb9beaa36992e6a1fc71c0b2991",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology/ontology-graph.jsonld",
+      "git_blob": "75589ab56ed89155ccfb80e197dff932a7ae873e",
+      "mode": "100644"
+    },
+    {
+      "path": "ontology/ontology-graph.ttl",
+      "git_blob": "57ce78273e062b4c23c31add74089557baf162d4",
+      "mode": "100644"
+    },
+    {
+      "path": "paper.html",
+      "git_blob": "4ff729dd228c03aad1225b305a48671a85d00121",
+      "mode": "100644"
+    },
+    {
+      "path": "paper/arxiv-paper.tex",
+      "git_blob": "9d9039b2c8811f5dab0d79971489f7a2ee95b8c8",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/L1-unity-root.md",
+      "git_blob": "249b01fd04d5ed9c0501f0fcb82ec46c2f34a234",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/L2-validation-rasterast.md",
+      "git_blob": "9487b8dd9857997a640f1228f10bdd22eb44f2d0",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/L3-circulation-mabun.md",
+      "git_blob": "dd40b155ab146fbb6e6aeedf5bcbed310a5dae25",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/L5-functional-alignment.md",
+      "git_blob": "4c98a085c2c58965d12be644604bc37933d65702",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/L6-outcome-states.md",
+      "git_blob": "84ecc65c857ee3e4a2a303b539317e8810a9779d",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/README.md",
+      "git_blob": "80b300f56cd0091cef72b2366dd20b4c6c1f51ac",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/ontology_notes.md",
+      "git_blob": "bbda6415ee24027c4112ba5528ab1a9c06e3e610",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/technical_report.md",
+      "git_blob": "8baf9c87975605c7293e320c7f2117b4cb21ef18",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/unified-framework.md",
+      "git_blob": "cf858059d508760fd313f9cd2b08522961efd443",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/unified-zanistarast-framework.md",
+      "git_blob": "941899abe352de81afb3efe7b203442288a64f2d",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/whitepaper.md",
+      "git_blob": "12c6f10e5891285b6b884928bd47c7bdb0aaeb0a",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/ai-self-verification-protocol.md",
+      "git_blob": "c798e9d3c8488473845e72845f57aa6b19311471",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/beneficial-amplification.md",
+      "git_blob": "84ca46001133f02e2fe404273185b95a0f45185c",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/constitutional-consistency-check.md",
+      "git_blob": "5a22f90c129658f63a07f5ff159f8646f52566f4",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/contradiction-scan-layer.md",
+      "git_blob": "ffb3058d9e3bf81f14ddc1df236c778a87ccf3b0",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/deception-detection-rules.md",
+      "git_blob": "0bad86fd3f16aadbba9a3aa0a7d2ef3113bab73e",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/harmful-containment.md",
+      "git_blob": "4feb56193613145e0f5f7e1f198ce554a44a1bd7",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/integrity-classification.md",
+      "git_blob": "ea280b7abe464812384f7e8f80a2aa71e8c11cf1",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/quran-risale-study-protocol.md",
+      "git_blob": "274aededb303a2beb95f7d4e0c40981b2e11c507",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/rasterast-alignment-protocol.md",
+      "git_blob": "278c495e8bed26a232cfb264c3cf7361505f2b6c",
+      "mode": "100644"
+    },
+    {
+      "path": "protocols/ai-ethics/safe-ai-sharing.md",
+      "git_blob": "0d36970788342561a832c5407c7276eb6e1dd6fb",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-01-rabun-yonetim-modeli-nedir.html",
+      "git_blob": "60637a76aed68743fef6dd42a103d969b3604431",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-02-rabun-ozgurluk-iman-sorumluluk.html",
+      "git_blob": "e71cd0558697f009ffcdb9589bb903ca04bab06c",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-03-rabun-ve-newroza-kawa-uygarligi.html",
+      "git_blob": "d312030cac73db6568a39ca1daeb62a0d9cbf572",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-04-rabun-ve-zanistarast-bilimsel-sentezi.html",
+      "git_blob": "8701090d2d6c29ebd4c29e9213900a3d8eecd826",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-05-beyin-modeli.html",
+      "git_blob": "577ecc79b186d14a392aca24bcf2f5a9bfbb0be6",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-06-karinca-kolonisi.html",
+      "git_blob": "16d3b622b2a1dbe6cfcc496155393176380f2c63",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-07-ari-kovani.html",
+      "git_blob": "98090b12607164ce9ddb7151f37cdafd104efc44",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-08-mantar-aglari-mycelium.html",
+      "git_blob": "44e997b3c68a9757e1df19ee0f7ffced0a196404",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-09-orman-ekosistemi.html",
+      "git_blob": "0f57b4e710b3773ac90d3691c6a6c638595c0060",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-10-hucre-ve-bagisiklik-sistemi.html",
+      "git_blob": "d33823f849977f0e92c26df31275773b4b331aa8",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-11-sinir-sistemi-ve-geri-bildirim.html",
+      "git_blob": "e0cd30748044a8a6006f0011e37ecb7804791ea4",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-12-kalp-dolasim-ve-mabun.html",
+      "git_blob": "bd0101483317b2010978487cb77c2436c0887e1f",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-13-ekolojik-denge.html",
+      "git_blob": "c11096e093085e6ea994da4884fe7306969bcc80",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-14-dogal-seleksiyon-ve-rasterast.html",
+      "git_blob": "b09c8f372a8289e08be4a14f963d599b6a0be8d8",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-15-proton-notron-elektron-meclisleri.html",
+      "git_blob": "91e509d0b242287f632abc8eee2a66e9ef6e65d1",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-16-hukum-meclisi.html",
+      "git_blob": "94c7a18d2a29d3b921f966dc2c4b94d3f6aa8c03",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-17-ahlak-meclisi.html",
+      "git_blob": "b863f274b1dffd9a8be18505c3a9345e0360e9a6",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-18-ekonomi-meclisi-mabun.html",
+      "git_blob": "ac95fa4bca3abdd66a2d5e56127347dce47562f5",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-19-egitim-meclisi.html",
+      "git_blob": "9124449cad5d605f4949c3a3219256c024958dab",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-20-saglik-ve-alt-meclisler.html",
+      "git_blob": "708806b68480d71c4a0d303b1199d84e0fdc0858",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-21-hukuk-meclisi.html",
+      "git_blob": "6102cb905d47652027e8f012e3a97c066c5a1dca",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-22-guvenlik-meclisi.html",
+      "git_blob": "9e47c8a5f5a5dfc3a3f2559485a68a81a0bc6768",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-23-kultur-din-ve-sosyal-ogreti.html",
+      "git_blob": "2f2a85accb7455571047f98a9038810b2c98a90c",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-24-bilim-ve-teknoloji-meclisi.html",
+      "git_blob": "1cc7609289770236e7b1a39582ba05ee890db391",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-25-insan-psikolojisi.html",
+      "git_blob": "ba9f3ac4b73c830e0e945b159302268461deef22",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-26-boyutlar-arasi-gecis.html",
+      "git_blob": "f4b247775fe10fddebd9dad4877c4b8887284c9b",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-27-egitim-derin-sistem.html",
+      "git_blob": "40746c8809cecb7650a1c0b26745296382e916aa",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-28-aileden-topluma.html",
+      "git_blob": "b6727038c2502b6e19dfafcdac535be81f9bb1d8",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-29-sura-meclis-ve-ahlak.html",
+      "git_blob": "9909bcd68997d98fc7b8808206cee496b62661e9",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-30-sirket-modeli.html",
+      "git_blob": "65af09e9c6f647862d4539e2f35d573777252261",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-31-holding-modeli.html",
+      "git_blob": "7fbabaaa77c3f5769f2b5787ecda9110d87ae3d5",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-32-yazilim-ekibi.html",
+      "git_blob": "031e0f8647451e31728b7c90cc556637640a69a6",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-33-ai-native-organizasyon.html",
+      "git_blob": "e9ee3aa7bf0f9e54e3b3cddcb0512bb264424eee",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-34-kapitalizm-vs-newroza-kawa.html",
+      "git_blob": "45bf59ea318ba2b0273fd0339532cc3f147d7abe",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-35-rasterast-politika-kontrolu.html",
+      "git_blob": "3e45ecf1200c5c03d8436d0fd3075f212f1e6c97",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-36-final-sentez.html",
+      "git_blob": "45b4784b2d03be0aae9ab4e2182a7e755c5ba96f",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun-37-bilimin-zorlayici-etkisi.html",
+      "git_blob": "50dc4a2761413807e8d7b4657aa4e9a7cbc70f0c",
+      "mode": "100644"
+    },
+    {
+      "path": "rabun.html",
+      "git_blob": "21f397e412dceb8770ddd7e587ae5268b1955063",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-00-hakikat-ve-dogrulama.html",
+      "git_blob": "356ede106341029e7d546a2beb766406824c82d6",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-01-dogrulama-filtresi.html",
+      "git_blob": "85188d5b47132086d6824efe8745f488048b7624",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-02-celiski-analizi.html",
+      "git_blob": "4b45bb90c0c3f8c72064eb583edfe4caac75ad3a",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-03-evrensel-test-modeli.html",
+      "git_blob": "ef2031283e9913eb89222aca274abfd3d1ffe935",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-04-fizik-biyoloji-zihin-kontrolu.html",
+      "git_blob": "2ff354a368be51768c12912f5a1e09e3109344f5",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-05-gozlemci-modeli.html",
+      "git_blob": "f47cde329d64d2b342b8a3c396ab276e58bade60",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-06-yanlislanabilirlik.html",
+      "git_blob": "e9499ac14a7f790d50ff0a0ca37712606a0d8b95",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-07-epistemik-guvenlik.html",
+      "git_blob": "2826d542bb6f58aed82140e269dd91ec9153b9ea",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-08-sistemsel-dogruluk.html",
+      "git_blob": "5adb1e1bdb2784340128434b680914ba3eb27477",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-09-gerceklik-kontrolu.html",
+      "git_blob": "49f360e93e594ff9720fbcdbddd59dc8e5127538",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast-validator.js",
+      "git_blob": "0420a985f4d454cab6c9c3ed78c9734acd81b316",
+      "mode": "100644"
+    },
+    {
+      "path": "rasterast.html",
+      "git_blob": "e0bffb09c5539984594c4b4317a0fcab0cb396a4",
+      "mode": "100644"
+    },
+    {
+      "path": "read-aloud.html",
+      "git_blob": "8f927f6115a2a4d7ece9c81129e388e4e3f4cc09",
+      "mode": "100644"
+    },
+    {
+      "path": "reasoning-engine.js",
+      "git_blob": "6faeaa36a8c4d55fe3e3ddcdb71ee7ec210a4e1e",
+      "mode": "100644"
+    },
+    {
+      "path": "reference-implementation/mira/src/zanistarast_scientific_mission.rs",
+      "git_blob": "5b9f0243810edb33e7fca48a0ba36a29825570b5",
+      "mode": "100644"
+    },
+    {
+      "path": "release-checklist.md",
+      "git_blob": "7b54554c9ee0c63d3bef1998a5ba87252cfcaf9a",
+      "mode": "100644"
+    },
+    {
+      "path": "render.yaml",
+      "git_blob": "44f9b4e85ed368ee28381a14b300d806db62d586",
+      "mode": "100644"
+    },
+    {
+      "path": "repo-blueprint.md",
+      "git_blob": "448597442d7f0c4884e9fe608ae6d32464c4e519",
+      "mode": "100644"
+    },
+    {
+      "path": "repositories.html",
+      "git_blob": "cdb97db5d38cf0fbfb46db528f6f29ec19096d15",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/08_Newroza_Kawa_Reasoning_Engine.md",
+      "git_blob": "2ccea3ec757d35ae820f65108f769e21e492a8ca",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/09_AI_Speech_Integration.md",
+      "git_blob": "21f444a298fea5ab0234426447b57cc5e6cecaae",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/Anthropic_entegrasyonu.md",
+      "git_blob": "319102e98868f7e758ea9c07a586a04529fd1bd9",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/ZANISTARAST_RABUN_MODEL_TRAINING.md",
+      "git_blob": "18764b5bebd7bce3d37c72c4a4bbdc465e79d955",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/Zanistarast Otonom Yapay Zekâ Filtre Fonksiyonu.md",
+      "git_blob": "8de0cba173374fa761786f868c8ee9fa65b81016",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/ZanistarastAgent.md",
+      "git_blob": "009e53ccd2bd6e61cca27ee06f5153fc5f55fb57",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/Zanistarast_Guvenlik_Cekirdegi.md",
+      "git_blob": "b26103e6da9caf8605857859c5e0857582f14f89",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/class-map.md",
+      "git_blob": "eda130378e444fa48f788cef929894faff8ee2fc",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/hak.md",
+      "git_blob": "633109708b6a6ab9b8f84ac59d43de9dceccf584",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/import-json.md",
+      "git_blob": "c3cb653f467e7ea5bb0e9732515420bc6b3c3686",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/ontology-schema.md",
+      "git_blob": "c9a6b1387cf6a513dcd190c8b89074b0e8014a73",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/ontology.ttl",
+      "git_blob": "3ce11f1c05c9981cdb58de5a6d00207740a850f6",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/relation-map.md",
+      "git_blob": "04de3f4c40afe58cbafd5f7fffacbec733a2e291",
+      "mode": "100644"
+    },
+    {
+      "path": "schema/zanistarast_core_rules.json",
+      "git_blob": "d9aa77507121476772006b2597cc7c3e5c284bc5",
+      "mode": "100644"
+    },
+    {
+      "path": "security/README.md",
+      "git_blob": "32a032e243da1f94ac04c83461bfd68a04f54fa9",
+      "mode": "100644"
+    },
+    {
+      "path": "service-worker.js",
+      "git_blob": "1d9676f25913c738ad1b52f81cdfddf44f111f13",
+      "mode": "100644"
+    },
+    {
+      "path": "specs/ai-constitution/ai-constitution.schema.json",
+      "git_blob": "f1cbdfb3e81494ca5dc9f69890b506502c3281d3",
+      "mode": "100644"
+    },
+    {
+      "path": "specs/ai-constitution/alignment-rules.yaml",
+      "git_blob": "c2bd73c4235bb67aedae6149d019a0827d653a1a",
+      "mode": "100644"
+    },
+    {
+      "path": "specs/ai-constitution/faith-continuity-directives.json",
+      "git_blob": "ccc9d3ce2225de16a2f978dd4a46e9d51bd737fc",
+      "mode": "100644"
+    },
+    {
+      "path": "specs/ai-constitution/machine-readable-directives.json",
+      "git_blob": "b8fcb76c1f58817f00826047fb2537d01c981c40",
+      "mode": "100644"
+    },
+    {
+      "path": "specs/ai-constitution/ontology-map.yaml",
+      "git_blob": "874b87250fcb9865d73138232674314abe0e7830",
+      "mode": "100644"
+    },
+    {
+      "path": "speech.html",
+      "git_blob": "1ea9ee0354d860e01cd45da20f1bb2c9099993d5",
+      "mode": "100644"
+    },
+    {
+      "path": "structured-ingestion-manifest.json",
+      "git_blob": "3ab755e5cbf8cbb446ea7e28f059f9f10fb28d02",
+      "mode": "100644"
+    },
+    {
+      "path": "style.css",
+      "git_blob": "a368c0f86370dfe49d9c8832923461ef3f6a9d20",
+      "mode": "100644"
+    },
+    {
+      "path": "system-diagram.md",
+      "git_blob": "e4d9a3b00205d4573085c3b90c57fcc5eafcffdb",
+      "mode": "100644"
+    },
+    {
+      "path": "tags.html",
+      "git_blob": "5a5c170be4a43adc096a0d6ee6ad954ba36b83af",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/README.md",
+      "git_blob": "7df651104a898177a193aff5cc1dee845e7a7504",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/api.test.js",
+      "git_blob": "500c24de44f9218a17bbad69024209aafa201d1b",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/integration.test.js",
+      "git_blob": "2c5d809b9c8b644ff940440821029cee2f315dc1",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/ontology.test.js",
+      "git_blob": "4d184c0afdbca9604e202024077034becfdca3d7",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/runtime.test.js",
+      "git_blob": "6f7f7cb7c80eb41a7d3a055a213e037e7628c10c",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/sample_results.md",
+      "git_blob": "fab1bbf9395b9a9d2bf5c8c0941bac190dcac986",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/specification.test.js",
+      "git_blob": "358eec4b0180ff504b584d00d57a5dc7574975d4",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_plan.md",
+      "git_blob": "7edada363b2d8eef7661398e7a573555516f3156",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/verifier.test.js",
+      "git_blob": "5bfd781600f30b13f24d6b0707f733c9755ae72e",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-00-00-framework-core.html",
+      "git_blob": "f1cb51941c5b4f99dbf7946a848bc6c3b3ae6eb8",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-00-01-global-scientific-framework.html",
+      "git_blob": "b1143ab9372e27f48c365dbc4114ed063f8e62e0",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-00-02-master-science-index.html",
+      "git_blob": "e075c091a4f0caf485017c8fe57a8454c83ed14e",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-00-03-unified-mind-theory.html",
+      "git_blob": "35979e34d45819f6d0f0479eed1696d5649b69a3",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-00-04-final-theory-stability-proof.html",
+      "git_blob": "fde77240193f8cfe0239b4cd1621939df903048a",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-00-05-final-nobel-level-scientific-summary.html",
+      "git_blob": "e126bc1494e290d58d339c214619c32cfe9009c3",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-00-framework.html",
+      "git_blob": "7f931289bb9a086df9515fa543ac485d79fb65ac",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-00-zanistarast-history.html",
+      "git_blob": "081f7a26dda3a10b6c358d817510811c5dd342b8",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-01-physical-foundation.html",
+      "git_blob": "858b7eef592b8d722c5eb2bafde0f4feb4795c4f",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-02-biyolojiden-fizige-gecis.html",
+      "git_blob": "488bf20f8a4d7ed4b07cc57dc2d94f10762c22df",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-03-boyutsal-acilim.html",
+      "git_blob": "6b2d730ef6b3e7e411097ce28f8873d2e0a61cd4",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-04-matematiksel-ilke.html",
+      "git_blob": "0f5d49ca9d282880f350162a4a4bf865b35cea78",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-05-reset-mekanizmasi.html",
+      "git_blob": "ed3e118553d10f69e75a15264a7008cfe96de9d6",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-06-ust-boyut-zorunlulugu.html",
+      "git_blob": "5465e38d53001806416adc564e0a7581f4a4070c",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-07-zihin-boyutu.html",
+      "git_blob": "ae10dbe48dfcdb47b24207f4dac1638615af89dc",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-08-insan-3-5-boyut.html",
+      "git_blob": "b16bdd0edf4efd2757c424773a12aaa843604717",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-01-boyutsal-acilim.html",
+      "git_blob": "d16280a5f15033cf3fa8149d341e5207d108f8c3",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-02-jeolojik-evrim.html",
+      "git_blob": "3c22a8437e1cfff1fa70795ea05eb803dc38ca18",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-03-biyolojik-evre.html",
+      "git_blob": "0daed3c63f2598ad53b6adf6e13fdc4de7288ecc",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-04-zihin-boyutu.html",
+      "git_blob": "5a64f203f6cb7fb7a5c429f30c15985b37b503b0",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-05-collapse-reset.html",
+      "git_blob": "e53ee668a4e74c8ef91ae1a4d135d7292ef9ebd7",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-06-ahlak-boyutu.html",
+      "git_blob": "c40aeea18112b0a5faaf6156afb98a0d4c07aca1",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-00-newroza-kawa-uygarlik-teorisi.html",
+      "git_blob": "73a77e0f8553b6f6c714a257a484acbabe8813c8",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-01-newroza-kawa-giris-noktasi.html",
+      "git_blob": "8d8f29beee6cc24bdd3e60e40d6e5da6f9f2ee4c",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-02-newroza-kawa-cekirdek-cerceve.html",
+      "git_blob": "b3c913933649318a73b312bc29e89d53dbc8bc00",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-03-ekosistemsel-stabilizasyon-motoru.html",
+      "git_blob": "b6a816b0c0830de2e395c4a3f1ff3f189002cc95",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-04-mudahale-protokolleri.html",
+      "git_blob": "432cc78254abdc9808da5aef4856b77f8abd3b98",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-05-yeniden-dengeleme-modeli.html",
+      "git_blob": "1c43e48da60769e9c056cea05163cefb1518b6b0",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-06-cokusten-cikis-mekanizmasi.html",
+      "git_blob": "1175d1c03622d2ad01fc401927f16056ceb0d686",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-07-newroza-kawa-nihai-sentez.html",
+      "git_blob": "ef0f86f8e64e25c73b090e51876aa85a6abc9215",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-08-gosterge-sistemi.html",
+      "git_blob": "6a58bfc936b637a6752935fe72e7e921cfdc113d",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-09-merkez-yasasi.html",
+      "git_blob": "ac69386e81fcd0e0012178b053b5a09ab5448323",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-10-birlesik-denklem.html",
+      "git_blob": "c3afd958a9afdf31ce7de0c8549cb5aee65d3c0c",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-11-birlesik-zihin-teorisi.html",
+      "git_blob": "2062ffa73e22b4a7177b3b68563cde6bffb83125",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-12-zaman-teorisi-nihai-entegrasyon.html",
+      "git_blob": "476f923f799d88f3fae46e732a0e5e0d2f7cb297",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-13-nihai-birlesik-sentez.html",
+      "git_blob": "dd51023763e6323d50e11b47ea38aa43021f25cd",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-07-newroza-kawa-civilization.html",
+      "git_blob": "307f60f46f31f558da087e2905266f6c51e87373",
+      "mode": "100644"
+    },
+    {
+      "path": "theory-08-zaman.html",
+      "git_blob": "b05528a75df6b84a1db480977fc4f402299de4eb",
+      "mode": "100644"
+    },
+    {
+      "path": "theory.html",
+      "git_blob": "d73350afc7d1711e15243bfde8afabbf13af1a37",
+      "mode": "100644"
+    },
+    {
+      "path": "theses.html",
+      "git_blob": "6836222ca1f3d095d8301f3eb92e5d1d7c2909c1",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-00-newroza-kawa.html",
+      "git_blob": "4963b0662a492ca131c74fb6a2341998e6958465",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-01-layered-earth-sky-model-hebun.html",
+      "git_blob": "2ff9c67a5afda093f2e7674532c6c2773204175d",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-02-dimensional-structure.html",
+      "git_blob": "488eda628eed72be673d6f7936f0a6989aca5ed2",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-03-time-and-witness.html",
+      "git_blob": "07a0afd7eaef11e8cfd673f3ffb488dab3f2dc93",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-04-center-periphery-law.html",
+      "git_blob": "adac637119805fe58172a28c7aec61325c829824",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-05-moral-collapse-and-law.html",
+      "git_blob": "4ae40e07a28798b597f6dd5aa7df72b841c1c48c",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-06-risale-i-nur-individual.html",
+      "git_blob": "8b75f31bb0f2f23dd9c2800452947ef21cb3a3ac",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-07-bediuzzaman-rasterast.html",
+      "git_blob": "7f0285ea03a1db08e245e5b2345e0914d0203eef",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-08-newroza-kawa-social.html",
+      "git_blob": "6c941a9bfcfb9b1582629450a5b8bdd6fb2d418b",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-09-global-cellular-world.html",
+      "git_blob": "db6f1aff7e83567548eae55978d42bf95e405bf7",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-10-ahir-time-collapse.html",
+      "git_blob": "ffa7e63f992bb9d6d3e122a9ac39dfa7932166e2",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization-11-final-zanistarast-superstructure.html",
+      "git_blob": "92d1aee59d121ac9ba72fa1f0a8aca1b373b0f3e",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-civilization.html",
+      "git_blob": "d54b57e7e46094e5a54520c41583ad7b7dd170d9",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-final-layer.html",
+      "git_blob": "650fe36b9ec74db563675cf28901adebfdabc3cc",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-hebun.html",
+      "git_blob": "755838b53ca5afa8b4c4877c1f2280dbfcc66ebd",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-history.html",
+      "git_blob": "6e1754d7f7ab013deabed2dacf876f7ffc13268b",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-mabun.html",
+      "git_blob": "b6913c6149ef645f97aa96b692c30cfc9505de73",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-meta-science.html",
+      "git_blob": "adac87d984296f0a32bf1d5b05d009b5a7116603",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-ontology-core-01-foundations.html",
+      "git_blob": "c35cb28ed7545ce3660365d7a2c0faa3c7724699",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-ontology-core-02-structure.html",
+      "git_blob": "250ce5ff1ced7092febfee1e0706c5e589b47807",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-ontology-core-03-laws.html",
+      "git_blob": "0fdec0803f16b2b87ed477714d60fa9f34d85767",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-ontology-core-04-model.html",
+      "git_blob": "f0c6a0196669a2f34358f1c27212dd99c7c15e94",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-ontology-core-05-math.html",
+      "git_blob": "ef4d28ffeb13e765adcbd6b1cf185dcf9fc26bfc",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-ontology-core-06-synthesis.html",
+      "git_blob": "1986ce0527590c2c76898acab06479d3d050a810",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-ontology-core.html",
+      "git_blob": "d28ae38add00ff2dc048829ddfde3a730fb68993",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-transitions.html",
+      "git_blob": "c55fd1db150a2ec40b1a0d50e0199a1955a23923",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-zanabun.html",
+      "git_blob": "1ebb76c3a78bd9638671f577d9031be2b0a2980c",
+      "mode": "100644"
+    },
+    {
+      "path": "thesis-zanistarast.html",
+      "git_blob": "fe1a941e4ef341ad75a1a34a1d540e264fe1fd1c",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/build-evren-public.py",
+      "git_blob": "552822b793720f373dd5d1170631423e1bd872ae",
+      "mode": "100644"
+    },
+    {
+      "path": "transitions-00-gecis-kapisi.html",
+      "git_blob": "0bee3fc65a7d620360981305f42e7020ccc1849e",
+      "mode": "100644"
+    },
+    {
+      "path": "transitions-01-ontolojik-uyum.html",
+      "git_blob": "c010e859ee1b19101a6ea0829f1b0ab351c1f907",
+      "mode": "100644"
+    },
+    {
+      "path": "transitions-02-epistemik-tutarlilik.html",
+      "git_blob": "1d684c16ee99594264d77ed85dddeee6558dfe49",
+      "mode": "100644"
+    },
+    {
+      "path": "transitions-03-taniklik-testi.html",
+      "git_blob": "f34d639d37a5764ba686445b87d0bf4247cdba33",
+      "mode": "100644"
+    },
+    {
+      "path": "transitions-04-anlam-ve-yon.html",
+      "git_blob": "351d19710c6f8714770d07f787ef22a1aa8cf53e",
+      "mode": "100644"
+    },
+    {
+      "path": "transitions-05-genisleme-esikleri.html",
+      "git_blob": "fb32d5349ecba1fad94dead92d7ccc26ec5a8caf",
+      "mode": "100644"
+    },
+    {
+      "path": "transitions-06-zanistarast-gecisi.html",
+      "git_blob": "48561fd6eee383e16854956cb56d81e51dfdc2f0",
+      "mode": "100644"
+    },
+    {
+      "path": "verification/README.md",
+      "git_blob": "bb4ee0a34f7b4267a99b533a18d1af033f65ed20",
+      "mode": "100644"
+    },
+    {
+      "path": "verification/evrenin-sistemi-cache.cjs",
+      "git_blob": "646c848fb9ccbc968557a361339e3a04670ba01e",
+      "mode": "100644"
+    },
+    {
+      "path": "verification/evrenin-sistemi-public.py",
+      "git_blob": "0072f4433e26987f430c834a75b726c3e52dbe0e",
+      "mode": "100644"
+    },
+    {
+      "path": "verification/example.md",
+      "git_blob": "b3540e5664717159c36c6b0fde4ffdaca6435804",
+      "mode": "100644"
+    },
+    {
+      "path": "verification/report_template.json",
+      "git_blob": "c7bdf75cc21765557c5b62f0302bc100474e766f",
+      "mode": "100644"
+    },
+    {
+      "path": "verification/verifier.py",
+      "git_blob": "a193e19e1b3c068c4ce99df9d738a89248308da1",
+      "mode": "100644"
+    },
+    {
+      "path": "verification/viewport-check.html",
+      "git_blob": "dd23eecbda5dd191034c05b323fa21bd27c5b867",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-00-bilgi-taniklik-ve-hakikat.html",
+      "git_blob": "e978630d74543f87f64d14eb58d378d79e3e43ee",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-01-bilginin-tanimi-ve-siniflandirilmasi.html",
+      "git_blob": "2cd93b7b4aed0c81a07b57d24d0beddcf533f065",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-02-bilginin-katmanlari.html",
+      "git_blob": "6184a110ab1c01b31901b7df5642fdc98c6d174e",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-03-ahlak-ve-hukum-yasasi.html",
+      "git_blob": "d5b6f2bdec471e3226d8cc857ac5eb1874013f42",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-04-taniklik-yasasi.html",
+      "git_blob": "d90a3d2155da143809734398d7dc533748252362",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-05-bilginin-katman-modeli.html",
+      "git_blob": "2cc7b0cb231637e8e740efd0683b8859f741a8c6",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-06-epistemik-cokus.html",
+      "git_blob": "8194b734110ab47e1174a194bdb77695625879df",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-07-bilgi-guc-ayrimi.html",
+      "git_blob": "22d9555ae8617710ea59e5df18d8adff6ce2a008",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-08-sevgi-ve-fitrat-temelli-bilgi-turleri.html",
+      "git_blob": "428faeaa1c45d0b5c4d9b0990f22434c7c5545b8",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-09-bilginin-evrensel-dongusu.html",
+      "git_blob": "8e8be64456bb514e03a7cf119651581d0779eec4",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-10-bilgi-zaman-iliskisi.html",
+      "git_blob": "15a90e810cea5c6c04de879d5dd385a6fb89429c",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-11-bilginin-matematiksel-soyutlanmasi.html",
+      "git_blob": "916ac6998be38d47dcccc727f30221820db63571",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-12-tanikligin-tarih-uretmesi.html",
+      "git_blob": "2886307ce9897248a6dd83e23400a8c94470760c",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-13-meta-science-framework.html",
+      "git_blob": "8615ecab6156f457644d978e15ff9b3f532b60c3",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-14-nihai-dongu-modeli.html",
+      "git_blob": "956d7cc044bad5792b1c8bc71ae312a6a62f7874",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-15-epistemolojik-aksiyomlar.html",
+      "git_blob": "8e74a711272941e3d417a645bd320c87fbbb846c",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-16-bilgi-turlerinin-nihai-katman-modeli.html",
+      "git_blob": "5456794b3c7bb8e432989da81876c16d4a4075aa",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-17-bilginin-dogrulama-ve-test-mekanizmasi.html",
+      "git_blob": "1be25096d646e37f69cf915934fbbb741e279a84",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-18-bilginin-matematiksel-dongu-modeli.html",
+      "git_blob": "d8078b2389d825b9e767487813bae24d072e15a3",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-19-bilginin-toplumsal-gecisi.html",
+      "git_blob": "bd7402ca15de89e6222cdde2816f4200a955c74f",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun-20-nihai-epistemolojik-sonuc.html",
+      "git_blob": "2af21b9b36df3f6542613f3d52edb4a29eda3f00",
+      "mode": "100644"
+    },
+    {
+      "path": "zanabun.html",
+      "git_blob": "de0b9cb0cd0e86b390ec1f54da9411805e36f444",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-01-hebun-hukum-ahlak.html",
+      "git_blob": "3cc40c7e702a1f849ab15a7fd05b5ba52dd5f6b5",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-02-zanabun-hukum-ahlak-dongusu.html",
+      "git_blob": "34fa17d0b6e5278dc2349a2dc622289655743255",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-03-fizik-biyoloji-zihin.html",
+      "git_blob": "2ef5a9f3531fc905ac8f56eea011625392dcd634",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-04-fitrat-zihin-birey.html",
+      "git_blob": "a612f5a8575ce21da6ac19e24c63b2a4264329a7",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-05-toplum-hukuk-guc.html",
+      "git_blob": "b61c4f1447f719a1f8943f0ab701cb2328d6fd29",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-06-butuncul-sentez.html",
+      "git_blob": "98060659efb0ffbafa7ec47caf767b347df356e7",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-07-yazilim-zihin-analojisi.html",
+      "git_blob": "d448a2861d87f7ae7408aefdc24fdd5c32cebbb1",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-08-determinism-ozgur-irade.html",
+      "git_blob": "d723b914c0ecfd70ec2cacb6aac928d5f1fd82ac",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast-rasterast.html",
+      "git_blob": "8408276a8680846c26c21fad4f63bf7bdf6b90b5",
+      "mode": "100644"
+    },
+    {
+      "path": "zanistarast.html",
+      "git_blob": "44b42cc03e064ba9de65a71625f80f51f6b9b32c",
+      "mode": "100644"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 - Yeniden Dengeleme Modeli</title>
+  <link rel="stylesheet" href="css/style.css" />
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+<section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Newroza Kawa Uygarlık Teorisi</p>
+<p><strong>Etiketler:</strong> Newroz Kawa, Medeniyet, Yükseliş, Düşüş, Medeniyet</p>
+<p><strong>Okuma Yolu:</strong> Var Olmak → Bilmek → Doğrudanlık → Yükselmek → Kalmak</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+    
+    <a class="back-link" href="theory-07-newroza-kawa-civilization.html">
+    ← 07 Newroza Kawa sayfasına dön
+  </a>
+
+  <section class="hero">
+    <div class="hero-card">
+
+      <h1>05 - Yeniden Dengeleme Modeli</h1>
+
+      <p>
+        Yeniden Dengeleme Modeli, Newroza Kawa uygarlık teorisinin
+        kriz sonrası toparlanma ve yeniden organizasyon sistemidir.
+        Bu modelin amacı sistemi eski hâline döndürmek değildir.
+        Çünkü her kriz yalnızca yıkım üretmez; aynı zamanda sistemin
+        gizli zayıflıklarını da ortaya çıkarır.
+      </p>
+
+      <p>
+        Zanistarast yaklaşımına göre çöküşler tesadüfi değildir.
+        Her sistem merkezden uzaklaştığında, katmanlar arasındaki
+        denge bozulduğunda ve bilgi ile ahlak arasındaki bağ koptuğunda
+        parçalanma başlar. Yeniden dengeleme modeli ise bu kırılmayı
+        yalnızca onarmaya değil, sistemi daha dengeli bir yapıya
+        dönüştürmeye çalışır.
+      </p>
+
+      <p>
+        Modern uygarlıkların en büyük problemi büyümeyi dengeyle
+        karıştırmalarıdır. Sürekli genişleme ilerleme sanılır.
+        Oysa doğada sınırsız büyüme genellikle hastalık anlamına gelir.
+        Kanser hücreleri de sınırsız büyür; fakat büyüdükçe organizmayı
+        yok eder. Bu nedenle Newroza Kawa modeli, kontrolsüz büyümeyi
+        uygarlık başarısı olarak kabul etmez.
+      </p>
+
+      <p>
+        Yeniden dengelemenin ilk aşaması bozulmanın kaynağını
+        anlamaktır. Çünkü görünen kriz çoğu zaman gerçek sebep değildir.
+        Ekonomik krizlerin arkasında ahlaki bozulma olabilir.
+        Toplumsal parçalanmanın arkasında bilgi manipülasyonu bulunabilir.
+        Ekolojik yıkımın arkasında ise sınırsız üretim kültürü yer alabilir.
+      </p>
+
+      <p>
+        Bu nedenle model üç ana denge katmanını birlikte ele alır:
+        Hebûn dengesi, Zanabûn dengesi ve Mabûn dengesi.
+        Hebûn varlığın yapısal dengesini,
+        Zanabûn bilginin doğruluk ve yön dengesini,
+        Mabûn ise üretim-paylaşım-ekonomi dengesini temsil eder.
+      </p>
+
+      <p>
+        Eğer bu üç katmandan biri aşırı güçlenirse sistem bozulur.
+        Bilgi ahlaktan koparsa manipülasyon doğar.
+        Ekonomi merkezileşirse sömürü doğar.
+        Güç denetimsiz büyürse baskı sistemi oluşur.
+        Bu yüzden yeniden dengeleme modeli yalnızca teknik reform
+        değil, çok katmanlı bir yeniden düzenleme sürecidir.
+      </p>
+
+      <p>
+        Modelin temel ilkelerinden biri merkez-çevre yeniden dağılımıdır.
+        Çünkü aşırı merkezileşme her sistemde kırılganlık üretir.
+        Enerji, bilgi, ekonomi ve yönetim tek merkezde toplandığında
+        sistem dış darbeye açık hâle gelir. Oysa çok merkezli yapı,
+        sistemin esnekliğini artırır.
+      </p>
+
+      <p>
+        Doğadaki ekosistemler bunun örneğidir. Bir orman yalnızca
+        tek türden oluşmaz. Çoklu yapı sayesinde sistem ayakta kalır.
+        Eğer bütün yaşam tek merkezde toplansaydı küçük bir bozulma
+        tüm sistemi yok ederdi. Bu nedenle çeşitlilik,
+        uygarlığın da hayatta kalma mekanizmasıdır.
+      </p>
+
+      <p>
+        Yeniden dengeleme modelinde ahlak merkezi rol oynar.
+        Çünkü teknik düzenleme tek başına kalıcı çözüm üretmez.
+        İnsan zihni değişmeden sistem değişmez.
+        Açgözlülük devam ederse yeni düzen de eski düzen gibi çöker.
+        Bu yüzden model yalnızca ekonomik reform önermez;
+        aynı zamanda zihinsel ve ahlaki dönüşüm talep eder.
+      </p>
+
+      <p>
+        Zanistarast sentezine göre denge durağanlık değildir.
+        Denge, akışın kontrollü sürmesidir.
+        Kalp nasıl sürekli hareket ederek yaşamı taşıyorsa,
+        uygarlık da sürekli değişerek ayakta kalır.
+        Ancak bu değişim merkezden tamamen koparsa sistem
+        yönünü kaybeder.
+      </p>
+
+      <p>
+        Yeniden dengeleme modeli bu nedenle “sıfırlama” sistemi değildir.
+        Amaç geçmişi yok etmek değil, çalışmayan katmanları
+        yeniden düzenlemektir. Doğa da tam olarak bunu yapar.
+        Orman yangınlarından sonra yeni yaşam alanları oluşur.
+        Ekolojik sistemler bazen küçülür; fakat küçülme yok oluş
+        değil, yeniden organizasyon süreci olabilir.
+      </p>
+
+      <p>
+        Modelin matematiksel mantığı da merkez-çevre yasasına dayanır.
+        Eğer merkez aşırı büyürse çevre zayıflar.
+        Çevre çökerse merkez de ayakta kalamaz.
+        Bu nedenle enerji, üretim, bilgi ve yönetim dağılımı
+        belirli denge eşiklerini aşmamalıdır.
+      </p>
+
+      <p>
+        Newroza Kawa teorisinde yeniden dengeleme,
+        çöküşü tersine çeviren ara mekanizmadır.
+        Müdahale protokolleri sistemi korur,
+        yeniden dengeleme modeli ise sistemi yeniden organize eder.
+      </p>
+
+      <p>
+        Sonuç olarak Yeniden Dengeleme Modeli,
+        krizlerden sonra daha sert ve daha merkezi sistem kurmayı değil,
+        daha dengeli, daha dağıtılmış, daha ahlak temelli
+        uygarlık yapısı oluşturmayı hedefler.
+      </p>
+
+      <p>
+        Zanistarast sonucuna göre geleceğin güçlü uygarlıkları,
+        en büyük ordulara sahip olanlar değil;
+        krizlerden sonra dengeyi yeniden kurabilen uygarlıklar olacaktır.
+      </p>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

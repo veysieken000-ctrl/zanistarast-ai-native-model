@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>STANDARD — Rêya Fem û Ferasetê</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+.content-section{
+    cursor: default !important;
+    transform: none !important;
+    transition: none !important;
+}
+
+.content-section:hover{
+    transform: none !important;
+    box-shadow: none !important;
+    border-color: rgba(120,190,255,.18) !important;
+    background: rgba(15,22,35,.92) !important;
+}
+
+.content-section *{
+    cursor: text !important;
+}
+
+.content-section a{
+    cursor: pointer !important;
+}
+</style>
+</head>
+
+<body>
+<div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+<main class="container">
+ 
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+  <section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Feraset Yolu</p>
+<p><strong>Etiketler:</strong> Feraset, Hikmet, Hebûn, Zanabûn, Rasterast</p>
+<p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast → Feraset</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+  
+  <a class="back-link" href="Reya-fem-u-ferasete.html">← Rêya Fem û Ferasetê’ye dön</a>
+
+  <section class="hero-card">
+  <h1>1. STANDARD</h1>
+  <p>
+    STANDARD, Rêya Fem û Ferasetê içindeki bütün metinlerin, modellerin ve
+    değerlendirmelerin ortak ölçüsüdür. Bu bölüm, bilmenin, bilebilmenin ve
+    bilginin doğruluğunu sınamanın hangi kurallarla yapılacağını belirler.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>1.1 Amaç</h2>
+  <p>
+    Amaç yalnızca bilgi üretmek değildir. Amaç; bilginin varlık zeminini,
+    oluşum sürecini, dolaşımını, doğruluğunu, hükmünü ve sonuçlarını birlikte
+    değerlendiren bütüncül bir yöntem kurmaktır.
+  </p>
+
+  <blockquote>
+    Rêya Fem û Ferasetê = Bilmek + Bilebilmek + Doğruluğu Sınamak
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>1.2 Kavram Tanımı Şartı</h2>
+  <p>
+    Her metinde kullanılan temel kavram açık tanımlanmalıdır. Tanımı yapılmayan
+    kavram, sistem içinde kullanılamaz.
+  </p>
+
+  <ul>
+    <li>Kavramın anlamı açık olmalı.</li>
+    <li>Hangi katmanda kullanıldığı belirtilmeli.</li>
+    <li>Hebûn, Zanabûn, Mabûn veya Rasterast ile ilişkisi kurulmalı.</li>
+    <li>Alanlara göre anlam değişiyorsa bu fark açıklanmalı.</li>
+  </ul>
+
+  <blockquote>
+    Tanımsız kavram → zayıf bilgi
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>1.3 Matematiksel Model Şartı</h2>
+  <p>
+    Her temel iddia, mümkünse matematiksel veya yapısal bir modele bağlanmalıdır.
+    Bu model kesin fizik formülü olmak zorunda değildir; fakat değişkenleri
+    tanımlı, ilişkileri açık ve test edilebilir olmalıdır.
+  </p>
+
+  <ul>
+    <li>Değişkenler tanımlanmalı.</li>
+    <li>İlişki yönü gösterilmeli.</li>
+    <li>Ölçülebilir veya karşılaştırılabilir unsur bulunmalı.</li>
+    <li>Model simülasyona aktarılabilir olmalı.</li>
+  </ul>
+
+  <blockquote>
+    Model yoksa teori eksiktir.
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>1.4 Alanlara Uygulama Şartı</h2>
+  <p>
+    Rêya Fem û Ferasetê yalnızca soyut kavram üretmez. Her güçlü kavram,
+    insan dünyasındaki alanlara uygulanabilir olmalıdır.
+  </p>
+
+  <ul>
+    <li>Hukuk</li>
+    <li>Sosyoloji</li>
+    <li>Psikoloji</li>
+    <li>Tarih</li>
+    <li>Yönetim</li>
+    <li>Ekonomi</li>
+    <li>Yapay zekâ</li>
+  </ul>
+
+  <blockquote>
+    Uygulanamayan bilgi, sistem içinde tamamlanmış bilgi değildir.
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>1.5 Rasterast Doğrulama Şartı</h2>
+  <p>
+    Her bilgi, karar, model veya yorum Rasterast filtresinden geçmelidir.
+    Rasterast; doğruluk, hüküm, ahlak, denge ve sonuç uyumunu birlikte sınar.
+  </p>
+
+  <ul>
+    <li><strong>Hebûn testi:</strong> Varlıkta karşılığı var mı?</li>
+    <li><strong>Zanabûn testi:</strong> Bilgi ve yöntem tutarlı mı?</li>
+    <li><strong>Mabûn testi:</strong> Dolaşım ve sonuç dengeli mi?</li>
+    <li><strong>Rasterast testi:</strong> Hüküm ve ahlak birlikte çalışıyor mu?</li>
+  </ul>
+
+  <blockquote>
+    Doğrulanmamış bilgi hükme dönüşemez.
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>1.6 Simulation / Test Şartı</h2>
+  <p>
+    Bir modelin güçlü olması için yalnızca anlatılması yetmez. Model davranış
+    üretmeli, farklı senaryolarda denenmeli ve hangi şartlarda dengeye ya da
+    çöküşe gittiği gösterilmelidir.
+  </p>
+
+  <ul>
+    <li>Ajanlar tanımlanmalı.</li>
+    <li>Durum modeli kurulmalı.</li>
+    <li>Bilgi ve kaynak akışı gösterilmeli.</li>
+    <li>Karar ve hüküm etkisi ölçülmeli.</li>
+    <li>Geri besleme mekanizması kurulmalı.</li>
+    <li>Çöküş şartları belirtilmeli.</li>
+  </ul>
+
+  <blockquote>
+    Test edilmeyen model tamamlanmış model değildir.
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>1.7 Yanlışlanabilirlik Şartı</h2>
+  <p>
+    Her ciddi model, hangi şartlarda yanlış sayılacağını açıklamalıdır.
+    Yanlışlanamayan iddia, bilimsel model değil; kapalı inanç beyanı olur.
+  </p>
+
+  <ul>
+    <li>Varlıkta karşılık bulmuyorsa</li>
+    <li>Ölçümle desteklenmiyorsa</li>
+    <li>Yüksek varyans üretiyorsa</li>
+    <li>Dolaşım ve denge kuramıyorsa</li>
+    <li>Rasterast filtresinden geçmiyorsa</li>
+    <li>Simülasyonda sürekli çöküş üretiyorsa</li>
+  </ul>
+
+  <blockquote>
+    Yanlışlanabilirlik yoksa bilimsel güç yoktur.
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>Genel Standart Formu</h2>
+  <blockquote>
+    Geçerli Bilgi = Kavram Tanımı + Varlık Zemini + Ölçüm + Model + Dolaşım + Rasterast Doğrulama + Simulation Testi
+  </blockquote>
+</section>
+
+<section class="hero-card">
+  <h2>Sonuç</h2>
+  <p>
+    STANDARD, Rêya Fem û Ferasetê’nin anayasasıdır. Bundan sonra yazılacak her
+    metin; kavram, model, alan uygulaması, Rasterast doğrulaması, simülasyon ve
+    yanlışlanabilirlik şartlarıyla kurulmalıdır.
+  </p>
+
+  <blockquote>
+    Bilmek, yalnızca görmek değil; gördüğünü tanımlamak, ölçmek, modellemek,
+    dolaşıma sokmak, doğrulamak ve test etmektir.
+  </blockquote>
+</section>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

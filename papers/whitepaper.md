@@ -1,54 +1,9 @@
-# Zanistarast AI Native Model Whitepaper
+# Tarihsel kamu sürümü
 
-## Abstract
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Zanistarast AI Native Model is a verification-oriented framework for evaluating artificial intelligence outputs through layered reasoning, traceability, and structured validation.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/papers/whitepaper.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-The model separates generation from verification and proposes a multi-layered validation pipeline based on deduction, induction, ethical evaluation, fitrah consistency, dimension analysis, Mabûn balance, and Rasterast truth filtering.
-
-## Purpose
-
-The purpose of this project is to provide an external, transparent, and testable validation architecture for AI systems.
-
-## Core Pipeline
-
-Input
-
-↓
-
-Deduction
-
-↓
-
-Induction
-
-↓
-
-Fitrah Validation
-
-↓
-
-Dimension Validation
-
-↓
-
-Mabûn Balance
-
-↓
-
-Rasterast Verification
-
-↓
-
-Truth Log
-
-## Research Direction
-
-Future work includes:
-
-- benchmark testing
-- reproducible experiments
-- formal scoring methods
-- multi-model comparison
-- ontology expansion
-- software implementation
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

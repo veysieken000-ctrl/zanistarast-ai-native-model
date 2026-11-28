@@ -1,68 +1,9 @@
-# A New Type of System: Not Ideology, But Structure
+# Tarihsel kamu sürümü
 
-Most systems today are built on narrative.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-This one is not.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/medium-article.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-It is built on:
-
-- ontology
-- epistemology
-- structure
-- coherence
-
----
-
-## Core Idea
-
-Civilizations do not collapse because of lack of power.
-
-They collapse because:
-
-→ knowledge detaches from reality
-
----
-
-## What This Model Proposes
-
-A system where:
-
-- knowledge must be validated
-- structure must be grounded
-- economy must be responsible
-- claims must be filtered
-
----
-
-## Why It Matters
-
-Because current systems are:
-
-- narrative-driven
-- ideology-dependent
-- structurally inconsistent
-
----
-
-## What Makes This Different
-
-This system is:
-
-- falsifiable
-- machine-readable
-- graph-compatible
-- structurally constrained
-
----
-
-## Final Statement
-
-This is not a belief system.
-
-It is a testable structure.
-
----
-
-GitHub:
-https://github.com/veysieken000-ctrl/hebun-zanabun
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

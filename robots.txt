@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /archive/
+Disallow: /zanistarast-ai-native-model/archive/

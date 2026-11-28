@@ -1,25 +1,9 @@
-# Version Policy
+# Tarihsel kamu sürümü
 
-## Major
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Increase when the architecture changes.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/governance/version_policy.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Example:
-
-1.x → 2.x
-
-## Minor
-
-Increase when new capabilities are added.
-
-Example:
-
-1.2 → 1.3
-
-## Patch
-
-Increase when bugs or documentation are corrected.
-
-Example:
-
-1.2.1 → 1.2.2
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

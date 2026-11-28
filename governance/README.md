@@ -1,13 +1,9 @@
-# Governance
+# Tarihsel kamu sürümü
 
-This directory defines how the Zanistarast AI Native Model evolves over time.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Its purpose is to keep the framework stable, transparent, and reproducible.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/governance/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Contents include:
-
-- decision process
-- version policy
-- rule lifecycle
-- review workflow
-- release process
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

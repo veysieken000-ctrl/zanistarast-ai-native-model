@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 - Physical Foundation</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div id="navbar"></div>
+
+  <script>
+    fetch("components/navbar.html")
+      .then(function (res) {
+        return res.text();
+      })
+      .then(function (data) {
+        const navbar = document.getElementById("navbar");
+        navbar.innerHTML = data;
+
+        const scripts = navbar.querySelectorAll("script");
+
+        scripts.forEach(function (oldScript) {
+          const newScript = document.createElement("script");
+
+          if (oldScript.src) {
+            newScript.src = oldScript.src;
+          } else {
+            newScript.textContent = oldScript.textContent;
+          }
+
+          document.body.appendChild(newScript);
+          oldScript.remove();
+        });
+      });
+  </script>
+
+  <main class="container">
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+  <section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Boyutsal Teori</p>
+<p><strong>Etiketler:</strong> Fizik, Biyoloji, Zihin, İnsan, Boyut</p>
+<p><strong>Okuma Yolu:</strong> Var Olmak → Bilmek → Doğrudanlık → Yükselmek → Kalmak</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+    
+    <a class="back-link" href="theory-01-boyutsal-acilim.html">
+      ← Boyutsal Açılım sayfasına dön
+    </a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>01 - Physical Foundation</h1>
+
+        <p>
+          Fiziksel temel, varlığın ilk yoğunlaşma evresidir.
+          Enerji, madde ve düzen oluşumu burada başlar.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-card">
+
+      <h2>1. Teorinin Ana İlkesi</h2>
+
+      <p>
+        Fiziksel boyut (D1) sonsuz genişlemeye sahip değildir.
+        Fizik; enerji yoğunlaşması ve yapı oluşumu üzerine kuruludur.
+      </p>
+
+      <p>
+        Bu nedenle varlık, sınırsız yayılma değil;
+        kontrollü yoğunlaşma eğilimi gösterir.
+      </p>
+
+    </section>
+
+    <section class="section-card">
+
+      <h2>2. Fizik Boyutunun Sınırı</h2>
+
+      <p>
+        Fizik evrende genişleme vardır fakat taşıyıcı anlam yoktur.
+        Sadece fizik olduğunda güç artar fakat bilgi oluşmaz.
+      </p>
+
+    </section>
+
+    <section class="section-card">
+
+      <h2>3. Neden Biyoloji Boyutu Açıldı</h2>
+
+      <p>
+        Fizik kendi başına sürdürülebilir değildir.
+        Bu nedenle yoğunlaşma sonucu biyolojik yapı ortaya çıkar.
+      </p>
+
+    </section>
+
+    <section class="section-card">
+
+      <h2>4. Hücre</h2>
+
+      <p>
+        Hücre, fizik kurallarını içerir fakat enerji akışı
+        ve düzenli sistem kurma özelliği ile üst düzeye geçiş sağlar.
+      </p>
+
+    </section>
+
+    <section class="section-card">
+
+      <h2>5. İlk Genişleme Modeli</h2>
+
+      <p>
+        Enerji → Madde → Organik Yapı → Tek Hücre
+      </p>
+
+      <p>
+        Bu geçiş rastgele değil, zorunlu sistemsel açılımdır.
+      </p>
+
+    </section>
+
+    <section class="section-card">
+
+      <h2>6. Boyutsal Yasa</h2>
+
+      <p>
+        Bir boyut tamamlanmadan üst boyut açılamaz.
+        Bu nedenle fizik, biyolojiye zemin hazırlamıştır.
+      </p>
+
+    </section>
+
+    <section class="section-card">
+
+      <h2>7. Sonuç</h2>
+
+      <p>
+        Fizik başlangıçtır ancak nihai amaç değildir.
+        Üst boyutlara geçiş sistemin zorunlu yönüdür.
+      </p>
+
+    </section>
+
+  </main>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

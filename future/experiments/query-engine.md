@@ -1,59 +1,9 @@
-# MINI QUERY ENGINE (CONCEPTUAL DEMO)
+# Tarihsel kamu sürümü
 
-## PURPOSE
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Demonstrates how AI can query the system.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/future/experiments/query-engine.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
----
-
-## QUERY FORMAT
-
-Input:
-"What stabilizes civilization?"
-
----
-
-## LOGIC FLOW
-
-1. Target: Stability
-2. Find incoming relations
-3. Trace dependencies
-
----
-
-## EXPECTED OUTPUT
-
-- Alignment
-- Coherence
-- Responsibility
-- Mabûn
-- Zanistarast
-
----
-
-## PSEUDO ENGINE
-function query(target): nodes = find_incoming_edges(target) return nodes
-Kodu kopyala
-
----
-
-## EXAMPLE QUERIES
-
-Q: What produces civilization?
-A: Zanistarast
-
-Q: What invalidates ideology?
-A: Evidence
-
-Q: What causes instability?
-A: Entropy, Misalignment, Structural collapse
-
----
-
-## STATUS
-
-This is a conceptual prototype.
-
-Future:
-→ convert into real graph query engine
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

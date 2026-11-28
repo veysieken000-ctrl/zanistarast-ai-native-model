@@ -1,59 +1,9 @@
-# Zanistarast Unified System Diagram
+# Tarihsel kamu sürümü
 
-Zanistarast models reality as a layered system:
-Plain text
-Kodu kopyala
-┌──────────────────────────────┐
-                    │ L1 – UNITY │
-                    │ (Root / Origin / Ehad) │
-                    │ Single Generative Source │
-                    └──────────────┬──────────────┘
-                                   │
-                                   ▼
-        ┌────────────────────────────────────────────┐
-        │ L2 – VALIDATION (Rasterast) │
-        │ Consistency / Logic / Error Checking │
-        │ (Math, Code, Verification Systems) │
-        └────────────────┬───────────────────────────┘
-                         │
-                         ▼
-        ┌────────────────────────────────────────────┐
-        │ L3 – CIRCULATION (Mabûn) │
-        │ Resource Flow / Balance / Entropy Control │
-        │ (Economy, Energy, Distribution) │
-        └────────────────┬───────────────────────────┘
-                         │
-                         ▼
-        ┌────────────────────────────────────────────┐
-        │ L5 – FUNCTION (Alignment) │
-        │ Role Execution / System Harmony │
-        │ (Biology, Behavior, System Roles) │
-        └────────────────┬───────────────────────────┘
-                         │
-                         ▼
-        ┌────────────────────────────────────────────┐
-        │ L6 – OUTCOME (Terminal States) │
-        │ Stability vs Collapse (Attractors) │
-        │ (Equilibrium / Failure / Divergence) │
-        └────────────────────────────────────────────┘
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<archive/2026-11-28/snapshot/system-diagram.md>)
+- [Güncel giriş](current/README.md)
+- [Sürüm ve statü kaydı](CURRENT.json)
 
-                🔁 FEEDBACK LOOP (CRITICAL)
-
-        If mismatch occurs:
-        → System returns to L2 (Validation)
-        → Re-check → Re-balance → Re-align
-Explanation
-Zanistarast suggests that all systems — natural, computational, and social — follow similar layered principles:
-Unity (origin)
-Validation (consistency)
-Circulation (balance)
-Function (alignment)
-Outcome (stability or collapse)
-A system survives not by perfection,
-but by its ability to detect, correct, and realign itself.
-
-
----
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

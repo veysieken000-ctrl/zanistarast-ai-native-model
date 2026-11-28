@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zanistarast — Structural Civilizational Framework</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <meta name="description" content="Zanistarast is a structured, testable framework for modeling natural, computational, and human systems." />
+  <meta property="og:title" content="Zanistarast — Structural Civilizational Framework" />
+  <meta property="og:description" content="A structured, testable framework for modeling natural, computational, and human systems." />
+  <meta property="og:type" content="website" />
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#0b0f1a" />
+</head>
+
+<body>
+  <div id="navbar"></div>
+
+  <script>
+    fetch("components/navbar.html")
+      .then(function (res) {
+        return res.text();
+      })
+      .then(function (data) {
+        const navbar = document.getElementById("navbar");
+        navbar.innerHTML = data;
+
+        const scripts = navbar.querySelectorAll("script");
+        scripts.forEach(function (oldScript) {
+          const newScript = document.createElement("script");
+
+          if (oldScript.src) {
+            newScript.src = oldScript.src;
+          } else {
+            newScript.textContent = oldScript.textContent;
+          }
+
+          document.body.appendChild(newScript);
+          oldScript.remove();
+        });
+      });
+  </script>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1 data-i18n="site.title">ZANISTARAST</h1>
+
+        <p data-i18n="site.subtitle">
+          A structured, testable framework for modeling natural,
+          computational, and human systems.
+        </p>
+
+        <div class="language-switcher">
+          <button onclick="setLanguage('tr')">TR</button>
+          <button onclick="setLanguage('ku')">KU</button>
+          <button onclick="setLanguage('en')">EN</button>
+        </div>
+
+        <div class="hero-actions">
+  <a href="paper.html" data-i18n="nav.paper">Paper</a>
+  <a href="theory.html">Theory</a>
+  <a href="graph.html" class="secondary" data-i18n="nav.graph">Graph Sistem</a>
+  <a href="speech.html" class="secondary" data-i18n="nav.ai">AI & Speech</a>
+  <a href="repositories.html" class="secondary" data-i18n="nav.repositories">Depolar</a>
+  <a href="announcements.html" class="secondary" data-i18n="nav.announcements">Duyurular</a>
+  <a href="read-aloud.html" class="secondary">Sesli Okuma</a>
+</div>
+
+<div class="tag-bar">
+  <button onclick="filterByTag('Manifesto')">Manifesto</button>
+  <button onclick="filterByTag('Zanistarast')">Zanistarast</button>
+  <button onclick="filterByTag('Sistem')">Sistem</button>
+</div>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-card stats-panel" data-tags="İstatistik Sistem">
+  <h2>Zanistarast Sistem İstatistikleri</h2>
+  <p>Sistemin mevcut yapısını, teori katmanlarını ve çalışma alanlarını özetleyen canlı görünüm.</p>
+
+  <div class="grid stats-grid">
+    <a class="card stat-card" href="theory.html" data-tags="Sistem Theory Teori">
+      <span>08</span>
+      <h3>Ana Katman</h3>
+      <p>Theory sistemindeki temel boyut ve model alanları.</p>
+    </a>
+
+    <a class="card stat-card" href="theory-08-zaman.html" data-tags="Zaman Teorisi Sistem">
+      <span>12+</span>
+      <h3>Zaman Teorisi</h3>
+      <p>Zaman boyutuna bağlı sentez, akış, sorumluluk ve hüküm sayfaları.</p>
+    </a>
+
+    <a class="card stat-card" href="paper.html" data-tags="Hebûn Zanabûn Rasterast Rabûn Mabûn Makale">
+      <span>06</span>
+      <h3>Çekirdek Okuma</h3>
+      <p>Hebûn, Zanabûn, Rasterast, Rabûn, Mabûn ve Makaleler.</p>
+    </a>
+
+    <a class="card stat-card" href="speech.html" data-tags="AI Speech Yapay Zeka">
+      <span>01</span>
+      <h3>AI Arayüzü</h3>
+      <p>Zanistarast sistemini soru-cevap ve konuşma üzerinden okuma alanı.</p>
+    </a>
+  </div>
+</section>
+
+<section class="hero-card" data-tags="Etiket Sistem">
+  <h2>Zanistarast Etiket Sistemi</h2>
+  <p>Sayfalar; teori, yöntem, doğrulama, ahlak, yönetim, ekonomi, yapay zeka ve medeniyet katmanlarına göre etiketlenir.</p>
+
+
+<div class="tag-bar">
+  <a class="tag-btn" href="core-01.html">Ontoloji</a>
+  <a class="tag-btn" href="core-02.html">Zanabûn</a>
+  <a class="tag-btn" href="ontology-rasterast.html">Rasterast</a>
+  <a class="tag-btn" href="rabun.html">Rabûn</a>
+  <a class="tag-btn" href="ontology-mabun.html">Mabûn</a>
+  <a class="tag-btn" href="theory-08-zaman.html">Zaman Teorisi</a>
+  <a class="tag-btn" href="makale-03-01-ahlakin-ontolojisi.html">Ahlak Boyutu</a>
+  <a class="tag-btn" href="ai.html">AI Native</a>
+  <a class="tag-btn" href="graph.html">Knowledge Graph</a>
+  <a class="tag-btn" href="theory-07-newroza-kawa-civilization.html">Newroza Kawa</a>
+  <a class="tag-btn" href="paper.html">Tümü</a>
+</div>
+
+</section>
+
+<section class="hero-card" data-tags="Favori Sistem">
+  <h2>Favori Sistemi</h2>
+  <p>Bu alan, kullanıcının en önemli sayfalara hızlı erişimini temsil eder.</p>
+
+  <div class="grid stats-grid">
+    <a class="card" href="paper.html" data-tags="Paper Favori Makale">
+      <span>18+</span>
+      <h3>Paper</h3>
+      <p>Ana bilimsel sentez ve yapısal model.</p>
+    </a>
+
+    <a class="card" href="theory.html" data-tags="Theory Teori Favori">
+      <span>0+</span>
+      <h3>Theory</h3>
+      <p>Teori katmanları ve boyutsal açıklamalar.</p>
+    </a>
+
+    <a class="card" href="graph.html" data-tags="Graph Favori">
+      <span>0+</span>
+      <h3>Graph Sistem</h3>
+      <p>Zanistarast atom ve ilişki haritası.</p>
+    </a>
+
+    <a class="card" href="speech.html" data-tags="AI Speech Favori">
+      <span>AI</span>
+      <h3>AI & Speech</h3>
+      <p>Soru-cevap, okuma ve konuşma alanı.</p>
+    </a>
+  </div>
+</section>
+
+<section class="hero-card" data-tags="Makale Detay Zaman">
+  <h2>Makale Detay Sistemi</h2>
+  <a class="card" href="theory-08-zaman.html" data-tags="Zaman Teori Hebûn Rabûn">
+    <h3>Zaman Teorisi</h3>
+    <p>Zamanın katmanlı ve yapısal modeli.</p>
+    <p><strong>Kategori:</strong> Teori</p>
+    <p><strong>Etiketler:</strong> Zaman, Akış, Döngü</p>
+    <p><strong>Bağlantılar:</strong> Hebûn, Rabûn</p>
+  </a>
+</section>
+
+<section class="hero-card" data-tags="Sesli Okuma AI Dil">
+  <h2>Sesli Okuma Sistemi</h2>
+  <p>Zanistarast makaleleri, teorileri ve çekirdek belgeleri ileride sesli okunabilir hale getirilecektir.</p>
+
+  <div class="grid stats-grid">
+    <a class="card" href="speech.html" data-tags="Sesli Okuma">
+      <h3>Makale Okuma</h3>
+      <p>Teori ve makale sayfalarının seslendirilmesi.</p>
+    </a>
+
+    <a class="card" href="speech.html" data-tags="Dil Sesli Okuma">
+      <h3>Çoklu Dil Seslendirme</h3>
+      <p>Türkçe, Kürtçe, İngilizce ve diğer diller.</p>
+    </a>
+
+    <a class="card" href="speech.html" data-tags="AI Speech">
+      <h3>AI Speech</h3>
+      <p>Yapay zeka destekli doğal konuşma sistemi.</p>
+    </a>
+  </div>
+</section>
+
+<section class="hero-card" data-tags="Dil Sistem">
+  <h2>Çoklu Dil Sistemi</h2>
+  <p>Zanistarast sistemi Türkçe, Kürtçe, İngilizce ve ileride farklı dillerde okunabilir hale getirilecek şekilde korunur.</p>
+
+  <div class="grid stats-grid">
+    <button class="card" onclick="setLanguage('tr')" data-tags="Dil Türkçe">
+      <h3>Türkçe</h3>
+      <p>Ana içerik dili ve temel sistem açıklamaları.</p>
+    </button>
+
+    <button class="card" onclick="setLanguage('ku')" data-tags="Dil Kürtçe">
+      <h3>Kürtçe</h3>
+      <p>Zanistarast kavramlarının yerel ve kültürel taşıyıcı dili.</p>
+    </button>
+
+    <button class="card" onclick="setLanguage('en')" data-tags="Dil English">
+      <h3>English</h3>
+      <p>International presentation and scientific explanation layer.</p>
+    </button>
+  </div>
+</section>
+
+<section class="hero-card" data-tags="Framework Sistem">
+  <h2>What This Framework Is</h2>
+  <p>Zanistarast is a structured, testable framework for modeling natural, computational, and human systems. It is not presented as ideology or narrative, but as a structural model.</p>
+</section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      Zanistarast — Structural, Testable, Integrative
+      <br />
+      🔒 ZANISTARAST CORE LOCK ACTIVE — HOMEPAGE STRUCTURE PROTECTED — ANDROID SAFE
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/tags.js"></script>
+<script>
+ 
+  if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./service-worker.js");
+      });
+    }
+  </script>
+
+<script src="js/zanistarast-formal-client.js"></script>
+
+</body>
+</html>

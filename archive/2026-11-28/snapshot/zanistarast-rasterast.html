@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zanistarast & Rasterast</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+  <section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Nihai Sentez</p>
+<p><strong>Etiketler:</strong> Zanistarast, Hebûn, Zanabûn, Rasterast, Rabûn</p>
+<p><strong>Okuma Yolu:</strong> Tüm Sistem</p>
+<p><strong>Durum:</strong> Ana Tez</p>
+</section>
+    
+    <a href="paper.html">← Geri: Paper</a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Zanistarast & Rasterast</h1>
+        <p>
+          Bu bölüm, Zanistarast bilimsel sentezinin sistemini ve Rasterast doğrulama filtresini
+          açıklayan çekirdek makale serisini içerir.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Çekirdek Makale Serisi</h2>
+
+      <section class="grid">
+
+  <div class="card">
+    <a href="zanistarast-01-hebun-hukum-ahlak.html">
+      <span>01</span>
+      <h3>Varlık Temeli — Hebûn</h3>
+      <p>Hüküm-ahlak ilişkisinin varlık temelini açıklar.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="zanistarast-02-zanabun-hukum-ahlak-dongusu.html">
+      <span>02</span>
+      <h3>Bilgi ve Süreç — Zanabûn</h3>
+      <p>Hüküm-ahlak döngüsünün işleyişini açıklar.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="zanistarast-03-fizik-biyoloji-zihin.html">
+      <span>03</span>
+      <h3>Fizik-Biyoloji-Zihin Birliği</h3>
+      <p>Tek sistem prensibini katmanlı yapı içinde ele alır.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="zanistarast-04-fitrat-zihin-birey.html">
+      <span>04</span>
+      <h3>Fıtrat-Zihin-Birey Modeli</h3>
+      <p>Fıtrat, zihin ve birey arasındaki ilişkiyi açıklar.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="zanistarast-05-toplum-hukuk-guc.html">
+      <span>05</span>
+      <h3>Toplum-Hukuk-Güç Sistemi</h3>
+      <p>Toplum, hukuk ve güç arasındaki dengeyi inceler.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="zanistarast-06-butuncul-sentez.html">
+      <span>06</span>
+      <h3>Zanistarast Bilimsel Sentezi</h3>
+      <p>Zanistarast sisteminin bütüncül bilimsel çerçevesini kurar.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="zanistarast-07-yazilim-zihin-analojisi.html">
+      <span>07</span>
+      <h3>Yazılım-Zihin Analojisi</h3>
+      <p>Zihin, yazılım ve sistem işleyişi arasındaki benzerliği açıklar.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="zanistarast-08-determinizm-ozgur-irade.html">
+      <span>08</span>
+      <h3>Determinizm ve Özgür İrade Testi</h3>
+      <p>Özgür irade ile belirlenim arasındaki ilişkiyi Rasterast süzgecinden geçirir.</p>
+    </a>
+  </div>
+
+</section>
+
+    <section class="section-card">
+      <h2>Sistem Özeti</h2>
+      <p>
+        Zanistarast, varlık ve işleyiş düzeylerinde tekrar eden sistem yapılarını
+        birleştiren bütüncül modeldir.
+      </p>
+      <p>
+        Rasterast ise bu modeli Hebûn, Zanabûn ve Mabûn düzeylerinde test eden
+        doğrulama filtresidir.
+      </p>
+    </section>
+
+  </main>
+
+<script src="js/read-aloud.js"></script>
+
+</body>
+</html>
+

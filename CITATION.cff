@@ -11,8 +11,8 @@ type: software
 
 authors:
   - family-names: "MALA SAF"
-    given-names: "Veysi"
-    alias: "Veysi yê MALA SAF"
+    given-names: "Veysi yê"
+    orcid: "https://orcid.org/0009-0000-8560-6826"
 
 repository-code: "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model"
 

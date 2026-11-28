@@ -1,31 +1,9 @@
-# Ontology Notes
+# Tarihsel kamu sürümü
 
-## Core Concepts
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-### Hebûn
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/papers/ontology_notes.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Being, existence, and data integrity.
-
-### Zanabûn
-
-Knowing, understanding, and transparent reasoning.
-
-### Mabûn
-
-Intermediate order, justice, continuity, and balance.
-
-### Rabûn
-
-Protection, governance, and non-harm.
-
-### Rasterast
-
-Verification of truth through layered validation.
-
-### Asa
-
-Filter that removes illusion, hallucination, contradiction, and false structure.
-
-### Mühür
-
-Seal that locks verified knowledge into a traceable state.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,15 +1,9 @@
-# Examples
+# Tarihsel kamu sürümü
 
-This directory demonstrates how the Zanistarast AI Native Model can be applied.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-The examples are educational and intended to illustrate repository usage.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/examples/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-## Examples
-
-- Knowledge loading
-- Verification pipeline
-- Benchmark execution
-- Rule evaluation
-- Traceability
-
-Future versions may include complete executable demonstrations.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

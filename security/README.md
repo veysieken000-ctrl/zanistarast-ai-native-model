@@ -1,11 +1,9 @@
-# Constitutional Security Layer
+# Tarihsel kamu sürümü
 
-This directory contains constitutional security-related systems including:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-- anti-tampering workflows,
-- integrity verification systems,
-- contradiction detection layers,
-- hash verification workflows,
-- traceability protection systems.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/security/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Security systems preserve constitutional continuity and epistemic stability.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bilginin Toplumsal ve Ekonomik Düzeni</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+ <main class="container">
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+ <section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Mabûn Ekonomi ve Yönetim</p>
+<p><strong>Etiketler:</strong> Mabûn, Ekonomi, Yönetim, Medeniyet, Rabûn</p>
+<p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast → Rabûn → Mabûn</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+   
+   <a class="back-link" href="mabun.html">
+    ← Mabûn sayfasına dön
+  </a>
+
+  <section class="hero">
+    <div class="hero-card">
+      <h1>01 — Bilginin Toplumsal ve Ekonomik Değeri</h1>
+      <p>
+        Mabûn modeli, bilgiyi yalnız bireysel zihinsel içerik olarak değil;
+        toplumsal düzen kuran, ekonomik akışı şekillendiren ve medeniyet
+        üretimine dönüşen kurucu güç olarak ele alır.
+      </p>
+      <p>
+        Bu nedenle ekonomi, yalnız kaynak dağıtımı değil; bilginin toplumsal
+        organizasyona dönüşmüş hâlidir.
+      </p>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>1. Giriş</h2>
+    <p>
+      Modern ekonomi çoğu zaman üretim, tüketim ve sermaye akışları üzerinden
+      açıklanır. Mabûn yaklaşımında ise temel soru şudur:
+      Bilgi toplumsal düzene nasıl dönüşür?
+    </p>
+    <p>
+      Bu çerçevede ekonomi, maddi değişimin dar alanı değil; bilginin düzen
+      üretme kapasitesinin toplumsal ölçekte görünür hâle gelmesidir.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>2. Teorik Arka Plan</h2>
+    <p>
+      Mabûn, Hebûn → Zanabûn → Rasterast zincirinin toplumsal uygulama
+      katmanıdır.
+    </p>
+    <p>
+      Varlık ontolojik temel sağlar, bilgi onu işler, doğrulama bu bilgiyi
+      güvenilir kılar; Mabûn ise bu birikimi toplumsal ve ekonomik düzene taşır.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>3. Bilginin Toplumsal Dönüşümü</h2>
+    <p>
+      Bireyde oluşan bilgi, tek başına kapalı kaldığında yalnız farkındalık
+      üretir; toplumsal sahaya geçtiğinde ise düzen üretir.
+    </p>
+    <p>
+      Bu yüzden Mabûn’un temel aksiyomu şudur:
+    </p>
+    <blockquote>
+      Bilgi toplum düzeyine geçtiğinde ekonomi doğar.
+    </blockquote>
+  </section>
+
+  <section class="content-section">
+    <h2>4. Mikro Düzey</h2>
+    <p>
+      Birey düzeyinde ihtiyaç bilgi üretir, bilgi davranışı şekillendirir,
+      davranış sosyal etkileşim doğurur.
+    </p>
+    <p>
+      Bu düzeyde ekonomi henüz para ya da kurum değildir; insanın bilgiye göre
+      davranmasıyla başlayan düzen kurma sürecidir.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>5. Makro Düzey</h2>
+    <p>
+      Toplum, bireysel bilgi akışlarının rastgele yığını değildir.
+      Toplum, bilgiyi taşıyan bireylerin belirli düzen içinde birleştiği
+      organizasyon alanıdır.
+    </p>
+    <p>
+      Bu nedenle makro düzeyde ekonomi, iş bölümü ve uzmanlaşmadan önce
+      bilgi ağının düzenli çalışmasıdır.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>6. Ekonominin Ontolojik Tanımı</h2>
+    <p>
+      Klasik yaklaşım ekonomiyi kaynakların dağıtımı olarak tanımlar.
+      Mabûn’a göre ise ekonomi, bilginin organize olmuş dolaşımıdır.
+    </p>
+    <p>
+      Üretim yalnız fiziksel değildir; zihinsel üretim, anlam üretimi ve değer
+      üretimi de ekonomik yapının parçalarıdır.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>7. Doğal Model</h2>
+    <p>
+      Doğada hiçbir canlı tek başına üretmez; her tür, sistem içindeki rolüne
+      göre çalışır. Mabûn bunu toplumsal düzeye taşır.
+    </p>
+    <p>
+      Böylece toplum, rekabetin saf alanı değil; işlevlerin dengelendiği canlı
+      bir bilgi ekosistemi olarak görülür.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>8. Ahlak ve Ekonomi İlişkisi</h2>
+    <p>
+      Mabûn modelinde ekonomi ahlaktan bağımsız değildir.
+      Her ekonomik karar aynı zamanda toplumsal sonuç üretir.
+    </p>
+    <p>
+      Bu nedenle ekonomi yalnız verimlilik sorunu değil; aynı zamanda adalet
+      ve düzen sorunudur.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>9. Dönüşüm Döngüsü</h2>
+    <p>
+      Mabûn modeli şu döngüyle çalışır:
+    </p>
+    <blockquote>
+      Bilgi → Ahlak → Hüküm → Düzen → Yeni Bilgi
+    </blockquote>
+    <p>
+      Bu döngü bireyde öğrenme, toplumda kurum, ekonomide ise işleyen denge
+      olarak görünür.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>10. Sonuç</h2>
+    <p>
+      Mabûn’a göre ekonomi, ontolojik ve epistemolojik bir temele dayanır.
+      Toplum yalnız nüfus toplamı değil; bilgiyle organize olan canlı sistemdir.
+    </p>
+    <p>
+      Bu yüzden Mabûn modeli, yalnız ekonomi teorisi değil; medeniyet kurucu
+      toplumsal düzen teorisidir.
+    </p>
+  </section>
+
+</main>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

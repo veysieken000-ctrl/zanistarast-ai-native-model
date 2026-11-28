@@ -1,70 +1,8 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="UTF-8">
-<title>Zanistarast</title>
-<link rel="stylesheet" href="css/style.css" />
-</head>
-
-<body style="background:#0a0f1f; color:white; font-family:Arial;">
-<script>
-  fetch("components/navbar.html")
-    .then(function (res) {
-      return res.text();
-    })
-    .then(function (data) {
-      const navbar = document.getElementById("navbar");
-      navbar.innerHTML = data;
-
-      const scripts = navbar.querySelectorAll("script");
-
-      scripts.forEach(function (oldScript) {
-        const newScript = document.createElement("script");
-
-        if (oldScript.src) {
-          newScript.src = oldScript.src;
-        } else {
-          newScript.textContent = oldScript.textContent;
-        }
-
-        document.body.appendChild(newScript);
-        oldScript.remove();
-      });
-    });
-</script>
-<h1>Zanistarast Bilimsel Sentezi</h1>
-
-<p>
-Zanistarast, Hebûn (varlık), Zanabûn (bilgi), Rasterast (doğrulama),
-Rabûn (yönetim) ve Mabûn (ekonomi) katmanlarının birleştiği
-bütüncül sistemdir.
-</p>
-
-<p>
-Bu yapı yalnızca teorik değil, aynı zamanda medeniyet kurucu
-bir modeldir.
-</p>
-
-<hr>
-
-<h2>Sistem Akışı</h2>
-<p>
-Hebûn → Zanabûn → Rasterast → Rabûn → Mabûn → Zanistarast
-</p>
-
-<hr>
-
-<h2>Sistem Katmanları</h2>
-
-<ul>
-  <li><a href="hebun.html">01 - Hebûn Temeli</a></li>
-  <li><a href="zanabun.html">02 - Zanabûn Süreci</a></li>
-  <li><a href="rasterast.html">03 - Rasterast Doğrulama</a></li>
-  <li><a href="rabun.html">04 - Rabûn Yönetim Modeli</a></li>
-  <li><a href="mabun.html">05 - Mabûn Ekonomi Modeli</a></li>
-  <li><a href="final.html">06 - Nihai Sentez</a></li>
-</ul>
-
-</body>
-</html>
-
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow"><title>Tarihsel sürüm — Zanistarast</title>
+<style>body{font:18px/1.65 system-ui;max-width:800px;margin:48px auto;padding:0 20px}a{overflow-wrap:anywhere}</style></head>
+<body><main><h1>Tarihsel sürüm</h1><p>Bu eski bağlantının özgün içeriği sürümü ve kaynak izi korunarak arşive alındı.</p>
+<p><a href="archive/2026-11-28/snapshot/zanistarast.html">Özgün arşiv dosyasını oku</a></p>
+<p><a href="current-publication.html">Güncel yayın girişine git</a> · <a href="graph.html#evrenin-sistemi">Evrenin sistemi</a></p>
+<p>Veysi yê MALA SAF · <a href="https://orcid.org/0009-0000-8560-6826">ORCID</a></p></main></body></html>

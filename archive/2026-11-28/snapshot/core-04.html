@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Core 04 — Etik ve Ahlak</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+    
+    <section class="hero-card article-meta-card">
+  <p><strong>Kategori:</strong> Epistemoloji</p>
+  <p><strong>Etiketler:</strong> Hebûn, Varlık, Katman, Zanabûn, Rasterast</p>
+  <p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast → Rabûn</p>
+  <p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+    
+    <a href="core.html" class="back-link">← Core’a dön</a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <span class="theory-number">04</span>
+        <h1>Etik ve Ahlak</h1>
+        <p>
+          Bu makale, ahlakın hüküm, hareket, varlık düzeni ve insan eylemiyle ilişkisini açıklamayı amaçlayan Core metnidir.
+        </p>
+      </div>
+    </section>
+
+    <section class="hero-card">
+      <h2>Ahlakın Temelleri</h2>
+
+      <h3>Giriş</h3>
+
+      <p>
+        Evrende tüm varlıklar hareket eder. Her ahlak bir hükme varır ve her hüküm bir ahlak doğurur.
+        Hareket içerisindeki sistem, hareket edenin ahlakı olarak tanımlanırsa, her hareket eden varlık kendi ahlakını gösterir.
+      </p>
+
+      <p>
+        Varlıkların hareketi fıtratlarını gösterir. Her varlığın hareketi, o varlığın hüküm özelliklerini açığa çıkarır.
+        Bir varlığın bir iş için hareketi ahlakını gösterirken, önemli olan bu ahlakın hangi hüküm sonucunda açığa çıktığıdır.
+        Özgür harekete insana en yakın varlık hayvanlardır. Hareket kabiliyetleri yüksek olsa da fıtratları dışına çıkamazlar.
+        Fıtratını bozabilen insan ise diğer canlılardan farklı olarak hükmünü vermektedir.
+      </p>
+
+      <p>
+        Tüm varlıkların varlığına hükmünü vererek hareket kazandıran düzen, insan ahlakına da hükmünü vermelidir.
+        Bu durumda insanın bir iş karşısında kendi hükmünü vermesi doğru ve yanlış hükmü doğurur.
+        Ahlakın temel sorusu, hükmeden kaynağın ne olduğu ve yolun sonunda insanı neyin beklediğidir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>Ahlakın Temelleri</h2>
+
+      <h3>Etik</h3>
+
+      <p>
+        Her varlığın maksimum hareket doğruluğu etik olarak tanımlanabilir. Varlıklardaki tartışma götürmez uyum,
+        bir varlığın herhangi bir boyutuna bakarak hangi hüküm sonucu hareket sergilediğini gösterebilir.
+        Fiziksel, biyolojik ve zihinsel özelliklerinden ruh özelliklerine; grup, tür ve türler arası işlevselliğe kadar
+        tüm kombinasyonun çözümüne ve yaratılış nedenlerine ulaşılabilir.
+      </p>
+
+      <p>
+        Doğum ve ölüm döngüsüyle sürekli devreden evren, etik kuralların varlığını gösterir.
+        Tek bir tür değil, sayısız tür varlık ve devamlılık esası üzerine varlık gösterir.
+        Bu nedenle ilk etik kural, varlığı ve devamlılığı koruma esasıdır.
+      </p>
+
+      <p>
+        Devamlılık sürdüğüne göre; kimin ne ile besleneceği, nerede barınacağı,
+        varlık olarak nerede, nasıl ve ne zaman bulunacağı gibi tüm fiziksel, biyolojik ve zihinsel çevre okumaları
+        etik kuralların anlaşılmasını sağlar. Kâinat, insan dilinde okunmaya elverişli bir düzene sahiptir.
+      </p>
+
+      <p>
+        Okuyabilen insanlık, kendi boyutunda ve alt boyutlardaki okumalarla toplumsal etik ve ahlak kurallarını oluşturabilir.
+        İnsanlığın kapitalizm, sosyalizm, faşizm gibi okumalarla kurduğu toplumlarda refah, huzur, varlık ve devamlılık esasları
+        korunmadığında savaş ve kaos doğar. Doğal yaşam alanlarının yok edilmesiyle diğer türlerin itirazı ortaya çıkar;
+        seller, depremler, mevsim kaymaları ve iklim değişiklikleri insan toplumlarının dönüşüm zamanlarını gösterir.
+      </p>
+
+      <p>
+        Evrensel kuralları insan koymadığına göre, insan bu kuralları okuma ve onlara göre yaşama sorumluluğundadır.
+        İnsan, hükme göre ahlak sergilemelidir; yalnızca kendi hükmüne göre değil, varlığı kuşatan düzene göre hareket etmelidir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>Toplumsal Ahlak</h2>
+
+      <p>
+        Hükme göre ahlak sergileyecek olan insanın hayatı kısa olduğundan, kâinatı bireysel olarak bütün zamanlarda okuması imkânsızdır.
+        Bu nedenle insanlık için hızlı, güvenilir ve aktarılabilir okuma biçimleri gerekir. Dinler ve kutsal metinler,
+        insanın hükmeden kaynağa göre ahlak sergilemesini sağlayan kurucu okumalardır.
+      </p>
+
+      <p>
+        Toplumsal ahlak insanlık yasasına göre olmalıdır. Bireyin yaşam dünyasında birçok eylemi toplumsal görgülere göredir.
+        Toplum görgüsünün doğruluğu, bireyin çoğu hareketini iyi ve güzel yapar.
+        İnsanlığı temsil eden toplum, bireyi iyilik ve güzellik üzere hareket ettirmekle yükümlüdür.
+      </p>
+
+      <p>
+        Her birey ayrı bir âlemdir; herkes kendi yolunu kendi seçer. Toplum ise insanı kâmil temsilen iyi ve doğru olanı yapmakla mükelleftir.
+        Evrensel yasalara göre yaşam her varlığın hakkı olduğu gibi yeni doğanların, çocukların, yaşlıların ve engellilerin hakkı da korunmalıdır.
+        Topluma düşen görev, bireyin çoğu hareketini zararsız ve uyumlu hale getirmektir.
+      </p>
+
+      <p>
+        İyi ve doğruluk yolunu seçen insanlar, etik değerler gereği doğru ve devamlı bir toplum inşa etmekle görevlidir.
+        Bu görev bireysel, grupsal, toplumsal, türsel ve varlıksal düzeylerde geçerlidir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>Varlık, Düzen ve Ahlak</h2>
+
+      <p>
+        Hayatın varlığı bir ile başlamalı ve iki ile devam etmelidir. İkinin varlığı için üçüncü unsur gerekir.
+        Aksi takdirde iki birden ayırt edilemez ve birleşir. Kesin bir ayrım için üçüncü unsur,
+        üçün korunması için ise dördüncü düzen gerekir.
+      </p>
+
+      <p>
+        Bir düzenin varlığı, ilk olan ile ikinci olanın ortak düzlemde tutulmasını sağlar.
+        Böylece varlık; tek olanın yarattığı ikinin bilinmesini sağlayan üçüncü unsurla görünür hale gelir.
+        Proton, nötron ve elektrondan meydana gelen yapılar bu düzenin fiziksel örnekleri olarak okunabilir.
+      </p>
+
+      <p>
+        Tanrı; hayat, şuur, irade, ilim ve kudret gibi özelliklere sahip ilk varlık olarak düşünülebilir.
+        Tanrı var olmak için var olma kuralına uyar; göstermek istediği esmasını anlayıp kavrayacak ikinci bir varlık yaratır.
+        Böylece ikinci varlığın varlık alanı çizilir ve düzen ortaya çıkar.
+      </p>
+
+      <p>
+        İnsan açısından ilk yaratılış, bilen öznenin bilgisini gösterecek ikinci bir bilene yönelmesiyle başlar.
+        Bilen öznenin varlığı, bilginin görülebileceği bir nesneyi ve bu nesnenin anlaşılacağı bir düzeni gerekli kılar.
+        Bu nedenle varoluşun gerçekleşmesi ikili düzenin kurulmasıyla başlar.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>Yaratılış ve Varlık Sistemleri</h2>
+
+      <p>
+        Ayrımla başlayan yaratılış, yaratıcının ruhlar üflemesiyle başlar.
+        Yaratıcı kendini gerçekleştirme isteğiyle var eder. İlk ayrım, bilinçli yönelimin bedene sahip olmasıdır.
+        İlk fizikî varlığın var olması, hiçbir şeyin kendi kendine var olamayacağı ilkesini gösterir.
+      </p>
+
+      <p>
+        Fizikî varlık sistemi; atom, proton, nötron, elektron ve bunların bileşimleriyle görünür olur.
+        Çekirdek ve katmanlardan oluşan yıldızlar ve gezegenler, fizik sisteminin ikinci evresi olarak düşünülebilir.
+        Yer çekimi kanunu, bu düzenin birleştirici kuvvetlerinden biridir.
+      </p>
+
+      <p>
+        Biyolojik varlık sistemi; DNA, RNA, protein, hücre, eşeysiz ve eşeyli bölünme gibi yapılarla görünür olur.
+        Biyolojik kanunlar, fizik sisteminin içinde yeni bir varlık alanı oluşturur.
+        Hücre, kendini çoğaltma ve koruma düzeniyle biyolojik varlığın temel alanlarından biridir.
+      </p>
+
+      <p>
+        Zihinsel varlık sistemi; sinir sistemi, duyu, bellek, zekâ ve akıl ile görünür olur.
+        Hayvanlarda zekâ ve fıtrat programı, insanlarda ise akıl ve anlam üretme yetisi ön plana çıkar.
+        İnsan, yalnızca yaşayan değil; kavrayan, ayıran, seçen ve hüküm kuran varlıktır.
+      </p>
+
+      <p>
+        Fizik, biyoloji ve zihin sistemlerinin görünür kılınması için kanunlara ihtiyaç vardır.
+        Fizik kanunları madde için, biyoloji kanunları hücre için, ruh ve fıtrat kanunları ise zihinsel ve ahlaki varlık için şarttır.
+        Her kanun bilgiden oluşur; üst varlık kalbiyle hareket eden insanlarda bu bilgi ahlak olarak görünür.
+      </p>
+    </section>
+    
+      <section class="hero-card">
+  <h2>İnsan Eylemlerinde Özgür müdür?</h2>
+
+  <p>
+    Yaşamak için bir şeye ihtiyaç duyan varlık, ihtiyaç duyduğu şeye bağlıdır.
+    Bağımlı olan bütünüyle özgür değildir. Ölüm seçilebilen bir durum gibi görünse de,
+    özgürlük ancak yaşam alanı içinde anlam kazanır. Bu nedenle özgürlük,
+    yaşamayı seçen insan için konuşulabilir.
+  </p>
+
+  <p>
+    Diğer varlıklara bakıldığında fizik boyutunda karadelik veya yıldız; biyolojik boyutta hasta veya sağlıklı;
+    zihin boyutunda cahil veya âlim; ahlaki boyutta iyi veya kötü olunabilir.
+    İnsan fizik, biyoloji ve zihin boyutlarında yer aldığı için bu boyutların etkisinden bağımsız değildir.
+    Özgürlük, seçim yapabilme kapasitesidir. İnsan beşinci boyut varlığı, yani ahlak varlığı olduğundan,
+    seçim yalnızca hayat ile ölüm arasında değil; yükselme ile düşme arasındadır.
+  </p>
+
+  <p>
+    Fizik boyutu atom altı parçacıklardan başlayarak galaksilere kadar uzanır.
+    Fiziksel özgürlük bedenden başlar ve en uzak çekim alanıyla sınırlanır.
+    Zihin boyutu biyolojik boyutu, biyolojik boyut da fizik boyutunu kapsadığından,
+    insan bu sistemlerin içinde yer alır. Bu yüzden insan mutlak anlamda özgür değildir;
+    özgürlük için dördüncü ve beşinci boyut varlığı olmak gerekir.
+  </p>
+
+  <p>
+    İnsan, ancak ahlakını güzelleştirerek özgür olabilir. Aksi durumda tutkularının,
+    ihtiyaçlarının ve alt boyutların esiri olur.
+  </p>
+
+  <p>
+    Dünya hayatına uyumlu olarak yaşayan insan, diğer canlılar gibi barınma, korunma ve yiyecek ihtiyacına sahiptir.
+    Mağara yerine ev ve çadır yapması; tırnak, diş veya zehir yerine ok, yay ve araçlar üretmesi;
+    avcılık ve toplayıcılığın yanına toplumsal sözleşmeyi eklemesi, fiziksel ihtiyaçların sınırını aşma çabasıdır.
+    Buna rağmen insan fiziksel çevrenin kuşatıcı etkileri nedeniyle fiziksel olarak bütünüyle özgür değildir.
+  </p>
+
+  <p>
+    Biyolojik boyutta insan, ihtiyaçlarını doğal hayata uyumlu biçimde sürdürür.
+    Hastalık, yaşlanma ve bedensel yetersizlikler onun hareket alanını sınırlar.
+    Bu nedenle insan biyolojik olarak da bütünüyle özgür değildir.
+  </p>
+
+  <p>
+    Zihinsel boyutta insan, fiziksel ve biyolojik nedenlerle sınırlanabilir.
+    Zihinsel gelişim, eğitim, kültür ve birikim gerektirir. İnsan her şeyi tek başına kavrayamaz;
+    ikinci bir zihnin bilgisine, öğretime ve toplumsal hafızaya ihtiyaç duyar.
+    Bu nedenle insan zihinsel cevap bulmadaki yetersizlikleri sebebiyle de mutlak özgür değildir.
+  </p>
+
+  <p>
+    Fıtrat kanundur. Kanunun olduğu yerde sınırsız özgür irade olamaz.
+    Kader; fizik, biyoloji ve zihin varlıklarının doğaya uyumudur.
+    İnsan ruhuna uygun varlık göstermediğinde yapay bir ortam üretir.
+    Toplum kültürü, gelenek ve görenekler, insanın fiziksel, biyolojik ve zihinsel ihtiyaçlarını yönlendirir.
+    İnsan bu üç boyutta özgür olmadığını bilmeden kendini özgür zannederse, aslında esaret konumuna düşer.
+  </p>
+
+  <p>
+    İnsan, beşinci boyutta yani ahlakında özgürdür. Şuur, irade, ilim ve hüküm verme yetisi nedeniyle
+    insan, alt boyutlardaki zorunlulukları aşma imkânına sahiptir. Fakat bu imkân doğru kullanılmadığında
+    insan fiziksel, biyolojik ve zihinsel boyutların esaretine girer.
+  </p>
+
+  <p>
+    Erdemli bir hayat yaşamalarına rağmen maddi imkânsızlık içinde olan kimi insanlar,
+    dördüncü boyutta özgür görünmeyebilir; fakat ahlaki tercihleriyle içsel özgürlüklerini koruyabilir.
+  </p>
+
+  <p>
+    İlimden ilim üreten insan, kalbe sahip varlıktır. Beşinci boyut, ahlak varlığı olarak hüküm verme özgürlüğüne sahiptir.
+    İnsan iyilik ve kötülük yapabilme yetisine sahip olduğu için hüküm verebilen bir varlıktır.
+    Bu nedenle insan dünya hayatında özgürdür; fakat bu özgürlük ahlaki hükme bağlanacaktır.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>İnsanın Evreleri</h2>
+
+  <p>
+    İnsan alt ve üst evreler olarak iki düzeyde ele alınabilir. Alt evreler zihinsel varlık olarak tüm hayvanlarda görülürken,
+    üst evreler yalnızca insan türüne aittir.
+  </p>
+
+  <h3>1. Alt Evreler</h3>
+
+  <p><strong>Fizik evresi:</strong> Molekül ve kâinatla başlar. Gücün kaynağıdır. İnsanın fiziksel bedenini oluşturur.</p>
+
+  <p><strong>Biyolojik evre:</strong> Hücreler ve organlarla başlar. Bilginin kaynağıdır. İnsanın canlı bedenini oluşturur.</p>
+
+  <p><strong>Zekâ evresi:</strong> Duyular ve bellekle başlar. Zihnin kaynağıdır. İnsanın algılama ve tepki verme alanıdır.</p>
+
+  <p><strong>Ruh evresi:</strong> İlahi yaratma ile başlar. İşlem kuralı olur. İnsanın ruhunu ve fıtratını temsil eder.</p>
+
+  <h3>2. Üst Evreler</h3>
+
+  <p><strong>Ahlak:</strong> Reşitliğe eriştikten sonra başlar. Fizik evresinde hareketin kaynağı ne ise,
+    insan evresinde ahlak da hareketin kaynağıdır. Ergenlik öncesi zekâ hareketi,
+    ergenlik sonrası ise akıl ve ahlak hareketi belirginleşir.</p>
+
+  <p><strong>Akıl:</strong> Ruhun bedene inişiyle başlar. Hareketin bilgisidir. İnsanın merakı doğuştandır.</p>
+
+  <p><strong>Duygu:</strong> Mutluluk ve mutsuzlukla başlar. Zamanın kaynağıdır.</p>
+
+  <p><strong>Öz:</strong> Ruhla başlar, bedenle devam eder. Varlığın kaynağıdır.</p>
+
+  <p>
+    Fizik boyut atom ve yıldız evresi; biyolojik boyut eşeyli ve eşeysiz üreme;
+    zihin boyutu zekâ ve akıl; fıtrat boyutu ruh ve doğal düzen; ahlak boyutu ise dünya hareketi ve ahiret hükmü olarak okunabilir.
+    İnsan dünya hayatında ahlaki olarak özgürdür; fakat her ahlak hükme ulaşır.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>Özgürlük</h2>
+
+  <p>
+    Özgürlük, seçme ve reddetme iradesine sahip bir varlığın iyi ile kötü arasındaki seçimidir.
+    Kötülükte yalnızca kelime olarak özgürlük vardır; iyilik anlam kazandığında özgürlük de anlam kazanır.
+    İyi ve kötü arasında adalet vardır. Özgürlük adaletin üstü, esaret ise adaletsizliğin sonucudur.
+  </p>
+
+  <p>
+    Özgürlük, beşinci boyut ahlak varlığı olan insan için geçerlidir.
+    Fiziksel, biyolojik ve zihinsel olarak sınırlı olsa da insan, beşinci boyut etkisiyle doğruluk veya kötülük yapma hükmüne sahiptir.
+    Başkasına yapılan kötülük de ahlaki hükme bağlanır.
+  </p>
+
+  <p>
+    İnsanı insan yapan ahlaktır. Tüm boyutlardaki ahlakın en ileri biçimi beşinci boyut varlığı olan insanda görünür.
+    İnsan reşitlikten sonra özgürdür. Özgürlüğün kaynağını oluşturan dünya hayatında,
+    insan ürettiği sıfatlarla toplumsal varlık alanını kurar. İnsan varlığının gerçek yaşam alanı,
+    ikinci evre olan hüküm hayatıdır.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>Ahlaki Eylemin Amacı Nedir?</h2>
+
+  <p>
+    Toplum içinde var olan ve toplumda varlık gösteren insanın ahlaki eylemlerinin sebebi varlık mücadelesidir.
+    Amaç, var olmak ve varlık alanını genişletmektir. Tüm var olanların temel gayesi budur.
+  </p>
+
+  <p>
+    Fizik, biyoloji, zihin, doğa ve ahlak boyutlarında var olan tüm varlıkların ortak nişanesi,
+    var olmak ve varlık alanını genişletmektir. Fizik kanunları, biyolojik ihtiyaçlar ve zihinsel yönelimler,
+    özün korunmasını sağlayan kanunlardır. Her varlık aynı zamanda özdür; her özün bir varlık alanı vardır.
+  </p>
+
+  <p>
+    Kanun, varlığı koruyan, sınırlayan ve etkileneni belirleyen işleyiştir.
+    İnsan duygularıyla özünü sarmalayan kanun içinde yaşar. Duyguların etkisiyle fiziksel, biyolojik, zihinsel ve ahlaki boyut harekete geçer.
+    Dünya hayatında da ahiret hayatında da var olacak şey özdür. Öz, var olmak ve varlık alanını genişletmek ister.
+  </p>
+
+  <p>
+    Ahlaki eylemlerin amacı, var olmak ve varlık alanını genişletme isteğidir.
+    Bu nedenle insanın tüm eylemleri, varlığını koruma ve varlık alanını genişletme yönünde değerlendirilmelidir.
+  </p>
+
+  <p>
+    İnsanın en önemli sorunu özünün varlığını korumaktır. Özünü korumaya çalışan insanın ikinci sorunu,
+    özüne zarar veren duygulardır. Mutluluk ve mutsuzluk olarak ikiye ayrılan duyguların seçimindeki neden,
+    özün varlık alanının genişlemesi veya daralmasıdır.
+  </p>
+
+  <p>
+    Güvenlik alanının genişlemesi mutlulukla sonuçlanır. Mutsuzluk ise varlık alanının daralması nedeniyle
+    özün düştüğü durumun ifadesidir. Duygulara neden olan şey, ahlaki eylemlerin dünya ve ahiretin iki yönü olarak özü etkilemesidir.
+  </p>
+
+  <p>
+    Ahlakın amacı; temiz zihin, temiz akıl ve temiz duygulara erişmektir.
+    Ahlaki eylemlerin mücadele alanı dünyadır. Bu nedenle amaç, dünyada cennet misali bir yaşam ortamı kurmaktır.
+  </p>
+
+  <p>
+    Bilginin işletilebilmesi kanun oluşturur. Öz vardır ve bilgidir. Duygular özü ve katmanlarını koruyan kanundur.
+    Kanun bilgiyi oluşturur. Bilgi nesneden; yani ruh, zihin, biyoloji, fizik beden ve dünyadan alınır.
+    Nesne bilinen objedir. Bir şeyi bilmek, onun varlık alanında bulunmakla mümkündür.
+  </p>
+
+  <p>
+    İnsanda akıl, özden kaynaklanan zekâ ile bilen özneye erişmek için akıl varlığını oluşturur.
+    Akıl, insan varlığında beşinci ve üçüncü boyut arasındaki katmandır.
+    Beşinci boyut; rahmet, merhamet, affetme ve sevgi gibi özellikleriyle aklın yönünü belirler.
+  </p>
+
+  <p>
+    Bedendeki karşılığı akıldır. Akıl, bedende beşinci boyutu temsil eder.
+    DNA moleküllerle ikinci boyutu oluşturduğu gibi, insan eylemlerinde akıl beşinci boyutu oluşturur.
+    Kalbi temsil eden akıl, bilinçli hareketleri meydana getirir. Aklın varlığı kalptendir.
+    İnsan, âlemleri kalpten gören canlı türüdür.
+  </p>
+
+  <p>
+    Öz varlığını korumak için duygulara; duygular akla; akıl ise özü temsil etmeye ihtiyaç duyar.
+    Ruh, bir varlığın âleme uyumunu sağlayan genel kanunun bedendeki programıdır.
+    Beyin, kalp ve organlara sahip beden, kişinin kâinatta bir bilgi ve ahlak varlığı olmasını sağlar.
+    Beden dünya hayatının bilgisi; zihin ise bu bilginin hükme bağlandığı alandır.
+  </p>
+
+  <p>
+    DNA, RNA ve protein gibi temel yapılardan oluşan hücreler, insan bedeninin alt mekânını ve zamanını oluşturur.
+    Zihin hükmünü biyolojik varlıkta ahlak olarak açığa çıkarır.
+    Hükmetmeye imkân veren biyolojik boyut, fiziksel yapıda ahlak olarak yansır.
+    Hükümden ahlak çıkar ve oluşan hareket mutlaka hükme bağlanır.
+  </p>
+
+  <p>
+    Ahlaki eylemler, var olmak ve varlık alanını genişletmek isteğiyle ortaya çıkar.
+    Özünü koruyan insan, varlığını devam ettirir. Ahlaki eylemlerin yaratılış gayesine uyumu için evrensel ahlak yasasına ihtiyaç vardır.
+  </p>
+</section>
+    
+<section class="hero-card">
+  <h2>Evrensel Ahlak Yasası Var mıdır?</h2>
+
+  <p>
+    Ahlak; bir varlığın hükme götüren hareketi olarak tanımlanabilir.
+    Her hareket bir hüküm doğurur ve her hüküm bir ahlak sergiler.
+    Bu nedenle ahlak ve hüküm birbirinden ayrılmaz bir bütündür.
+  </p>
+
+  <p>
+    Kanun ve yasaları anlamaktaki zorluk, yeterli veriye sahip olmamaktan kaynaklanır.
+    İnsan çoğu zaman yasaların etkisine boyun eğer fakat bilinçli olarak bu yasaları kavrayamadığı için
+    toplumsal düzeyde uyumsuzluk ortaya çıkar.
+  </p>
+
+  <p>
+    Varlıkta ikilik düzeni hâkimdir: atom ve yıldız, merkez ve çevre,
+    erkek ve dişi, ruh ve beden, iyi ve kötü, cennet ve cehennem.
+    Bu çift yapı, varlığın hareketini ve ahlaki düzenini oluşturur.
+  </p>
+
+  <h3>Boyutsal Ahlak Yasası</h3>
+
+  <p>6. Boyut: İlahi hükmün yaptırım gücünü temsil eder. Evrensel ahlakın kaynağıdır.</p>
+  <p>5. Boyut: İnsan ve ahlak boyutudur. Hükmün bilinçli olarak uygulandığı düzeydir.</p>
+  <p>4. Boyut: Ruh boyutudur. Ahlakın özü burada oluşur.</p>
+  <p>3. Boyut: Zihin boyutudur. Hareket ve düşünce burada şekillenir.</p>
+  <p>2. Boyut: Biyolojik boyuttur. Devamlılık ve yaşam burada sürer.</p>
+  <p>1. Boyut: Fizik boyuttur. Varlığın en temel düzeyidir.</p>
+
+  <p>
+    Evrensel hüküm; tüm varlıklarda görülen var olma ve varlık alanını genişletme isteğidir.
+    Bu durum her boyutta farklı şekilde ortaya çıkar ve evrensel ahlakın temelini oluşturur.
+  </p>
+
+  <h3>İyi ve Kötü</h3>
+
+  <p>
+    <strong>İyi:</strong> Varlığın genişlemesi ve devam etmesidir.
+    Her var olanın razı olduğu sonuç iyi olarak kabul edilir.
+  </p>
+
+  <p>
+    <strong>Kötü:</strong> Varlığın daralmasıdır.
+    Bir varlığın etki alanını küçülten her durum kötülük olarak değerlendirilir.
+  </p>
+
+  <p>
+    Ahlak varlığı olan insan, adaletin dışına çıktığında alt boyutlara düşer.
+    Bu da varlık alanının daralması anlamına gelir.
+  </p>
+
+  <h3>Erdem</h3>
+
+  <p>
+    Erdem; ahlaki yasaya uygun davranışlardır.
+    Cesaret, yardımlaşma ve fedakârlık gibi değerler erdemin göstergesidir.
+  </p>
+
+  <p>
+    Erdemli insan, varlık alanını genişletir ve başkalarına da alan açar.
+    Bu nedenle erdem, bireysel değil aynı zamanda toplumsal bir güçtür.
+  </p>
+
+  <h3>Vicdan</h3>
+
+  <p>
+    Vicdan, insanın iç muhakeme sistemidir.
+    Duygular, özü koruyan bir kanun olarak çalışır.
+  </p>
+
+  <p>
+    Vicdanını dinleyen insan üst boyutlarda kalır,
+    dinlemeyen ise alt boyutlara düşerek varlık alanını daraltır.
+  </p>
+
+  <h3>Ahlaki Sorumluluk</h3>
+
+  <p>
+    Ahlaki sorumluluk, insanın sahip olduğu tüm boyutları koruma ve geliştirme görevidir.
+    Bu hem bireysel hem de toplumsal bir süreçtir.
+  </p>
+
+  <p>
+    Kişi yalnızca kendinden değil, diğer insanlardan ve toplumdan da sorumludur.
+  </p>
+
+  <h3>Ahlaki Yargı</h3>
+
+  <p>
+    Ahlaki yargılar, insanın eylemlerini iyi veya kötüye yönlendiren değerlendirmelerdir.
+  </p>
+
+  <p>
+    Mantıksal yargılar nesnel, değer yargıları ise öznel olabilir.
+    Ancak evrensel yasalar tüm bu yargıların üstünde yer alır.
+  </p>
+
+  <p>
+    İnsan, dünya hayatında belirli bir zaman aralığında özgürdür.
+    Bu süre içinde yaptığı seçimler, onun ahlaki konumunu belirler.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>Sonuç</h2>
+
+  <p>
+    Evreni ve insanı insan yaratmamıştır.
+    İlahi düzen, varlığı kendi içinde ortaya koymuştur.
+    İnsan ise bu düzen içinde özgür bırakılmış bir varlıktır.
+  </p>
+
+  <p>
+    Her ahlak hükme ulaşır ve her hüküm bir sonuç doğurur.
+    İnsan, bu sonuçlara göre kendi varlığını şekillendirir.
+  </p>
+
+  <p>
+    İnsan başlangıçta hiçbir şey değilken,
+    zamanla anlam kazanan bir varlık hâline gelmiştir.
+    Ancak bu anlam, ancak doğru ve ahlaki bir yaşamla korunabilir.
+  </p>
+
+  <p>
+    İnsan; zalim, nankör ve cahil olma potansiyeline sahip olduğu gibi,
+    bilinçli ve erdemli bir varlık olma kapasitesine de sahiptir.
+  </p>
+
+  <p>
+    Bu nedenle insanın görevi, kendini geliştirmek,
+    doğruyu bulmak ve toplumsal bir düzen oluşturmaktır.
+  </p>
+</section>
+
+  </main>
+
+  <footer>
+    <div class="container">Zanistarast AI Interface</div>
+  </footer>
+
+  <script src="js/read-aloud.js"></script>
+</body>
+</html>

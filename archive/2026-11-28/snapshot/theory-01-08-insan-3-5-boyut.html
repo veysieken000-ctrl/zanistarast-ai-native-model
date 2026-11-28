@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>08 — İnsan 3 ve 5 Boyut</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+
+    oldScript.remove();
+  });
+});
+</script>
+
+<main class="container">
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+<section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Boyutsal Teori</p>
+<p><strong>Etiketler:</strong> Fizik, Biyoloji, Zihin, İnsan, Boyut</p>
+<p><strong>Okuma Yolu:</strong> Var Olmak → Bilmek → Doğrudanlık → Yükselmek → Kalmak</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+  
+  <a class="back-link" href="theory-01-boyutsal-acilim.html">
+← Boyutsal Açılım sayfasına dön
+</a>
+
+<section class="hero">
+  <div class="hero-card">
+    <h1>08 — İnsan 3 ve 5 Boyut</h1>
+
+    <p>
+      İnsan, yalnızca fiziksel bir organizma değildir.
+      Zanistarast sistemine göre insan; alt boyutların birleştiği
+      ve üst boyutlara geçiş potansiyeli taşıyan çok katmanlı bir yapıdır.
+    </p>
+  </div>
+</section>
+
+<section class="hero-card">
+  <h2>1. İnsan Nedir?</h2>
+
+  <p>
+    İnsan, tek boyutlu bir varlık değildir.
+  </p>
+
+  <p>
+    Fizik, biyoloji ve zihnin birlikte çalıştığı
+    çok katmanlı bir sistemdir.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>2. Üç Boyutlu İnsan</h2>
+
+  <p>
+    İnsan temel olarak üç alt boyut taşır:
+  </p>
+
+  <p>
+    Fizik → Biyoloji → Zihin
+  </p>
+
+  <p>
+    Bu üçlü yapı insanın temel varlık düzeyini oluşturur.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>3. Üç Boyutun Sınırı</h2>
+
+  <p>
+    Fizik, biyoloji ve zihin birlikte çalışsa bile
+    yön eksikliği devam eder.
+  </p>
+
+  <p>
+    Güç üretilebilir,
+    ancak bu gücün nasıl kullanılacağı belirlenemez.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>4. Dördüncü Boyut: Ahlak</h2>
+
+  <p>
+    Ahlak boyutu doğru-yanlış ayrımı üretir.
+  </p>
+
+  <p>
+    Bu boyut olmadan zihnin ürettiği güç
+    kontrol edilemez ve sistem dengesizleşir.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>5. Beşinci Boyut: Hüküm</h2>
+
+  <p>
+    Hüküm boyutu karar verme ve sonuç üretme katmanıdır.
+  </p>
+
+  <p>
+    Ahlak yön verir,
+    hüküm ise uygulama üretir.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>6. Beş Boyutlu İnsan</h2>
+
+  <p>
+    İnsan şu beş boyutun birleşimidir:
+  </p>
+
+  <p>
+    Fizik → Biyoloji → Zihin → Ahlak → Hüküm
+  </p>
+
+  <p>
+    Bu yapı tamamlandığında insan daha dengeli
+    bir varlık haline gelir.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>7. Neden Üst Boyut Gereklidir?</h2>
+
+  <p>
+    Üç boyutlu insan güç üretir ama yönsüzdür.
+  </p>
+
+  <p>
+    Beş boyutlu insan ise yönlüdür
+    ve denge kurabilir.
+  </p>
+
+  <p>
+    Bu nedenle üst boyutlar zorunludur.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>8. Zanistarast Sonucu</h2>
+
+  <p>
+    İnsan, boyutsal açılımın merkez aşamalarından biridir.
+  </p>
+
+  <p>
+    Nihai hedef,
+    tüm boyutların dengeli şekilde birlikte çalıştığı
+    birleşik sistem yapısına ulaşmaktır.
+  </p>
+</section>
+
+<section class="hero-card">
+  <h2>9. Sonuç</h2>
+
+  <p>
+    İnsan; alt boyutları taşıyan
+    ve üst boyutlara geçiş potansiyeli bulunan
+    merkezi bir varlıktır.
+  </p>
+
+  <p>
+    Bu nedenle insan,
+    boyutsal sistemin en kritik eşiklerinden biridir.
+  </p>
+</section>
+
+</main>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

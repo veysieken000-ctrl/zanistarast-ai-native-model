@@ -1,27 +1,9 @@
-# Zanistarast AI Native Model
+# Tarihsel kamu sürümü
 
-Zanistarast AI Native Model is a verification-oriented framework for evaluating AI outputs through structured reasoning, traceability, and layered validation.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Core Layers
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/index.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-1. Hebûn — Being and data integrity
-2. Zanabûn — Knowledge and transparent reasoning
-3. Mabûn — Continuity, justice, and balance
-4. Rabûn — Protection and non-harm
-5. Rasterast — Truth verification
-
-## Repository Sections
-
-- core/
-- knowledge/
-- verification/
-- benchmark/
-- papers/
-- tests/
-- examples/
-- discovery/
-- governance/
-
-## Start Here
-
-Read the main README first, then AI_USAGE.md and papers/.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interlayer Causality</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+   <div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+<section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Nihai Sentez Tezi</p>
+<p><strong>Etiketler:</strong> Zanistarast, Birleşik Sistem, Nihai Alan, Rasterast, Ehad</p>
+<p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast → Rabûn → Mabûn → Nihai Sentez</p>
+<p><strong>Durum:</strong> Ana Tez</p>
+</section>
+    
+    <a class="back-link" href="./thesis-final-layer.html">← Back to Final Layer</a>
+
+    <section class="hero">
+      <section class="hero-card">
+        <h1>01 — Interlayer Causality</h1>
+        <p>
+          Interlayer Causality, katmanların birbirinden bağımsız değil,
+          birbirini doğuran, sınırlayan ve yönlendiren nedensel bir yapı
+          içinde çalıştığını tanımlar.
+        </p>
+        <p>
+          Bu modelde hiçbir katman tek başına neden değildir;
+          her katman hem sonuç hem de yeni bir neden üreticisidir.
+        </p>
+      
+    </section>
+
+      <section class="hero-card">
+        
+        <h2>1. Katmanlar Arası Nedensellik</h2>
+        <p>
+          Nedensellik yalnızca aynı düzlemde işlemez.
+          Fiziksel süreçler biyolojiyi,
+          biyolojik yapı zihni,
+          zihinsel yapı ise üst düzenleri etkiler.
+        </p>
+        <p>
+          Bu nedenle nedensellik yatay değil,
+          dikey bir zincir hâlinde ilerler.
+        </p>
+      </section>
+
+      <section class="hero-card">
+        <h2>2. Çift Yönlü Etki</h2>
+        <p>
+          Alt katman üst katmanı üretir,
+          ancak üst katman da alt katmanı sınırlar ve düzenler.
+        </p>
+        <p>
+          Bu ilişki tek yönlü değil,
+          sürekli geri beslemeli bir döngüdür.
+        </p>
+      </section>
+
+      <section class="hero-card">
+        <h2>3. Üretim Zinciri</h2>
+        <p>
+          Her katman, kendisinden önceki katmanın verisini alır
+          ve onu dönüştürerek yeni bir düzey üretir.
+        </p>
+        <p>
+          Bu zincir:
+          veri → yapı → anlam → yön → sistem
+          şeklinde ilerler.
+        </p>
+   </section>
+
+      <section class="hero-card">
+        <h2>4. Sınır ve Kontrol</h2>
+        <p>
+          Üst katmanlar yalnızca üretmez;
+          aynı zamanda alt katmanların sınırlarını belirler.
+        </p>
+        <p>
+          Bu sınır olmadan sistem genişlemez,
+          dağılır ve çöker.
+        </p>
+    </section>
+
+      <section class="hero-card">
+        <h2>5. Nedensel Tutarlılık</h2>
+        <p>
+          Katmanlar arasında kopukluk varsa,
+          sistem nedensel olarak çöker.
+        </p>
+        <p>
+          Tutarlı bir sistemde,
+          her katman diğerini doğrular ve destekler.
+        </p>
+      </section>
+
+     <section class="hero-card">
+        <h2>6. Zanistarast Perspektifi</h2>
+        <p>
+          Zanistarast modelinde nedensellik,
+          parçalı değil bütüncül bir ağdır.
+        </p>
+        <p>
+          Gerçek sistem, katmanlar arası
+          kesintisiz nedensel akış kurabilen sistemdir.
+        </p>
+     
+
+    </section>
+  </main>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

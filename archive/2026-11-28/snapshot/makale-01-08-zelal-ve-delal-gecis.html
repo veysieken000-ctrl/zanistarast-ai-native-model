@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>08 - Zelal ve Delal Sanat Geçişi</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+    <div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+   <section class="hero-card article-meta-card">
+  <p><strong>Kategori:</strong> Ontoloji</p>
+  <p><strong>Etiketler:</strong> Hebûn, Varlık, Katman, Zanabûn, Rasterast</p>
+  <p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast → Rabûn</p>
+  <p><strong>Durum:</strong> Aktif Makale</p>
+</section> 
+    
+    <a class="back-link" href="./makale-01-ontoloji.html">← Back to Ontoloji</a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>08 — Zelal ve Delal: Sanat, Estetik ve Güzellik Geçişi</h1>
+        <p>
+          Varlık yalnızca kurulmaz; görünür, anlam kazanır ve güzelliğe dönüşür.
+          Zelal berraklığı, Delal ise bu berraklığın olgunlaşmış estetik hâlini ifade eder.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Geçiş Problemi</h2>
+      <p>
+        Önceki bölümlerde varlığın nasıl kurulduğu, nasıl dengelendiği ve insanın
+        bu düzen içindeki yeri ele alındı. Ancak varlık yalnızca düzen değildir.
+        Varlık aynı zamanda görünüş, ifade ve güzellik kazanır.
+      </p>
+
+      <p>
+        Bu noktada ontoloji, sanata ve estetiğe açılır.
+      </p>
+
+      <h2>Zelal Nedir?</h2>
+      <p>
+        Zelal, berraklık ve açıklık durumudur. Bir şeyin karışmadan, bozulmadan,
+        kendi hakikatine uygun biçimde görünmesidir.
+      </p>
+
+      <p>Ontolojik olarak Zelal:</p>
+      <ul>
+        <li>gerçeğin çarpıtılmadan görünmesi,</li>
+        <li>varlığın açık ve temiz biçimde okunması,</li>
+        <li>bilginin yerli yerinde durması,</li>
+        <li>görünüş ile öz arasında kopukluk olmamasıdır.</li>
+      </ul>
+
+      <h2>Delal Nedir?</h2>
+      <p>
+        Delal, Zelal’in olgunlaşmış estetik hâlidir. Sadece güzel olmak değil;
+        kendini bulmuş, ne yaptığını bilen, ölçüsünü kazanmış güzellik demektir.
+      </p>
+
+      <p>Delal şu anlamları taşır:</p>
+      <ul>
+        <li>olgun güzellik,</li>
+        <li>kendini bulmuş ifade,</li>
+        <li>ölçülü sanat,</li>
+        <li>anlamı taşıyan estetik form,</li>
+        <li>varlığın güzellik içinde görünür hâle gelmesi.</li>
+      </ul>
+
+      <h2>Zelal ve Delal Arasındaki Fark</h2>
+      <p>
+        Zelal açıklıktır; Delal ise bu açıklığın güzelliğe dönüşmüş hâlidir.
+        Zelal, hakikatin temiz görünmesidir. Delal, bu hakikatin sanat, biçim,
+        ses, renk, söz ve davranış içinde olgunlaşmasıdır.
+      </p>
+
+      <p>
+        Bu nedenle Zelal olmadan Delal eksik kalır; Delal olmadan Zelal yalnızca
+        açıklık olarak kalır. Sanat ise bu ikisinin birleştiği yerde doğar.
+      </p>
+
+      <h2>Sanatın Zanistarast Yorumu</h2>
+      <p>
+        Zanistarast bilimsel sentezine göre sanat, yalnızca süsleme değildir.
+        Sanat, varlığın iç düzeninin görünür biçime dönüşmesidir.
+      </p>
+
+      <p>
+        Sanatta üç temel unsur vardır:
+      </p>
+
+      <ul>
+        <li><strong>Hebûn:</strong> varlığın zemini ve gerçekliği,</li>
+        <li><strong>Zanabûn:</strong> sanatçının bilme, görme ve işleme gücü,</li>
+        <li><strong>Mabûn:</strong> eserin dünyada bıraktığı etki ve değer.</li>
+      </ul>
+
+      <h2>Estetikte Hüküm ve Ahlak</h2>
+      <p>
+        Sanatta hüküm, eserin ortaya çıkan sonucudur. Ahlak ise eserin iç işleyişi,
+        ölçüsü ve yönüdür. Bir sanat eseri yalnızca güzel göründüğü için güçlü olmaz;
+        kendi iç düzeni, yönü ve anlamı tutarlı olduğu için güçlü olur.
+      </p>
+
+      <p>
+        Bu yüzden estetik, sadece görüntü değil; yön, ölçü, anlam ve bütünlük meselesidir.
+      </p>
+
+      <h2>Zelal–Delal Sanat Döngüsü</h2>
+      <p>Sanat süreci şu şekilde işler:</p>
+
+      <ul>
+        <li>Zelal → gerçekliğin berrak görünmesi,</li>
+        <li>Delal → bu gerçekliğin olgun estetik forma kavuşması,</li>
+        <li>Fiil → sanatçının üretimi,</li>
+        <li>Hüküm → ortaya çıkan eser,</li>
+        <li>Yeni Etki → izleyicide oluşan anlam ve dönüşüm.</li>
+      </ul>
+
+      <h2>Rasterast Doğrulama Filtresi</h2>
+      <p>
+        Rasterast açısından bir sanat eseri üç düzeyde test edilir:
+      </p>
+
+      <ul>
+        <li><strong>Hebûn testi:</strong> Eser gerçek bir varlık zeminine dayanıyor mu?</li>
+        <li><strong>Zanabûn testi:</strong> Eserin anlamı, dili ve yapısı tutarlı mı?</li>
+        <li><strong>Mabûn testi:</strong> Eser insanda, toplumda veya kültürde değer üretiyor mu?</li>
+      </ul>
+
+      <p>
+        Bu üç testi geçen sanat, yalnızca güzel değil; aynı zamanda varlıkla uyumlu,
+        anlamlı ve etkili olur.
+      </p>
+
+      <h2>Zanistarast Sentezi</h2>
+      <p>
+        Modern yaklaşım çoğu zaman sanatı biçime, duyguyu ise bireysel beğeniye indirger.
+        Zanistarast buna şu eklemeyi yapar:
+      </p>
+
+      <ul>
+        <li>güzellik yalnızca görünüş değildir,</li>
+        <li>sanat yalnızca duygu değildir,</li>
+        <li>estetik yalnızca zevk değildir,</li>
+        <li>gerçek sanat, varlık düzeniyle uyumlu anlam üretimidir.</li>
+      </ul>
+
+      <h2>Sonuç</h2>
+      <p>
+        Zelal ve Delal, iki karşıt kavram değil; sanatın iki tamamlayıcı aşamasıdır.
+        Zelal berraklığı sağlar. Delal bu berraklığı olgun güzelliğe dönüştürür.
+      </p>
+
+      <p>
+        Bu nedenle sanat, Hebûn’dan doğar, Zanabûn ile işlenir ve Mabûn içinde değer
+        üretir. Zanistarast bilimsel sentezinde güzellik, varlığın doğru biçimde
+        görünür hâle gelmesidir.
+      </p>
+    </section>
+  </main>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
+

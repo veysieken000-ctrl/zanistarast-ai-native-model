@@ -1,25 +1,9 @@
-# API Example
+# Tarihsel kamu sürümü
 
-Typical execution flow
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Client
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/examples/api_example.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-↓
-
-Knowledge Engine
-
-↓
-
-Validation Rules
-
-↓
-
-Rasterast Filter
-
-↓
-
-Decision
-
-↓
-
-Response
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

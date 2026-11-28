@@ -1,0 +1,17 @@
+{
+  "schema": "zanistarast.author.v1",
+  "display_name": "Veysi yê MALA SAF",
+  "given_names": "Veysi yê",
+  "family_names": "MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "github_owner": "veysieken000-ctrl",
+  "sole_repository_owner_declared": true,
+  "sole_author_declared": true,
+  "coauthors": [],
+  "external_funding": [],
+  "external_support": [],
+  "declaration_source": "User instruction in this conversation, 2026-11-28",
+  "declaration_status": "AUTHOR_DECLARED",
+  "ai_assistance": "Preserve the actual per-article disclosure. AI tools are not authors.",
+  "licensing": "Existing licences remain attached to their original scope and archived bytes. Manuscript licences are decided per journal and release."
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Paper - Zanistarast</title>
+
+<link rel="stylesheet" href="css/style.css" />
+
+<meta
+name="description"
+content="Structured paper page for the Zanistarast Scientific Synthesis."
+/>
+
+</head>
+<body>
+  <div id="navbar"></div>
+
+ <script>
+  fetch("components/navbar.html")
+    .then(function (res) {
+      return res.text();
+    })
+    .then(function (data) {
+      const navbar = document.getElementById("navbar");
+      navbar.innerHTML = data;
+
+      const scripts = navbar.querySelectorAll("script");
+
+      scripts.forEach(function (oldScript) {
+        const newScript = document.createElement("script");
+
+        if (oldScript.src) {
+          newScript.src = oldScript.src;
+        } else {
+          newScript.textContent = oldScript.textContent;
+        }
+
+        document.body.appendChild(newScript);
+        oldScript.remove();
+      });
+    });
+</script>
+  <main class="container">
+  <a href="paper.html" data-i18n="nav.paper">Paper</a>
+
+  <section class="hero">
+
+<div class="hero-card">
+
+<h1>Zanistarast Scientific Synthesis</h1>
+
+<p class="hero-text">
+Varlık, bilgi, doğrulama ve düzenin bütüncül bilimsel modeli.
+</p>
+
+<!-- 🔥 PAPER AKIŞ SİSTEMİ -->
+
+<div class="system-flow">
+ 
+ <a class="article-card core-reading-card" href="core.html">
+  <span class="core-label">00 — System Core</span>
+  <h2>Core</h2>
+  <p>Zanistarast sisteminin temel mimarisi, çekirdek yapısı ve çalışan ana prensipleri.</p>
+</a>
+ 
+  <a class="article-card core-reading-card" href="Reya-fem-u-ferasete.html">
+  <span class="core-label">00 — Yöntem Okuması</span>
+  <h2>Rêya fem û ferasetê</h2>
+  <p>Doğru anlama, feraset, kavrama, tanıklık ve epistemik okuma metodolojisi.</p>
+</a>
+
+<a class="article-card core-reading-card" href="theory.html">
+  <span class="core-label">00 — Theory Layer</span>
+  <h2>Theory</h2>
+  <p>Ontoloji, toplum, epistemoloji, ahlak ve medeniyet teorilerinin birleşik alanı.</p>
+</a>
+
+  <div class="system-flow">
+
+  <a class="article-card core-reading-card" href="theses.html">
+
+    <span class="core-label">
+      Graph & Thesis Layer
+    </span>
+
+    <h2>Theses</h2>
+
+    <p>
+      Zanistarast sisteminin tez haritaları, kavramsal graph yapıları
+      ve sistemsel bağlantı katmanı.
+    </p>
+
+  </a>
+
+  <a class="article-card core-reading-card" href="hebun.html">
+    <span class="core-label">01 — Çekirdek Okuma</span>
+    <h2>Hebûn</h2>
+    <p>Varlığın ontolojik temeli, katmanlı yapı ve sistemin varlık zemini.</p>
+  </a>
+
+  <a class="article-card core-reading-card" href="zanabun.html">
+    <span class="core-label">02 — Çekirdek Okuma</span>
+    <h2>Zanabûn</h2>
+    <p>Bilginin oluşumu, tanıklık, doğrulama ve hükme dönüşme süreci.</p>
+  </a>
+
+  <a class="article-card core-reading-card" href="rasterast.html">
+    <span class="core-label">03 — Çekirdek Okuma</span>
+    <h2>Rasterast</h2>
+    <p>Bilginin hakikatle uyumunu ölçen doğrulama ve güvenlik filtresi.</p>
+  </a>
+
+  <a class="core-reading-card" href="rabun.html">
+    <span class="core-label">04 — Çekirdek Okuma</span>
+    <h2>Rabûn</h2>
+    <p>Şûra, denge, geri bildirim ve sorumluluk üzerine kurulan yönetim modeli.</p>
+  </a>
+
+  <a class="article-card core-reading-card" href="mabun.html">
+    <span class="core-label">05 — Çekirdek Okuma</span>
+    <h2>Mabûn</h2>
+    <p>Kaynak, emek, hizmet, değer ve dolaşımı bütüncül ekonomi düzeni içinde okur.</p>
+  </a>
+
+  <a class="article-card core-reading-card" href="makaleler.html">
+    <span class="core-label">06 — Makale Haritası</span>
+    <h2>Makaleler</h2>
+    <p>Ontoloji, epistemoloji, aksiyoloji, tarih, toplum ve medeniyet makale dizileri.</p>
+  </a>
+
+</div>
+  
+</div>
+
+</section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Zanistarast Al Interface
+    </div>
+  </footer>
+
+</body>
+</html>
+

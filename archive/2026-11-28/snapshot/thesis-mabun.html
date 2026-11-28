@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mabun Economy</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+   
+    <section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Nihai Sentez</p>
+<p><strong>Etiketler:</strong> Zanistarast, Hebûn, Zanabûn, Rasterast, Rabûn</p>
+<p><strong>Okuma Yolu:</strong> Tüm Sistem</p>
+<p><strong>Durum:</strong> Ana Tez</p>
+</section>
+    
+    <a class="back-link" href="./theses.html">← Back to Theses</a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Mabun Economy</h1>
+        <p>
+          Mabun, ekonomik düzeni yalnız üretim ve tüketim alanı olarak değil;
+          bilginin, ahlakın, hükmün ve toplumsal organizasyonun düzen kurucu
+          uygulama katmanı olarak ele alan tez dizisidir.
+        </p>
+        <p>
+          Bu çerçevede ekonomi, maddi dolaşımın dar alanı değil; toplumsal
+          denge, karar, koordinasyon ve medeniyet üretiminin ontolojik sahasıdır.
+        </p>
+      </div>
+    </section>
+
+    <section class="grid">
+
+    <div class="card">
+        <a href="mabun-01-bilginin-toplumsal-ve-ekonomik-duzeni.html">
+            Mabûn 01 — Bilginin Toplumsal ve Ekonomik Düzeni
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="mabun-02-mabunun-bilimsel-konumu.html">
+            Mabûn 02 — Mabûn’un Bilimsel Konumu
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="mabun-03-doga-referansli-ekonomik-katmanlar-ve-medeniyet-yonetimi.html">
+            Mabûn 03 — Doğa Referanslı Ekonomik Katmanlar ve Medeniyet Yönetimi
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="mabun-04-boyutsal-yonetim-prensibi.html">
+            Mabûn 04 — Boyutsal Yönetim Prensibi
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="mabun-05-ekonominin-medeniyetsel-tanimi.html">
+            Mabûn 05 — Ekonominin Medeniyetsel Tanımı
+        </a>
+    </div>
+
+</section>
+
+  </main>
+</body>
+</html>
+

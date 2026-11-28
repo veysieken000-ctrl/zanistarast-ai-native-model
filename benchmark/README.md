@@ -1,37 +1,9 @@
-# Benchmark Framework
+# Tarihsel kamu sürümü
 
-Purpose:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Evaluate different AI systems using the Zanistarast verification framework.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/benchmark/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Pipeline:
-
-Question
-
-↓
-
-AI Output
-
-↓
-
-Deduction
-
-↓
-
-Induction
-
-↓
-
-Ethics
-
-↓
-
-Rasterast
-
-↓
-
-Score
-
-↓
-
-Report
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

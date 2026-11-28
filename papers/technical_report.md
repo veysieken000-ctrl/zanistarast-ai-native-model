@@ -1,37 +1,9 @@
-# Technical Report
+# Tarihsel kamu sürümü
 
-## System Overview
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-The Zanistarast AI Native Model is organized into modular layers:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/papers/technical_report.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- core
-- engines
-- knowledge
-- benchmark
-- api
-- documentation
-
-## Rule-Driven Architecture
-
-The `knowledge/` directory stores machine-readable JSON rules.
-
-The `core/knowledge_engine.py` file loads these rules and prepares them for validation.
-
-## Current Implementation Status
-
-Implemented:
-
-- Knowledge rule files
-- Knowledge engine
-- Rasterast validation structure
-- AI usage guide
-- benchmark skeleton
-- documentation files
-
-Pending:
-
-- deeper scoring engine
-- real model output ingestion
-- automatic benchmark execution
-- API adapters
-- reproducible test suite
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

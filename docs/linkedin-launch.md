@@ -1,26 +1,9 @@
-I have published a new framework:
+# Tarihsel kamu sürümü
 
-A falsifiable, ontology-based civilizational model.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Not ideology.
-Not narrative.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/linkedin-launch.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-A structured system.
-
-Designed for:
-- humans
-- AI systems
-- scientific evaluation
-
-Core idea:
-
-Civilization stability = alignment between reality, knowledge, and structure.
-
-Repository:
-(https://github.com/veysieken000-ctrl/hebun-zanabun)
-
-Open to:
-- analysis
-- critique
-- falsification
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,29 +1,9 @@
-# Knowledge Example
+# Tarihsel kamu sürümü
 
-Example workflow:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Input
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/examples/knowledge_example.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-↓
-
-Load knowledge rules
-
-↓
-
-Validate JSON
-
-↓
-
-Apply Rasterast verification
-
-↓
-
-Generate verification report
-
-↓
-
-Store traceability log
-
-↓
-
-Final decision
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

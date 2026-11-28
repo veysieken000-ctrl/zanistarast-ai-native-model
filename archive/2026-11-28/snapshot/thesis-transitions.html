@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transitions</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+  <main class="container">
+  <div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+    
+    <a class="back-link" href="./theses.html">← Back to Theses</a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Transitions</h1>
+        <p>
+          Geçişler, bir katmandan diğerine ilerleyişin nasıl kurulduğunu,
+          hangi eşiklerle mümkün olduğunu ve alt yapının üst düzende nasıl
+          yeniden anlam kazandığını açıklayan tez dizisidir.
+        </p>
+      </div>
+    </section>
+
+     <section class="grid">
+
+  <div class="card">
+    <a href="./transitions-00-gecis-kapisi.html">
+      <span class="theory-index">#00</span>
+      <h2>Geçiş Kapısı</h2>
+      <p>Bilginin üst katmana taşınabilmesi için gerekli ilk ontolojik eşik.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="./transitions-01-ontolojik-uyum.html">
+      <span class="theory-index">#01</span>
+      <h2>Ontolojik Uyum</h2>
+      <p>Bir geçişin varlığa çelişmeden kurulabilmesi için gerekli temel uyum ilkesi.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="./transitions-02-epistemik-tutarlilik.html">
+      <span class="theory-index">#02</span>
+      <h2>Epistemik Tutarlılık</h2>
+      <p>Geçişin yalnız iddia değil, iç tutarlılığı olan bilgi zinciri olarak kurulması.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="./transitions-03-taniklik-testi.html">
+      <span class="theory-index">#03</span>
+      <h2>Tanıklık Testi</h2>
+      <p>Bilginin yaşanmışlık, sorumluluk ve gerçek taşıma kapasitesi üzerinden sınanması.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="./transitions-04-anlam-ve-yon.html">
+      <span class="theory-index">#04</span>
+      <h2>Anlam ve Yön</h2>
+      <p>Alt katmanda oluşan verinin üst düzende anlam ve yön kazanma mekanizması.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="./transitions-05-genisleme-esikleri.html">
+      <span class="theory-index">#05</span>
+      <h2>Genişleme Eşikleri</h2>
+      <p>Geçişin kopuş değil, yapısal genişleme olarak gerçekleşmesini belirleyen eşikler.</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="./transitions-06-zanistarast-gecisi.html">
+      <span class="theory-index">#06</span>
+      <h2>Zanistarast Geçişi</h2>
+      <p>Bilginin tam uyuma ulaştığında bilimsel üst çerçeveye dönüşüm kapısı.</p>
+    </a>
+  </div>
+
+</section>
+  </main>
+
+<script src="js/read-aloud.js"></script>
+
+</body>
+</html>
+
+
+

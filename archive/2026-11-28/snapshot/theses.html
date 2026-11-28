@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theses - Zanistarast</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div id="navbar"></div>
+
+  <script>
+    fetch("components/navbar.html")
+      .then(res => res.text())
+      .then(data => {
+        const navbar = document.getElementById("navbar");
+        navbar.innerHTML = data;
+
+        const scripts = navbar.querySelectorAll("script");
+        scripts.forEach(oldScript => {
+          const newScript = document.createElement("script");
+
+          if (oldScript.src) {
+            newScript.src = oldScript.src;
+          } else {
+            newScript.textContent = oldScript.textContent;
+          }
+
+          document.body.appendChild(newScript);
+          oldScript.remove();
+        });
+      });
+  </script>
+
+  <main class="container">
+
+    <a class="back-link" href="paper.html">← Paper sayfasına dön</a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Theses</h1>
+        <p>
+          Zanistarast sisteminin tez haritaları, kavramsal graph yapıları
+          ve sistemsel bağlantı katmanları.
+        </p>
+      </div>
+    </section>
+
+    <section class="grid">
+
+      <div class="card">
+        <a href="thesis-civilization.html">
+          <span>00</span>
+          <h2>Civilization Framework</h2>
+          <p>Newroza Kawa medeniyet mimarisinin ana çerçevesi.</p>
+        </a>
+      </div>
+
+
+      <div class="card">
+        <a href="thesis-meta-science.html">
+          <span>03</span>
+          <h2>Meta Science</h2>
+          <p>Bilimsel yöntemlerin üst yapısal analizi.</p>
+        </a>
+      </div>
+
+      <div class="card">
+        <a href="thesis-ontology-core.html">
+          <span>04</span>
+          <h2>Ontology Core</h2>
+          <p>Varlık sisteminin çekirdek ilkeleri.</p>
+        </a>
+      </div>
+
+      <div class="card">
+        <a href="thesis-transitions.html">
+          <span>05</span>
+          <h2>Transitions</h2>
+          <p>Katmanlar arası geçiş mekanizmaları.</p>
+        </a>
+      </div>
+
+      <div class="card">
+        <a href="thesis-final-layer.html">
+          <span>06</span>
+          <h2>Final Layer</h2>
+          <p>Tüm katmanların birleştiği nihai yapı.</p>
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
+

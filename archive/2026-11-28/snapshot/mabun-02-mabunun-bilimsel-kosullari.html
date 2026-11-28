@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mabûn’un Bilimsel Konumu</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+<script>
+fetch("components/navbar.html")
+.then(function(res){
+  return res.text();
+})
+.then(function(data){
+  const navbar = document.getElementById("navbar");
+  navbar.innerHTML = data;
+
+  const scripts = navbar.querySelectorAll("script");
+
+  scripts.forEach(function(oldScript){
+    const newScript = document.createElement("script");
+
+    if(oldScript.src){
+      newScript.src = oldScript.src;
+    } else {
+      newScript.textContent = oldScript.textContent;
+    }
+
+    document.body.appendChild(newScript);
+    oldScript.remove();
+  });
+});
+</script>
+ <main class="container">
+<div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+<section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong> Mabûn Ekonomi ve Yönetim</p>
+<p><strong>Etiketler:</strong> Mabûn, Ekonomi, Yönetim, Medeniyet, Rabûn</p>
+<p><strong>Okuma Yolu:</strong> Hebûn → Zanabûn → Rasterast → Rabûn → Mabûn</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+   
+   <a class="back-link" href="mabun.html">
+    ← Mabûn sayfasına dön
+  </a>
+
+  <section class="hero">
+    <div class="hero-card">
+      <h1>02 — Mabûn’un Bilimsel Konumu</h1>
+      <p>
+        Mabûn, modern ekonomi teorilerinin devamı değil; Zanistarast bilimi
+        içinde konumlanan bağımsız bir düzen bilimidir.
+      </p>
+      <p>
+        Bu yaklaşımda ekonomi, yalnızca üretim ve tüketim ilişkisi değildir;
+        varlık, bilgi, ahlak, ölçü ve düzen ilişkisi içinde yeniden tanımlanır.
+      </p>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>1. Giriş</h2>
+    <p>
+      Modern ekonomi teorileri, toplumu çoğu zaman üretim, tüketim, sermaye,
+      emek ve piyasa ilişkileri üzerinden açıklar. Mabûn ise bu alanı daha
+      derin bir zeminden ele alır.
+    </p>
+    <p>
+      Mabûn’a göre ekonomi, yalnızca maddi kaynakların dağıtımı değildir;
+      bilginin, emeğin, ahlakın ve düzenin toplumsal dolaşıma girmesidir.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>2. Zanistarast İçindeki Konumu</h2>
+    <p>
+      Zanistarast sisteminde Mabûn, varlık ve bilginin toplumsal düzene
+      dönüşme katmanıdır.
+    </p>
+    <p>
+      Hebûn varlık zeminini, Zanabûn bilginin oluşumunu, Rasterast doğrulama
+      sürecini, Rabûn yönetim düzenini; Mabûn ise bu bütünlüğün ekonomik ve
+      sürdürülebilir karşılığını ifade eder.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>3. Doğa Prensibi</h2>
+    <p>
+      Doğada hiçbir sistem tek başına ve sınırsız biçimde işlemez. Her canlı,
+      her yapı ve her süreç daha büyük bir düzenin parçası olarak var olur.
+    </p>
+    <p>
+      Mabûn bu prensibi toplumsal ve ekonomik düzene uygular. Ekonomi,
+      daralma, sömürü ve kopuş üzerine değil; düzenli genişleme, denge ve
+      sürdürülebilirlik üzerine kurulmalıdır.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>4. Mikro – Makro Sürekliliği</h2>
+    <p>
+      Evrende mikro ve makro düzeyde aynı düzen mantığı çalışır:
+    </p>
+    <p>
+      Atom → molekül → hücre → organizma → birey → toplum → medeniyet.
+    </p>
+    <p>
+      Mabûn modeli bu sürekliliği koparmaz. Ekonomik düzeni, bu zincirin doğal
+      devamı olarak ele alır.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>5. Ahlak Boyutu</h2>
+    <p>
+      Mabûn’a göre ekonomik düzen yalnızca teknik değildir. Ekonomi, ahlaktan
+      koparsa sürdürülebilirliğini kaybeder.
+    </p>
+    <p>
+      Bu nedenle ekonomi, etik temelden bağımsız düşünülemez. Her üretim,
+      her tüketim ve her paylaşım toplumsal bir sonuç doğurur.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>6. Ekonominin Yeniden Tanımı</h2>
+    <p>
+      Mabûn yaklaşımında ekonomi şu şekilde tanımlanır:
+    </p>
+    <p>
+      <strong>Ekonomi = Varlığın düzenli genişlemesi</strong>
+    </p>
+    <p>
+      Bu tanım, kâr merkezli klasik teorilerin yerine; düzen, denge,
+      sorumluluk ve süreklilik temelli bir yaklaşım koyar.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>7. Doğa Referanslı Yönetim</h2>
+    <p>
+      Doğada hiçbir sistem mutlak hâkimiyet kurmaz. Sistemler denge üzerinden
+      çalışır; aşırı tüketim, aşırı birikim ve aşırı merkezileşme çöküş üretir.
+    </p>
+    <p>
+      Mabûn yönetim modeli bu prensibi topluma uygular. Ekonomik düzen,
+      doğadaki denge ve dolaşım yasalarından kopmamalıdır.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>8. Entropi Yorumu</h2>
+    <p>
+      Modern bilimde entropi çoğu zaman düzensizlik olarak yorumlanır.
+      Mabûn yaklaşımında ise entropi, yalnızca çöküş değil; dönüşüm
+      aşamasıdır.
+    </p>
+    <p>
+      Krizler, yeni düzenin hazırlık alanı olabilir. Bu yüzden Mabûn,
+      ekonomik krizleri sadece bozulma değil, yeniden yapılanma işareti
+      olarak da okur.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>9. Yönetim Modeli</h2>
+    <p>
+      Mabûn’da yönetim, güç kullanımı değil; bilgi, ahlak ve emeğin
+      koordinasyonudur.
+    </p>
+    <p>
+      Doğadaki sınır sistemleri nasıl organizmayı yönetiyorsa, toplumda da
+      kurumlar bilgi akışını, üretimi ve paylaşımı düzenlemelidir.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>10. Sonuç</h2>
+    <p>
+      Mabûn, klasik ekonomi teorilerinin alternatifi değil; onları aşan üst
+      bir çerçevedir.
+    </p>
+    <p>
+      Ekonomi, bu modelde bağımsız bir alan değil; varlık, bilgi, ahlak ve
+      düzenin toplumsal düzeydeki doğal sonucudur.
+    </p>
+  </section>
+
+</main>
+
+<script src="js/read-aloud.js"></script>
+
+</body>
+</html>
+

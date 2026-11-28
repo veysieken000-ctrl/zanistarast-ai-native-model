@@ -1,15 +1,9 @@
-# Rasterast Benchmark Report
+# Tarihsel kamu sürümü
 
-This file stores benchmark summaries.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Each benchmark execution should record:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/benchmark/benchmark_report.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- model
-- version
-- date
-- deduction score
-- induction score
-- hallucination score
-- ethical score
-- Rasterast score
-- notes
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

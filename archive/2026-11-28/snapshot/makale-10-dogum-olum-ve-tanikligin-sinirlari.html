@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10 — Doğum, Ölüm ve Tanıklığın Sınırları</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div id="navbar"></div>
+
+  <script>
+    fetch("components/navbar.html")
+      .then(function(res){
+        return res.text();
+      })
+      .then(function(data){
+        const navbar = document.getElementById("navbar");
+        navbar.innerHTML = data;
+
+        const scripts = navbar.querySelectorAll("script");
+
+        scripts.forEach(function(oldScript){
+          const newScript = document.createElement("script");
+
+          if(oldScript.src){
+            newScript.src = oldScript.src;
+          } else {
+            newScript.textContent = oldScript.textContent;
+          }
+
+          document.body.appendChild(newScript);
+          oldScript.remove();
+        });
+      });
+  </script>
+
+ <main class="container">
+   <div id="read-button"></div>
+
+<script>
+fetch("components/read-button.html")
+.then(res => res.text())
+.then(data => {
+ document.getElementById("read-button").innerHTML = data;
+});
+</script>
+
+    <section class="hero-card article-meta-card">
+<p><strong>Kategori:</strong>Paradoks Analizi</p>
+<p><strong>Etiketler:</strong> Paradoks, Ehad, Varlık, Bilgi, Rasterast </p>
+<p><strong>Okuma Yolu:</strong> Var Olmak → Bilmek → Doğrudanlık</p>
+<p><strong>Durum:</strong> Aktif Makale</p>
+</section>
+   
+   <a href="makale-00-katmanli.html" class="back-link">
+  ← Katmanlı Varlık Okumasına dön
+</a>
+
+    <section class="hero">
+      <div class="hero-card">
+        <span class="theory-number">10</span>
+        <h1>Doğum, Ölüm ve Tanıklığın Sınırları</h1>
+        <p>
+          İnsan, varlığın tamamını kuşatan mutlak bir tanıklığa sahip değildir.
+          Doğum ve ölüm, insan bilgisinin sınırını gösteren iki temel eşiktir.
+        </p>
+      </div>
+    </section>
+
+    <section class="hero-card">
+      <h2>1. Tanıklığın Başlangıcı</h2>
+      <p>
+        İnsan doğduğu anda dünyaya gelir; fakat doğum sürecine tanık değildir.
+        Kendi varlığının başlangıcını doğrudan bilmeyen insan, tüm varlığı
+        kuşatan kesin bilgi iddiasında bulunamaz.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>2. Doğum: Görünmeyen Başlangıç</h2>
+      <p>
+        Doğum, insan için yaşanan ama bütünüyle bilinmeyen bir başlangıçtır.
+        İnsan doğumu yaşar ama hatırlamaz; etkisini taşır ama sürecine tanık
+        değildir.
+      </p>
+      <p>
+        Bu durum, bilginin doğrudan deneyimle sınırlı olmadığını; fakat
+        deneyimin de sınırsız olmadığını gösterir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>3. Ölüm: Bilinmeyen Bitiş</h2>
+      <p>
+        Ölüm, insanın tanıklık alanının son sınırıdır. İnsan başkalarının
+        ölümünü gözlemleyebilir; fakat kendi ölümüne tanıklık edemez.
+      </p>
+      <p>
+        Bu nedenle ölüm, bilgiyi üretmeyen değil; doğrudan tanıklık edilemeyen
+        bir eşiktir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>4. İki Eşik Arasında İnsan</h2>
+      <p>
+        İnsan, doğum ile ölüm arasında sınırlı bir tanıklık alanına sahiptir.
+      </p>
+      <ul>
+        <li>Bu alan kısmi bilgiyi mümkün kılar.</li>
+        <li>Mutlak bilgiyi imkânsız kılar.</li>
+      </ul>
+      <p>
+        Bu nedenle insan, ne her şeyi bilen merkezdir ne de tamamen bilgisizdir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>5. Tanıklığın Sınırı</h2>
+      <p>
+        Tanıklık, görülen ve yaşanan alanla sınırlıdır. Bu sınır aşılmaya
+        çalışıldığında iki hata ortaya çıkar:
+      </p>
+      <ul>
+        <li>Kesinlik iddiası.</li>
+        <li>Tam inkâr.</li>
+      </ul>
+      <p>
+        Rasterast yaklaşımı bu iki uçtan da uzak durur.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>6. Bilginin Doğal Sınırı</h2>
+      <p>
+        İnsan bilgisi sınırsız değildir. Bu bir eksiklik değil; varlık
+        düzeninin gereğidir.
+      </p>
+      <p>
+        Sınır, bilginin değersizliğini değil; onun doğru yerde kullanılma
+        zorunluluğunu gösterir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>7. Doğal Karşılık</h2>
+      <p>
+        Doğada da hiçbir sistem tüm yapıyı içeriden ve dışarıdan aynı anda
+        gözlemleyemez. Her yapı kendi sınırları içinde işler.
+      </p>
+      <p>
+        İnsan da bu bütünün dışında değil, içinde yer alan sınırlı bir tanıktır.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>8. Tanıklık ve Sorumluluk</h2>
+      <p>
+        İnsan her şeye tanık değildir; ama tanık olduğu şeylerden sorumludur.
+      </p>
+      <p>
+        Bu nedenle sınır, sorumluluğu ortadan kaldırmaz; aksine onu netleştirir.
+        İnsan bilmediği şeyden değil, bildiği ve gördüğü şeyden sorumludur.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>9. Metodolojik Sonuç</h2>
+      <p>
+        Yöntem, bu sınırları dikkate aldığında gerçekçi olur.
+      </p>
+      <ul>
+        <li>Bildiğini bilir.</li>
+        <li>Bilmediğini zorlamaz.</li>
+        <li>Tanıklık alanını aşmaz.</li>
+      </ul>
+      <p>
+        Bu da yöntemi hem güçlü hem de güvenilir kılar.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>10. Ontolojik Sonuç</h2>
+      <p>
+        Doğum ve ölüm, varlığın sınırlarını değil; insanın tanıklık sınırını
+        gösterir.
+      </p>
+      <p>
+        Varlık bu iki eşikle sınırlı değildir; fakat insanın bilgisi bu eşiklerle
+        çevrelenmiştir.
+      </p>
+    </section>
+
+    <section class="hero-card">
+      <h2>11. Denge Noktası</h2>
+      <p>
+        Sağlıklı yaklaşım, ne mutlak bilgi iddiasına ne de mutlak bilinemezliğe
+        düşmektir.
+      </p>
+      <ul>
+        <li>Tanıklık alanını kabul etmek.</li>
+        <li>Sınırı aşmamak.</li>
+        <li>Ama öğrenmeyi de bırakmamaktır.</li>
+      </ul>
+    </section>
+
+    <section class="hero-card">
+      <h2>12. Nihai Sonuç</h2>
+      <p>
+        İnsan, sınırlı tanıklık alanına sahip bir varlıktır. Bu sınır, bilginin
+        sonu değil; onun doğru kullanılma alanını belirleyen çerçevedir.
+      </p>
+      <p>
+        Böylece bilgi, iddiaya değil; ölçüye ve sorumluluğa bağlanır.
+      </p>
+    </section>
+
+  </main>
+
+  <footer style="position:static !important; display:block !important; margin-top:24px !important;">
+    <div class="container">
+      Zanistarast AI Interface
+    </div>
+  </footer>
+
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
