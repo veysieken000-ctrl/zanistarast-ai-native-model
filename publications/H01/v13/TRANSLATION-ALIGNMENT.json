@@ -1,0 +1,292 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "source_doi": "10.5281/zenodo.24664707",
+  "translation_version": "v13-ku-t01",
+  "checked_on": "2026-11-30",
+  "source": {
+    "file": "H01-Hebun-Ontology-v13.md",
+    "bytes": 68720,
+    "git_blob": "c4ef598d0e6bda59a6ec5d647ec05d61037479f7",
+    "sha256": "8f9535a00c19baeba3a04b3e50869c9050653180b29d678d648979d7c265d9d9"
+  },
+  "translation": {
+    "file": "H01-Hebun-Ontology-v13-ku.md",
+    "bytes": 71145,
+    "git_blob": "34049290c6fdf0abfae3710991a9c835fdea7487",
+    "sha256": "0aa60f6b7c15d949d1dfdd684930b651a7f374b71ee6203cd767a070fa44a7c8"
+  },
+  "sections": [
+    {
+      "section": 1,
+      "source": {
+        "subsections": [],
+        "paragraph_blocks": 7,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [],
+        "paragraph_blocks": 7,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 2,
+      "source": {
+        "subsections": [],
+        "paragraph_blocks": 5,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [],
+        "paragraph_blocks": 5,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 3,
+      "source": {
+        "subsections": [
+          "3.1",
+          "3.2",
+          "3.3",
+          "3.4"
+        ],
+        "paragraph_blocks": 27,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "3.1",
+          "3.2",
+          "3.3",
+          "3.4"
+        ],
+        "paragraph_blocks": 27,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 4,
+      "source": {
+        "subsections": [
+          "4.1",
+          "4.2",
+          "4.3",
+          "4.4"
+        ],
+        "paragraph_blocks": 25,
+        "table_rows": 16,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "4.1",
+          "4.2",
+          "4.3",
+          "4.4"
+        ],
+        "paragraph_blocks": 25,
+        "table_rows": 16,
+        "math": []
+      }
+    },
+    {
+      "section": 5,
+      "source": {
+        "subsections": [
+          "5.1",
+          "5.2",
+          "5.3",
+          "5.4"
+        ],
+        "paragraph_blocks": 17,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "5.1",
+          "5.2",
+          "5.3",
+          "5.4"
+        ],
+        "paragraph_blocks": 17,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 6,
+      "source": {
+        "subsections": [
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.4",
+          "6.5"
+        ],
+        "paragraph_blocks": 32,
+        "table_rows": 13,
+        "math": [
+          "V_0",
+          "V_1",
+          "E\\subseteq V_0\\times V_1",
+          "f:V_0\\to V_1",
+          "E",
+          "n",
+          "n!"
+        ]
+      },
+      "translation": {
+        "subsections": [
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.4",
+          "6.5"
+        ],
+        "paragraph_blocks": 32,
+        "table_rows": 13,
+        "math": [
+          "V_0",
+          "V_1",
+          "E\\subseteq V_0\\times V_1",
+          "f:V_0\\to V_1",
+          "E",
+          "n",
+          "n!"
+        ]
+      }
+    },
+    {
+      "section": 7,
+      "source": {
+        "subsections": [
+          "7.1",
+          "7.2",
+          "7.3"
+        ],
+        "paragraph_blocks": 16,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "7.1",
+          "7.2",
+          "7.3"
+        ],
+        "paragraph_blocks": 16,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 8,
+      "source": {
+        "subsections": [
+          "8.1",
+          "8.2"
+        ],
+        "paragraph_blocks": 10,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "8.1",
+          "8.2"
+        ],
+        "paragraph_blocks": 10,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 9,
+      "source": {
+        "subsections": [
+          "9.1",
+          "9.2",
+          "9.3"
+        ],
+        "paragraph_blocks": 14,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "9.1",
+          "9.2",
+          "9.3"
+        ],
+        "paragraph_blocks": 14,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 10,
+      "source": {
+        "subsections": [
+          "10.1",
+          "10.2"
+        ],
+        "paragraph_blocks": 10,
+        "table_rows": 8,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "10.1",
+          "10.2"
+        ],
+        "paragraph_blocks": 10,
+        "table_rows": 8,
+        "math": []
+      }
+    },
+    {
+      "section": 11,
+      "source": {
+        "subsections": [],
+        "paragraph_blocks": 6,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [],
+        "paragraph_blocks": 6,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 12,
+      "source": {
+        "subsections": [],
+        "paragraph_blocks": 5,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [],
+        "paragraph_blocks": 5,
+        "table_rows": 0,
+        "math": []
+      }
+    }
+  ],
+  "bibliography_preserved_verbatim": true,
+  "check_scope": "Structural alignment, table rows, subsection identifiers, inline mathematics and bibliography; not independent semantic or human review.",
+  "source_language": "en",
+  "target_language": "kmr",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "ai_assistance": "ChatGPT/Codex translation and self-check; not a second knower."
+}

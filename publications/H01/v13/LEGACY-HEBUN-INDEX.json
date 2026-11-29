@@ -1,0 +1,195 @@
+{
+  "schema": "zanistarast.legacy-hebun-index.v1",
+  "updated_on": "2026-11-30",
+  "classification": "HISTORICAL_PUBLIC_EDITION_NOT_CURRENT_H01_V13",
+  "archive_already_created_on": "2026-11-28",
+  "preservation": "Existing original archive blobs retained unchanged; this task adds current navigation and an index.",
+  "files": [
+    {
+      "archive_path": "archive/2026-11-28/snapshot/Reya-fem-u-ferasete-hebun.html",
+      "original_path": "Reya-fem-u-ferasete-hebun.html",
+      "git_blob": "a6fc6b3f288dc8b46f20400065642a33389dca36",
+      "bytes": 5089
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/backend/knowledge/C1_hebun_ontology.txt",
+      "original_path": "backend/knowledge/C1_hebun_ontology.txt",
+      "git_blob": "971e4ff02c170530b937bc2353ab4631331bfc99",
+      "bytes": 1895
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/backend/knowledge/hebun.txt",
+      "original_path": "backend/knowledge/hebun.txt",
+      "git_blob": "50481ed1781c7ef57f679d015677001edf369c9f",
+      "bytes": 3347
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/civilizational-knowledge/hebun-ontological-schema.md",
+      "original_path": "civilizational-knowledge/hebun-ontological-schema.md",
+      "git_blob": "0e0cb681f5cbd2eac813a3cd6cfe13deb87d6611",
+      "bytes": 3687
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-00-ontolojik-tanim.html",
+      "original_path": "hebun-00-ontolojik-tanim.html",
+      "git_blob": "0b107c61e9fd609f3be34f68c961428d36d0b6f3",
+      "bytes": 5032
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-01-yer-gok-kavrami.html",
+      "original_path": "hebun-01-yer-gok-kavrami.html",
+      "git_blob": "018209e6d40a2967c7078de0c9380d54d68cef40",
+      "bytes": 4874
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-02-yer-katmanlari.html",
+      "original_path": "hebun-02-yer-katmanlari.html",
+      "git_blob": "6cccb6b7288a1a88577efb540bfcac008a6e778f",
+      "bytes": 4919
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-03-gok-katmanlari.html",
+      "original_path": "hebun-03-gok-katmanlari.html",
+      "git_blob": "d676f6b1ead7db91bf42a03f6d9f1676183951ce",
+      "bytes": 4565
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-04-merkez-cevre-yasasi.html",
+      "original_path": "hebun-04-merkez-cevre-yasasi.html",
+      "git_blob": "2e062b0b65a37ce7386d24a918bd1c7d1f9b908f",
+      "bytes": 5468
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-05-ars-istiva-duzen.html",
+      "original_path": "hebun-05-ars-istiva-duzen.html",
+      "git_blob": "59f4af483a1f309284bf8b027bf0f57940371793",
+      "bytes": 4582
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-06-nefs-katmani.html",
+      "original_path": "hebun-06-nefs-katmani.html",
+      "git_blob": "71414160fd2fcd84308504100c3c0aebc17f4a91",
+      "bytes": 5216
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-07-ruh-katmani.html",
+      "original_path": "hebun-07-ruh-katmani.html",
+      "git_blob": "e5a440308e0d117aaeb40227c4360efbc58d2897",
+      "bytes": 5236
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-08-insanin-katmanli-yapisi.html",
+      "original_path": "hebun-08-insanin-katmanli-yapisi.html",
+      "git_blob": "96e9b5ca185a8365aa29bfada9a08aad91c80e37",
+      "bytes": 4954
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-09-zamanin-ontolojisi.html",
+      "original_path": "hebun-09-zamanin-ontolojisi.html",
+      "git_blob": "c7ab1885fb28ccc8d75d0600f78cb7f8a012f29c",
+      "bytes": 5300
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-10-boyutlar-modeli.html",
+      "original_path": "hebun-10-boyutlar-modeli.html",
+      "git_blob": "62f70df12cb91923715e3588bdff6b565ceca962",
+      "bytes": 5579
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-11-taniklik-ve-zaman.html",
+      "original_path": "hebun-11-taniklik-ve-zaman.html",
+      "git_blob": "92e01d33cdfabce11877d145dcf833a52a2fcde8",
+      "bytes": 4950
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-12-zamanin-kapanis-modeli.html",
+      "original_path": "hebun-12-zamanin-kapanis-modeli.html",
+      "git_blob": "672ad1d6425067df91b19d3363ba9f0973249fbd",
+      "bytes": 5614
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-13-merkez-cevre-modeli.html",
+      "original_path": "hebun-13-merkez-cevre-modeli.html",
+      "git_blob": "925596901d3a445535e7d4f8edbdf7f52fe7f0f0",
+      "bytes": 4932
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-14-mekan-hukum-iliskisi.html",
+      "original_path": "hebun-14-mekan-hukum-iliskisi.html",
+      "git_blob": "94572941de0914af6df8571dadc395bf5c37654c",
+      "bytes": 5779
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-15-merkezin-kaymasi.html",
+      "original_path": "hebun-15-merkezin-kaymasi.html",
+      "git_blob": "d1207dfeac6b420e9ab1b60ee5019df2ad0e4b9a",
+      "bytes": 5436
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-16-merkezden-cevreye-donus.html",
+      "original_path": "hebun-16-merkezden-cevreye-donus.html",
+      "git_blob": "df63368ab4a50bce449c6c1b74b199cd65c04def",
+      "bytes": 5052
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-17-varligin-dolasimi.html",
+      "original_path": "hebun-17-varligin-dolasimi.html",
+      "git_blob": "0edcc155ffe6b06c9a881f4a3dd93235efb06ea3",
+      "bytes": 5394
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun-18-ekonomik-denge.html",
+      "original_path": "hebun-18-ekonomik-denge.html",
+      "git_blob": "0581e6a82c50b7409893c43e3a7e4d9b1541626a",
+      "bytes": 5683
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/hebun.html",
+      "original_path": "hebun.html",
+      "git_blob": "f78bf6aae14ee60955754b32027d4218882122f9",
+      "bytes": 4927
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/makale-04-02-tarihin-4-boyutu-hebun-zanabun-aksiyoloji-mabun.html",
+      "original_path": "makale-04-02-tarihin-4-boyutu-hebun-zanabun-aksiyoloji-mabun.html",
+      "git_blob": "aba0f2b6ca7c26614161514f97c9a823c55a7b3c",
+      "bytes": 13131
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/makale-04-03-1-evre-kurulus-hebun-aksiyoloji-dengesi.html",
+      "original_path": "makale-04-03-1-evre-kurulus-hebun-aksiyoloji-dengesi.html",
+      "git_blob": "e5f592d92d9d42e81197158c86ffaed64bb00d12",
+      "bytes": 8946
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/makale-08-merkez-cevre-yasasi-ve-hebun-ontolojisi.html",
+      "original_path": "makale-08-merkez-cevre-yasasi-ve-hebun-ontolojisi.html",
+      "git_blob": "f08f5937c13f2d06831ebccbcdab29c44f382509",
+      "bytes": 8040
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/ontology-hebun.html",
+      "original_path": "ontology-hebun.html",
+      "git_blob": "5b1a45b61c37e5c63c8e20fe188574347372a7ec",
+      "bytes": 1376
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/thesis-civilization-01-layered-earth-sky-model-hebun.html",
+      "original_path": "thesis-civilization-01-layered-earth-sky-model-hebun.html",
+      "git_blob": "2ff9c67a5afda093f2e7674532c6c2773204175d",
+      "bytes": 6548
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/thesis-hebun.html",
+      "original_path": "thesis-hebun.html",
+      "git_blob": "755838b53ca5afa8b4c4877c1f2280dbfcc66ebd",
+      "bytes": 6165
+    },
+    {
+      "archive_path": "archive/2026-11-28/snapshot/zanistarast-01-hebun-hukum-ahlak.html",
+      "original_path": "zanistarast-01-hebun-hukum-ahlak.html",
+      "git_blob": "3cc40c7e702a1f849ab15a7fd05b5ba52dd5f6b5",
+      "bytes": 4545
+    }
+  ]
+}

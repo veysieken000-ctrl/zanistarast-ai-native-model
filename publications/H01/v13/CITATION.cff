@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the H01 v13 author preprint. Kurmanci t01 is a translation of this source, without a separate DOI."
+type: article
+title: "Hebûn Ontology: Ehad's Constitutive Judgment, Created Being and the Return to Judgment"
+version: "v13"
+doi: "10.5281/zenodo.24664707"
+date-released: 2026-11-30
+license: CC-BY-4.0
+url: "https://zenodo.org/records/24664707"
+authors:
+  - family-names: "MALA SAF"
+    given-names: "Veysi yê"
+    orcid: "https://orcid.org/0009-0000-8560-6826"

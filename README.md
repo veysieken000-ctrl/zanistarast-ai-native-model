@@ -8,11 +8,22 @@ AI araçlarının gerçek kullanımı makale bazındaki açıklamalarda korunur.
 
 [Güncel giriş](current/README.md) · [Makine kaydı](CURRENT.json) · [Yazar kaydı](AUTHORSHIP.json) · [Önceki kamu sürümü arşivi](archive/2026-11-28/README.md)
 
-## Güncel yayın düzeni
+## Güncel yayın
 
-Son kabul edilmiş makaleler özel hazırlık alanındaki kesin dosya kimlikleriyle izlenir.
-Önce hedef dergiye gönderim, ardından ilgili derginin izin verdiği ön baskı/arşiv ve DOI yolu uygulanır.
-Bu sayfa yeni makalelerin kamuya yayımlandığını veya dergi kabulü aldığını bildirmez.
+**H01 v13 — Hebûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24664707).
+Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24664707](https://doi.org/10.5281/zenodo.24664707) · **CC BY 4.0**.
+Erkenntnis’e gönderildi; dergi kararı bekleniyor.
+
+- [Özgün İngilizce tam metin](publications/H01/v13/H01-Hebun-Ontology-v13.md)
+- [Kurmancî tam çeviri t01](publications/H01/v13/H01-Hebun-Ontology-v13-ku.md)
+- [Türkçe kurucu ek Cj](publications/H01/v13/H01-Source-Cj-supplement.md) · [Kurmancî çevirisi](publications/H01/v13/H01-Source-Cj-supplement-ku.md)
+- [Özgün PDF](publications/H01/v13/H01-Hebun-Ontology-v13-Preprint.pdf) · [Yayın ve atıf kaydı](publications/H01/v13/README.md)
+- [Araştırmacı okuma vitrini](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v13/)
+
+Kurmancî çeviri AI yardımıyla hazırlandı; yeni çeviri için son insan kabulü
+henüz kaydedilmedi. DOI özgün Zenodo kaydına aittir. Eski Hebûn yazıları
+[arşivde](archive/2026-11-28/README.md) korunur; [dosya dizini](publications/H01/v13/LEGACY-HEBUN-INDEX.json).
+Diğer makaleler kendi dergi ve paylaşım sıralarında izlenir.
 
 Kamuya açık kavramsal bağlam: [Evrenin sistemi v04](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md) · [sürümlü JSON](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/graph/evrenin-sistemi.json).
 Bu modelin kurucu tanım, analoji, hipotez ve gözlemsel dayanak statüleri korunur.

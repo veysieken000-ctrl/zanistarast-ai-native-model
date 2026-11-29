@@ -1,16 +1,19 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-30",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
     "name": "Veysi yê MALA SAF",
     "orcid": "https://orcid.org/0009-0000-8560-6826"
   },
-  "release_policy": "JOURNAL_FIRST",
+  "release_policy": "JOURNAL_FIRST_WITH_POLICY_COMPLIANT_AUTHOR_PREPRINT_SHARING",
   "new_manuscripts": {
-    "publicly_released_here": false,
-    "status": "PRIVATE_JOURNAL_PREPARATION"
+    "publicly_released_here": true,
+    "article_ids": [
+      "H01"
+    ],
+    "status": "H01_V13_OPEN_PREPRINT; OTHER_MANUSCRIPTS_PRIVATE_JOURNAL_PREPARATION"
   },
   "public_context": {
     "version": "v04",
@@ -24,11 +27,29 @@
     "README.md",
     "AUTHORSHIP.json",
     "CURRENT.json",
-    "current/README.md"
+    "current/README.md",
+    "publications/H01/v13/README.md",
+    "publications/H01/v13/PUBLICATION.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
   "legacy_classification": "PREVIOUS_PUBLIC_EDITION_NOT_CURRENT_RELEASE; archival status does not by itself mean scientific falsity",
   "journal_acceptance_implied": false,
-  "automatic_model_training_implied": false
+  "automatic_model_training_implied": false,
+  "publications": [
+    {
+      "article_id": "H01",
+      "version": "v13",
+      "doi": "10.5281/zenodo.24664707",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/H01/v13/PUBLICATION.json",
+      "reading_page": "publications/H01/v13/index.html",
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "kurmanci_translation": "v13-ku-t01; human final acceptance not recorded"
+    }
+  ]
 }
