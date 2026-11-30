@@ -1,0 +1,107 @@
+{
+  "schema": "zanistarast.bilingual-article-release.v1",
+  "article_id": "H03",
+  "version": "v12",
+  "title": "Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "source_doi": "10.5281/zenodo.24687782",
+  "source_record": "https://zenodo.org/records/24687782",
+  "licence": "CC-BY-4.0",
+  "article_status": "Author preprint; journal decision pending",
+  "original_language": "en",
+  "translation_language": "kmr",
+  "translation_version": "v12-ku-t01",
+  "human_translation_acceptance": "NOT_RECORDED",
+  "source_pdf_pages": 26,
+  "main_pdf_page_content_unchanged": true,
+  "files": [
+    {
+      "filename": "CITATION.cff",
+      "bytes": 427,
+      "sha256": "ee490b6547743e894826fee1a7aa9c8988b2640109e69080c1c336f2708ea487",
+      "git_blob": "2da279110fd5121098012b14075371b205d6ff60"
+    },
+    {
+      "filename": "H03-Rasterast-v12-Preprint.pdf",
+      "bytes": 267266,
+      "sha256": "2dc24bca22ee471f988179802e6e6d98010165088a8a7f37a53f172ec8902e64",
+      "git_blob": "c2e81142442079a77276aa2e99ec5b2f7db2cb3b"
+    },
+    {
+      "filename": "H03-Rasterast-v12-ku.md",
+      "bytes": 78740,
+      "sha256": "4b0875c8e9324fe70937841a726e9fe3cf37019f80ba659c75d79f61b27306f8",
+      "git_blob": "0a9911959bc361ba2382717096fbfd2b1a971f56"
+    },
+    {
+      "filename": "H03-Rasterast-v12.md",
+      "bytes": 72979,
+      "sha256": "987f9f179e7b5f2b9a76141a36464ecd1ac758b101b0ffcee0468d75423e5492",
+      "git_blob": "9a21e2b6f4c176490f6f59f48e8bf5d9e37c6c12"
+    },
+    {
+      "filename": "H03-v12-README.md",
+      "bytes": 1486,
+      "sha256": "f4ceb3ef55008eb00b6fbc4af85fb7b64ac79030ed39540e55c87c95951d8b42",
+      "git_blob": "9d4fada96b05de056b341e603b8b70649fd315a0"
+    },
+    {
+      "filename": "H03-v12-metadata.json",
+      "bytes": 3528,
+      "sha256": "a551dee4bd41b1df966530e2cbdd4ccb15bcbc34679e783b3014af4996982606",
+      "git_blob": "def28679e25c8cf4a21f9b4deedb173f5fbf5944"
+    },
+    {
+      "filename": "MACHINE-READABLE.json",
+      "bytes": 585178,
+      "sha256": "4f9377e2f3b08a348341e81fafad421ec0b3e3a15b96de91ad548528549e5753",
+      "git_blob": "f27cf4f89aca559ca1f0b2bbddf4e50b5ed492a0"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 1002,
+      "sha256": "8bfba731afbedd4bca19ada045c03161d99fb0d70e0e91486ba25aea14133b2c",
+      "git_blob": "b52e4eae623e808fbf35f630825bccb83a46c31d"
+    },
+    {
+      "filename": "TRANSLATION-ALIGNMENT.json",
+      "bytes": 2088,
+      "sha256": "f8408492b5da5d25a29ab41c0d4b1af740783162b1f9760a5438cc5b2585124b",
+      "git_blob": "d75187106ee59a6d4e7bc35e13b8022e08effd9a"
+    },
+    {
+      "filename": "en.html",
+      "bytes": 242052,
+      "sha256": "f79792c42f6e7f1acf790bc7a8e21ed8e56c5fbf7348a94ed842de33282a0d0f",
+      "git_blob": "5d56710cde1a32cb991ac53748b0f05c844253bd"
+    },
+    {
+      "filename": "index.html",
+      "bytes": 159512,
+      "sha256": "970b1dee90d3682bf112a80d7bfef0308b3c0e9a0a8c62e4cb21b77473e5590c",
+      "git_blob": "d59b9d88da84fb7ab6e9da3267f3d62b8f4a53e2"
+    },
+    {
+      "filename": "ku.html",
+      "bytes": 247884,
+      "sha256": "c9dd6d6c6064ea6b8ba34a18d65e4bad2783e7702a3b098d012efa0cf58643f0",
+      "git_blob": "2df1f716d6b837bfa41cbb91e94829b52d9c2852"
+    },
+    {
+      "filename": "llms.txt",
+      "bytes": 1464,
+      "sha256": "a5b430bcbfee4c89c668d1a1a5dad72e91bea17cac41dae76d47bd7f11c14966",
+      "git_blob": "04e928d536cb799f1a458739b3812678c0ea4d29"
+    },
+    {
+      "filename": "scholarly-article.jsonld",
+      "bytes": 151638,
+      "sha256": "4389efe5ed90ef84a44cdf39763eb1d2a0156e82cbc5624cd9e0bafa8b7c81a9",
+      "git_blob": "24573efbffb67b861838914ba5f1fd160fcd249a"
+    }
+  ],
+  "zenodo_original_only": true,
+  "translation_has_own_doi": false,
+  "source_doi_role_for_translation": "Citation of original source, not a DOI assigned to the translation"
+}

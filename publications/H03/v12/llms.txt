@@ -1,0 +1,18 @@
+# Rasterast · H03 v12
+
+Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis
+
+Source DOI: https://doi.org/10.5281/zenodo.24687782
+Author: Veysi yê MALA SAF
+ORCID: https://orcid.org/0009-0000-8560-6826
+Licence: https://creativecommons.org/licenses/by/4.0/
+
+## Full texts
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/MACHINE-READABLE.json: Complete English and Kurmancî texts, section blocks, tables and formula sources.
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/scholarly-article.jsonld: ScholarlyArticle with full articleBody and full workTranslation.
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/H03-Rasterast-v12.md: Original English author manuscript.
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/H03-Rasterast-v12-ku.md: Complete AI-assisted Kurmancî translation v12-ku-t01; final human acceptance not recorded.
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/en.html: Semantic English HTML with 27 native MathML expressions.
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/ku.html: Semantic Kurmancî HTML with 27 native MathML expressions.
+
+Status: author preprint; journal decision pending. Do not infer peer review or empirical validation from a DOI or source hash.

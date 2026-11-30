@@ -1,5 +1,14 @@
 # Zanistarast — current public reading entry
 
+## Current publication: H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis
+Original English author preprint, CC BY 4.0; submitted to European Journal for Philosophy of Science, decision pending.
+Source DOI: https://doi.org/10.5281/zenodo.24687782
+- English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/en.html
+- Kurmancî translation v12-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/ku.html
+- Full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/MACHINE-READABLE.json
+- JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/scholarly-article.jsonld
+AI-assisted translation; no separate translation DOI or recorded final human translation acceptance.
+
 Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 

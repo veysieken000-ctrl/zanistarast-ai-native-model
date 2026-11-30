@@ -1,0 +1,79 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "H03",
+  "title": "Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis",
+  "translation_title": "Rasterast: Çavkanî, Delîl, Rexne û Sererastkirina bi Guhertoyan di Senteza Zanistarast de",
+  "original_version": "v12",
+  "translation_version": "v12-ku-t01",
+  "source_language": "en",
+  "translation_language": "kmr",
+  "translation_prepared_on": "2026-11-30",
+  "AI_assisted": true,
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "human_final_translation_read_claimed": false,
+  "source_md_sha256": "a7d56a58b8b270635923bb50e34696ba9c58f027a129d6a69b9108a647f4ecb2",
+  "translated_content_sha256": "d099c2e9ca813cac98fbcf7b71648b2afa57fa7fc8125150d54f4200cb3fd085",
+  "source_top_level_blocks": 247,
+  "translation_top_level_blocks": 247,
+  "source_heading_count": 70,
+  "translation_heading_count": 70,
+  "all_15_numbered_main_sections_present": true,
+  "per_section_block_types_and_counts_equal": true,
+  "tables": 6,
+  "table_dimensions_equal": [
+    {
+      "columns": 4,
+      "head_rows": 1,
+      "body_rows": [
+        5
+      ],
+      "foot_rows": 0
+    },
+    {
+      "columns": 3,
+      "head_rows": 1,
+      "body_rows": [
+        6
+      ],
+      "foot_rows": 0
+    },
+    {
+      "columns": 3,
+      "head_rows": 1,
+      "body_rows": [
+        8
+      ],
+      "foot_rows": 0
+    },
+    {
+      "columns": 3,
+      "head_rows": 1,
+      "body_rows": [
+        12
+      ],
+      "foot_rows": 0
+    },
+    {
+      "columns": 4,
+      "head_rows": 1,
+      "body_rows": [
+        4
+      ],
+      "foot_rows": 0
+    },
+    {
+      "columns": 3,
+      "head_rows": 1,
+      "body_rows": [
+        8
+      ],
+      "foot_rows": 0
+    }
+  ],
+  "mathematical_expressions_preserved_exactly": 27,
+  "bibliographic_entries": 15,
+  "bibliographic_links_preserved_in_order": true,
+  "original_bibliographic_work_titles_retained": true,
+  "source_limitations_and_AI_disclosure_translated": true,
+  "self_check_is_not_independent_translation_peer_review": true
+}

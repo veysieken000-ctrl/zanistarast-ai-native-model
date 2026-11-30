@@ -1,5 +1,15 @@
 # zanistarast-ai-native-model
 
+**H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).
+
+- [Özgün İngilizce tam metin](publications/H03/v12/en.html) · [Markdown](publications/H03/v12/H03-Rasterast-v12.md)
+- [Kurmancî tam çeviri v12-ku-t01](publications/H03/v12/ku.html) · [Markdown](publications/H03/v12/H03-Rasterast-v12-ku.md)
+- [Makine tarafından okunabilir tam metin JSON](publications/H03/v12/MACHINE-READABLE.json) · [JSON-LD](publications/H03/v12/scholarly-article.jsonld)
+- [Özgün PDF · 26 sayfa](publications/H03/v12/H03-Rasterast-v12-Preprint.pdf) · [Yayın ve atıf kaydı](publications/H03/v12/)
+
+CC BY 4.0. European Journal for Philosophy of Science kararı bekleniyor. Kurmancî çeviri AI desteğiyle hazırlandı; son insan çeviri kabulü kaydedilmedi. Çeviri özgün DOI’ye atıf yapar; ayrı DOI taşımaz.
+
+
 Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları.
 
 Yazar ve depo sahibi: **Veysi yê MALA SAF** · [ORCID](https://orcid.org/0009-0000-8560-6826).

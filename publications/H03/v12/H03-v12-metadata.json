@@ -1,0 +1,56 @@
+{
+  "schema": "zanistarast.author-preprint-metadata.v1",
+  "article_id": "H03",
+  "version": "v12",
+  "title": "Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "language": "en",
+  "resource_type": "publication-preprint",
+  "date": "2026-11-30",
+  "doi": "10.5281/zenodo.24687782",
+  "record_id": "24687782",
+  "access": "open",
+  "abstract": "Rasterast connects disciplined reading with the assessment and cumulative correction of claims. Its source tradition includes Qur’an-centred reading, limits of testimony, correspondence between the claim and its domain, explicit uncertainty and a duty to examine the synthesis’s own proposals. This article reconstructs that tradition in relation to the current Hebûn ontology and Zanabûn epistemology, while distinguishing source statements from editorial formalization. It specifies the different tasks of source, evidence, inference, consistency, counterexample, objection, decision and revision. An intact archive can preserve an error; a sufficient argument can depend on premises whose application remains unsettled; acceptance does not produce truth. Twelve inherited applications and four analytical discussions are retained. A finite model distinguishes necessary joint grounds from alternative sufficient routes and shows why a narrowed premise can invalidate an earlier use while another route preserves the case-level conclusion. The resulting revision procedure follows affected direct and indirect uses, retains historical reasons and records exactly which new version incorporates a correction. Comparison with eight primary methodological treatments locates the proposal among provenance, criticism and belief-revision methods. Its contribution is an explicit, source-faithful organization of these responsibilities within Zanistarast, not an established advantage in error detection. A comparative study design and the conditions for reopening a completed assessment are stated.",
+  "keywords": [
+    "Rasterast",
+    "source criticism",
+    "evidence",
+    "warrant",
+    "provenance",
+    "objection"
+  ],
+  "journal_status": "Submitted; decision pending; not accepted",
+  "journal": "European Journal for Philosophy of Science",
+  "independent_journal_peer_review_claimed": false,
+  "public_source": "Complete submitted H03 v12 main manuscript; source files unchanged; public identification cover added",
+  "main_pdf_pages": 25,
+  "total_pdf_pages": 26,
+  "tables": 6,
+  "native_omml_equations_in_submitted_docx": 27,
+  "private_contacts_and_editor_only_material_included": false,
+  "AI_assistance": "ChatGPT/Codex was used as an assisting tool for editing, translation and checking formal calculations. The calculations are constructed models under the stated assumptions.",
+  "new_scientific_supplement_added": false,
+  "presentation_only_changes": [
+    {
+      "doi": "10.1016/0004-3702(79)90008-0",
+      "type": "MARKDOWN_LINK_SYNTAX_ONLY"
+    },
+    {
+      "doi": "10.1016/0004-3702(94)00041-X",
+      "type": "MARKDOWN_LINK_SYNTAX_ONLY"
+    }
+  ],
+  "related_works": [
+    {
+      "article_id": "H01",
+      "doi": "10.5281/zenodo.24664707"
+    },
+    {
+      "article_id": "H02",
+      "doi": "10.5281/zenodo.24668652"
+    }
+  ],
+  "licence": "CC-BY-4.0",
+  "deposit_language_scope": "Original English manuscript and English companion files only. Translation uploads and translation DOI creation are not allowed."
+}
