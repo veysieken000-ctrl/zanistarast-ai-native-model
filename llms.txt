@@ -3,6 +3,17 @@
 Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 
+## Current publication: H01 · Hebûn Ontology v13
+
+Open author preprint (CC BY 4.0). Journal submission does not imply peer review or acceptance.
+
+- [Canonical version DOI: 10.5281/zenodo.24664707](https://doi.org/10.5281/zenodo.24664707)
+- [English full text](publications/H01/v13/en.html) · [English Markdown](publications/H01/v13/H01-Hebun-Ontology-v13.md)
+- [Kurmancî full text](publications/H01/v13/ku.html) · [Kurmancî Markdown](publications/H01/v13/H01-Hebun-Ontology-v13-ku.md) — AI-assisted translation v13-ku-t01; no separate DOI or recorded final human acceptance.
+- [Machine-readable publication record](publications/H01/v13/PUBLICATION.json) · [Citation metadata](publications/H01/v13/CITATION.cff)
+
+## Project context and archive
+
 - [Current public status](CURRENT.json)
 - [Author record](AUTHORSHIP.json)
 - [Conceptual model v04](graph/evrenin-sistemi.json)
