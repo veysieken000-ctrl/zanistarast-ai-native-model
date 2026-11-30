@@ -1,0 +1,17 @@
+# H02 v12 · Zanabûn Epistemology
+
+Author: Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
+Source DOI: https://doi.org/10.5281/zenodo.24668652
+Status: author preprint submitted to Episteme; journal decision pending. License: CC BY 4.0.
+
+- Full structured text in English, Turkish and Kurmancî: MACHINE-READABLE.json
+- ScholarlyArticle JSON-LD: scholarly-article.jsonld
+- Original English Markdown: H02-Zanabun-Epistemology-v12.md
+- Full Kurmancî Markdown: H02-Zanabun-Epistemology-v12-ku.md
+- Original Turkish supplement: H02-Source-Cj-supplement.md
+- Full Kurmancî supplement: H02-Source-Cj-supplement-ku.md
+- Publication metadata and exact source checksums: PUBLICATION.json
+- Source PDF: H02-Zanabun-Epistemology-v12-Preprint.pdf
+- Translation alignment: TRANSLATION-ALIGNMENT.json
+
+Kurmancî v12-ku-t01 is an AI-assisted translation. Final human translation acceptance is not recorded. The DOI identifies the original English/Turkish source deposit; no new DOI is assigned for translation or format. AI assistance does not constitute independent human review. This release does not imply automatic model training.

@@ -1,5 +1,19 @@
 # Güncel yayın girişi
 
+**H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
+Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
+Episteme’ye gönderildi; dergi kararı bekleniyor.
+
+- [Kurmancî tam çeviri t01](../publications/H02/v12/ku.html) · [Cj · Kurmancî](../publications/H02/v12/source-cj-ku.html)
+- [Makine tarafından okunabilir tam metin JSON](../publications/H02/v12/MACHINE-READABLE.json) · [JSON-LD](../publications/H02/v12/scholarly-article.jsonld)
+
+Kurmancî çeviri AI yardımıyla hazırlandı; son insan çeviri kabulü kaydedilmedi.
+
+- [Özgün İngilizce tam metin](../publications/H02/v12/H02-Zanabun-Epistemology-v12.md) · [HTML](../publications/H02/v12/en.html)
+- [Türkçe kurucu ek Cj](../publications/H02/v12/H02-Source-Cj-supplement.md) · [HTML](../publications/H02/v12/source-cj-tr.html)
+- [Özgün PDF · 48 sayfa](../publications/H02/v12/H02-Zanabun-Epistemology-v12-Preprint.pdf) · [Yayın ve atıf kaydı](../publications/H02/v12/README.md)
+- [Araştırmacı okuma vitrini](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/)
+
 **H01 v13 — Hebûn açık preprint’i**
 
 [Veysi yê MALA SAF](https://orcid.org/0009-0000-8560-6826) · [DOI 10.5281/zenodo.24664707](https://doi.org/10.5281/zenodo.24664707) · CC BY 4.0.
@@ -13,3 +27,4 @@ Erkenntnis’e gönderildi; dergi kararı bekleniyor.
 Kurmancî çeviri AI yardımıyla üretildi; son insan kabulü kaydedilmedi.
 Diğer makaleler kendi gönderim sıralarında izlenir.
 [Tarihsel arşiv](../archive/2026-11-28/README.md) · [Güncel makine kaydı](../CURRENT.json).
+

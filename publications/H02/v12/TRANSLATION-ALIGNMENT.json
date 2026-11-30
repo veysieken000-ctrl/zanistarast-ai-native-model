@@ -1,0 +1,776 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "checked_on": "2026-11-30",
+  "article_id": "H02",
+  "source_version": "v12",
+  "translation": {
+    "language": "kmr",
+    "label": "Kurmancî",
+    "version": "v12-ku-t01",
+    "ai_assisted": true,
+    "human_final_acceptance": "NOT_RECORDED",
+    "source_doi": "10.5281/zenodo.24668652",
+    "separate_doi": null,
+    "source_languages": [
+      "en",
+      "tr"
+    ],
+    "files": [
+      {
+        "filename": "H02-Zanabun-Epistemology-v12-ku.md",
+        "bytes": 84097,
+        "git_blob": "9a5a3c9cfaec468aa3beb334faf9b39e617b3c8f",
+        "sha256": "930017ce12103a9c4629963292b343afb30e5dc4c5bc1b2418c3ea80a948a33b",
+        "md5": "697827da83ec8297fa5051e75f646a93"
+      },
+      {
+        "filename": "H02-Source-Cj-supplement-ku.md",
+        "bytes": 7234,
+        "git_blob": "1adb2332e2c03620d973aa9b7df79bca2812c77d",
+        "sha256": "c90a8838464e1b51b2b42b2abb100b3bc799e3ce7d2bc94e4265aada822f858f",
+        "md5": "5539849d9168f12dd16858e5bb3df0cf"
+      }
+    ],
+    "scope": "Full main manuscript and complete Source Cj supplement; source bibliography preserved verbatim.",
+    "check_scope": "Section, subsection, paragraph-block and table-row alignment, identical mathematical expressions and bibliography; not independent peer review or a final human semantic assessment."
+  },
+  "sections": [
+    {
+      "section": 1,
+      "source": {
+        "subsections": [],
+        "paragraph_blocks": 6,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [],
+        "paragraph_blocks": 6,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 2,
+      "source": {
+        "subsections": [],
+        "paragraph_blocks": 3,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [],
+        "paragraph_blocks": 3,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 3,
+      "source": {
+        "subsections": [
+          "3.1",
+          "3.2",
+          "3.3"
+        ],
+        "paragraph_blocks": 13,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "3.1",
+          "3.2",
+          "3.3"
+        ],
+        "paragraph_blocks": 13,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 4,
+      "source": {
+        "subsections": [
+          "4.1",
+          "4.2",
+          "4.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 15,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "4.1",
+          "4.2",
+          "4.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 15,
+        "math": []
+      }
+    },
+    {
+      "section": 5,
+      "source": {
+        "subsections": [
+          "5.1",
+          "5.2",
+          "5.3"
+        ],
+        "paragraph_blocks": 14,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "5.1",
+          "5.2",
+          "5.3"
+        ],
+        "paragraph_blocks": 14,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 6,
+      "source": {
+        "subsections": [
+          "6.1",
+          "6.2",
+          "6.3"
+        ],
+        "paragraph_blocks": 17,
+        "table_rows": 8,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "6.1",
+          "6.2",
+          "6.3"
+        ],
+        "paragraph_blocks": 17,
+        "table_rows": 8,
+        "math": []
+      }
+    },
+    {
+      "section": 7,
+      "source": {
+        "subsections": [
+          "7.1",
+          "7.2",
+          "7.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "7.1",
+          "7.2",
+          "7.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 8,
+      "source": {
+        "subsections": [
+          "8.1",
+          "8.2",
+          "8.3",
+          "8.4"
+        ],
+        "paragraph_blocks": 29,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "8.1",
+          "8.2",
+          "8.3",
+          "8.4"
+        ],
+        "paragraph_blocks": 29,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 9,
+      "source": {
+        "subsections": [
+          "9.1",
+          "9.2",
+          "9.3",
+          "9.4"
+        ],
+        "paragraph_blocks": 31,
+        "table_rows": 10,
+        "math": [
+          [
+            "",
+            "X_i=\\theta+b+\\varepsilon_i"
+          ],
+          [
+            "",
+            "i"
+          ],
+          [
+            "",
+            "\\theta"
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "n"
+          ],
+          [
+            "",
+            "\\sigma^2"
+          ],
+          [
+            "",
+            "X_i=\\theta+a_i b+\\varepsilon_i"
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "\\theta"
+          ],
+          [
+            "",
+            "X_i"
+          ],
+          [
+            "",
+            "a_i"
+          ],
+          [
+            "",
+            "\\varepsilon_i=0"
+          ],
+          [
+            "",
+            "\\bar X"
+          ],
+          [
+            "",
+            "\\bar\\varepsilon"
+          ],
+          [
+            "",
+            "\\bar X-\\theta=b+\\bar\\varepsilon"
+          ],
+          [
+            "",
+            "2b\\bar\\varepsilon"
+          ],
+          [
+            "\n\\operatorname{Var}(\\bar\\varepsilon)\n= \\frac{n\\sigma^2+2\\sum_{i<j}\\operatorname{Cov}(\\varepsilon_i,\\varepsilon_j)}{n^2}.\n",
+            ""
+          ],
+          [
+            "",
+            "\\operatorname{Var}(\\bar X)=\\sigma^2/n"
+          ],
+          [
+            "\n\\operatorname{E}[\\bar X]=\\theta+b,\\qquad\n\\operatorname{MSE}(\\bar X)=\\operatorname{E}[(\\bar X-\\theta)^2]=b^2+\\frac{\\sigma^2}{n}.\n",
+            ""
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "\\sigma^2"
+          ],
+          [
+            "",
+            "n"
+          ],
+          [
+            "",
+            "b^2"
+          ],
+          [
+            "",
+            "E_1,E_2"
+          ],
+          [
+            "",
+            "p_1,p_2"
+          ],
+          [
+            "",
+            "p_1p_2"
+          ],
+          [
+            "\n\\max(0,p_1+p_2-1)\\leq \\Pr(E_1\\cap E_2)\\leq \\min(p_1,p_2).\n",
+            ""
+          ],
+          [
+            "",
+            "a"
+          ],
+          [
+            "",
+            "\\theta+ab"
+          ],
+          [
+            "",
+            "d"
+          ],
+          [
+            "",
+            "(\\theta+d,b-d/a)"
+          ],
+          [
+            "",
+            "\\theta"
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "a_1\\ne a_2"
+          ],
+          [
+            "\n\\hat\\theta=\\frac{a_1 X_2-a_2 X_1}{a_1-a_2},\\qquad\n\\hat b=\\frac{X_1-X_2}{a_1-a_2}.\n",
+            ""
+          ],
+          [
+            "",
+            "a=(1,1)"
+          ],
+          [
+            "",
+            "X=(120,120)"
+          ],
+          [
+            "",
+            "(\\theta,b)=(120,0)"
+          ],
+          [
+            "",
+            "(116,4)"
+          ],
+          [
+            "",
+            "a=(1,-1)"
+          ],
+          [
+            "",
+            "X=(124,116)"
+          ],
+          [
+            "",
+            "\\theta=120"
+          ],
+          [
+            "",
+            "b=4"
+          ],
+          [
+            "",
+            "b_1,b_2"
+          ],
+          [
+            "",
+            "X=(124,116)"
+          ],
+          [
+            "",
+            "X_i=\\theta+b_i"
+          ],
+          [
+            "",
+            "\\sigma_1^2,\\sigma_2^2"
+          ],
+          [
+            "",
+            "c"
+          ],
+          [
+            "\n\\operatorname{Var}(\\hat\\theta)\n=\\frac{a_1^2\\sigma_2^2+a_2^2\\sigma_1^2-2a_1a_2c}{(a_1-a_2)^2}.\n",
+            ""
+          ],
+          [
+            "",
+            "\\sigma^2"
+          ],
+          [
+            "",
+            "(1,-1)"
+          ],
+          [
+            "",
+            "\\sigma^2/2"
+          ],
+          [
+            "",
+            "(1,1.1)"
+          ],
+          [
+            "",
+            "221\\sigma^2"
+          ]
+        ]
+      },
+      "translation": {
+        "subsections": [
+          "9.1",
+          "9.2",
+          "9.3",
+          "9.4"
+        ],
+        "paragraph_blocks": 31,
+        "table_rows": 10,
+        "math": [
+          [
+            "",
+            "X_i=\\theta+b+\\varepsilon_i"
+          ],
+          [
+            "",
+            "i"
+          ],
+          [
+            "",
+            "\\theta"
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "n"
+          ],
+          [
+            "",
+            "\\sigma^2"
+          ],
+          [
+            "",
+            "X_i=\\theta+a_i b+\\varepsilon_i"
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "\\theta"
+          ],
+          [
+            "",
+            "X_i"
+          ],
+          [
+            "",
+            "a_i"
+          ],
+          [
+            "",
+            "\\varepsilon_i=0"
+          ],
+          [
+            "",
+            "\\bar X"
+          ],
+          [
+            "",
+            "\\bar\\varepsilon"
+          ],
+          [
+            "",
+            "\\bar X-\\theta=b+\\bar\\varepsilon"
+          ],
+          [
+            "",
+            "2b\\bar\\varepsilon"
+          ],
+          [
+            "\n\\operatorname{Var}(\\bar\\varepsilon)\n= \\frac{n\\sigma^2+2\\sum_{i<j}\\operatorname{Cov}(\\varepsilon_i,\\varepsilon_j)}{n^2}.\n",
+            ""
+          ],
+          [
+            "",
+            "\\operatorname{Var}(\\bar X)=\\sigma^2/n"
+          ],
+          [
+            "\n\\operatorname{E}[\\bar X]=\\theta+b,\\qquad\n\\operatorname{MSE}(\\bar X)=\\operatorname{E}[(\\bar X-\\theta)^2]=b^2+\\frac{\\sigma^2}{n}.\n",
+            ""
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "\\sigma^2"
+          ],
+          [
+            "",
+            "n"
+          ],
+          [
+            "",
+            "b^2"
+          ],
+          [
+            "",
+            "E_1,E_2"
+          ],
+          [
+            "",
+            "p_1,p_2"
+          ],
+          [
+            "",
+            "p_1p_2"
+          ],
+          [
+            "\n\\max(0,p_1+p_2-1)\\leq \\Pr(E_1\\cap E_2)\\leq \\min(p_1,p_2).\n",
+            ""
+          ],
+          [
+            "",
+            "a"
+          ],
+          [
+            "",
+            "\\theta+ab"
+          ],
+          [
+            "",
+            "d"
+          ],
+          [
+            "",
+            "(\\theta+d,b-d/a)"
+          ],
+          [
+            "",
+            "\\theta"
+          ],
+          [
+            "",
+            "b"
+          ],
+          [
+            "",
+            "a_1\\ne a_2"
+          ],
+          [
+            "\n\\hat\\theta=\\frac{a_1 X_2-a_2 X_1}{a_1-a_2},\\qquad\n\\hat b=\\frac{X_1-X_2}{a_1-a_2}.\n",
+            ""
+          ],
+          [
+            "",
+            "a=(1,1)"
+          ],
+          [
+            "",
+            "X=(120,120)"
+          ],
+          [
+            "",
+            "(\\theta,b)=(120,0)"
+          ],
+          [
+            "",
+            "(116,4)"
+          ],
+          [
+            "",
+            "a=(1,-1)"
+          ],
+          [
+            "",
+            "X=(124,116)"
+          ],
+          [
+            "",
+            "\\theta=120"
+          ],
+          [
+            "",
+            "b=4"
+          ],
+          [
+            "",
+            "b_1,b_2"
+          ],
+          [
+            "",
+            "X=(124,116)"
+          ],
+          [
+            "",
+            "X_i=\\theta+b_i"
+          ],
+          [
+            "",
+            "\\sigma_1^2,\\sigma_2^2"
+          ],
+          [
+            "",
+            "c"
+          ],
+          [
+            "\n\\operatorname{Var}(\\hat\\theta)\n=\\frac{a_1^2\\sigma_2^2+a_2^2\\sigma_1^2-2a_1a_2c}{(a_1-a_2)^2}.\n",
+            ""
+          ],
+          [
+            "",
+            "\\sigma^2"
+          ],
+          [
+            "",
+            "(1,-1)"
+          ],
+          [
+            "",
+            "\\sigma^2/2"
+          ],
+          [
+            "",
+            "(1,1.1)"
+          ],
+          [
+            "",
+            "221\\sigma^2"
+          ]
+        ]
+      }
+    },
+    {
+      "section": 10,
+      "source": {
+        "subsections": [
+          "10.1",
+          "10.2",
+          "10.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "10.1",
+          "10.2",
+          "10.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 11,
+      "source": {
+        "subsections": [
+          "11.1",
+          "11.2"
+        ],
+        "paragraph_blocks": 10,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "11.1",
+          "11.2"
+        ],
+        "paragraph_blocks": 10,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 12,
+      "source": {
+        "subsections": [
+          "12.1",
+          "12.2",
+          "12.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 13,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "12.1",
+          "12.2",
+          "12.3"
+        ],
+        "paragraph_blocks": 15,
+        "table_rows": 13,
+        "math": []
+      }
+    },
+    {
+      "section": 13,
+      "source": {
+        "subsections": [
+          "13.1",
+          "13.2",
+          "13.3"
+        ],
+        "paragraph_blocks": 14,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [
+          "13.1",
+          "13.2",
+          "13.3"
+        ],
+        "paragraph_blocks": 14,
+        "table_rows": 0,
+        "math": []
+      }
+    },
+    {
+      "section": 14,
+      "source": {
+        "subsections": [],
+        "paragraph_blocks": 3,
+        "table_rows": 0,
+        "math": []
+      },
+      "translation": {
+        "subsections": [],
+        "paragraph_blocks": 3,
+        "table_rows": 0,
+        "math": []
+      }
+    }
+  ],
+  "bibliography_preserved_verbatim": true,
+  "source_Cj_translation_reused_from_identical_released_source": true,
+  "source_Cj_note": "The H01 and H02 Turkish Source Cj files are byte-identical; the existing full Kurdish Cj translation was reused with only the H02 source-deposit notice updated."
+}

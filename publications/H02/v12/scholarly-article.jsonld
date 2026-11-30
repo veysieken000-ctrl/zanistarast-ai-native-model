@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "sameAs": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "identifier": "10.5281/zenodo.24668652",
+  "sameAs": "https://zenodo.org/records/24668652",
+  "url": "https://zenodo.org/records/24668652",
+  "datePublished": "2026-11-30",
+  "version": "v12",
+  "creativeWorkStatus": "Author preprint; journal decision pending",
+  "inLanguage": [
+    "en",
+    "tr"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://zenodo.org/records/24668652/files/H02-Zanabun-Epistemology-v12-Preprint.pdf?download=1"
+    }
+  ],
+  "translation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Epistemolojiya Zanabûnê: Hebûn, Zanîn, Pejirandina Bingehdar û Zanîna Berpirsiyar",
+      "inLanguage": "kmr",
+      "version": "v12-ku-t01",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/ku.html",
+      "description": "AI-assisted full translation; final human translation acceptance not recorded; no separate DOI."
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Source Cj",
+      "inLanguage": "tr",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/source-cj-tr.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Çavkaniya Cj",
+      "inLanguage": "kmr",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/source-cj-ku.html"
+    }
+  ]
+}

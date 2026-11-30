@@ -11,9 +11,10 @@
   "new_manuscripts": {
     "publicly_released_here": true,
     "article_ids": [
-      "H01"
+      "H01",
+      "H02"
     ],
-    "status": "H01_V13_OPEN_PREPRINT; OTHER_MANUSCRIPTS_PRIVATE_JOURNAL_PREPARATION"
+    "status": "H01_V13_AND_H02_V12_OPEN_PREPRINTS; OTHER_MANUSCRIPTS_PRIVATE_JOURNAL_PREPARATION"
   },
   "public_context": {
     "version": "v04",
@@ -29,7 +30,9 @@
     "CURRENT.json",
     "current/README.md",
     "publications/H01/v13/README.md",
-    "publications/H01/v13/PUBLICATION.json"
+    "publications/H01/v13/PUBLICATION.json",
+    "publications/H02/v12/README.md",
+    "publications/H02/v12/PUBLICATION.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -50,6 +53,21 @@
         "kmr"
       ],
       "kurmanci_translation": "v13-ku-t01; human final acceptance not recorded"
+    },
+    {
+      "article_id": "H02",
+      "version": "v12",
+      "doi": "10.5281/zenodo.24668652",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/H02/v12/PUBLICATION.json",
+      "reading_page": "publications/H02/v12/index.html",
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "kurmanci_translation": "v12-ku-t01; human final acceptance not recorded",
+      "machine_readable": "publications/H02/v12/MACHINE-READABLE.json"
     }
   ]
 }

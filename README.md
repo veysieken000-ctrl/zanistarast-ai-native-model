@@ -8,7 +8,21 @@ AI araçlarının gerçek kullanımı makale bazındaki açıklamalarda korunur.
 
 [Güncel giriş](current/README.md) · [Makine kaydı](CURRENT.json) · [Yazar kaydı](AUTHORSHIP.json) · [Önceki kamu sürümü arşivi](archive/2026-11-28/README.md)
 
-## Güncel yayın
+## Güncel yayınlar
+
+**H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
+Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
+Episteme’ye gönderildi; dergi kararı bekleniyor.
+
+- [Kurmancî tam çeviri t01](publications/H02/v12/ku.html) · [Cj · Kurmancî](publications/H02/v12/source-cj-ku.html)
+- [Makine tarafından okunabilir tam metin JSON](publications/H02/v12/MACHINE-READABLE.json) · [JSON-LD](publications/H02/v12/scholarly-article.jsonld)
+
+Kurmancî çeviri AI yardımıyla hazırlandı; son insan çeviri kabulü kaydedilmedi.
+
+- [Özgün İngilizce tam metin](publications/H02/v12/H02-Zanabun-Epistemology-v12.md) · [HTML](publications/H02/v12/en.html)
+- [Türkçe kurucu ek Cj](publications/H02/v12/H02-Source-Cj-supplement.md) · [HTML](publications/H02/v12/source-cj-tr.html)
+- [Özgün PDF · 48 sayfa](publications/H02/v12/H02-Zanabun-Epistemology-v12-Preprint.pdf) · [Yayın ve atıf kaydı](publications/H02/v12/README.md)
+- [Araştırmacı okuma vitrini](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/)
 
 **H01 v13 — Hebûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24664707).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24664707](https://doi.org/10.5281/zenodo.24664707) · **CC BY 4.0**.

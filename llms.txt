@@ -3,6 +3,24 @@
 Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 
+## Current publication: H02 · Zanabûn Epistemology v12
+
+Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge. Author preprint, submitted to Episteme; decision pending. CC BY 4.0.
+The four released source files match the Zenodo deposit. AI assistance is disclosed; the sole human author retains responsibility.
+
+- DOI: https://doi.org/10.5281/zenodo.24668652
+- Full English text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/en.html
+- English Markdown: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/H02-Zanabun-Epistemology-v12.md
+- Turkish Source Cj: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/source-cj-tr.html
+- Original PDF: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/H02-Zanabun-Epistemology-v12-Preprint.pdf
+- Publication and citation: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/
+
+- Full Kurmancî text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/ku.html
+- Full-text machine-readable JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/MACHINE-READABLE.json
+- ScholarlyArticle JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/scholarly-article.jsonld
+
+Kurmancî v12-ku-t01 is AI-assisted; final human translation acceptance not recorded.
+
 ## Current publication: H01 · Hebûn Ontology v13
 
 Open author preprint (CC BY 4.0). Journal submission does not imply peer review or acceptance.

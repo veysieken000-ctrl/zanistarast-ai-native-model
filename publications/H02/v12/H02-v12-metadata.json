@@ -1,0 +1,54 @@
+{
+  "title": "Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge",
+  "version": "v12",
+  "article_id": "H02",
+  "resource_type": "Preprint",
+  "doi": "10.5281/zenodo.24668652",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "sole_author": true,
+  "affiliation": "Independent Researcher",
+  "languages": {
+    "main": "en",
+    "supplement": "tr"
+  },
+  "date": "2026-11-30",
+  "licence": "CC-BY-4.0",
+  "copyright": "Copyright (c) 2026 Veysi yê MALA SAF",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "journal_submission": {
+    "journal": "Episteme",
+    "manuscript_number": "EPI-2026-0451",
+    "portal_displayed_submitted_date": "29-Nov-2026",
+    "verified_on": "2026-11-30",
+    "status_at_preparation": "Awaiting Admin Processing"
+  },
+  "status_statement": "Author preprint; journal acceptance and independent external peer review are not claimed.",
+  "content": {
+    "pdf_pages": 48,
+    "author_cover_pages": 1,
+    "main_manuscript_pages": 44,
+    "Source_Cj_pages": 3
+  },
+  "source_ref": "51915ce021379fe61bff29e7b416ea99eeaaabc1",
+  "original_main_markdown_git_blob": "5ff715fdeb29a36b0afadfe132fb34cc184d73c3",
+  "original_Source_Cj_markdown_git_blob": "0e5391bc5426ec530e8b263bba90f3e9acaffa33",
+  "main_manuscript_pdf_git_blob": "5ae4ba49616d29988830cd3c3956fe6f14a09194",
+  "Source_Cj_pdf_git_blob": "4a5fb174ce25b57807d607e5dccde9983537aec7",
+  "scientific_content_modified": false,
+  "private_registration_contact_details_included": false,
+  "funding": [],
+  "competing_interests": "None declared",
+  "AI_assistance": "ChatGPT/Codex assistance with editing, translation, systematic reconstruction, source comparisons and formal checks is disclosed in the manuscript. The sole human author retains responsibility.",
+  "related_works": [
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.24664707",
+      "resource_type": "Preprint"
+    }
+  ],
+  "sharing_policy_urls": [
+    "https://www.cambridge.org/core/journals/episteme/information/journal-policies/open-access-options",
+    "https://www.cambridge.org/core/services/open-research-policies/preprint-policy"
+  ]
+}

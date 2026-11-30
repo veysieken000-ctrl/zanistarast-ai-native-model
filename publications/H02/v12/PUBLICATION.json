@@ -1,0 +1,103 @@
+{
+  "schema": "zanistarast.publication-showcase.v1",
+  "updated_on": "2026-11-30",
+  "article_id": "H02",
+  "source_version": "v12",
+  "title": "Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826",
+    "sole_author": true
+  },
+  "status": "PUBLISHED_AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24668652",
+  "doi_url": "https://doi.org/10.5281/zenodo.24668652",
+  "source_record": "https://zenodo.org/records/24668652",
+  "license": "CC-BY-4.0",
+  "published_on": "2026-11-30",
+  "journal": {
+    "name": "Episteme",
+    "submitted_date_as_displayed": "29-Nov-2026",
+    "decision": "PENDING"
+  },
+  "source_files": [
+    {
+      "filename": "H02-Zanabun-Epistemology-v12-Preprint.pdf",
+      "bytes": 356978,
+      "git_blob": "6294b3862edd55030c81df1c953d254c17b3d6f6",
+      "sha256": "7648f5d3b7928ea29d5be2fa1307a933f6d570b7b24ff8586d37f8524cfca29f",
+      "md5": "5c4133a3b7a94baa12b7598d6b5f5cb5"
+    },
+    {
+      "filename": "H02-Zanabun-Epistemology-v12.md",
+      "bytes": 80769,
+      "git_blob": "5ff715fdeb29a36b0afadfe132fb34cc184d73c3",
+      "sha256": "eee00aab72452bdcc7a0c4077e66675648ebedbba23a6774ffa5a7324e7fe54e",
+      "md5": "a1de79fea80dbe1608a235f94a78be32"
+    },
+    {
+      "filename": "H02-Source-Cj-supplement.md",
+      "bytes": 6424,
+      "git_blob": "0e5391bc5426ec530e8b263bba90f3e9acaffa33",
+      "sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef",
+      "md5": "d719fb67cff9e7e5ee43d02e759a9840"
+    },
+    {
+      "filename": "H02-v12-metadata.json",
+      "bytes": 2204,
+      "git_blob": "161e31fe3e78d3c5c3429a4c902d85998f4d0dd9",
+      "sha256": "17bdc07e6d9ae7e0d9b706c14e971b59b277150b505dd8517ac8342cfeb01061",
+      "md5": "22470aba2686fd1984377ba403d663f3"
+    }
+  ],
+  "languages": {
+    "main": "en",
+    "supplement": "tr"
+  },
+  "scientific_content_modified": false,
+  "ai_assistance": "ChatGPT/Codex assistance with editing, translation, systematic reconstruction, source comparisons and formal checks is disclosed in the manuscript. The sole human author retains responsibility.",
+  "independent_journal_peer_review_claimed": false,
+  "journal_acceptance_claimed": false,
+  "translations": {
+    "language": "kmr",
+    "label": "Kurmancî",
+    "version": "v12-ku-t01",
+    "ai_assisted": true,
+    "human_final_acceptance": "NOT_RECORDED",
+    "source_doi": "10.5281/zenodo.24668652",
+    "separate_doi": null,
+    "source_languages": [
+      "en",
+      "tr"
+    ],
+    "files": [
+      {
+        "filename": "H02-Zanabun-Epistemology-v12-ku.md",
+        "bytes": 84097,
+        "git_blob": "9a5a3c9cfaec468aa3beb334faf9b39e617b3c8f",
+        "sha256": "930017ce12103a9c4629963292b343afb30e5dc4c5bc1b2418c3ea80a948a33b",
+        "md5": "697827da83ec8297fa5051e75f646a93"
+      },
+      {
+        "filename": "H02-Source-Cj-supplement-ku.md",
+        "bytes": 7234,
+        "git_blob": "1adb2332e2c03620d973aa9b7df79bca2812c77d",
+        "sha256": "c90a8838464e1b51b2b42b2abb100b3bc799e3ce7d2bc94e4265aada822f858f",
+        "md5": "5539849d9168f12dd16858e5bb3df0cf"
+      }
+    ],
+    "scope": "Full main manuscript and complete Source Cj supplement; source bibliography preserved verbatim.",
+    "check_scope": "Section, subsection, paragraph-block and table-row alignment, identical mathematical expressions and bibliography; not independent peer review or a final human semantic assessment."
+  },
+  "machine_readable": {
+    "full_text": "MACHINE-READABLE.json",
+    "schema_org": "scholarly-article.jsonld",
+    "ai_reading_entry": "llms.txt",
+    "markdown_languages": [
+      "en",
+      "tr",
+      "kmr"
+    ],
+    "identifies_same_article_doi": true
+  }
+}
