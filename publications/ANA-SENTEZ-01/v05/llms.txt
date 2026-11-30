@@ -1,0 +1,14 @@
+# ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment
+
+Original source DOI: https://doi.org/10.5281/zenodo.24696847
+Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
+CC BY 4.0. Author preprint; IJPR decision pending.
+
+- English full text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/en.html
+- Kurmancî full translation v05-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/ku.html
+- Original Turkish Cj: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/source-cj-tr.html
+- Kurmancî Cj translation: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/source-cj-ku.html
+- Complete machine-readable full texts: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/MACHINE-READABLE.json
+- JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/scholarly-article.jsonld
+
+Translation is AI-assisted; final human translation acceptance is not recorded. The translation has no independent DOI.

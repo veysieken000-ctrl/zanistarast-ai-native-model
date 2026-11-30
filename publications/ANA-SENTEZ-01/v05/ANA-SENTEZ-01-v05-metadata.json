@@ -1,0 +1,121 @@
+{
+  "schema": "zanistarast.original-author-preprint.v1",
+  "article_id": "ANA-SENTEZ-01",
+  "version": "v05",
+  "presentation": "ijpr-w01",
+  "title": "The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "ORCID": "https://orcid.org/0009-0000-8560-6826",
+    "sole_human_author": true
+  },
+  "resource_type": "publication-preprint",
+  "source_DOI": "10.5281/zenodo.24696847",
+  "DOI_registration_note": "Reserved for this original-source deposit; registered when the Zenodo record is published.",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "journal_status": {
+    "journal": "International Journal for Philosophy of Religion",
+    "submitted_on": "2026-11-30",
+    "verified_status": "Technical Check",
+    "accepted": false,
+    "independent_journal_peer_review_claimed": false
+  },
+  "original_languages": {
+    "main": "eng",
+    "source_Cj": "tur"
+  },
+  "translation": false,
+  "contents": {
+    "PDF": "One public author cover + unchanged 24-page English ijpr-w01 main manuscript + unchanged 3-page original Turkish Cj source.",
+    "main_markdown": "ANA-SENTEZ-01-v05.md",
+    "original_source_Cj_markdown": "Source-Cj-original-tr-s01.md",
+    "private_contact_account_and_editor_documents_included": false
+  },
+  "abstract": "Zanistarast seeks to connect created being, knowing, critical assessment and responsible action within one explanatory horizon. This article investigates how such integration can preserve the distinct tasks of Hebûn ontology, Zanabûn epistemology and the Rasterast method. Its constitutive foundation is the uncreated being and judgment of Ehad. Created essence, fıtrat, Tek/Yek and Komel are explained through relations, formation, time and continuity. Cosmic D5 morality and D6 afterlife/divine judgment are related to the human H5 natural and H6 voluntary morality layers without collapsing three different classifications. The D3→D4 transition through death in all minded beings and the passage of manifested human judgment to D6 through kıyamet receive explicit arguments. Inquiry into given order and human judgment through essence–reason–feeling require connected but distinct warrants. The article’s integrative contribution requires the transitions from components to common practice to be warranted for the same target, conditions and time. A finite four-condition analysis shows that satisfying each condition somewhere does not establish their joint satisfaction anywhere. When a source is narrowed, a synthesis may lose a relevant warrant without all its other grounds thereby becoming false. Connections to Rabûn, Mabûn and Newroza Kawa are developed under these distinctions. Comparison with ten selected primary texts identifies differences, particularly between physicalist explanation and theological grounding with final accountability. The result is an integrated account with explicit dependencies, evidence types and openness to criticism. No new field data, experimental proof of the ontology or superior methodological performance is claimed.",
+  "keywords": [
+    "Zanistarast",
+    "Hebûn",
+    "Zanabûn",
+    "Rasterast",
+    "Ehad",
+    "natural morality"
+  ],
+  "scientific_version_preserved": true,
+  "presentation_note": "Only author-year citations and alphabetical reference order were adapted for ijpr-w01; original approved scientific manuscript remains v05.",
+  "source_files": {
+    "main_layout": {
+      "bytes": 327317,
+      "sha256": "c2372c7ca37baf1eee9b5401917f1948292a01498c8fa5c5a22aff21cb73553b",
+      "md5": "2d2b6acb2b7ef37c2ccf1a4cfd5951d7",
+      "git_blob": "bd61414d8187d55beaf6fb74c221c3e15c99681c"
+    },
+    "main_markdown": {
+      "bytes": 73401,
+      "sha256": "5e23b6996ba559241e6a238d8762a468d38081e552ffd4aa3cea7654332e3ea7",
+      "md5": "efa17b9d3d8891d94200dd48be293466",
+      "git_blob": "55c81474f832e42a6c92b357d608d02e89747b3f"
+    },
+    "source_Cj_PDF": {
+      "bytes": 74164,
+      "sha256": "9364b8d620e4962164381639ed5589d5c78154ffddb4513252b80491c57b2eb4",
+      "md5": "d8ceda2b3b108e2d72314d2c608bf3b8",
+      "git_blob": "4a5fb174ce25b57807d607e5dccde9983537aec7"
+    },
+    "source_Cj_markdown": {
+      "bytes": 6424,
+      "sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef",
+      "md5": "d719fb67cff9e7e5ee43d02e759a9840",
+      "git_blob": "0e5391bc5426ec530e8b263bba90f3e9acaffa33"
+    }
+  },
+  "release_files": {
+    "ANA-SENTEZ-01-v05-Preprint.pdf": {
+      "bytes": 299178,
+      "sha256": "6abf56c6ee541abf9d6f4fac95e8398e25f45f5ff1bbfc47cca3584d680e0b85",
+      "md5": "d82b7d5ad490c2802596da989171ea81",
+      "git_blob": "0f1591ad72ca96b858ece5b495e7b2c8277ee88a"
+    },
+    "ANA-SENTEZ-01-v05.md": {
+      "bytes": 74709,
+      "sha256": "b167a70643fc3cfb1000264d82c528f1117ab40519b3644dd08110284856f13c",
+      "md5": "314a0159d2e44fdd9032b00a50af5f49",
+      "git_blob": "9ad17d880bb216b1f38f94f18b84af42ac00d82c"
+    },
+    "Source-Cj-original-tr-s01.md": {
+      "bytes": 6424,
+      "sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef",
+      "md5": "d719fb67cff9e7e5ee43d02e759a9840",
+      "git_blob": "0e5391bc5426ec530e8b263bba90f3e9acaffa33"
+    }
+  },
+  "AI_assistance": "ChatGPT/Codex assisted with source comparison, drafting, translation and internal checking, as disclosed in section 2.3. The sole human author retains responsibility. Internal checks are not independent external peer review.",
+  "funding": "No external funding or support.",
+  "competing_interests": "None declared.",
+  "data": "No new empirical dataset was collected; finite analysis is conditional on stated assumptions.",
+  "related_original_preprints": [
+    {
+      "article_id": "H01",
+      "version": "v13",
+      "DOI": "10.5281/zenodo.24664707"
+    },
+    {
+      "article_id": "H02",
+      "version": "v12",
+      "DOI": "10.5281/zenodo.24668652"
+    },
+    {
+      "article_id": "H03",
+      "version": "v12",
+      "DOI": "10.5281/zenodo.24687782"
+    }
+  ],
+  "source_Cj_note": "The same genuine original Turkish clarification is used with H01/H02 and is retained here as cited original source material. It is not a translation.",
+  "translation_policy": "No Kurmancî translation, translated supplement, bilingual full-text container, separate translation record or translation DOI belongs in Zenodo. Separate translations on GitHub/site/Medium must identify the original source DOI.",
+  "official_preprint_policy": [
+    "https://link.springer.com/brands/springer/journal-policies",
+    "https://support.springernature.com/en/support/solutions/articles/6000258807-preprints"
+  ]
+}

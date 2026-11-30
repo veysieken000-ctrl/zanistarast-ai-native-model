@@ -1,5 +1,13 @@
 # zanistarast-ai-native-model
 
+**ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment** [açık preprint olarak yayımlandı](https://zenodo.org/records/24696847).
+
+- [Özgün İngilizce tam metin](publications/ANA-SENTEZ-01/v05/en.html) · [Kurmancî tam çeviri v05-ku-t01](publications/ANA-SENTEZ-01/v05/ku.html)
+- [Özgün Türkçe Cj](publications/ANA-SENTEZ-01/v05/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/ANA-SENTEZ-01/v05/source-cj-ku.html)
+- [Tam metin JSON](publications/ANA-SENTEZ-01/v05/MACHINE-READABLE.json) · [JSON-LD](publications/ANA-SENTEZ-01/v05/scholarly-article.jsonld) · [Özgün PDF, 28 sayfa](publications/ANA-SENTEZ-01/v05/ANA-SENTEZ-01-v05-Preprint.pdf)
+
+CC BY 4.0. International Journal for Philosophy of Religion’a gönderildi; dergi kararı bekleniyor. Çeviri AI desteğiyle hazırlandı; son insan çeviri kabulü kayıtlı değil. DOI özgün kaynağa aittir.
+
 **H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).
 
 - [Özgün İngilizce tam metin](publications/H03/v12/en.html) · [Markdown](publications/H03/v12/H03-Rasterast-v12.md)
@@ -67,3 +75,4 @@ güncel yayın veya yeni bağımsız bilimsel sonuç sayılmaz. Kod ve araçlar�
 - [veysieken000-ctrl](https://github.com/veysieken000-ctrl/veysieken000-ctrl) — Yazar profili ve depolar arası başlangıç bağlantıları
 
 Eski lisanslar kendi özgün kapsamlarıyla arşivde korunur. Yeni makale, kod ve veri lisansları ayrı kayıtlarla izlenir.
+

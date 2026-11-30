@@ -1,0 +1,75 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "ANA-SENTEZ-01",
+  "version": "v05",
+  "title": "The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment",
+  "translation_title": "Senteza Zanistarastê: Yekgirtineke bi Hincet a Hebûn, Zanîn, Ahlak û Hukmê Dawî",
+  "translation_version": "v05-ku-t01",
+  "translation_prepared_on": "2026-12-01",
+  "source_language": "en",
+  "translation_language": "kmr",
+  "AI_assisted": true,
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "self_check_is_not_independent_peer_review": true,
+  "source_core_MD_sha256": "5e23b6996ba559241e6a238d8762a468d38081e552ffd4aa3cea7654332e3ea7",
+  "translation_core_MD_sha256": "643706a006a5f134fb7ff507596a94431cd976b569e80f7b58d2794f4aa547b2",
+  "source_blocks": 210,
+  "translation_blocks": 210,
+  "source_heading_count": 76,
+  "translation_heading_count": 76,
+  "all_16_numbered_main_sections_present": true,
+  "Pandoc_top_level_block_types_identical": true,
+  "all_numeric_tokens_preserved_per_block": true,
+  "tables": [
+    {
+      "source_block": 37,
+      "rows_including_header": 4,
+      "columns": 3,
+      "dimensions_equal": true
+    },
+    {
+      "source_block": 84,
+      "rows_including_header": 4,
+      "columns": 3,
+      "dimensions_equal": true
+    },
+    {
+      "source_block": 90,
+      "rows_including_header": 5,
+      "columns": 3,
+      "dimensions_equal": true
+    },
+    {
+      "source_block": 99,
+      "rows_including_header": 6,
+      "columns": 3,
+      "dimensions_equal": true
+    },
+    {
+      "source_block": 124,
+      "rows_including_header": 6,
+      "columns": 3,
+      "dimensions_equal": true
+    },
+    {
+      "source_block": 166,
+      "rows_including_header": 11,
+      "columns": 3,
+      "dimensions_equal": true
+    }
+  ],
+  "mathematical_expressions_preserved_exactly": 2,
+  "bibliographic_entries": 14,
+  "bibliographic_links_preserved_in_order": true,
+  "original_bibliographic_work_titles_retained": true,
+  "original_scopes_and_limitations_translated": true,
+  "source_Cj": {
+    "original_git_blob": "0e5391bc5426ec530e8b263bba90f3e9acaffa33",
+    "original_TR_sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef",
+    "Kurmanci_translation_reused_from": "H02 v12 original Cj translation t01",
+    "previous_translation_git_blob": "1adb2332e2c03620d973aa9b7df79bca2812c77d",
+    "only_context_header_updated": true,
+    "body_unchanged": true,
+    "human_final_translation_acceptance": "NOT_RECORDED"
+  }
+}
