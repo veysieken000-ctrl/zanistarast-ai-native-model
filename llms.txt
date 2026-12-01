@@ -1,5 +1,23 @@
 # Zanistarast — current public reading entry
 
+## Current publication: Y03-KOTULUK-01 v02 — original English preprint and full Kurmanci translation
+
+Original English author preprint v02. International Journal for Philosophy of Religion: Technical Check; editorial decision pending. AI assisted drafting, translation, source-location checking and calculation. This assistance is not independent external peer review. The sole human author retains responsibility.
+
+Author: Veysi yê MALA SAF
+ORCID: https://orcid.org/0009-0000-8560-6826
+Source DOI: https://doi.org/10.5281/zenodo.24725810
+Licence: CC BY 4.0
+
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v02/en.html
+Kurmanci: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v02/ku.html
+Both complete bodies in JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json
+Full-text JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld
+English Markdown: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-EN.md
+Kurmanci Markdown: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-KU.md
+
+AI-assisted translation v02-ku-t01; final human translation acceptance is not recorded; no separate translation DOI or Zenodo translation deposit.
+
 ## Current publication: Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis
 
 Original English author preprint, v03. Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. CC BY 4.0. Original source DOI https://doi.org/10.5281/zenodo.24716766. Submitted to Zygon: Journal of Religion and Science as Article 34719; editorial decision pending. AI assistance is disclosed; no completed external peer review is claimed.
@@ -94,5 +112,6 @@ Open author preprint (CC BY 4.0). Journal submission does not imply peer review 
 
 New manuscripts follow a journal-first release sequence and are not published by this index.
 Distinguish founder definitions, analogies, hypotheses, conditional formal results and observational evidence. Cite the actual version. This file is reading guidance; it does not install an algorithm or retrain another model.
+
 
 

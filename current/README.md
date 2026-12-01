@@ -1,5 +1,11 @@
 # Güncel yayın girişi
 
+**Y03-KOTULUK-01 v02 — Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm** [açık preprint olarak yayımlandı](https://zenodo.org/records/24725810).
+
+- [İngilizce tam metin](../publications/Y03-KOTULUK-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](../publications/Y03-KOTULUK-01/v02/ku.html)
+- [Tam metin JSON](../publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json) · [JSON-LD](../publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld) · [Özgün PDF](../publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-EN.pdf)
+- DOI: https://doi.org/10.5281/zenodo.24725810 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: International Journal for Philosophy of Religion, Technical Check; karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+
 **H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
 Episteme’ye gönderildi; dergi kararı bekleniyor.
@@ -27,4 +33,5 @@ Erkenntnis’e gönderildi; dergi kararı bekleniyor.
 Kurmancî çeviri AI yardımıyla üretildi; son insan kabulü kaydedilmedi.
 Diğer makaleler kendi gönderim sıralarında izlenir.
 [Tarihsel arşiv](../archive/2026-11-28/README.md) · [Güncel makine kaydı](../CURRENT.json).
+
 

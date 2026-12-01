@@ -1,5 +1,11 @@
 # zanistarast-ai-native-model
 
+**Y03-KOTULUK-01 v02 — Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm** [açık preprint olarak yayımlandı](https://zenodo.org/records/24725810).
+
+- [İngilizce tam metin](publications/Y03-KOTULUK-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](publications/Y03-KOTULUK-01/v02/ku.html)
+- [Tam metin JSON](publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json) · [JSON-LD](publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld) · [Özgün PDF](publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-EN.pdf)
+- DOI: https://doi.org/10.5281/zenodo.24725810 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: International Journal for Philosophy of Religion, Technical Check; karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+
 **Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24716766).
 
 - [İngilizce tam metin](publications/ZAMAN-SAPMASI-NUH-01/v03/en.html) · [Kurmancî tam çeviri v03-ku-t01](publications/ZAMAN-SAPMASI-NUH-01/v03/ku.html)
@@ -87,5 +93,6 @@ güncel yayın veya yeni bağımsız bilimsel sonuç sayılmaz. Kod ve araçlar�
 - [veysieken000-ctrl](https://github.com/veysieken000-ctrl/veysieken000-ctrl) — Yazar profili ve depolar arası başlangıç bağlantıları
 
 Eski lisanslar kendi özgün kapsamlarıyla arşivde korunur. Yeni makale, kod ve veri lisansları ayrı kayıtlarla izlenir.
+
 
 

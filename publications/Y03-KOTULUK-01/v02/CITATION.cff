@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the original English author preprint. The Kurmanci translation has no separate DOI."
+type: article
+title: "Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm"
+authors:
+  - family-names: "yê MALA SAF"
+    given-names: "Veysi"
+    orcid: "https://orcid.org/0009-0000-8560-6826"
+version: "v02"
+date-released: 2026-12-01
+doi: 10.5281/zenodo.24725810
+url: https://zenodo.org/records/24725810
+license: CC-BY-4.0

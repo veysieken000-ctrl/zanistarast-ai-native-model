@@ -1,0 +1,977 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "Y03-KOTULUK-01",
+  "version": "v02",
+  "translation": {
+    "version": "v02-ku-t01",
+    "language": "kmr",
+    "AI_assisted": true,
+    "human_final_acceptance": "NOT_RECORDED",
+    "independent_DOI": null,
+    "translationOfWork": "https://doi.org/10.5281/zenodo.24725810"
+  },
+  "source_blocks_per_language": 120,
+  "alignment": [
+    {
+      "block": 1,
+      "kind": "heading",
+      "english_sha256": "8e38940b744c13c1c30e08313a828e39b4c6478435f9e92ba6add8118410c96c",
+      "kurmanci_sha256": "d5ef7465f5738d4a467f151e6726b26652624cc5e2dce6c683f5426161a75ab7",
+      "english_preview": "# Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm",
+      "kurmanci_preview": "# Xerabî, Kirdekarî û Tengbûna Hebûnê: Cudakirina Kirdeyên Ahlakî ji Ziyana Xwezayî"
+    },
+    {
+      "block": 2,
+      "kind": "paragraph",
+      "english_sha256": "e585e9e5218caef5de6cf70fd6121fc1f7376b28d36b0282c9c88b8eb5fc3ea5",
+      "kurmanci_sha256": "71e6c6220bf8d9c74059219af0aaee713b9613fea36f4b9f97b6d57d50eb5fb9",
+      "english_preview": "**Veysi yê MALA SAF**  ",
+      "kurmanci_preview": "**Veysi yê MALA SAF**  "
+    },
+    {
+      "block": 3,
+      "kind": "paragraph",
+      "english_sha256": "c4405478a959a7092979ba5c70521219d808c4a661c1ce254e3fb80636a3966c",
+      "kurmanci_sha256": "ee6cd82f48e7bab981a553ac089fa94285818e13ac804044a5a9ed0f6c899b7b",
+      "english_preview": "Author preprint · Original English · v02",
+      "kurmanci_preview": "Pêşçapa nivîskar · Wergera tam a Kurmancî ji Îngilîzî · v02-ku-t01"
+    },
+    {
+      "block": 4,
+      "kind": "paragraph",
+      "english_sha256": "019e770615628b47ae8ffaa1b0137a91b980a96935ba1561edf3d04bffc31808",
+      "kurmanci_sha256": "df56ca68ac10a0a72f5ab7ea6d57619dd4559af581d848c3175d7d9f7891d9bd",
+      "english_preview": "This manuscript has been submitted for journal consideration. It has not been accepted or independently peer reviewed.",
+      "kurmanci_preview": "Ev destnivîs ji bo nirxandina kovarê hatiye şandin; hîn nehatiye pejirandin an ji aliyê hakemên serbixwe ve nirxandin. Werger bi a"
+    },
+    {
+      "block": 5,
+      "kind": "heading",
+      "english_sha256": "266c21b810ae65751fa70f388a867e94d180e79fd15c69ed54dae7df1d29166b",
+      "kurmanci_sha256": "02777492430c3e8ad682995c34fb26b7db171ffa31be0600b8e9b8b8fa42159c",
+      "english_preview": "## Abstract",
+      "kurmanci_preview": "## Kurte"
+    },
+    {
+      "block": 6,
+      "kind": "paragraph",
+      "english_sha256": "128357706637ceac0c84e611c8f19802f7b14e9a38678a25867523dd2501f428",
+      "kurmanci_sha256": "3ab9c88e22bcf5f7c9f2979de83207943a1346a3be7966069edabcd57f968a39",
+      "english_preview": "Can an account of evil as the contraction of being and misdirected agency explain harms connected with voluntary action and harms ",
+      "kurmanci_preview": "Gelo şiroveya xerabiyê wek tengbûna hebûnê û kirdekariya ku ber bi şaşiyê ve hatiye arastekirin dikare ziyanên girêdayî kiryarên b"
+    },
+    {
+      "block": 7,
+      "kind": "paragraph",
+      "english_sha256": "1f8ec7d2a9e08980e95788ff50ea8efbef5a43f9ebdb1b305f0d56613d146239",
+      "kurmanci_sha256": "2269b7cf62c579124acd165cc5fc18f0ad8e1ad8a5d5be979fdf9a94a931e947",
+      "english_preview": "**Keywords:** problem of evil; free will; natural harm; privation; moral attribution; contraction of being.",
+      "kurmanci_preview": "**Peyvên sereke:** pirsgirêka xerabiyê; îradeya azad; ziyana xwezayî; bêparmayîn; nisbetdana ahlakî; tengbûna hebûnê."
+    },
+    {
+      "block": 8,
+      "kind": "heading",
+      "english_sha256": "0639aee7a029c0fecfc8f8d79370f28b5703f24a4429ae9336edfd1a60b7e985",
+      "kurmanci_sha256": "7435e27d23daaafa7eb195aa810229569eae2149bc077f785e5f4bc0130323d1",
+      "english_preview": "## 1. Research question and method",
+      "kurmanci_preview": "## 1. Pirsa lêkolînê û rêbaz"
+    },
+    {
+      "block": 9,
+      "kind": "heading",
+      "english_sha256": "c5cffddb1c1fd735dc374f73e43f9e6ba7dbbde8bde3da3f0cacc402f282cff9",
+      "kurmanci_sha256": "2cad84964f66ce1d4bf144528d19d7e588541590cdb70309a577357e91e79f7b",
+      "english_preview": "### 1.1. Three different questions about one harm",
+      "kurmanci_preview": "### 1.1. Sê pirsên cuda derbarê heman ziyanê de"
+    },
+    {
+      "block": 10,
+      "kind": "paragraph",
+      "english_sha256": "3acee8c2c82e75b7a1a4ce390fefd4f9d734caa7471f4721ee0497530b6050e2",
+      "kurmanci_sha256": "91f58d478948aa057e0739f7803e4adcb76aba3d4bec9c29efa4e1ffd75dd43b",
+      "english_preview": "The fact that someone has suffered a serious loss does not simultaneously explain its cause, someone's moral fault and why the los",
+      "kurmanci_preview": "Rastiya ku kesekî windahiyeke giran dîtiye, di heman demê de sedema wê, sûcê ahlakî yê kesekî û çima destûr hatiye dayîn ku ew win"
+    },
+    {
+      "block": 11,
+      "kind": "paragraph",
+      "english_sha256": "79df63a3c882513df56d616bd937a7445314890c4757d3dc251c7ae8aceb8aea",
+      "kurmanci_sha256": "810a9900831f08194f45c264ad29453b9ff4df99faa5aa1623ab9fb58955b038",
+      "english_preview": "The research question concerns the scope within which an interpretation of evil as contraction and misdirection can be defended ac",
+      "kurmanci_preview": "Pirsa lêkolînê ew e ku şirovekirina xerabiyê wek tengbûn û arasteya şaş di van qadan de heta ku derê dikare bê parastin. Daxuyaniy"
+    },
+    {
+      "block": 12,
+      "kind": "paragraph",
+      "english_sha256": "268968b9913a16c2483f38af6acd8bd6d03f38aa5b44f238ec6649ef198d999a",
+      "kurmanci_sha256": "af738786d140f20a8568699c504bccdff8cb295f90a6562851e3b988cb3fb5fa",
+      "english_preview": "The contribution is neither a general theory of action attribution nor a proof of all divine attributes. It asks how much of the p",
+      "kurmanci_preview": "Beşdariya vê gotarê ne teoriya giştî ya nisbetdana kiryaran e, ne jî delîla hemû sifetên îlahî. Ew dipirse, tewra piştî ku nisbetd"
+    },
+    {
+      "block": 13,
+      "kind": "heading",
+      "english_sha256": "0552b98341ae8fdb872b7afc22aa847ade9c1a04e253ebacf6681c3a1a51131c",
+      "kurmanci_sha256": "0178dd57801709304ca99b0172b196f4f9edc0e075cccdfc9560306218aa1adc",
+      "english_preview": "### 1.2. Procedure and kinds of justification",
+      "kurmanci_preview": "### 1.2. Pêvajo û cûreyên gerekçedarkirinê"
+    },
+    {
+      "block": 14,
+      "kind": "paragraph",
+      "english_sha256": "0de12889d82961199c7bfc212913c6f10dae618cd4d8eac9ebecd184232ba4f1",
+      "kurmanci_sha256": "bc583263cccd1b281deaac8e6be8911816b15a71646bbc363dba04e0328522ff",
+      "english_preview": "Conceptual analysis examines the use of the same word for different claims. Counterexamples construct circumstances in which a pre",
+      "kurmanci_preview": "Analîza têgehî bikaranîna heman peyvê ji bo daxuyaniyên cuda dinirxîne. Mînakên dijber mercên wisa ava dikin ku pêşdarazek rast e "
+    },
+    {
+      "block": 15,
+      "kind": "paragraph",
+      "english_sha256": "1f0899f2d1fe74bb3312c16660294cda7389cdf02e3f7d7d1a3141d69f3a5577",
+      "kurmanci_sha256": "063cb7e495b6153b4df43ac1b1ba807c1eb28ab18781120eef1234258c5ecb21",
+      "english_preview": "Constitutive ontological and theological premises are starting commitments. Normative premises identify goods that ought to be pro",
+      "kurmanci_preview": "Pêşdarazên ontolojîk û teolojîk ên damezrîner pabendiyên destpêkê ne. Pêşdarazên normatîf başiyên ku divê bên parastin diyar dikin"
+    },
+    {
+      "block": 16,
+      "kind": "heading",
+      "english_sha256": "6497f63a63622669740c268fbc45b441b5435c440806ccd83a59f81cb432f219",
+      "kurmanci_sha256": "5492f28b839bd4807efed055aabbfb217c9ab12ec065b7964e97907a6c26a352",
+      "english_preview": "## 2. Constitutive framework: formation, agency and judgment",
+      "kurmanci_preview": "## 2. Çarçoveya damezrîner: pêkhatin, kirdekarî û hukm"
+    },
+    {
+      "block": 17,
+      "kind": "heading",
+      "english_sha256": "3f6c6caa62b06b478135fe9b99a2e5bc407333e8c4d90f1b9a914c720a69b079",
+      "kurmanci_sha256": "3ce51f303201c92af97da235c82b5ca7d411e9696dbdf9fe1760eb2fe32c5f2b",
+      "english_preview": "### 2.1. Ehad, created beings and two levels of judgment",
+      "kurmanci_preview": "### 2.1. Ehad, hebûnên afirandî û du astên hukmê"
+    },
+    {
+      "block": 18,
+      "kind": "paragraph",
+      "english_sha256": "ffd0e0c803e2b52937140f133c5a692266d16c4e4d9d539868d4e56b65aeec69",
+      "kurmanci_sha256": "9ae2863f74643784b5fddb2f2380fa89d0e285f3ad737e17e0a73954310e0579",
+      "english_preview": "In Hebûn ontology, Ehad is uncreated constitutive being and the source of judgment. Created beings do not combine to produce Ehad.",
+      "kurmanci_preview": "Di ontolojiya Hebûnê de, Ehad hebûna damezrîner a neafirandî û çavkaniya hukmê ye. Hebûnên afirandî bi hev re nabin Ehad. Tek navê"
+    },
+    {
+      "block": 19,
+      "kind": "paragraph",
+      "english_sha256": "aae9b2615a5072dd0c5f6e4e6085dafba85aad336589d0d55ec302f464530dbc",
+      "kurmanci_sha256": "ec6f794d287699fd9878f10653ad52f2c92936957455c644e7c32bb47d90bbd1",
+      "english_preview": "Zanabûn addresses knowledge and reasoned assessment; Rasterast addresses reading, tracing, criticism, evaluation and correction. A",
+      "kurmanci_preview": "Zanabûn zanîn û nirxandina bi gerekçe digire dest; Rasterast xwendin, şopandin, rexne, nirxandin û sererastkirinê digire dest. Huk"
+    },
+    {
+      "block": 20,
+      "kind": "heading",
+      "english_sha256": "69057be4e10c2051f6da0a932f30b6766b68c2a980aa21278cf61ceb53f8e926",
+      "kurmanci_sha256": "be3708cdaeee76626a5c641f8be6de28c16be67e977bdb7320864c029a54f969",
+      "english_preview": "### 2.2. Natural and volitional morality",
+      "kurmanci_preview": "### 2.2. Ahlaka fitrî û ya îradî"
+    },
+    {
+      "block": 21,
+      "kind": "paragraph",
+      "english_sha256": "8634df3fd5043dde2c636f74c83aaa07f2fe3609d5ce13a60e68555853c790df",
+      "kurmanci_sha256": "cedf99ef3707d86a3efb2dc9487cbc5b4cca0fd3f8dc90a411dd4b65ab41b539",
+      "english_preview": "Natural morality concerns the integrated formation and functioning of physics, biology and mind. Volitional morality arises in hum",
+      "kurmanci_preview": "Ahlaka fitrî pêkhatin û xebitîna yekgirtî ya fizîk, biyolojî û zihinê digire dest. Ahlaka îradî di arastebûna mirovî de bi yekîtiy"
+    },
+    {
+      "block": 22,
+      "kind": "paragraph",
+      "english_sha256": "a52308f32068769683d739e36e58b1b7e11378660e95f3ecafba95f4fcea2d7d",
+      "kurmanci_sha256": "792fb1f4ec99e2ba81c1770745a36baf9803f3448b8c74f965f3825f4c3ef8bb",
+      "english_preview": "Calling natural order morality does not make every natural effect a human moral choice. A physical process producing a result diff",
+      "kurmanci_preview": "Navkirina rêza xwezayî bi ahlakê her bandoreke xwezayî nake hilbijartineke ahlakî ya mirovî. Pêvajoyeke fizîkî ku encamekê çêdike "
+    },
+    {
+      "block": 23,
+      "kind": "heading",
+      "english_sha256": "b7a007828a5c77f6184f7d7702db3c1251219869863d783564832bb5f1a34e53",
+      "kurmanci_sha256": "edd8670d95b2d0076eadff235e715db9dd110672c389a2c2f8df09ce4881951a",
+      "english_preview": "### 2.3. Continuity and final judgment",
+      "kurmanci_preview": "### 2.3. Berdewamî û hukmê dawî"
+    },
+    {
+      "block": 24,
+      "kind": "paragraph",
+      "english_sha256": "dfab4d403f3c106d3ef71fa2b930469e1a1b8e1946df5b161676ebe985761be1",
+      "kurmanci_sha256": "615edff9bec452aa27e9adc93e165f22e101eade7017d3639ca5c8991ef3d049",
+      "english_preview": "Linear development concerns new understanding and capability; circular development concerns outcomes returning to inform knowledge",
+      "kurmanci_preview": "Pêşketina xêzî têgihiştin û şiyana nû digire dest; pêşketina çerxî vegerîna encaman bo zanîn û kiryarê digire dest da ku parastin "
+    },
+    {
+      "block": 25,
+      "kind": "paragraph",
+      "english_sha256": "a7be1057dd1e29a0ef20e9ce3a539852ecc012602c8882a8c00c05c3a175fb91",
+      "kurmanci_sha256": "047bd2bc6409492f4daaad205b383c802d6c3c24f42d1678ebe68a65c5400943",
+      "english_preview": "Death, barzakh, resurrection and the hereafter retain their meanings within the constitutive faith framework. Heaven and hell are ",
+      "kurmanci_preview": "Mirin, berzex, vejîn û axiret di çarçoveya baweriya damezrîner de wateyên xwe diparêzin. Bihuşt û dojeh tenê nabin navên rewşên de"
+    },
+    {
+      "block": 26,
+      "kind": "heading",
+      "english_sha256": "bb3792df2a3e55c981318a56a129b0274bb0e423ada8e8561b3698a3b61b15da",
+      "kurmanci_sha256": "c53a027794897877fc494d1ff0109f9245a77f2860ecb9b7056684944cbda01e",
+      "english_preview": "## 3. Harm, moral evil and contraction",
+      "kurmanci_preview": "## 3. Ziyan, xerabiya ahlakî û tengbûn"
+    },
+    {
+      "block": 27,
+      "kind": "heading",
+      "english_sha256": "6a0b1178ab32432e250c392a8ec1e8398b9da5a822f52fb4ce38487e09f6b584",
+      "kurmanci_sha256": "84730b92b3811f511a2932be9a127a4e00aaccd842afb82f8a27a2b5a52bb228",
+      "english_preview": "### 3.1. Real loss without an independent evil substance",
+      "kurmanci_preview": "### 3.1. Windahiya rastîn bêyî cewhereke serbixwe ya xerabiyê"
+    },
+    {
+      "block": 28,
+      "kind": "paragraph",
+      "english_sha256": "4a7e63696df720b4a600d2b76addeaa580b3e8578f81eefe1bc302046a99e41b",
+      "kurmanci_sha256": "d57573152cfd40449461d013f2366551939f379ff891d097698dad731406d2b0",
+      "english_preview": "To deny that evil is an independent being or an equally opposed power is not to deny the reality of pain and loss. A destroyed she",
+      "kurmanci_preview": "Redkirina ku xerabî hebûneke serbixwe an hêzeke dijber a wekhev e, redkirina rastiya êş û windahiyê nîne. Stargeheke hilweşandî, b"
+    },
+    {
+      "block": 29,
+      "kind": "paragraph",
+      "english_sha256": "aa9c2b155691e03b1c154d2ce8d47df485608b07ae13f1c6aafadd71130f7743",
+      "kurmanci_sha256": "8514d9d4776fcfd88f76ff76d35bc918eeea4dbc3d5351b37b3d0167a9cb834f",
+      "english_preview": "For contraction to do explanatory work, what contracts must be specified. Renaming every bad event is insufficient. Without a prot",
+      "kurmanci_preview": "Ji bo ku tengbûn karê ravekirinê bike, divê tiştê ku teng dibe bê diyarkirin. Tenê navê her bûyereke xirab guherandin têr nake. Bê"
+    },
+    {
+      "block": 30,
+      "kind": "heading",
+      "english_sha256": "a7195ec75ecf3959a64c0ec2dc0d8695b785ce7393ad412003f6ca86287bcf77",
+      "kurmanci_sha256": "a7405856b258396a21055a5d87867c276403a3c8a242ea24623d5d3ed07c3ffe",
+      "english_preview": "### 3.2. Protected opportunities and a partial ordering",
+      "kurmanci_preview": "### 3.2. Derfetên parastî û rêzbendiyeke qismî"
+    },
+    {
+      "block": 31,
+      "kind": "paragraph",
+      "english_sha256": "be51d7ca69a973136a0daed153c731d0c7654ecf95271243967a8367e28eaa91",
+      "kurmanci_sha256": "f4e6642d7a5d632e5950cf67d2cd14c2f0b7661c5a77ea4b0d7f7ab49b867f65",
+      "english_preview": "Consider three justified protection targets for a person in a particular context: safe shelter, reasoned participation in speech a",
+      "kurmanci_preview": "Ji bo kesekî di çarçoveyeke taybet de sê armancên parastinê yên gerekçedar bifikirin: stargeha ewle, beşdariya bi gerekçe di axaft"
+    },
+    {
+      "block": 32,
+      "kind": "equation",
+      "english_sha256": "d6f55912e57590d8d7b8a32a66a7a0e7ca130aad23c456ab40132e1967a1e6c8",
+      "kurmanci_sha256": "d6f55912e57590d8d7b8a32a66a7a0e7ca130aad23c456ab40132e1967a1e6c8",
+      "english_preview": "`D(x,y) ⇔ (for every i, y_i ≤ x_i) and (for at least one i, y_i < x_i).` (1)",
+      "kurmanci_preview": "`D(x,y) ⇔ (for every i, y_i ≤ x_i) and (for at least one i, y_i < x_i).` (1)"
+    },
+    {
+      "block": 33,
+      "kind": "paragraph",
+      "english_sha256": "278355ec1b2f23be4763c76ade83824e7f6ee4964f50b49c396b6f8d10b37375",
+      "kurmanci_sha256": "f7733ef8920a1cf03a76ea7fd27431c9be1dd972edf25e2835f8aaa22294341a",
+      "english_preview": "This relation does not order every change. If one component improves while another deteriorates, justification is needed for decid",
+      "kurmanci_preview": "Ev têkilî hemû guherînan rêz nake. Heke pêkhateyek baştir bibe lê ya din xirabtir bibe, ji bo biryardayîna ku qezencek dikare wind"
+    },
+    {
+      "block": 34,
+      "kind": "heading",
+      "english_sha256": "f51719c06a072a896a81534b8d29dc7122220ebc0bd68795e99f20bf50de7b4e",
+      "kurmanci_sha256": "47b938234c681bf9e4f8d602d70e86b94e634c6acedc5ecd051afbad0c7a3cc9",
+      "english_preview": "### 3.3. Moral agents, natural origins and combined histories",
+      "kurmanci_preview": "### 3.3. Kirdeyên ahlakî, rehên xwezayî û dîrokên tevlihev"
+    },
+    {
+      "block": 35,
+      "kind": "paragraph",
+      "english_sha256": "04c875d9b182e6b2fb8ad3a70efab0ce41e38e2f07e845db8e6c109115b260a5",
+      "kurmanci_sha256": "44e376bbdc2197d91bbe4959fe86573b87d84fa958a5d9fb21cefd23f59f2e4e",
+      "english_preview": "Natural harm here denotes loss that can occur without establishing a particular person's wrongful choice; it is distinguished from",
+      "kurmanci_preview": "Li vir ziyana xwezayî windahiya ku dikare bêyî îspatkirina hilbijartina şaş a kesekî taybet pêk bê bi nav dike; ew ji sûcê ahlakî "
+    },
+    {
+      "block": 36,
+      "kind": "table",
+      "english_sha256": "ab0d2427d99883c25638c479df9927320f1534366ee4cffea1a6e3e282dcd8a4",
+      "kurmanci_sha256": "3ac32b00ea2292eb76b9a80e76254e17456d920d1ff69d56d2ca24a9b9738019",
+      "english_preview": "| Inquiry | Central question | What it does not establish by itself |",
+      "kurmanci_preview": "| Lêpirsîn | Pirsa navendî | Ya ku ew bi serê xwe îspat nake |"
+    },
+    {
+      "block": 37,
+      "kind": "paragraph",
+      "english_sha256": "07fbda6eb9fe6f5f53c0bceefc6c862dd989855d9a1e05053c95aa47df9a4ece",
+      "kurmanci_sha256": "9c5197c1aefca668c8736c8a3b0a973c01074095331be422aac26e83771f88e0",
+      "english_preview": "Failure to take precautions against a natural threat may merit separate investigation under some conditions. It does not mean that",
+      "kurmanci_preview": "Negirtina tedbîran li dijî gefeke xwezayî dikare di hin mercan de lêkolîneke cuda bixwaze. Ev nayê wateya ku mirovekî gef afirandi"
+    },
+    {
+      "block": 38,
+      "kind": "heading",
+      "english_sha256": "93f0e750dba3d72682d619e40087ff3ecd8df3061430558477412ffd8d0ebb7c",
+      "kurmanci_sha256": "bf1aa805f0a86526862160c71928c5c5f752863110d16c931e68504282162c7c",
+      "english_preview": "## 4. Voluntary misdirection and the limits of attribution",
+      "kurmanci_preview": "## 4. Arasteya şaş a bi îrade û sînorên nisbetdanê"
+    },
+    {
+      "block": 39,
+      "kind": "heading",
+      "english_sha256": "95dcf3e1e7002cecdce6ad67a0809a51a1e4d2efd5ee6c245586625d4a8790a6",
+      "kurmanci_sha256": "e2b9e817c154f9476718a835580f0bec0858c7754067c3eb9524707a72d13098",
+      "english_preview": "### 4.1. Possibility, choice and actual outcome",
+      "kurmanci_preview": "### 4.1. Mimkûnbûn, hilbijartin û encama rastîn"
+    },
+    {
+      "block": 40,
+      "kind": "paragraph",
+      "english_sha256": "7c783478d4f5b0c6323ce908b183e2532b5bb754675e93ad33d0e89850fc1c72",
+      "kurmanci_sha256": "741e8b4f3d81c6523197e9aca80c9fed8d64407b10e3f1e8bdd3ba6d464a5bcf",
+      "english_preview": "Freedom is treated here as the capacity to give meaningful direction, not as lawlessness or randomness. The possibility of a wrong",
+      "kurmanci_preview": "Li vir azadî wek şiyana dayîna arasteyeke biwate tê girtin, ne wek bêqanûnî an tesaduf. Mimkûnbûna hilbijartineke şaş îspat nake k"
+    },
+    {
+      "block": 41,
+      "kind": "paragraph",
+      "english_sha256": "f66c9ac854624b283369905ee780412f8280070311f2aa2019cfd3408f5a7afc",
+      "kurmanci_sha256": "658e185bfeb88a872a25c95c624888b1b8620ec40b6dc8b43cb8bff3d6cc5c7a",
+      "english_preview": "A person's causal participation in a movement is also insufficient for moral fault. Knowledge, effective capacity, intention and t",
+      "kurmanci_preview": "Beşdariya sedemî ya kesekî di tevgerê de jî ji bo sûcê ahlakî têr nake. Zanîn, şiyana bandordar, niyet û norma ku tê îdiakirin hat"
+    },
+    {
+      "block": 42,
+      "kind": "heading",
+      "english_sha256": "bd694bfa511cefaad006d23621a107bcd2a1ddee02421570ae79413b2260f91a",
+      "kurmanci_sha256": "d8b8cee71a0c8080da5435b17f5e68ff0a0208e8f78471b56eab3946b55559e2",
+      "english_preview": "### 4.2. Omission, ignorance and the need for support",
+      "kurmanci_preview": "### 4.2. Nekirin, nezanîn û hewcedariya piştgiriyê"
+    },
+    {
+      "block": 43,
+      "kind": "paragraph",
+      "english_sha256": "1f45c14d598ee8c7b8f0fea929d82564162160b9b2265e8f6d91ec447ec11ff3",
+      "kurmanci_sha256": "50405b74d3c576e364761819023611a7c29857f067deba035e35b928bb73fba7",
+      "english_preview": "An omission claim must establish that a particular response was feasible for that person and a justified duty. Usable knowledge of",
+      "kurmanci_preview": "Îdiaya nekirinê divê îspat bike ku bersiveke taybet ji bo wî kesî mimkûn û erkekî gerekçedar bûye. Zanîna bikêrhatî ya metirsiyê, "
+    },
+    {
+      "block": 44,
+      "kind": "paragraph",
+      "english_sha256": "7d76e72473a6130ff9dcf759ccd39a8840ed88acf4f1f1de975b7144c7500195",
+      "kurmanci_sha256": "bce38bb1e7257d4709cfa4744dc10b16c9379c8eaac026c83fd1dae00bd939e5",
+      "english_preview": "An investigation of responsibility cannot be made the sole prerequisite for assistance. Given an explicit protective norm, a real ",
+      "kurmanci_preview": "Lêkolîna berpirsiyariyê nikare bibe tekane şertê pêşîn ê alîkariyê. Bi norma parastinê ya eşkere, hewcedariyeke rastîn û piştgiriy"
+    },
+    {
+      "block": 45,
+      "kind": "heading",
+      "english_sha256": "587f1f5f66310a3290ce07657bd09d7551ee59292a42afb1b6f447d14440e604",
+      "kurmanci_sha256": "39653f847eafe162eea5d9800b1b4e5a6e199cc8cbe29451428c30e4e403c7f2",
+      "english_preview": "### 4.3. A single act and cumulative deterioration",
+      "kurmanci_preview": "### 4.3. Kiryareke yekane û xirabbûna kombûyî"
+    },
+    {
+      "block": 46,
+      "kind": "paragraph",
+      "english_sha256": "ee85618e89ea825f468b770f606e42530b5e00181fa8f9d36b84e66d10571058",
+      "kurmanci_sha256": "772ba61e8d2bdaf8e0b2625131f3da049d13c337800ed67919e2d48aea252a0f",
+      "english_preview": "Wrongful orientation can become normalized through repetition and habit, producing lasting damage to relationships. This is a proc",
+      "kurmanci_preview": "Arasteya neheq dikare bi dubarebûn û adetê asayî bibe û zirareke domdar bide têkiliyan. Ev pêşniyara pêvajoyekê ye ku ji lêkolînê "
+    },
+    {
+      "block": 47,
+      "kind": "heading",
+      "english_sha256": "54549e184a0c87f7060bf00e26d3b8e8f0fb3bf5b88ddda949b936188724d0f0",
+      "kurmanci_sha256": "45ab939f12f91000cfb792cc24054910000d31bfa26c68a5467b6c671d6dfda8",
+      "english_preview": "## 5. Restricted formal analysis",
+      "kurmanci_preview": "## 5. Analîza formel a sînorkirî"
+    },
+    {
+      "block": 48,
+      "kind": "heading",
+      "english_sha256": "1f22a655f2de96dd44a366ab696adb86a70e83d3806167541d2327719dac7cb3",
+      "kurmanci_sha256": "30660ac8deb61d6179a7f8508d7185fd486854d9f145986b5886cd8c5cb77ba2",
+      "english_preview": "### 5.1. Rules and meanings of the variables",
+      "kurmanci_preview": "### 5.1. Rêzik û wateyên guherbaran"
+    },
+    {
+      "block": 49,
+      "kind": "paragraph",
+      "english_sha256": "171fcf2a0a54bf5b1b945dd953ad74363c3e49c3ebec70b898b7e06a48907d01",
+      "kurmanci_sha256": "a5c89db79eacc951f02a3a090a56527d93174034e07f221eb2cea5bc404daa97",
+      "english_preview": "The first model constructs a binary threat and protection structure for a specified loss target. Every variable takes value 0 or 1",
+      "kurmanci_preview": "Modela yekem ji bo armanceke diyarkirî ya windahiyê avahiyeke du nirxî ya gef û parastinê ava dike. Her guherbar nirxa 0 an 1 digi"
+    },
+    {
+      "block": 50,
+      "kind": "table",
+      "english_sha256": "d722fe2462a9b869035ba99db64f6dfb93ff0692463af916fd71bd7863d1eb43",
+      "kurmanci_sha256": "963ecff7339928025baf492c4ae8fbcdfd1c0757ba0854e1998501528c6dbc9e",
+      "english_preview": "| Symbol | Meaning in the model | Scope condition |",
+      "kurmanci_preview": "| Sembol | Wateya di modelê de | Şertê sînorê |"
+    },
+    {
+      "block": 51,
+      "kind": "paragraph",
+      "english_sha256": "eec0254f573d2aec5ee273a71d30f154c43c7188f1b7f6026fdfe938cd8d1d8b",
+      "kurmanci_sha256": "dca4103f8b6954102ab15986ee4d0b20e817b37b2895247d8ca9e9fe1b24d7bb",
+      "english_preview": "H denotes harm, B_a restricted grounds for attributing the direct action, and B_p grounds concerning an omission in relation to re",
+      "kurmanci_preview": "H ziyanê, B_a bingehên sînorkirî yên nisbetdana kiryara rasterast, û B_p bingehên derbarê nekirinê de li gor ziyana pêkhatî diyar "
+    },
+    {
+      "block": 52,
+      "kind": "equation",
+      "english_sha256": "24c24872d3cfba16501087947b15517cce706b8a014f9347cb8c9d4ca88f278b",
+      "kurmanci_sha256": "24c24872d3cfba16501087947b15517cce706b8a014f9347cb8c9d4ca88f278b",
+      "english_preview": "`H = (n ∨ a) ∧ ¬(p ∧ f).` (2)",
+      "kurmanci_preview": "`H = (n ∨ a) ∧ ¬(p ∧ f).` (2)"
+    },
+    {
+      "block": 53,
+      "kind": "equation",
+      "english_sha256": "e6797b951d1ded551e16bd7e0380f6fdd62c356aa794841830f5e90b72ff3efc",
+      "kurmanci_sha256": "e6797b951d1ded551e16bd7e0380f6fdd62c356aa794841830f5e90b72ff3efc",
+      "english_preview": "`B_a = a ∧ k ∧ u ∧ v.` (3)",
+      "kurmanci_preview": "`B_a = a ∧ k ∧ u ∧ v.` (3)"
+    },
+    {
+      "block": 54,
+      "kind": "equation",
+      "english_sha256": "7ae818590be63ac1730fb051a91aa4e94c558a50101563fe2ccc519c3999e939",
+      "kurmanci_sha256": "7ae818590be63ac1730fb051a91aa4e94c558a50101563fe2ccc519c3999e939",
+      "english_preview": "`B_p = H ∧ j ∧ f ∧ d ∧ ¬p;   B = B_a ∨ B_p.` (4)",
+      "kurmanci_preview": "`B_p = H ∧ j ∧ f ∧ d ∧ ¬p;   B = B_a ∨ B_p.` (4)"
+    },
+    {
+      "block": 55,
+      "kind": "paragraph",
+      "english_sha256": "bad7ad93b407c8b9cee842d70089c4409291cb22bddd80a319072d983cef756d",
+      "kurmanci_sha256": "e4abb383fa70deb5161987197ace07f92207faedc1f20f00fbd1db0d5ff2f472",
+      "english_preview": "B does not measure a real person's complete moral fault or final accountability. It indicates the presence of either declared grou",
+      "kurmanci_preview": "B sûcê ahlakî yê tevahî an hesabdayîna dawî ya kesekî rastîn napîve. Ew hebûna yek ji her du bingehên diyarkirî di vê modelê de nî"
+    },
+    {
+      "block": 56,
+      "kind": "heading",
+      "english_sha256": "0795d25ef4388f4068527c55c5ecb2beeb07a6f07c2f35bba7f1d8943a91e70f",
+      "kurmanci_sha256": "eb69ca881fc66c3d6d441410c7b818f89f2dac85a4af819b28c48a5c696266b3",
+      "english_preview": "### 5.2. First result: harm does not entail attribution grounds",
+      "kurmanci_preview": "### 5.2. Encama yekem: ji ziyanê bingehên nisbetdanê dernakevin"
+    },
+    {
+      "block": 57,
+      "kind": "paragraph",
+      "english_sha256": "92b6985a7bc77fac16088ba49ba118a87215803df786166a0e6a772753922b7b",
+      "kurmanci_sha256": "ac267084445eb908de32a367b669b24a7181862a4909fc7916d4d060e9d58a28",
+      "english_preview": "Let n=1, a=0, p=0 and f=0, with the relevant knowledge and duty inputs also 0. Equation (2) gives H=1. Without intervention B_a=0;",
+      "kurmanci_preview": "Bila n=1, a=0, p=0 û f=0 bin, û ketanên têkildar ên zanîn û erkê jî 0 bin. Wekheviya (2) H=1 dide. Bê destwerdanê B_a=0; bê parast"
+    },
+    {
+      "block": 58,
+      "kind": "paragraph",
+      "english_sha256": "d6a26a5d6c9368a1f8bd2a6b7159e768b9537c60fa2a75e5129eacfcd23554da",
+      "kurmanci_sha256": "af767f832b52befb6e3bac3645328bc782136078f37e5e10183704fdd0190357",
+      "english_preview": "This counterexample shows that harm alone does not require either of the model's two grounds of attribution. It is not a general m",
+      "kurmanci_preview": "Ev mînaka dijber nîşan dide ku ziyan bi serê xwe yek ji her du bingehên nisbetdanê yên modelê pêwîst nake. Ev ne delîleke metafîzî"
+    },
+    {
+      "block": 59,
+      "kind": "heading",
+      "english_sha256": "8523d2cf9d3d558846066efcc26c1fcd6fda505e33bbcb524677ee7b86a0e16e",
+      "kurmanci_sha256": "82a5c14a7932d31ee20bb58a35d3baeda17d8ee4a7abaf44ebe99810cd5ee302",
+      "english_preview": "### 5.3. Second result: an initiating cause differs from precautionary responsibility",
+      "kurmanci_preview": "### 5.3. Encama duyem: sedema destpêker ji berpirsiyariya tedbîrê cuda ye"
+    },
+    {
+      "block": 60,
+      "kind": "paragraph",
+      "english_sha256": "93531922d5ab6c99a42321f19bb003b44e7ba4eb7bb03f8b683edd97a5683a88",
+      "kurmanci_sha256": "adb11afc50b7c5b994e5469d8f631243faea21e334e3159ae9773c8e0956be7a",
+      "english_preview": "Now let n=1, a=0, p=0, f=1, j=1 and d=1. We obtain H=1 and B_p=1. The threat begins outside human agency, but failure to perform a",
+      "kurmanci_preview": "Niha bila n=1, a=0, p=0, f=1, j=1 û d=1 bin. Em H=1 û B_p=1 bi dest dixin. Gef li derveyî kirdekariya mirovî dest pê dike, lê pêk "
+    },
+    {
+      "block": 61,
+      "kind": "paragraph",
+      "english_sha256": "90fdd7cd658f9c2d2722154e4ce3cbbea22959ef07297eef61665d4b6b45f723",
+      "kurmanci_sha256": "d3dad72ba9ccbf1697de7e558565da0bcccc210525c76bc65442a40a9515f0c9",
+      "english_preview": "This result does not mean that identifying a natural threat removes every human responsibility. Nor can omission grounds be transf",
+      "kurmanci_preview": "Ev encam nayê wateya ku diyarkirina gefeke xwezayî hemû berpirsiyariya mirovî ji holê radike. Bingehên nekirinê jî nikarin bên veg"
+    },
+    {
+      "block": 62,
+      "kind": "heading",
+      "english_sha256": "d0ace0b61cad74061d79a32086c2c5e49fb0d1cf01c1fe1bd02959e0ecb2a9b7",
+      "kurmanci_sha256": "4ba8f7acbe0baf3e6fe6d8e6289e528fdff34a0c6bf75cb6c10401f2e07cfdfb",
+      "english_preview": "### 5.4. Third result: actual harm is not a necessary consequence of wrongful orientation",
+      "kurmanci_preview": "### 5.4. Encama sêyem: ziyana rastîn encama pêwîst a arasteya neheq nîne"
+    },
+    {
+      "block": 63,
+      "kind": "paragraph",
+      "english_sha256": "0947576217cbab41d4328556ff1d5a487d0085b48e0bbbb79eab970dc8e80f58",
+      "kurmanci_sha256": "47fdcf59e8019f07ab7bd5b50811ef8d4efc81fe87b0a34e578cb80576b183d2",
+      "english_preview": "Let a=1, k=u=v=1 and p=f=1. Here B_a=1 while H=0: protection has prevented the intervention from producing loss. The model shows t",
+      "kurmanci_preview": "Bila a=1, k=u=v=1 û p=f=1 bin. Li vir B_a=1 e lê H=0: parastinê nehîştiye destwerdan windahî çêbike. Model nîşan dide ku parastina"
+    },
+    {
+      "block": 64,
+      "kind": "paragraph",
+      "english_sha256": "d711f432054d7be1ca28434236a9cb82b59e62ad8c0f761df04ea8c3f343110a",
+      "kurmanci_sha256": "622a45081da74f72a0602d9b7edaa0e9244eef4344a30060283f5d6585b4689f",
+      "english_preview": "For fixed n and a, applying protection cannot increase H, because it can only change the factor ¬(p∧f) in equation (2). This resul",
+      "kurmanci_preview": "Ji bo n û a yên sabît, sepandina parastinê nikare H zêde bike, ji ber ku ew di wekheviya (2) de tenê dikare faktorê ¬(p∧f) biguher"
+    },
+    {
+      "block": 65,
+      "kind": "heading",
+      "english_sha256": "0a78145cfef18588a5e1e24d4be252d7366bfd3de7c83724d7c501777e8416fd",
+      "kurmanci_sha256": "eabaeb663c9001c2d4770549693aeedf32069869b4c653d203ac1877e4ba2623",
+      "english_preview": "### 5.5. Finite verification and the ordering result",
+      "kurmanci_preview": "### 5.5. Verastkirina bi dawî û encama rêzbendiyê"
+    },
+    {
+      "block": 66,
+      "kind": "paragraph",
+      "english_sha256": "4f748bddd18ae145dcaf5e1f89833b7a50a751d0a13e4edb586b1ba45649127d",
+      "kurmanci_sha256": "40378d8feaedfff07a1d16e53dabba798cb67f108ddf9f45dafccac0648884b7",
+      "english_preview": "Among the 512 valuations of nine binary variables, 288 satisfy H=1. Of these, 242 have B=0. Eight structures have B=1 while H=0. A",
+      "kurmanci_preview": "Di nav 512 nirxandinên neh guherbarên du nirxî de, 288 rewş H=1 pêk tînin. Ji van, 242 B=0 hene. Heşt avahî B=1 û H=0 hene. Di nav"
+    },
+    {
+      "block": 67,
+      "kind": "paragraph",
+      "english_sha256": "eb368b4ec8edc91768ee3a0b9cdd5ba8416d4de4b16030832d48d3dc7f313396",
+      "kurmanci_sha256": "1ae2e9f9b1bf06605405085bd6256397f6cf714bc2fa005102353ea13a146182",
+      "english_preview": "For equation (1), three levels on each of three components yield 27 states and 729 ordered state pairs. Each component has six pai",
+      "kurmanci_preview": "Ji bo wekheviya (1), sê ast li ser her yek ji sê pêkhateyan 27 rewş û 729 cotên rêzkirî yên rewşê didin. Her pêkhate şeş cot hene "
+    },
+    {
+      "block": 68,
+      "kind": "heading",
+      "english_sha256": "02e69410775ad7954fb4ea1704867eda269978b23d0cda560590e58e6760e7f8",
+      "kurmanci_sha256": "fc13d75d7d2d1d996fe65070ed33983d2cea37a03129772d21f702ffb61f5f46",
+      "english_preview": "## 6. Comparison with selected primary texts",
+      "kurmanci_preview": "## 6. Berawirdkirin bi nivîsên bingehîn ên bijartî re"
+    },
+    {
+      "block": 69,
+      "kind": "heading",
+      "english_sha256": "7cc81b0c7da6d2bf3a6995e127d2c1250bcf0c0f451905938bd2eec70ab314d7",
+      "kurmanci_sha256": "b37865472544a1b40b1eccf3bfeccf2a60152cb04754bd8bd1312502b73d5912",
+      "english_preview": "### 6.1. Privation and explanatory obligations",
+      "kurmanci_preview": "### 6.1. Bêparmayîn û erkên ravekirinê"
+    },
+    {
+      "block": 70,
+      "kind": "paragraph",
+      "english_sha256": "e78b8a2a8489d25254768965f8e119e3d3813531c1d25799e128fe84fd358d1b",
+      "kurmanci_sha256": "f3a0c9b2bb04ec1df8919b64f71ede24e37315dd6d47d1d4c9bbc65b735e0c7a",
+      "english_preview": "In *Summa Theologiae* I, question 48, articles 1–3, Aquinas treats evil as privation of good rather than an independent nature, di",
+      "kurmanci_preview": "Di *Summa Theologiae* I, pirsa 48, beşên 1–3 de, Aquinas xerabiyê wek bêparmayîna ji başiyê digire dest, ne wek xwezayeke serbixwe"
+    },
+    {
+      "block": 71,
+      "kind": "heading",
+      "english_sha256": "dffd1e65add547a3ef57228a1b3ce71bf7af5d12af0354fd212c645bbd0ee33a",
+      "kurmanci_sha256": "e886874a17ce99a9397f51c1e353144383ed49b216804ee9d060c6df91240bf7",
+      "english_preview": "### 6.2. The freedom defense and an objection",
+      "kurmanci_preview": "### 6.2. Parastina azadiyê û îtirazek"
+    },
+    {
+      "block": 72,
+      "kind": "paragraph",
+      "english_sha256": "31ed4fbc321e62bcfc1b74f99c8457bd576261a89c432061c5b6171d6c466c25",
+      "kurmanci_sha256": "7d29e2f36564d12a5cf83025eabf79e7b24e7126941042aa8e133414dbfa8b39",
+      "english_preview": "Mackie challenges the freedom explanation by asking why free beings could not choose rightly on every occasion. Moving from the ca",
+      "kurmanci_preview": "Mackie bi vê pirsê ravekirina azadiyê dixe ber îtirazê: çima hebûnên azad nikaribûn her carê ya rast hilbijêrin? Ji şiyana kirina "
+    },
+    {
+      "block": 73,
+      "kind": "paragraph",
+      "english_sha256": "7bc397ea3f59657b22e41588aa8c14d8c17dceef3559dfa230ec58616837d1e4",
+      "kurmanci_sha256": "136b412bfba67f81263d193dac0e3af77ae3a95d6dcb95d11c57a0bb6282c61a",
+      "english_preview": "Plantinga's selected passage centers morally significant freedom and the possibility of wrongdoing. What is retained here is the d",
+      "kurmanci_preview": "Perçeya bijartî ya Plantinga azadiya bi wateya ahlakî û mimkûnbûna şaşkirinê dixe navendê. Ya ku li vir tê parastin cudahiya di na"
+    },
+    {
+      "block": 74,
+      "kind": "heading",
+      "english_sha256": "849946df2d38963ea3726ab9550aa29a5e95cf1bd4e8e5daa4f0e466fdc853d4",
+      "kurmanci_sha256": "257725ebbf518c94e604435aecdede642c9da7a8d277a9405381663b82466649",
+      "english_preview": "### 6.3. A logical reply and an evidential objection",
+      "kurmanci_preview": "### 6.3. Bersiveke mentiqî û îtirazeke delîlî"
+    },
+    {
+      "block": 75,
+      "kind": "paragraph",
+      "english_sha256": "fa1d26cf6e18aa89cb9e66131cc11d0052729e1551c7ee2634a067bc67913df5",
+      "kurmanci_sha256": "bf5c48db0ad1c243c55aa2feeb665b7a3d0773bb8bb2ef3efe68d50fddecd3ea",
+      "english_preview": "Rowe uses apparently pointless intense suffering to develop an evidential objection. His forest-fire animal example distinguishes ",
+      "kurmanci_preview": "Rowe ji bo pêşxistina îtirazeke delîlî êşa giran a ku bêarmanc xuya dike bi kar tîne. Mînaka wî ya heywanê di şewata daristanê de "
+    },
+    {
+      "block": 76,
+      "kind": "heading",
+      "english_sha256": "6ae1c3703c69b6e44cb775ab704628cd742ae6eaa7944f6b9c822a47346b5bff",
+      "kurmanci_sha256": "0aa9e11a16a959e790e8bf1748388c2313c50823331209b5993fdb86b55b3ee6",
+      "english_preview": "### 6.4. Control and religious interpretation",
+      "kurmanci_preview": "### 6.4. Kontrol û şiroveya dînî"
+    },
+    {
+      "block": 77,
+      "kind": "paragraph",
+      "english_sha256": "230c385c58947a05179d0a0b33a31bb599d499f34080d481fd8eb95371029ee7",
+      "kurmanci_sha256": "baafb0c5487afe4ab9c96d14d441aa9610ac211e1070ad31065619f40acfa518",
+      "english_preview": "Frankfurt's objection to the principle of alternate possibilities shows that an account locating all responsibility in the ability",
+      "kurmanci_preview": "Îtiraza Frankfurt a li prensîba derfetên alternatîf nîşan dide ku şiroveya ku hemû berpirsiyariyê di şiyana kirina tiştekî din de "
+    },
+    {
+      "block": 78,
+      "kind": "paragraph",
+      "english_sha256": "a80ff14de547d8e25a320cc1986f22bd15b267bb4f0b7254a930261efef6721b",
+      "kurmanci_sha256": "0fd69f4904f8678968e8eb9e4e0e00bdf45c8d280d567a447c4c3e8218628a35",
+      "english_preview": "Qur'an 6:164 addresses personal burden and return; 21:35 concerns trials through both good and evil, together with return. These t",
+      "kurmanci_preview": "Qur'an 6:164 barê kesane û vegerê digire dest; 21:35 ceribandinên bi başî û xerabiyê û vegerê digire dest. Ev nivîs di çarçoveya b"
+    },
+    {
+      "block": 79,
+      "kind": "heading",
+      "english_sha256": "da33e7405874f2dbf5c2bf1d2b9aa13ce0f5a03c394fb69f34617fc3497aeedf",
+      "kurmanci_sha256": "5bfbc53d1d1b70df2eb33055dac9b852cda828e2fd5deae6dc3f4725832752aa",
+      "english_preview": "## 7. Natural harm and the additional premises of theodicy",
+      "kurmanci_preview": "## 7. Ziyana xwezayî û pêşdarazên zêde yên teodîseyê"
+    },
+    {
+      "block": 80,
+      "kind": "heading",
+      "english_sha256": "3cdda3b9735c84e3e1519475ca9b455fbaadcb0dc6d94f2b5992b59c8994425c",
+      "kurmanci_sha256": "1c961e2c7e760cefa78cc3284616e716ba932e1cc28ef2123725a9a49d3a4043",
+      "english_preview": "### 7.1. A coverage condition for the moral-evil explanation",
+      "kurmanci_preview": "### 7.1. Şertê vegirtinê ji bo ravekirina xerabiya ahlakî"
+    },
+    {
+      "block": 81,
+      "kind": "paragraph",
+      "english_sha256": "3b6d3103bde25b88fe0a50e84938cdffc35b899ee927091090d506a022601575",
+      "kurmanci_sha256": "021db273d06d601978b7eb8bef78cf71b63bfb9c794d1b11f51200489afa85b4",
+      "english_preview": "Let M be the set of harms resulting from voluntary misdirection and Z the set of all experienced harms. M being included in Z does",
+      "kurmanci_preview": "Bila M koma ziyanên ku ji arasteya şaş a bi îrade çêdibin û Z koma hemû ziyanên serpêhatî be. Ku M di Z de ye M=Z îspat nake. Bê p"
+    },
+    {
+      "block": 82,
+      "kind": "paragraph",
+      "english_sha256": "dd58e23072d810ba9e19700414fc8263428975b21cb69df872d580f9ceb32de1",
+      "kurmanci_sha256": "fd32b31aaf5b08328c4591d69db54eb98ad9d88378293910e5f6fe45b7b81ec6",
+      "english_preview": "The constitutive account of angels, Iblis and trial retains its ontological and religious meaning. Associating Iblis with the poss",
+      "kurmanci_preview": "Şiroveya damezrîner a melek, Iblis û ceribandinê wateya xwe ya ontolojîk û dînî diparêze. Girêdana Iblis bi mimkûnbûna şaşbûnê re "
+    },
+    {
+      "block": 83,
+      "kind": "heading",
+      "english_sha256": "57cec3377566168152d101be64dd19a69d12e9bb9559dd030554e0ad1f37d4e6",
+      "kurmanci_sha256": "24554761bdb3189c9dc2e4aac1a0fc8e918634c9225fc5694b4f0acd62183c56",
+      "english_preview": "### 7.2. Order, development and the necessity of a particular loss",
+      "kurmanci_preview": "### 7.2. Rêz, pêşketin û pêwîstiya windahiyeke taybet"
+    },
+    {
+      "block": 84,
+      "kind": "paragraph",
+      "english_sha256": "9b4d081cfdce81caf8d7b18a808b36ea6c584dd75ba59e6cdc09486954215938",
+      "kurmanci_sha256": "4d8cd5eb9bbed1c143b6cba905cecd38e02166fed10c11fdbdc2b75adca600de",
+      "english_preview": "One can argue that predictable order enables learning, planning and reciprocal action. Accepting this does not establish that ever",
+      "kurmanci_preview": "Mirov dikare argûman bike ku rêza pêşbînîbar fêrbûn, plankirin û kiryara du alî mimkûn dike. Pejirandina vê yekê îspat nake ku her"
+    },
+    {
+      "block": 85,
+      "kind": "paragraph",
+      "english_sha256": "b06363822c45ca5aad88d2db9eb3e10b922c48b61cbe1186c51529df00a9f646",
+      "kurmanci_sha256": "5f6e5bab34eff9c2418d19b276295f61e57a8b5479ac1a21614e49b5a79cbb43",
+      "english_preview": "Similarly, saying that learning or solidarity can arise from suffering does not establish that every suffering is educationally ne",
+      "kurmanci_preview": "Her wiha, gotina ku fêrbûn an piştgirî dikare ji êşê çêbibe îspat nake ku her êş ji aliyê perwerdehiyê ve pêwîst e, layiq e an mir"
+    },
+    {
+      "block": 86,
+      "kind": "heading",
+      "english_sha256": "03e0f15147d0540a283c6bfd03fbb0a9569ec30af910001815416f9613258c94",
+      "kurmanci_sha256": "c92fcb02ce692aa8a725a3d5a03e792895eb56ac3cdb5f4c50077de686652cf0",
+      "english_preview": "### 7.3. The hereafter, compensation and permission",
+      "kurmanci_preview": "### 7.3. Axiret, telafî û destûr"
+    },
+    {
+      "block": 87,
+      "kind": "paragraph",
+      "english_sha256": "07aae7795d47870b0fe70c32d316b07ec5a33ca2a2c52b36385b16c4b910c0fe",
+      "kurmanci_sha256": "59ac7f9f6cc913f2b156bb8a154b576f841be411d0ee2ceaae2f920337629a05",
+      "english_preview": "Belief in the hereafter preserves the position that final justice is not exhausted by visible worldly outcomes. Believing that a l",
+      "kurmanci_preview": "Baweriya bi axiretê vê helwestê diparêze ku edaleta dawî bi encamên dîtbar ên dinyayê bi dawî nabe. Lê baweriya ku windahiyek dê b"
+    },
+    {
+      "block": 88,
+      "kind": "heading",
+      "english_sha256": "0bdd882ab7ca736df1c842de816aaa34987433e60f9140638921de1ab5bfd53d",
+      "kurmanci_sha256": "1ae3c3a9612c66b538cfb52050da824410fa721770c2cb9a54e99f4ed094e346",
+      "english_preview": "### 7.4. An unknown reason and an established reason",
+      "kurmanci_preview": "### 7.4. Sedemeke nenas û sedemeke damezrandî"
+    },
+    {
+      "block": 89,
+      "kind": "paragraph",
+      "english_sha256": "8a88909dd529da05c77d0b9acedc279d4311cff9457042439b4d46a780f8de2f",
+      "kurmanci_sha256": "25ec18617e6884febfa00116ed95cf36bd0f44ea092b07a96e2c5c15f5d26bf1",
+      "english_preview": "Failure to find a reason does not by itself prove that a reason is impossible. Conversely, the thought that a reason might exist d",
+      "kurmanci_preview": "Nedîtina sedemekê bi serê xwe îspat nake ku sedem ne mimkûn e. Berovajî, ramana ku sedemek dibe hebe hebûna wê an ravekirina wê ya"
+    },
+    {
+      "block": 90,
+      "kind": "heading",
+      "english_sha256": "94e4f344eb377e94b15b356dda4c1475dd198046ecbdeb809a54db0598f37e46",
+      "kurmanci_sha256": "209c4e327633e8572985de903ba5623b31745bc52a169a677816820c9c49df0f",
+      "english_preview": "## 8. Thought experiments and justified responses",
+      "kurmanci_preview": "## 8. Ceribandinên ramanî û bersivên gerekçedar"
+    },
+    {
+      "block": 91,
+      "kind": "heading",
+      "english_sha256": "24cf549d76e6788ea6843519fa10a2e9420220ed47b032dd6d4db894b21e4705",
+      "kurmanci_sha256": "164e65a1946144a4402265d595b2630b7787cfcba890769dd5f70c628b83a9f2",
+      "english_preview": "### 8.1. The same loss with different responsibility",
+      "kurmanci_preview": "### 8.1. Heman windahî bi berpirsiyariyên cuda"
+    },
+    {
+      "block": 92,
+      "kind": "paragraph",
+      "english_sha256": "e5ad6d7de10a1cc6e62ef4f776dcebd68fc4c09a364397fbe4253f63fca68691",
+      "kurmanci_sha256": "7c438f1c973b8927f4f7eb591c376579bdbd2c64d0a3a4b674171c80c72ff00a",
+      "english_preview": "Imagine the same loss of access in three shelters. In the first, no protection was available against an unforeseen exogenous threa",
+      "kurmanci_preview": "Heman windahiya gihîştinê di sê stargehan de bifikirin. Di ya yekem de li dijî gefeke derveyî ya nepêşbînîkirî tu parastin tune bû"
+    },
+    {
+      "block": 93,
+      "kind": "paragraph",
+      "english_sha256": "9f20ff56fc39a8ff4ae468b02c603bb7f393362a6c6570216e0bc76f145c3e51",
+      "kurmanci_sha256": "58e08ecb57041b235b2c0c1f754a5e6322ea5964e5114185ee7d78409874189b",
+      "english_preview": "In the first case, the need for protection and repair does not diminish. In the second, investigating the agent does not show that",
+      "kurmanci_preview": "Di rewşa yekem de hewcedariya parastin û çakkirinê kêm nabe. Di ya duyem de lêkolîna kirdeyê nîşan nade ku mexdûr sûcdar e. Di ya "
+    },
+    {
+      "block": 94,
+      "kind": "heading",
+      "english_sha256": "0cc9cdc2ada6108f6f6aa68e80fceb4b22bc09bf7014f6c0ff686d114ba2e81d",
+      "kurmanci_sha256": "0fd4f1d9890ccc7f8985825b5d76b7b68a4ffb443cb9811def0da574d43ffa41",
+      "english_preview": "### 8.2. Increased power and diminished rightful opportunities",
+      "kurmanci_preview": "### 8.2. Hêza zêdebûyî û derfetên bi maf ên kêmbûyî"
+    },
+    {
+      "block": 95,
+      "kind": "paragraph",
+      "english_sha256": "390fef510f9d1580c63dd57b007d32057b76e4bc8faf0961a9121f9104e694b2",
+      "kurmanci_sha256": "ccd958da9e2a6b26860b2e90198c5b2a304cc9011e4ab3b3f8986bbf91b78452",
+      "english_preview": "Suppose one person's means of silencing others increase while the others' opportunities for safe speech and relationships diminish",
+      "kurmanci_preview": "Bifikirin ku amûrên kesekî ji bo bêdengkirina yên din zêde dibin lê derfetên wan ên axaftina ewle û têkiliyan kêm dibin. Şiyana fi"
+    },
+    {
+      "block": 96,
+      "kind": "heading",
+      "english_sha256": "f9c3f3063e012cecf006a4fa81bdb33c236a88bc0ebd5e526851dadf4b32b831",
+      "kurmanci_sha256": "92f78038298e744248c577917c734272efebf04c13381a5f0031f1d3f4096073",
+      "english_preview": "### 8.3. Correction and interruption of repetition",
+      "kurmanci_preview": "### 8.3. Sererastkirin û birîna dubarebûnê"
+    },
+    {
+      "block": 97,
+      "kind": "paragraph",
+      "english_sha256": "bec3c893ebc37e7738ab446675de3cea0d47dd8f34ec276c5a34882e86801390",
+      "kurmanci_sha256": "9305e67a3b1e2db44ce772bf338f1569d47a4c9538354ae308800f2e46f23bf1",
+      "english_preview": "Repairing the effects of a wrongful choice differs from merely naming the wrong. Removing an obstacle, restoring access and correc",
+      "kurmanci_preview": "Çakkirina bandorên hilbijartineke neheq ji tenê navkirina neheqiyê cuda ye. Rakirina astengê, vegerandina gihîştinê û sererastkiri"
+    },
+    {
+      "block": 98,
+      "kind": "heading",
+      "english_sha256": "2a18944cb57d5ccd947970b92e891159b72225fe6f96cdb540afc276b8d8ba0d",
+      "kurmanci_sha256": "17b37dac7d6ec1792e2a26b463235e95472f039b1642ddabfea7f17ffc6e2812",
+      "english_preview": "## 9. Objections, limitations and conditions for research",
+      "kurmanci_preview": "## 9. Îtiraz, sînor û mercên lêkolînê"
+    },
+    {
+      "block": 99,
+      "kind": "heading",
+      "english_sha256": "5e43b0ddc3c9b330cd55317c35c9e86f7bbe2ce8321ca2ef7dd8f691ff4f6591",
+      "kurmanci_sha256": "8ed6f9ca660021783b7ca818c235904a9a530b0aa77902e7728456f8b5515ee5",
+      "english_preview": "### 9.1. Is contraction merely a definition?",
+      "kurmanci_preview": "### 9.1. Gelo tengbûn tenê pênase ye?"
+    },
+    {
+      "block": 100,
+      "kind": "paragraph",
+      "english_sha256": "59afe886d93e0fbd97e4292926ed6de70803bc40173b4a77d44bb966d64fd65d",
+      "kurmanci_sha256": "5e8522fbbf8fdd14bfa1e0507d0a650fa0b23f085fd1e5fdc41745fe08479238",
+      "english_preview": "If contraction simply names everything called bad, it explains nothing beyond renaming it. This objection is a legitimate stopping",
+      "kurmanci_preview": "Heke tengbûn tenê navê her tiştê ku xirab tê gotin be, ji guherandina navê zêdetir tiştekî rave nake. Ev îtiraz şertê rawestandinê"
+    },
+    {
+      "block": 101,
+      "kind": "heading",
+      "english_sha256": "bcc91215c8137c9ef2861225e913dc44060878538383eb4c7c1f6e90d515c9d0",
+      "kurmanci_sha256": "50277eb610116c38cb2e04d5fdd5309cbf77861d35d000d2b8802ee2487d8047",
+      "english_preview": "### 9.2. Do the models merely repeat their assumptions?",
+      "kurmanci_preview": "### 9.2. Gelo model tenê pêşdarazên xwe dubare dikin?"
+    },
+    {
+      "block": 102,
+      "kind": "paragraph",
+      "english_sha256": "808a10636ba1246090ae124f5ab179e53be6e02e4b02f03250bd5fe37ecf1f30",
+      "kurmanci_sha256": "8d85b52329f0f098da41b0083d60a004769987fee5994071d686a7f820196c6c",
+      "english_preview": "The equations are substantive and restricted; enumeration does not transform them into established laws of the world. Their contri",
+      "kurmanci_preview": "Wekhevî xwediyê naverok û sînorkirî ne; hejmartin wan nake qanûnên damezrandî yên cîhanê. Beşdariya wan ew e ku nîşan bidin derxis"
+    },
+    {
+      "block": 103,
+      "kind": "heading",
+      "english_sha256": "e0de64583aaf17df058a5a0212a227e75d00bde5e23aca20df2da1a09b334649",
+      "kurmanci_sha256": "c18467470d7483ffb66b0b1f392dd83594c9a9e68d5d04e630e24ff8ec327c07",
+      "english_preview": "### 9.3. Which finding could change which claim?",
+      "kurmanci_preview": "### 9.3. Kîjan dîtin dikare kîjan daxuyaniyê biguherîne?"
+    },
+    {
+      "block": 104,
+      "kind": "table",
+      "english_sha256": "f78a113fa414c64d753796f3bb7bec91c3a80f65ebe7553f483d57f03a9d587a",
+      "kurmanci_sha256": "b7c36295521a9d7a6f2b656780fef0769f5869eb6ed2f09e8f33ce4d95341fec",
+      "english_preview": "| Kind of claim | Relevant scrutiny | Limit of the result |",
+      "kurmanci_preview": "| Cûreya daxuyaniyê | Kontrola têkildar | Sînora encamê |"
+    },
+    {
+      "block": 105,
+      "kind": "paragraph",
+      "english_sha256": "fbde4a2593ff6206607ab8421b7ef3038f6543fda7b8916b9e1fe34a9c44c35c",
+      "kurmanci_sha256": "f69f807b5d9e01087097b54377d0e4f6a3049b246840158e0cb686ad1c7cdbcb",
+      "english_preview": "Further research should select a particular local claim before adding more binary variables. For example, the actual availability ",
+      "kurmanci_preview": "Lêkolînên pêşerojê divê berî zêdekirina guherbarên du nirxî daxuyaniyeke herêmî ya taybet hilbijêrin. Bo nimûne, hebûna rastîn a p"
+    },
+    {
+      "block": 106,
+      "kind": "heading",
+      "english_sha256": "5206bfa466aac17570d8dc86d757f1464bc821c96d0e7a4ec1f912703840da31",
+      "kurmanci_sha256": "5cba245f8b6212dcebbfa1cbf1477c88c2d850fa8ef7acf51b3b2b11fc401774",
+      "english_preview": "### 9.4. Outstanding obligations",
+      "kurmanci_preview": "### 9.4. Erkên ku hîn li pêş in"
+    },
+    {
+      "block": 107,
+      "kind": "paragraph",
+      "english_sha256": "5763ca03db654cb1ee84c03aceb0942441a85bb17fc8539f9529725774ec6b95",
+      "kurmanci_sha256": "ce6e73c79369aec8c35a098dc9a7a01da773c86fa525900e9900391295cb93e4",
+      "english_preview": "Justification of the protection targets, partial and risky interventions, multiple agents, irreversible loss and different time ho",
+      "kurmanci_preview": "Gerekçedarkirina armancên parastinê, destwerdanên qismî û xeternak, gelek kirde, windahiya veneger û asoyên demî yên cuda xebata z"
+    },
+    {
+      "block": 108,
+      "kind": "heading",
+      "english_sha256": "455d7948e4c24d7886b31fadf6df3cf78b5882def4ad830aa0d8e5210fab2516",
+      "kurmanci_sha256": "70749fe1aff2a867f449adcc1b34b81421b26d043f49a9ec96fac576b3d56913",
+      "english_preview": "## 10. Conclusion",
+      "kurmanci_preview": "## 10. Encam"
+    },
+    {
+      "block": 109,
+      "kind": "paragraph",
+      "english_sha256": "2aec86f5e6d9d25e4c7676266102337d5e8edd9703dfd29e77e37cc920f3ee89",
+      "kurmanci_sha256": "ea39e508ae2b1440f6f86ad8cc11214f241be7f6ae496dafc5c64a05e9eecbde",
+      "english_preview": "Understanding evil as the contraction of being can do explanatory work when it identifies the good weakened within a particular re",
+      "kurmanci_preview": "Têgihiştina xerabiyê wek tengbûna hebûnê dikare karê ravekirinê bike dema ku başiya qelsbûyî di têkiliyeke taybet de diyar dike. E"
+    },
+    {
+      "block": 110,
+      "kind": "paragraph",
+      "english_sha256": "facb2f4da1a4f501ea251f0c02d27cd99c23446af4d59c9baed2b05799bceb85",
+      "kurmanci_sha256": "d821cf2f3753759e52c67c65ed30404ca0b726a41e01b054c2c41f985133b2ac",
+      "english_preview": "A logical defense, an account of the actual divine reason for particular suffering and an evidential objection from evil are diffe",
+      "kurmanci_preview": "Parastineke mentiqî, şiroveya sedema rastîn a îlahî ya êşeke taybet û îtirazeke delîlî ji xerabiyê armancên lêkolînê yên cuda ne. "
+    },
+    {
+      "block": 111,
+      "kind": "heading",
+      "english_sha256": "bd0612b2e9cb149188c95727bcc3fba86e1c2a0fa59f7269b4c15cfc6e0171eb",
+      "kurmanci_sha256": "a5004f905646886d9758523852f039662f8ef67aa82d4e1425b6e9b014a8c187",
+      "english_preview": "## Declarations",
+      "kurmanci_preview": "## Daxuyanî"
+    },
+    {
+      "block": 112,
+      "kind": "paragraph",
+      "english_sha256": "72e2e5bd379bfcd1656eedc03999be79eb1610770ef1033047fee03033c889eb",
+      "kurmanci_sha256": "90aaedfc907b13129a70c3d722c1e2c54b7edf2bf9c6abb7a1456bdbf687fa3d",
+      "english_preview": "This is conceptual and formal research without new participant or field data. Examples are fictional. No external funding or compe",
+      "kurmanci_preview": "Ev lêkolîneke têgehî û formel e, bê daneyên nû yên beşdaran an qadê. Mînak xeyalî ne. Fonên derveyî an berjewendiyên nakok nehatin"
+    },
+    {
+      "block": 113,
+      "kind": "heading",
+      "english_sha256": "65b72d86eeeb214ab8ca5fd24cb7cd7773e58084e95b670040df03e21e8c6fa7",
+      "kurmanci_sha256": "cb1e08500a39028d9cb1de9a557712c4dd48207dd98fcd6ee0672f5123361ffc",
+      "english_preview": "## References",
+      "kurmanci_preview": "## Çavkanî"
+    },
+    {
+      "block": 114,
+      "kind": "paragraph",
+      "english_sha256": "c9188cabf7df713c7540dc2e4d74555b18f71313f9eede2c425a7e5d7d22f5a4",
+      "kurmanci_sha256": "c9188cabf7df713c7540dc2e4d74555b18f71313f9eede2c425a7e5d7d22f5a4",
+      "english_preview": "Aquinas, Thomas. *Summa Theologiae*, I, q.48, aa.1–3. Translated by the Fathers of the English Dominican Province. [Primary text](",
+      "kurmanci_preview": "Aquinas, Thomas. *Summa Theologiae*, I, q.48, aa.1–3. Translated by the Fathers of the English Dominican Province. [Primary text]("
+    },
+    {
+      "block": 115,
+      "kind": "paragraph",
+      "english_sha256": "a9ea2003f1b46a30551ba3c5d8f1f81f17324d4da5c774812cb2eace0ad426ca",
+      "kurmanci_sha256": "a9ea2003f1b46a30551ba3c5d8f1f81f17324d4da5c774812cb2eace0ad426ca",
+      "english_preview": "Bergmann, Michael. 1999. “Might-Counterfactuals, Transworld Untrustworthiness and Plantinga's Free Will Defence.” *Faith and Philo",
+      "kurmanci_preview": "Bergmann, Michael. 1999. “Might-Counterfactuals, Transworld Untrustworthiness and Plantinga's Free Will Defence.” *Faith and Philo"
+    },
+    {
+      "block": 116,
+      "kind": "paragraph",
+      "english_sha256": "e045bd06f73955bc5f29848ef306d56bd1a21d43dc9afa2fb0c2f8e84b294664",
+      "kurmanci_sha256": "e045bd06f73955bc5f29848ef306d56bd1a21d43dc9afa2fb0c2f8e84b294664",
+      "english_preview": "Frankfurt, Harry G. 1969/1988. “Alternate Possibilities and Moral Responsibility.” *The Importance of What We Care About*, 1–10. C",
+      "kurmanci_preview": "Frankfurt, Harry G. 1969/1988. “Alternate Possibilities and Moral Responsibility.” *The Importance of What We Care About*, 1–10. C"
+    },
+    {
+      "block": 117,
+      "kind": "paragraph",
+      "english_sha256": "54007e28c74947a716e0c908855bed99ab2171ce8cb523aaa73960a10c3d668b",
+      "kurmanci_sha256": "54007e28c74947a716e0c908855bed99ab2171ce8cb523aaa73960a10c3d668b",
+      "english_preview": "Mackie, J. L. 1955. “Evil and Omnipotence.” *Mind* 64(254): 200–212. The selected passage entitled “Free Will and the Problem of E",
+      "kurmanci_preview": "Mackie, J. L. 1955. “Evil and Omnipotence.” *Mind* 64(254): 200–212. The selected passage entitled “Free Will and the Problem of E"
+    },
+    {
+      "block": 118,
+      "kind": "paragraph",
+      "english_sha256": "1b328a487e2434a7bc11d6dc2940f466ac59595f6652476564857afb92721737",
+      "kurmanci_sha256": "1b328a487e2434a7bc11d6dc2940f466ac59595f6652476564857afb92721737",
+      "english_preview": "Plantinga, Alvin. 1974. *God, Freedom, and Evil*. Eerdmans. A one-page text identified as selections from pp.29–64 is used here. [",
+      "kurmanci_preview": "Plantinga, Alvin. 1974. *God, Freedom, and Evil*. Eerdmans. A one-page text identified as selections from pp.29–64 is used here. ["
+    },
+    {
+      "block": 119,
+      "kind": "paragraph",
+      "english_sha256": "b4cc53aa156473f513f7f8c40dc8fde4e38294d91ba0aa3448edd3bfbbe048a6",
+      "kurmanci_sha256": "b4cc53aa156473f513f7f8c40dc8fde4e38294d91ba0aa3448edd3bfbbe048a6",
+      "english_preview": "Rowe, William L. 1979. “The Problem of Evil and Some Varieties of Atheism.” *American Philosophical Quarterly* 16(4): 335–341. [Un",
+      "kurmanci_preview": "Rowe, William L. 1979. “The Problem of Evil and Some Varieties of Atheism.” *American Philosophical Quarterly* 16(4): 335–341. [Un"
+    },
+    {
+      "block": 120,
+      "kind": "paragraph",
+      "english_sha256": "75a104198db234a7109331c8611756076c6b089aa04736ccfda9a3a412579272",
+      "kurmanci_sha256": "75a104198db234a7109331c8611756076c6b089aa04736ccfda9a3a412579272",
+      "english_preview": "Qur'an. 6:164 and 21:35. Selected comparison using the Arabic text and Mustafa Khattab's English translation, *The Clear Quran*. [",
+      "kurmanci_preview": "Qur'an. 6:164 and 21:35. Selected comparison using the Arabic text and Mustafa Khattab's English translation, *The Clear Quran*. ["
+    }
+  ],
+  "scope": "Complete English source and complete AI-assisted Kurmanci translation; structural and numeric checks are internal checks, not independent linguistic or scholarly review."
+}

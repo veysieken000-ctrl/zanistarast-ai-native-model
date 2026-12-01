@@ -9,7 +9,10 @@
     "CURRENT.json",
     "AUTHORSHIP.json",
     "graph/evrenin-sistemi.json",
-    "docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md"
+    "docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md",
+    "publications/Y03-KOTULUK-01/v02/PUBLICATION.json",
+    "publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json",
+    "publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld"
   ],
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,

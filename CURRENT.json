@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -12,9 +12,10 @@
     "publicly_released_here": true,
     "article_ids": [
       "H01",
-      "H02"
+      "H02",
+      "Y03-KOTULUK-01"
     ],
-    "status": "H01_V13_AND_H02_V12_OPEN_PREPRINTS; OTHER_MANUSCRIPTS_PRIVATE_JOURNAL_PREPARATION"
+    "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
   "public_context": {
     "version": "v04",
@@ -32,7 +33,11 @@
     "publications/H01/v13/README.md",
     "publications/H01/v13/PUBLICATION.json",
     "publications/H02/v12/README.md",
-    "publications/H02/v12/PUBLICATION.json"
+    "publications/H02/v12/PUBLICATION.json",
+    "publications/Y03-KOTULUK-01/v02/README.md",
+    "publications/Y03-KOTULUK-01/v02/PUBLICATION.json",
+    "publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json",
+    "publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -68,6 +73,20 @@
       ],
       "kurmanci_translation": "v12-ku-t01; human final acceptance not recorded",
       "machine_readable": "publications/H02/v12/MACHINE-READABLE.json"
+    },
+    {
+      "article_id": "Y03-KOTULUK-01",
+      "version": "v02",
+      "doi": "10.5281/zenodo.24725810",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/Y03-KOTULUK-01/v02/PUBLICATION.json",
+      "reading_page": "publications/Y03-KOTULUK-01/v02/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v02-ku-t01; AI-assisted; human final acceptance not recorded",
+      "machine_readable": "publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json"
     }
   ]
 }

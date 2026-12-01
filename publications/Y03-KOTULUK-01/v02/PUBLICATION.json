@@ -1,0 +1,111 @@
+{
+  "schema": "zanistarast.public-article-distribution.v1",
+  "article_id": "Y03-KOTULUK-01",
+  "version": "v02",
+  "title": "Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "source_doi": "10.5281/zenodo.24725810",
+  "source_record": "https://zenodo.org/records/24725810",
+  "licence": "CC-BY-4.0",
+  "publication_date": "2026-12-01",
+  "journal": {
+    "name": "International Journal for Philosophy of Religion",
+    "status": "Technical Check",
+    "decision": "Pending"
+  },
+  "translation": {
+    "version": "v02-ku-t01",
+    "language": "kmr",
+    "AI_assisted": true,
+    "human_final_acceptance": "NOT_RECORDED",
+    "independent_DOI": null,
+    "translationOfWork": "https://doi.org/10.5281/zenodo.24725810"
+  },
+  "main_sections": 10,
+  "headings": 45,
+  "tables": 3,
+  "display_equations": 4,
+  "bibliography_entries": 7,
+  "source_blocks_per_language": 120,
+  "files": {
+    "CITATION.cff": {
+      "bytes": 479,
+      "sha256": "fcc8a55c955af4f37198a0e0f213862b231e619a0556290281bb73231ba59bda",
+      "git_blob": "7b4b402a392c623ef2128d741edce4d901d62a1f"
+    },
+    "MACHINE-READABLE.json": {
+      "bytes": 79272,
+      "sha256": "433a8a070901ea0ea3b19b71aa1ef0af14f455811376c40d56967418de474628",
+      "git_blob": "f173a564e9c5bee574e2a53fc33e5e5ef0498255"
+    },
+    "README.md": {
+      "bytes": 1637,
+      "sha256": "4179482ee091e744d18f54f2f3f5a529358e11a375b20a50900db8b63bfb76a3",
+      "git_blob": "4ae8b5d3fdd694c6013648314e1a6d53854a3737"
+    },
+    "TRANSLATION-ALIGNMENT.json": {
+      "bytes": 59955,
+      "sha256": "052e4c6136f096b2d9f197ba2f83eca6adfbff617128e3ec538cd2f515173058",
+      "git_blob": "c8c2089d51bc2d87129152c4468aab6f982b7d70"
+    },
+    "Y03-KOTULUK-01-v02-EN.md": {
+      "bytes": 32778,
+      "sha256": "a64e3b6625aad63757a350fae4514b32aa0a99d3637e6304596ab87c1014d023",
+      "git_blob": "1fe749284b76df72246495ec5654d0763c8bd1cf"
+    },
+    "Y03-KOTULUK-01-v02-EN.pdf": {
+      "bytes": 187321,
+      "sha256": "e9cc8184b29de9ef413ef17e519e3d775bbea7729e30653aae140c53abc93206",
+      "git_blob": "9a211724762260cd58ee616b3f86aeb4b73a9207"
+    },
+    "Y03-KOTULUK-01-v02-KU.md": {
+      "bytes": 33654,
+      "sha256": "357fdb3c91870318a05ebe23a6e63bbddf72f4ae6927ec87f77a07095674c243",
+      "git_blob": "7e869cca1a496b1f1158dec394a842026f3e2cc7"
+    },
+    "Y03-KOTULUK-01-v02-README.md": {
+      "bytes": 1013,
+      "sha256": "94b20798e83ac4222db7857381cb4ed8f7b8f6ef0eab75af4b4bf0d53c5cdf23",
+      "git_blob": "c47b7a96b92ab9b928af68a8a346f844bfb02474"
+    },
+    "Y03-KOTULUK-01-v02-fulltext-en.json": {
+      "bytes": 35299,
+      "sha256": "91586b5bcb4d2e8df076ac92fdc50c7f5c0357da04b894ed2387b92d85ac0017",
+      "git_blob": "ffeb506dcd6d2903e6f99b51e6f8428cde57be9f"
+    },
+    "Y03-KOTULUK-01-v02-metadata.json": {
+      "bytes": 2360,
+      "sha256": "5fedcdf474e6f80b6f4bf5b238615142d644a5043897bec1c7bb95aa1ca5784a",
+      "git_blob": "29d73bd0f7b07fbb4536d47bf3426aad92206923"
+    },
+    "en.html": {
+      "bytes": 48819,
+      "sha256": "669250e011cd689a3dc81a00e367caf9b4a060fbe6d832a93f5b03759d7d4215",
+      "git_blob": "c3798d6ea442964588647d242ec9f2d1e01d30da"
+    },
+    "index.html": {
+      "bytes": 16781,
+      "sha256": "5ff0da3c5c280c18e72881e35d798c3f321f08ae8fc03d9dac20c6818c110834",
+      "git_blob": "c30a4201d95876dfc65e6ae32bd7ac232772e207"
+    },
+    "ku.html": {
+      "bytes": 49827,
+      "sha256": "ba5e0cc8d764ec374d4828e7ab8656e0ff667da6fb6521fbb4b2ed6a2b19abe0",
+      "git_blob": "aaad0c8170293a2ba3af2bfa59922e34b96b5faf"
+    },
+    "llms.txt": {
+      "bytes": 1482,
+      "sha256": "674c102efbfcd6e710d7c404b49ab487344a90ffdf978f08a67d1f4867b59bb3",
+      "git_blob": "4955bebc43ff6980a27788bcba713537c7776d7c"
+    },
+    "scholarly-article.jsonld": {
+      "bytes": 72376,
+      "sha256": "ebd7274b094c3c120ed595decfcc6bc9dd7b277309f721fbfbbc0d10732f5ccf",
+      "git_blob": "797965f320c5abff96e15e032b1469c0d807ca5a"
+    }
+  },
+  "note": "Original-only Zenodo deposit unchanged; exact approved English source retained. Translation is AI-assisted, without separate DOI or recorded final human acceptance."
+}
