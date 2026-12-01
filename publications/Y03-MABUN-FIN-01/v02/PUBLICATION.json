@@ -1,0 +1,116 @@
+{
+  "schema": "zanistarast.public-article-distribution.v1",
+  "article_id": "Y03-MABUN-FIN-01",
+  "version": "v02",
+  "title": "Multiperiod Obligations and Resilience in Tax-Free Service Financing",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "source_doi": "10.5281/zenodo.24729959",
+  "source_record": "https://zenodo.org/records/24729959",
+  "licence": "CC-BY-4.0",
+  "publication_date": "2026-12-01",
+  "bilingual_distribution_date": "2026-12-02",
+  "journal": {
+    "name": "Systemic Practice and Action Research",
+    "status": "Technical Check",
+    "status_last_observed_on": "2026-12-01",
+    "decision": "Pending"
+  },
+  "AI_assistance": "Formalisation, computation and bilingual writing were developed with AI assistance. ChatGPT/Codex assisted submission, preprint presentation and this separately labelled translation. Internal checks are not independent external review. The sole author retains responsibility.",
+  "translation": {
+    "version": "v02-ku-t01",
+    "language": "kmr",
+    "AI_assisted": true,
+    "final_human_acceptance": "NOT_RECORDED",
+    "independent_DOI": null,
+    "source_doi_role": "ORIGINAL_SOURCE_ONLY",
+    "uploaded_to_Zenodo": false,
+    "translationOfWork": "https://doi.org/10.5281/zenodo.24729959"
+  },
+  "main_sections": 12,
+  "headings": 19,
+  "tables": 3,
+  "display_equations": 9,
+  "bibliography_entries": 4,
+  "source_blocks_per_language": 105,
+  "files": {
+    "Y03-MABUN-FIN-01-v02-EN.md": {
+      "bytes": 28643,
+      "sha256": "de336bbe112df6b17dde11f1986a077dda06831815972d9e4baed74ca22e7f60",
+      "git_blob": "01b33f6f02dcfd7f97a0bd4468ff798fa12edb54"
+    },
+    "Y03-MABUN-FIN-01-v02-EN.pdf": {
+      "bytes": 226955,
+      "sha256": "42f21e43341d41435f1078f8f5e95d6fe28a76ffccb6e7b83a21936be62f01f9",
+      "git_blob": "5e1bae0524cb9e86d9e0954dbe25f1196f4b75fa"
+    },
+    "Y03-MABUN-FIN-01-v02-README.md": {
+      "bytes": 1368,
+      "sha256": "ec0ce1cd3f61534aca6f0d767674f2aa8d71aadb58c16949b9045655833ab879",
+      "git_blob": "ec5ea20e66e4b72271846b784eb6e342de545aa4"
+    },
+    "Y03-MABUN-FIN-01-v02-fulltext-en.json": {
+      "bytes": 63905,
+      "sha256": "43385ecec4d554258a6b43faf97ac52fd6abe4bfddbf83490702125e7bfa9e00",
+      "git_blob": "3919d75b110468d9738478f2ea5f69752f4d783b"
+    },
+    "Y03-MABUN-FIN-01-v02-metadata.json": {
+      "bytes": 3457,
+      "sha256": "da01c383ec67082bf6702fcd65fbc28366ff541086725c46d45e157a10413d35",
+      "git_blob": "fe25c9343571682f3d269968014e083fd0c07fe2"
+    },
+    "Y03-MABUN-FIN-01-v02-KU.md": {
+      "bytes": 31551,
+      "sha256": "c0f83258efedaffa0e41b22dc3f737e17e10a4f6eee901b9c38a786bc79f6bd7",
+      "git_blob": "492d2a7c19479e8a7fc1029dca3df2f50623364c"
+    },
+    "TRANSLATION-ALIGNMENT.json": {
+      "bytes": 68955,
+      "sha256": "a94a7e53375664a37d67e4776926ceebad75ad44d1da862bb6a7794edededff1",
+      "git_blob": "12ee2ffaede1fa4a805093b06dabfcc87396679e"
+    },
+    "MACHINE-READABLE.json": {
+      "bytes": 144545,
+      "sha256": "3b8b7e0e0f18df7c5462e1e423b283239ce7dd2a3a0ba196a4c6512ccc941c0f",
+      "git_blob": "cc8961ac1316fa84977c3807079702f10fdd8b4d"
+    },
+    "scholarly-article.jsonld": {
+      "bytes": 65688,
+      "sha256": "38679829a9f1e4b657144e69e934229b747563dd8db5a487e2800d8ac0419fb4",
+      "git_blob": "fe9e0014e09a21a96dfd6422fb6373dc62403069"
+    },
+    "en.html": {
+      "bytes": 49051,
+      "sha256": "8c2fa422dee672849893ae589e4ae51289bd1106b13531aebb78c2e50c12876b",
+      "git_blob": "c93b82a9a34fe82cfa11b67135cc8f9508284ae4"
+    },
+    "ku.html": {
+      "bytes": 51723,
+      "sha256": "f8dcbc1d6fa8cad3bdb87fac8a9b14d87825a5ffcff5f515a34b67103523c781",
+      "git_blob": "5c6ec5b74439144c61876e69ffdc047d6d19866f"
+    },
+    "index.html": {
+      "bytes": 16223,
+      "sha256": "f7455be910dd5616f9df447ecea6574a1188582177936a640b28fc994f8c0fc4",
+      "git_blob": "17820180b0980f0d9c9c1d6b9f276705b7ea596c"
+    },
+    "README.md": {
+      "bytes": 1880,
+      "sha256": "d4e44a0f0f2a37103cdf52769fea78f73cbec8edf619b6911472ae68ed08d0d3",
+      "git_blob": "b2b67633fbedea2dd88a819404f8d03ee0ba6941"
+    },
+    "CITATION.cff": {
+      "bytes": 476,
+      "sha256": "39d2716d4612fefac0513fc154121045f6e36a099272c4ca94219ac5ee2f4bc1",
+      "git_blob": "7af82af4fb2b94b5c095bf3dfd6ecc038c80dbf3"
+    },
+    "llms.txt": {
+      "bytes": 2397,
+      "sha256": "f1192ba63587672a4b1dc647cb29d153978b11a10bc528d42341686662938baa",
+      "git_blob": "c2efb463978b6ba69e8705f1547f33e5b8746e88"
+    }
+  },
+  "note": "Original-only Zenodo deposit unchanged; exact approved English source retained. Translation is AI-assisted, without separate DOI or recorded final human acceptance. Checks here concern structural and source identity verification, not independent external peer review."
+}

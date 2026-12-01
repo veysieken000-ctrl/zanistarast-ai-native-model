@@ -1,5 +1,12 @@
 # Güncel yayın girişi
 
+**Y03-MABUN-FIN-01 v02 — Multiperiod Obligations and Resilience in Tax-Free Service Financing** [açık preprint olarak yayımlandı](https://zenodo.org/records/24729959).
+
+- [İngilizce tam metin](../publications/Y03-MABUN-FIN-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](../publications/Y03-MABUN-FIN-01/v02/ku.html)
+- [Tam metin JSON](../publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json) · [JSON-LD](../publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld) · [Özgün PDF](../publications/Y03-MABUN-FIN-01/v02/Y03-MABUN-FIN-01-v02-EN.pdf)
+- DOI: https://doi.org/10.5281/zenodo.24729959 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: Systemic Practice and Action Research, son gözlenen durum Technical Check (1 Aralık 2026); karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+
+
 **Y03-KOTULUK-01 v02 — Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm** [açık preprint olarak yayımlandı](https://zenodo.org/records/24725810).
 
 - [İngilizce tam metin](../publications/Y03-KOTULUK-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](../publications/Y03-KOTULUK-01/v02/ku.html)

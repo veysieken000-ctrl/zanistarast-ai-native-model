@@ -1,0 +1,22 @@
+# Y03-MABUN-FIN-01 v02: Multiperiod Obligations and Resilience in Tax-Free Service Financing
+
+Author: Veysi yê MALA SAF
+ORCID: https://orcid.org/0009-0000-8560-6826
+Source DOI: https://doi.org/10.5281/zenodo.24729959
+Licence: CC BY 4.0
+Status: Author preprint; submitted to Systemic Practice and Action Research; last observed status Technical Check on 1 December 2026; editorial decision pending. No journal acceptance or independent external peer-review result is claimed.
+AI assistance: Formalisation, computation and bilingual writing were developed with AI assistance. ChatGPT/Codex assisted submission, preprint presentation and this separately labelled translation. Internal checks are not independent external review. The sole author retains responsibility.
+
+This directory contains the full English article and complete AI-assisted Kurmancî translation v02-ku-t01, each with 105 aligned body blocks, twelve numbered sections, three tables, nine display equations and four bibliography entries.
+Final human translation acceptance: NOT_RECORDED.
+Translation DOI: none; the source DOI identifies the original English preprint only.
+Zenodo deposit: original English only. Do not infer independent review, journal acceptance, empirical validation or completed model training.
+
+English HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/en.html
+Kurmancî HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/ku.html
+English Markdown: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/Y03-MABUN-FIN-01-v02-EN.md
+Kurmancî Markdown: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/Y03-MABUN-FIN-01-v02-KU.md
+Both full bodies in JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json
+Both full bodies in JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld
+Alignment: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/TRANSLATION-ALIGNMENT.json
+Publication, source and checksums: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/PUBLICATION.json

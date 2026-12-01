@@ -1,0 +1,649 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "Y03-MABUN-FIN-01",
+  "version": "v02",
+  "translation": {
+    "version": "v02-ku-t01",
+    "language": "kmr",
+    "AI_assisted": true,
+    "final_human_acceptance": "NOT_RECORDED",
+    "independent_DOI": null,
+    "source_doi_role": "ORIGINAL_SOURCE_ONLY",
+    "uploaded_to_Zenodo": false,
+    "translationOfWork": "https://doi.org/10.5281/zenodo.24729959"
+  },
+  "source_blocks_per_language": 105,
+  "alignment": [
+    {
+      "id": "b001",
+      "kind": "heading",
+      "en": "## Abstract",
+      "kmr": "## Kurte"
+    },
+    {
+      "id": "b002",
+      "kind": "paragraph",
+      "en": "Owning income-producing assets is different from meeting future service obligations when they fall due. This article examines the Mabûn Economic Model’s objective of tax-free services and gradual institutional financial autonomy in a finite system where maintenance decisions change subsequent income and service capacity. Cash, operable capacity and obligations with specified deadlines are kept distinct. For finite decision and disturbance sets, backward feasibility is shown to be necessary and sufficient for a feedback policy that meets the represented obligations. Constructed comparisons with the same initial money and total demand show that maintenance effectiveness, or changing deadlines alone, can change feasibility. Two separate computational implementations agree on 326,592 initial states across 3,888 finite parameter configurations. These results are neither institutional data, a probabilistic success forecast nor proof that a tax-free society has been achieved. The constructed comparisons show that common opening money and total demand do not specify the problem adequately. No new general control theorem is claimed.",
+      "kmr": "Xwedîbûna malên ku dahatê çêdikin ji bicihanîna erkên xizmetê yên pêşerojê di dema pêwîst de cuda ye. Ev gotar armanca Modela Ekonomîk a Mabûnê ya xizmetên bê bac û xweseriya darayî ya saziyan a gav bi gav, di pergaleke bi dawî de dinirxîne ku biryarên lênêrînê dahat û kapasîteya xizmetê ya demên paşîn diguherînin. Pereyên amade, kapasîteya karî û erkên bi demên diyarkirî ji hev cuda tên girtin. Ji bo komên bi dawî yên biryar û hejandinan, tê nîşandan ku hesabkirina pêkanbûnê ji dawiyê ber bi destpêkê hem şertê pêwîst û hem şertê têrker ê rêgezeke biryardanê ya li gor agahiyên dîtî ye ku erkên nîşankirî pêk bîne. Berawirdkirinên çêkirî bi heman pereyên destpêkê û daxwaza tevahî nîşan didin ku bandora lênêrînê, an tenê guherandina demên dawî, dikare pêkanbûnê biguherîne. Du pêkanînên hesabkirinê yên cuda li ser 326,592 rewşên destpêkê di 3,888 avahiyên parametreyan ên bi dawî de li hev tên. Ev encam ne daneyên saziyan in, ne pêşbîniya îhtîmalî ya serkeftinê ne û ne jî delîla ku civakeke bê bac pêk hatiye. Berawirdkirinên çêkirî nîşan didin ku heman pereyên destpêkê û daxwaza tevahî pirsgirêkê bi têr diyarnakin. Îdiaya teoremeke nû ya giştî ya kontrolê nayê kirin."
+    },
+    {
+      "id": "b003",
+      "kind": "paragraph",
+      "en": "**Keywords:** Mabûn; service obligation; maintenance; cash timing; feedback; robust feasibility.",
+      "kmr": "**Peyvên sereke:** Mabûn; erka xizmetê; lênêrîn; dema pereyên amade; vegera agahiyê; pêkanbûn li hember hemû hejandinên diyarkirî."
+    },
+    {
+      "id": "b004",
+      "kind": "heading",
+      "en": "## 1. Question, method and distinct contribution",
+      "kmr": "## 1. Pirs, rêbaz û beşdariya cuda"
+    },
+    {
+      "id": "b005",
+      "kind": "paragraph",
+      "en": "An educational institution's holding may earn a profit while a teacher's salary falls due before the revenue is collected. Even if money is available in time, deferred maintenance may make the service building unusable. In either case, the recorded need and the responsibility to provide the service remain. The research question is: when income-producing assets, maintenance and dated services affect one another, which decisions can meet the obligations under specified disturbances?",
+      "kmr": "Holdingeke saziyeke perwerdehiyê dikare qezenc bike, lê mûçeya mamosteyekî berî berhevkirina dahatê were dayîn. Her çend pere di wextê de amade bin jî, lênêrîna paşxistî dikare avahiya xizmetê ji kar bixe. Di her du rewşan de, hewcedariya qeydkirî û berpirsiyariya dabînkirina xizmetê dimînin. Pirsa lêkolînê ev e: dema malên dahatçêker, lênêrîn û xizmetên bi demên diyarkirî bandorê li hev dikin, kîjan biryar dikarin di bin hejandinên diyarkirî de erkên xwe pêk bînin?"
+    },
+    {
+      "id": "b006",
+      "kind": "paragraph",
+      "en": "Merely adding periods is insufficient. If income and expenditure sequences are fixed externally, the largest cumulative deficit determines the required cash reserve. That familiar accounting result is not presented as a new discovery. Here, maintenance changes subsequent physical capacity and the revenue generated from it. Future income therefore cannot be fixed independently of the decisions producing it. The deadline of a future service can also change whether today's maintenance may be deferred.",
+      "kmr": "Tenê zêdekirina deman têrê nake. Heke rêzên dahat û xerçê ji derve hatibin sabîtkirin, kêmasiya herî mezin a berhevkirî rezerva pereyên amade ya pêwîst diyar dike. Ev encama naskirî ya hesabgirtinê wek keşfeke nû nayê pêşkêşkirin. Li vir, lênêrîn kapasîteya fizîkî ya paşîn û dahata ku jê tê çêkirin diguherîne. Ji ber vê yekê, dahata pêşerojê nikare ji biryarên ku wê çêdikin serbixwe were sabîtkirin. Dema dawî ya xizmeteke pêşerojê jî dikare biguherîne ka lênêrîna îro dikare were paşxistin an na."
+    },
+    {
+      "id": "b007",
+      "kind": "paragraph",
+      "en": "The method combines conceptual distinctions, bounded comparison with selected primary literature, derivation in a finite system and constructed comparisons. No new general control theorem is claimed. The contribution is an explicit application of established backward feasibility reasoning to service rights, usable assets, payment order and maintenance. It supplies an inspectable boundary against inferring lasting financial autonomy from a single profitable period.",
+      "kmr": "Rêbaz cudahiyên têgehî, berawirdkirina sînorkirî bi edebiyata bingehîn a bijartî, derxistin di pergaleke bi dawî de û berawirdkirinên çêkirî bi hev ve girê dide. Îdiaya teoremeke nû ya giştî ya kontrolê nayê kirin. Beşdarî sepandineke eşkere ya rêgeza naskirî ya hesabkirina pêkanbûnê ji dawiyê ber bi destpêkê ye li ser mafên xizmetê, malên bikaranînbar, rêza dayîna pereyan û lênêrînê. Ev sînorekê ku dikare were vekolîn, li hember derxistina xweseriya darayî ya domdar ji tenê demeke bi qezenc datîne."
+    },
+    {
+      "id": "b008",
+      "kind": "heading",
+      "en": "## 2. Mabûn, institutional purposes and kinds of justification",
+      "kmr": "## 2. Mabûn, armancên saziyan û cureyên gerekçeyê"
+    },
+    {
+      "id": "b009",
+      "kind": "paragraph",
+      "en": "Mabûn concerns the economic relations of need, labour, production, sharing and resource circulation. Hebûn provides the ontological foundation of existence and relations; Zanabûn examines justification of knowledge claims; Rasterast carries reading, monitoring, criticism, assessment and correction. Rabûn concerns the institutional governance of shared life. Their integration preserves differentiated functions: knowing a need, authorising expenditure and a person receiving the service are distinct relations.",
+      "kmr": "Mabûn bi têkiliyên ekonomîk ên hewcedarî, ked, hilberîn, parvekirin û geriyana çavkaniyan re têkildar e. Hebûn bingeha ontolojîk a hebûn û têkiliyan dide; Zanabûn gerekçeya îdiayên zanînê dinirxîne; Rasterast xwendin, şopandin, rexne, nirxandin û rastkirinê hildigire. Rabûn bi rêveberiya sazûmanî ya jiyana hevpar re têkildar e. Yekbûna wan fonksiyonên cuda diparêze: zanîna hewcedariyekê, destûrdayîna xerçekê û wergirtina xizmetê ji aliyê kesekî ve têkiliyên cuda ne."
+    },
+    {
+      "id": "b010",
+      "kind": "paragraph",
+      "en": "The foundational principle is that ethics proceeds from judgement and returns to judgement. Ehad is uncreated; human volitional judgement is corrigible within knowledge, intention and responsibility. Natural order and the person's decision through the unity of essence, emotion and reason cannot be reduced to a single kind of evidence. This ontological and theological framework directs the purpose of economic accounting; a cash inequality is not its empirical proof. Cosmic dimensions, the person's integrated layers and research production layers likewise remain distinct axes.",
+      "kmr": "Prensîba bingehîn ew e ku ahlak ji hukmê dest pê dike û vedigere hukmê. Ehad ne afirandî ye; hukmê îradî yê mirov di nav zanîn, niyet û berpirsiyariyê de rastkirinbar e. Rêza xwezayî û biryara kesê bi yekbûna cewher, hest û aqil nikarin bên kêmkirin bo tenê yek cureyê dayanakê. Ev çarçoveya ontolojîk û teolojîk armanca hesabgirtina ekonomîk araste dike; newekheviyeke pereyên amade delîla wê ya ezmûnî nîne. Her wiha, boyutên kozmîk, qatên yekgirtî yên kesê û qatên hilberîna lêkolînê rehendên cuda dimînin."
+    },
+    {
+      "id": "b011",
+      "kind": "paragraph",
+      "en": "Rabûn has three main councils: Ethics, Judgement and Economy. Ethics retains its higher role in common direction and integration; Judgement carries organisation, law and implementation; Economy carries circulation between needs and material realisation. The developed objective is for specialist institutions to sustain staff, services, maintenance and infrastructure through their own foundations and holdings. A common start-up budget or solidarity support remains possible. Responsibility for necessary health or education services does not disappear because they do not yet generate income.",
+      "kmr": "Rabûn sê meclîsên sereke hildigire: Ahlak, Hukm û Ekonomî. Ahlak rola xwe ya bilindtir di arasteya hevpar û yekgirtinê de diparêze; Hukm rêxistin, hiqûq û bicihanînê hildigire; Ekonomî geriyana di navbera hewcedariyan û pêkanîna madî de hildigire. Armanca ku hatiye pêşxistin ew e ku saziyên pispor personel, xizmet, lênêrîn û binesaziya xwe bi weqf û holdingên xwe bidomînin. Bûdçeyeke hevpar a destpêkê an piştgiriya hevkariyê dikare hebe. Berpirsiyariya xizmetên pêwîst ên tenduristî an perwerdehiyê ji ber ku hêj dahatê çênakin, ji holê ranabe."
+    },
+    {
+      "id": "b012",
+      "kind": "paragraph",
+      "en": "A holding, foundation, group ownership and private enterprise can involve different rights and responsibilities. This model does not convert them into one ownership form. A tax-free society is a design objective, not an assumed accomplishment. A basic-needs right is not payment for a production score or holding profit. An accounting shortfall identifies an obligation that the represented resources cannot meet; it does not establish that the right is absent.",
+      "kmr": "Holding, weqf, xwedîtiya komî û teşebusa taybet dikarin maf û berpirsiyariyên cuda hebin. Ev model wan naxe nav tenê yek awayê xwedîtiyê. Civakeke bê bac armanceke sêwiranê ye, ne serkeftineke ku wek pêkhatî tê girtin. Mafê hewcedariyên bingehîn ne berdêla puaneke hilberînê an qezenca holdingê ye. Kêmasiya hesabê erke ku çavkaniyên nîşankirî nikarin pêk bînin diyar dike; hebûna mafê ji holê ranake."
+    },
+    {
+      "id": "b013",
+      "kind": "heading",
+      "en": "## 3. Comparison with primary literature",
+      "kmr": "## 3. Berawirdkirin bi edebiyata bingehîn"
+    },
+    {
+      "id": "b014",
+      "kind": "paragraph",
+      "en": "Kalaitzidakis and Kalyvitis (2004, §2.1, especially (5)-(7)) model maintenance affecting the depreciation of public capital. Maintenance effectiveness is thus an established economic modelling question. Their tax-financed growth objective does not validate tax-free service provision. The comparison taken here is that maintenance decisions alter subsequent production conditions.",
+      "kmr": "Kalaitzidakis û Kalyvitis (2004, §2.1, bi taybetî (5)-(7)) bandora lênêrînê ya li ser kêmnirxbûna sermayeya giştî model dikin. Ji ber vê yekê, bandora lênêrînê pirseke naskirî ya modelkirina ekonomîk e. Armanca wan a mezinbûna ku bi bacê tê fînansekirin, dabînkirina xizmetên bê bac piştrast nake. Berawirdkirina ku li vir tê wergirtin ew e ku biryarên lênêrînê şertên hilberîna paşîn diguherînin."
+    },
+    {
+      "id": "b015",
+      "kind": "paragraph",
+      "en": "Bertsekas and Rhodes (1971, §§2-3) examine keeping an uncertain dynamic system within target sets through backward reachability. The present finite feasibility derivation belongs to that methodological family. Its contribution is the explicit conjunction of cash and service constraints, rather than rediscovery of the general backward method.",
+      "kmr": "Bertsekas û Rhodes (1971, §§2-3) bi gihîştinê ji dawiyê ber bi destpêkê dinirxînin ka pergaleke dînamîk a nediyar çawa di nav komên armancê de dikare were girtin. Derxistina pêkanbûnê ya bi dawî ya li vir aîdî wê malbata rêbazî ye. Beşdariya wê bi hev re danîna eşkere ya şertên pereyên amade û xizmetê ye, ne ji nû ve keşfkirina rêbaza giştî ya paşveçûnê."
+    },
+    {
+      "id": "b016",
+      "kind": "paragraph",
+      "en": "Ben-Tal et al. (2004, §1, Example 1.1) distinguish decisions taken before uncertainty is realised from decisions adjusted to later information. Two service-model branches sharing the same observed history cannot be assigned different earlier decisions. This information restriction explains why finding a separate plan after seeing each scenario is insufficient.",
+      "kmr": "Ben-Tal û hevkarên wî (2004, §1, Mînak 1.1) biryarên ku berî diyarkirina nediyariyê tên girtin ji yên ku li gor agahiyên paşîn tên guherandin cuda dikin. Du şaxên modela xizmetê yên bi heman dîroka dîtî re nikarin biryarên berê yên cuda bistînin. Ev sînora agahiyê rave dike ka çima dîtina planeke cuda piştî dîtina her senaryoyê têrê nake."
+    },
+    {
+      "id": "b017",
+      "kind": "paragraph",
+      "en": "IMF (2018, Chapter 1, printed pp. 2-3) discusses asset liquidity and restrictions on use in fiscal assessment. The inference here is that a service building's value must not be entered as today's unrestricted cash. Selected passages provide the comparison; the report's country data are not reanalysed.",
+      "kmr": "IMF (2018, Beşa 1, rûpelên çapkirî 2-3) di nirxandina darayiya giştî de şilehiya malan û sînorên bikaranîna wan nîqaş dike. Derxistina li vir ew e ku nirxa avahiyeke xizmetê divê wek pereyên amade yên îro û bê asteng neyê qeydkirin. Derbasgehên bijartî bingeha berawirdkirinê ne; daneyên welatan ên raporê ji nû ve nayên analîzkirin."
+    },
+    {
+      "id": "b018",
+      "kind": "paragraph",
+      "en": "These four comparisons are neither a systematic literature review nor evidence of Mabûn's superiority. Existing maintenance and robust-control research also calls for caution about the separate publication novelty of this application. The priority is to state a claim's conditions and the precise inference challenged by a counterexample.",
+      "kmr": "Ev çar berawirdkirin ne lêkolîneke sîstematîk a edebiyatê ne û ne jî delîla serweriya Mabûnê ne. Lêkolînên heyî yên lênêrîn û kontrola li hember hejandinan jî di derbarê nûbûna weşanî ya cuda ya vê sepandinê de hişyarî dixwazin. Pêşînî diyarkirina şertên îdiayekê û derxistina tam a ku mînaka dijber wê dike armanc e."
+    },
+    {
+      "id": "b019",
+      "kind": "heading",
+      "en": "## 4. System boundary, units and sequence within a period",
+      "kmr": "## 4. Sînora pergalê, yekeyên pîvanê û rêza di nav demekê de"
+    },
+    {
+      "id": "b020",
+      "kind": "paragraph",
+      "en": "The unit of analysis is an institution with defined rights and obligations, or an explicitly consolidated group. The horizon consists of service periods t = 0, ..., T-1. Write the opening state as:",
+      "kmr": "Yekeya analîzê saziyek bi maf û erkên diyarkirî ye, an komek ku bi awayekî eşkere hesabên wê hatine yekgirtin. Ufqa analîzê ji demên xizmetê t = 0, ..., T-1 pêk tê. Rewşa destpêka demê wiha binivîsin:"
+    },
+    {
+      "id": "b021",
+      "kind": "equation-number",
+      "en": "**(1)**",
+      "kmr": "**(1)**"
+    },
+    {
+      "id": "b022",
+      "kind": "equation",
+      "en": "$$\ns_t=(B_t,K_t,Q_t).\n$$",
+      "kmr": "$$\ns_t=(B_t,K_t,Q_t).\n$$"
+    },
+    {
+      "id": "b023",
+      "kind": "paragraph",
+      "en": "B_t is unrestricted usable cash, K_t a vector of operable capacities, and Q_t outstanding commitments classified by service and deadline. Cash is recorded in monetary units and each capacity in its own physical unit. A teacher-hour cannot be added to a monetary unit. Shared staff or equipment used simultaneously by multiple services requires an additional constraint.",
+      "kmr": "B_t pereyên amade yên bê asteng û bikaranînbar e, K_t vektora kapasîteyên karî ye, û Q_t erkên mayî ne ku li gor cureyê xizmetê û dema dawî hatine dabeşkirin. Pereyên amade bi yekeyên pereyî û her kapasîte bi yekeya xwe ya fizîkî tê qeydkirin. Saeteke mamosteyê nikare li yekeyeke pereyî were zêdekirin. Personel an alavên hevpar ên ku di heman demê de ji bo gelek xizmetan tên bikaranîn, şertê din dixwazin."
+    },
+    {
+      "id": "b024",
+      "kind": "paragraph",
+      "en": "**Table 1. Records that must remain distinct**",
+      "kmr": "**Tablo 1. Qeydên ku divê ji hev cuda bimînin**"
+    },
+    {
+      "id": "b025",
+      "kind": "table",
+      "en": "| Record | Unit or meaning | Additional requirement for the conclusion |\n|---|---|---|\n| Unrestricted cash B | Money on a common price basis | Payment time and permitted use |\n| Operable capacity K | Hours, suitable places, vehicles or a distinct vector | Location, quality and complementary inputs |\n| Obligation Q | Type, quantity, person/group and deadline | Justified need and service conditions |\n| Revenue R | Money actually collectible | Source, collection time and disturbance |\n| Maintenance decision m | Operation and monetary cost | Evidenced effect on subsequent capacity |\n| External support E | Usable transfer from a stated source | Duration, conditions and the donor's account |",
+      "kmr": "| Qeyd | Yeke an wate | Şerta din a ji bo encamê |\n|---|---|---|\n| Pereyên amade yên bê asteng B | Pere li ser bingehê heman nirxan | Dema dayînê û destûra bikaranînê |\n| Kapasîteya karî K | Saet, cihên guncaw, wesayît an vektoreke cuda | Cih, qalîte û girdanên temamker |\n| Erk Q | Cure, mîqdar, kes/kom û dema dawî | Hewcedariya gerekçedar û şertên xizmetê |\n| Dahat R | Pereyên ku bi rastî dikarin bên berhevkirin | Çavkanî, dema berhevkirinê û hejandin |\n| Biryara lênêrînê m | Kar û xerça wî ya pereyî | Bandora bi dayanak li ser kapasîteya paşîn |\n| Piştgiriya derveyî E | Veguhastina bikaranînbar ji çavkaniyeke diyarkirî | Dem, şert û hesabê yê piştgiriyê dide |"
+    },
+    {
+      "id": "b026",
+      "kind": "paragraph",
+      "en": "At each period's beginning, the current state and previous observations are known. The institution chooses maintenance and service, makes the payment and supplies service using current capacity. The period's uncertain revenue and disturbance then occur; income is collected and the next capacity observed. End-of-period receipts cannot fund the same period's opening payment. An institution collecting revenue first requires a different sequence; results do not automatically carry over to that timing.",
+      "kmr": "Di destpêka her demê de, rewşa niha û dîtinên berê tên zanîn. Sazî lênêrîn û xizmetê hildibijêre, pereyan dide û bi kapasîteya heyî xizmetê dabîn dike. Piştî wê, dahata nediyar û hejandina wê demê pêk tên; dahat tê berhevkirin û kapasîteya demeke nû tê dîtin. Dahata dawiya demê nikare dayîna destpêka heman demê fînanse bike. Saziyeke ku pêşî dahatê berhev dike rêzeke din dixwaze; encam bixwe ji bo wê rêza demê derbas nabin."
+    },
+    {
+      "id": "b027",
+      "kind": "paragraph",
+      "en": "Fixed prices, a specified horizon and observed states are explicit simplifications. Unknown records cannot be replaced by zeros. Applications involving exchange rates, inflation, changing demand, staff loss or multiple payment dates must add the relevant states and transitions.",
+      "kmr": "Nirxên sabît, ufqeke diyarkirî û rewşên dîtî hêsankirinên eşkere ne. Qeydên nenas nikarin bi sifiran bên guherandin. Sepandinên ku nirxên danûstandina pereyan, enflasyon, daxwaza guherbar, windabûna personelê an gelek demên dayînê hildigirin, divê rewş û derbasbûnên pêwendîdar zêde bikin."
+    },
+    {
+      "id": "b028",
+      "kind": "heading",
+      "en": "## 5. Service, maintenance and obligation transitions",
+      "kmr": "## 5. Derbasbûnên xizmetê, lênêrînê û erkan"
+    },
+    {
+      "id": "b029",
+      "kind": "paragraph",
+      "en": "Let u_t = (m_t, y_t) combine maintenance and service quantities. C_t(s_t,u_t) is the sum of represented service, maintenance, personnel and other payments. Revenue R_t is defined so that operating costs are not deducted twice. Let E_t be external support with its collection time specified in the same way:",
+      "kmr": "Bila u_t = (m_t, y_t) lênêrînê û mîqdarên xizmetê bi hev re bigire. C_t(s_t,u_t) berhevoka dayînên xizmetê, lênêrînê, personelê û dayînên din ên nîşankirî ye. Dahat R_t bi awayekî tê pênasekirin ku xerçên xebitandinê du caran neyên kêmkirin. Bila E_t piştgiriya derveyî be û dema berhevkirina wê jî bi heman awayî hatibe diyarkirin:"
+    },
+    {
+      "id": "b030",
+      "kind": "equation-number",
+      "en": "**(2)**",
+      "kmr": "**(2)**"
+    },
+    {
+      "id": "b031",
+      "kind": "equation",
+      "en": "$$\nB_{t+1}=B_t-C_t(s_t,u_t)+R_t(K_t,u_t,w_{t+1})+E_t(w_{t+1}).\n$$",
+      "kmr": "$$\nB_{t+1}=B_t-C_t(s_t,u_t)+R_t(K_t,u_t,w_{t+1})+E_t(w_{t+1}).\n$$"
+    },
+    {
+      "id": "b032",
+      "kind": "paragraph",
+      "en": "Prepayment and capacity constraints are additionally required:",
+      "kmr": "Şertên dayîna pêşîn û kapasîteyê jî pêwîst in:"
+    },
+    {
+      "id": "b033",
+      "kind": "equation-number",
+      "en": "**(3)**",
+      "kmr": "**(3)**"
+    },
+    {
+      "id": "b034",
+      "kind": "equation",
+      "en": "$$\nB_t\\geq C_t(s_t,u_t),\\quad A_t y_t\\leq K_t,\\quad y_t\\geq 0.\n$$",
+      "kmr": "$$\nB_t\\geq C_t(s_t,u_t),\\quad A_t y_t\\leq K_t,\\quad y_t\\geq 0.\n$$"
+    },
+    {
+      "id": "b035",
+      "kind": "paragraph",
+      "en": "A_t contains physical input requirements for the specified services. Unless all necessary inputs are represented, this inequality is not sufficient for actual service. Payment or a service opportunity is also different from a person's actual use and benefit.",
+      "kmr": "A_t hewcedariyên girdanên fizîkî yên ji bo xizmetên diyarkirî hildigire. Heke hemû girdanên pêwîst nehatibin nîşankirin, ev newekhevî ji bo xizmeta rastîn têrker nîne. Dayîna pereyan an derfeta xizmetê ji bikaranîn û sûda rastîn a kesê jî cuda ye."
+    },
+    {
+      "id": "b036",
+      "kind": "paragraph",
+      "en": "Maintenance affects the next operable state:",
+      "kmr": "Lênêrîn bandorê li rewşa karî ya demeke nû dike:"
+    },
+    {
+      "id": "b037",
+      "kind": "equation-number",
+      "en": "**(4)**",
+      "kmr": "**(4)**"
+    },
+    {
+      "id": "b038",
+      "kind": "equation",
+      "en": "$$\nK_{t+1}=F_t(K_t,m_t,y_t,w_{t+1}).\n$$",
+      "kmr": "$$\nK_{t+1}=F_t(K_t,m_t,y_t,w_{t+1}).\n$$"
+    },
+    {
+      "id": "b039",
+      "kind": "paragraph",
+      "en": "F must specify maintenance effects, use-related wear and disturbances. No general law of equal maintenance benefits under all conditions is asserted. A real asset's maintenance delays, repair time or irreversible damage must be represented in F. In the numerical example, current maintenance does not increase current capacity.",
+      "kmr": "F divê bandorên lênêrînê, kevnbûna ji bikaranînê û hejandinan diyar bike. Qanûneke giştî nayê îdiakirin ku lênêrîn di hemû şertan de heman sûdê dide. Derengmayîna lênêrîna maleke rastîn, dema sererastkirinê an zirara ku nayê vegerandin divê di F de bên nîşankirin. Di mînaka hejmarî de, lênêrîna niha kapasîteya niha zêde nake."
+    },
+    {
+      "id": "b040",
+      "kind": "paragraph",
+      "en": "Each commitment in Q_t retains its service type and deadline. All obligations falling due must be met through suitable service; future obligations can be reduced early only if early delivery is meaningful for that service. Newly notified obligations are added to commitments remaining for the next period:",
+      "kmr": "Her erka di Q_t de cureyê xizmetê û dema dawî ya xwe diparêze. Hemû erkên ku dema wan hatiye divê bi xizmeta guncaw bên bicihanîn; erkên pêşerojê tenê dema dikarin zû bên kêmkirin ku dabînkirina zû ji bo wê xizmetê watedar be. Erkên nû yên ragihandî li erkên ku ji bo demeke nû dimînin tên zêdekirin:"
+    },
+    {
+      "id": "b041",
+      "kind": "equation-number",
+      "en": "**(5)**",
+      "kmr": "**(5)**"
+    },
+    {
+      "id": "b042",
+      "kind": "equation",
+      "en": "$$\nQ_{t+1}=\\operatorname{Shift}(Q_t-y_t)+\\operatorname{New}_{t+1}.\n$$",
+      "kmr": "$$\nQ_{t+1}=\\operatorname{Shift}(Q_t-y_t)+\\operatorname{New}_{t+1}.\n$$"
+    },
+    {
+      "id": "b043",
+      "kind": "paragraph",
+      "en": "Here y_t has the same units as the commitment cells, and subtraction cannot produce a negative remainder. Shift advances the deadline index only. An amount unmet at its deadline cannot simply be deleted within a successful transition. Later compensation may be recorded separately; it does not make the earlier service timely. The numerical examples have no new commitments and no storable service, so y_t = d_t is mandatory in every period.",
+      "kmr": "Li vir y_t bi şaneyên erkan heman yekeyan hildigire, û jêkêşandin nikare mayîyeke neyînî çêbike. Shift tenê pêrista dema dawî pêş ve dibe. Mîqdarek ku di dema dawî de nehatiye pêkanîn, nikare di nav derbasbûneke serkeftî de tenê were jêbirin. Telafiya paşîn dikare bi cuda were qeydkirin; ew xizmeta berê biwext nake. Di mînakên hejmarî de erkên nû û xizmeta depokirinbar tune ne, ji ber vê yekê y_t = d_t di her demê de mecbûrî ye."
+    },
+    {
+      "id": "b044",
+      "kind": "heading",
+      "en": "## 6. Observed information and robust feasibility",
+      "kmr": "## 6. Agahiyên dîtî û pêkanbûn li hember hemû hejandinên diyarkirî"
+    },
+    {
+      "id": "b045",
+      "kind": "paragraph",
+      "en": "w_(t+1) is a disturbance not yet known when the decision is made and belonging to an explicit set W_t. A policy π selects decisions from observed state and history. Robustness here means satisfying the conditions on every path within the declared disturbance set. No probabilities are assigned. Neither a success percentage nor protection against events outside the set follows.",
+      "kmr": "w_(t+1) hejandineke ku dema biryar tê girtin hêj nayê zanîn e û aîdî komeke eşkere W_t ye. Rêgeza biryardanê π biryaran li gor rewşa dîtî û dîrokê hildibijêre. Berxwedêrî li vir wateya pêkanîna şertan di her rêya di nav koma hejandinên diyarkirî de hildigire. Îhtîmal nayên veqetandin. Ne rêjeyeke serkeftinê û ne jî parastina li hember bûyerên derveyî komê jê dernakeve."
+    },
+    {
+      "id": "b046",
+      "kind": "paragraph",
+      "en": "The initial model uses a product of period-specific disturbance sets. If a loss changes which later losses remain permitted, the remaining disturbance budget or relevant history must enter the state. Otherwise repeatedly selecting independent adverse shocks can be unduly conservative, while forgetting relevant histories can produce mistaken optimism.",
+      "kmr": "Modela destpêkê berhema komên hejandinê yên taybetî ji her demê re bi kar tîne. Heke windabûnek biguherîne ka kîjan windabûnên paşîn hêj destûrdayî ne, bûdçeya hejandinê ya mayî an dîroka pêwendîdar divê bikeve rewşê. Wekî din, hilbijartina dûbare ya hejandinên nebaş ên serbixwe dikare bi zêdeparêzî encam bide, lê jibîrkirina dîrokên pêwendîdar dikare xweşbîniya şaş çêbike."
+    },
+    {
+      "id": "b047",
+      "kind": "paragraph",
+      "en": "The terminal target G_T specifies final cash, operable capacity and remaining-obligation requirements. Commitments extending beyond the horizon must enter G_T or an extended horizon rather than being treated as zero. Starting with V_T = G_T, define:",
+      "kmr": "Armanca dawiyê G_T şertên pereyên amade, kapasîteya karî û erkên mayî yên dawiyê diyar dike. Erkên ku ji ufqê wêdetir didomin divê di G_T de an di ufqeke dirêjtir de bên nîşankirin, li şûna ku wek sifir bên girtin. Bi V_T = G_T dest pê bikin û wiha pênase bikin:"
+    },
+    {
+      "id": "b048",
+      "kind": "equation-number",
+      "en": "**(6)**",
+      "kmr": "**(6)**"
+    },
+    {
+      "id": "b049",
+      "kind": "equation",
+      "en": "$$\nV_t=\\{s:\\text{some admissible }u\\text{ makes the transition admissible and }H_t(s,u,w)\\in V_{t+1}\\text{ for every }w\\in W_t\\}.\n$$",
+      "kmr": "$$\nV_t=\\{s:\\text{hin }u\\text{ ya destûrdayî derbasbûnê destûrdayî dike û }H_t(s,u,w)\\in V_{t+1}\\text{ ji bo her }w\\in W_t\\}.\n$$"
+    },
+    {
+      "id": "b050",
+      "kind": "paragraph",
+      "en": "**Proposition 1.** With finite state, decision and disturbance sets, a state representing the necessary observed history, and correctly represented period constraints and terminal target, s_t ∈ V_t is necessary and sufficient for a policy meeting the obligations over the remaining horizon under every represented disturbance.",
+      "kmr": "**Pêşniyar 1.** Bi komên bi dawî yên rewş, biryar û hejandinan, rewşeke ku dîroka dîtî ya pêwîst nîşan dide, û şertên demê û armanca dawiyê yên rast nîşankirî, s_t ∈ V_t hem şertê pêwîst û hem şertê têrker ê rêgezeke biryardanê ye ku di hemû hejandinên nîşankirî de erkên ufqa mayî pêk bîne."
+    },
+    {
+      "id": "b051",
+      "kind": "paragraph",
+      "en": "**Reasoning.** At the terminal date, V_T is the target condition by definition. One step earlier, a single admissible decision is selected from each included state, requiring every disturbance successor to remain in V_T. Repeating the argument backwards proves sufficiency. Outside the set, either no admissible first decision exists or each decision has at least one permitted disturbance leading outside the next feasible set. This establishes necessity by induction. Finiteness permits selection of the decisions; continuous spaces require separate existence and regularity conditions.",
+      "kmr": "**Gerekçe.** Di dema dawiyê de, V_T li gor pênaseyê şerta armancê ye. Di gaveke berê de, ji her rewşa di nav komê de biryareke destûrdayî tê hilbijartin, bi şertê ku rewşa paşîn a her hejandinê di V_T de bimîne. Dûbarekirina vê argumanê ber bi destpêkê têrbûnê îspat dike. Li derveyî komê, an tu biryara yekem a destûrdayî tune ye, an her biryar bi kêmanî hejandineke destûrdayî heye ku dibe derveyî koma pêkanbar a paşîn. Ev bi înduksiyonê pêwîstiyê îspat dike. Bi dawîbûn hilbijartina biryaran gengaz dike; qada domdar şertên hebûn û rêkûpêkiyê yên cuda dixwaze."
+    },
+    {
+      "id": "b052",
+      "kind": "paragraph",
+      "en": "Quantifier order matters: one decision first, then every disturbance. Suppose a budget of one unit permits preparation for only one service type, A or B, before learning which type will be needed. Each separate disturbance has an appropriate preparation, but no single preparation meets both. Two plans chosen as though future need were already known do not constitute an implementable policy. Branching decisions taken after the relevant disturbance is observed is legitimate.",
+      "kmr": "Rêza mîqdarkeran girîng e: pêşî yek biryar, pişt re hemû hejandin. Bifikirin ku bûdçeya yek yekeyê tenê ji bo yek ji du cureyên xizmetê, A an B, amadekariyê dide, berî ku bê zanîn kîjan cure dê pêwîst be. Her hejandina cuda amadekariyeke guncaw heye, lê tu amadekariya tenê her duyan pêk nayîne. Du planên ku wek hewcedariya pêşerojê ji xwe hatibe zanîn tên hilbijartin, rêgezeke bicihanînbar a biryardanê çênakin. Şaxkirina biryaran piştî dîtina hejandina pêwendîdar rewa ye."
+    },
+    {
+      "id": "b053",
+      "kind": "heading",
+      "en": "## 7. An exact reserve threshold in the coupled submodel",
+      "kmr": "## 7. Sînora tam a rezervê di binmodela girêdayî de"
+    },
+    {
+      "id": "b054",
+      "kind": "paragraph",
+      "en": "For computation, choose a single-service submodel with integer capacity k ∈ {0,1,2,3}. Known demand d_t must be met fully at its deadline; early service cannot be stored. Maintenance m ∈ {0,1} costs a m, and the unit service cost is c. Capacity and receipts are:",
+      "kmr": "Ji bo hesabkirinê, binmodeleke yek xizmetê bi kapasîteya hejmarên tam k ∈ {0,1,2,3} hilbijêrin. Daxwaza naskirî d_t divê di dema dawî ya xwe de bi tevahî were bicihanîn; xizmeta zû nikare were depokirin. Lênêrîn m ∈ {0,1} a m xerç dike, û xerça yekeyeke xizmetê c ye. Kapasîte û dahat ev in:"
+    },
+    {
+      "id": "b055",
+      "kind": "equation-number",
+      "en": "**(7)**",
+      "kmr": "**(7)**"
+    },
+    {
+      "id": "b056",
+      "kind": "equation",
+      "en": "$$\nf(k,m)=\\min(3,\\max(0,k-1+\\eta m));\\quad r(k,w)=\\max(0,\\rho k-\\ell w).\n$$",
+      "kmr": "$$\nf(k,m)=\\min(3,\\max(0,k-1+\\eta m));\\quad r(k,w)=\\max(0,\\rho k-\\ell w).\n$$"
+    },
+    {
+      "id": "b057",
+      "kind": "paragraph",
+      "en": "η ∈ {0,1} represents capacity preservation through maintenance. η = 1 preserves one capacity unit otherwise lost; it does not expand the asset beyond its opening capacity. With η = 0, the same maintenance payment provides no such preservation. w ∈ {0,1}, and ℓ is the maximum size of the period's revenue loss. This disturbance affects receipts only, not physical capacity. Taxes, borrowing, asset sales and within-horizon external support are zero. Opening cash is a stipulated exogenous endowment, not spontaneously generated revenue. The calculation does not verify that endowment's actual historical origin.",
+      "kmr": "η ∈ {0,1} parastina kapasîteyê bi lênêrînê nîşan dide. η = 1 yekeyeke kapasîteyê ku wekî din dê winda bibe diparêze; ew malê ji kapasîteya wê ya destpêkê wêdetir mezin nake. Bi η = 0, heman dayîna lênêrînê vê parastinê çênake. w ∈ {0,1}, û ℓ mezinahiya herî zêde ya windabûna dahata demê ye. Ev hejandin tenê bandorê li dahatê dike, ne li kapasîteya fizîkî. Bac, deynwergirtin, firotina malan û piştgiriya derveyî di nav ufqê de sifir in. Pereyên destpêka demê sermayeyeke ji derve diyarkirî ne, ne dahata ku bixwe tê çêkirin. Hesabkirin eslê wê sermayeyê yê dîrokî yê rastîn piştrast nake."
+    },
+    {
+      "id": "b058",
+      "kind": "paragraph",
+      "en": "K is a fictional state jointly determining the asset group's service ceiling and receipts. This special technology assumes no additional scarce capacity use for revenue that must be subtracted from service capacity. If actual revenue activities share staff or assets with services, a joint-use constraint must be added to (3). Additional production costs absent from the example are assumed zero; no claim is made that they are zero in a real holding.",
+      "kmr": "K rewşeke xeyalî ye ku sînorê xizmetê yê koma malan û dahata wê bi hev re diyar dike. Ev teknolojiya taybet wisa distîne ku ji bo dahatê bikaranîneke din a kapasîteya kêm tune ye ku divê ji kapasîteya xizmetê were kêmkirin. Heke çalakiyên dahatê yên rastîn bi xizmetan re personel an malan parve bikin, divê şertê bikaranîna hevpar li (3) were zêdekirin. Xerçên din ên hilberînê yên ku di mînakê de tune ne wek sifir tên girtin; nayê îdiakirin ku ew di holdingeke rastîn de sifir in."
+    },
+    {
+      "id": "b059",
+      "kind": "paragraph",
+      "en": "Let b* and k* be terminal cash and capacity floors. v_t(k) is the least opening cash needed to meet remaining demand from capacity k. Write v_t(k) = ∞ for physical infeasibility; this symbol does not mean missing data. At the terminal date, v_T(k) = b* if k ≥ k*, and ∞ otherwise. If d_t > k, set v_t(k) = ∞. In other cases:",
+      "kmr": "Bila b* û k* sînorên jêrîn ên pereyên amade û kapasîteya dawiyê bin. v_t(k) pereyên destpêka demê yên herî kêm in ku ji kapasîteya k ji bo pêkanîna daxwaza mayî pêwîst in. Ji bo nepêkanbûna fizîkî v_t(k) = ∞ binivîsin; ev nîşan wateya daneyên kêm hildinagre. Di dema dawiyê de, heke k ≥ k* be v_T(k) = b*, û wekî din ∞ ye. Heke d_t > k be, v_t(k) = ∞ bikin. Di rewşên din de:"
+    },
+    {
+      "id": "b060",
+      "kind": "equation-number",
+      "en": "**(8)**",
+      "kmr": "**(8)**"
+    },
+    {
+      "id": "b061",
+      "kind": "equation",
+      "en": "$$\nv_t(k)=\\min_{m\\in\\{0,1\\}}\\left[c d_t+a m+\\max\\left(0,\\max_{w\\in\\{0,1\\}}\\{v_{t+1}(f(k,m))-r(k,w)\\}\\right)\\right].\n$$",
+      "kmr": "$$\nv_t(k)=\\min_{m\\in\\{0,1\\}}\\left[c d_t+a m+\\max\\left(0,\\max_{w\\in\\{0,1\\}}\\{v_{t+1}(f(k,m))-r(k,w)\\}\\right)\\right].\n$$"
+    },
+    {
+      "id": "b062",
+      "kind": "paragraph",
+      "en": "**Proposition 2.** Under this submodel's payment sequence and finite decisions, the opening state is robustly feasible if and only if B_t ≥ v_t(k).",
+      "kmr": "**Pêşniyar 2.** Di bin rêza dayînê û biryarên bi dawî yên vê binmodelê de, rewşa destpêkê li hember hemû hejandinên diyarkirî pêkanbar e heke û tenê heke B_t ≥ v_t(k) be."
+    },
+    {
+      "id": "b063",
+      "kind": "paragraph",
+      "en": "**Reasoning.** For fixed m, C = c d_t + a m must first be paid, requiring B_t ≥ C. After each disturbance, at least v_(t+1)(f(k,m)) cash must remain. Combining B_t - C + r(k,w) ≥ v_(t+1)(f(k,m)) over all disturbances with prepayment gives the bracketed requirement. The lesser of the two maintenance requirements is selected. Backward induction preserves the threshold property. Cash above a sufficient level remains sufficient because surplus cash can be retained without cost. Cash-holding penalties, balance-dependent constraints or different rights require re-examination of this special threshold form.",
+      "kmr": "**Gerekçe.** Ji bo m ya sabît, pêşî divê C = c d_t + a m were dayîn, ku B_t ≥ C dixwaze. Piştî her hejandinê, bi kêmanî v_(t+1)(f(k,m)) pereyên amade divê bimînin. Bi hev re danîna B_t - C + r(k,w) ≥ v_(t+1)(f(k,m)) di hemû hejandinan de bi şertê dayîna pêşîn re, daxwaza di kevanên goşeyî de dide. Ji du daxwazên lênêrînê ya biçûktir tê hilbijartin. Înduksiyona ber bi destpêkê taybetmendiya sînorê diparêze. Pereyên ji asteke têrker zêdetir têrker dimînin, ji ber ku pereyên zêde dikarin bê xerç bên parastin. Cezayên ragirtina pereyan, şertên girêdayî balansa hesabê û mafên cuda ji nû ve nirxandina vê forma taybet a sînorê dixwazin."
+    },
+    {
+      "id": "b064",
+      "kind": "paragraph",
+      "en": "Checking the final balance alone is insufficient when payments precede receipts. If a service unit must be paid for now and revenue is collected in the evening, zero opening cash cannot pay for it even if the closing receipt is large. The max(0, ...) term and the current cost outside it in (8) preserve this intermediate payment constraint.",
+      "kmr": "Kontrolkirina tenê balansa dawiyê têrê nake dema dayîn berî dahatê tên. Heke divê pereyên yekeyeke xizmetê niha bên dayîn û dahat êvarê were berhevkirin, pereyên destpêka demê yên sifir nikarin wê yekeyê bidin, her çend dahata dawiya demê mezin be jî. Têrma max(0, ...) û xerça niha ya li derveyî wê di (8) de vê şerta dayîna di nav demê de diparêzin."
+    },
+    {
+      "id": "b065",
+      "kind": "heading",
+      "en": "## 8. Two comparisons with the same opening cash and total demand",
+      "kmr": "## 8. Du berawirdkirin bi heman pereyên destpêkê û daxwaza tevahî"
+    },
+    {
+      "id": "b066",
+      "kind": "paragraph",
+      "en": "Take T = 3, K_0 = 2, d = (1,2,2), a = 2, c = 1, ρ = 2, η = 1 and ℓ = 0. Require K_3 ≥ 1 and B_3 ≥ 0 at the end. Equation (8) gives a minimum opening cash of 3. A feasible maintenance sequence is (1,1,0).",
+      "kmr": "T = 3, K_0 = 2, d = (1,2,2), a = 2, c = 1, ρ = 2, η = 1 û ℓ = 0 bigirin. Di dawiyê de K_3 ≥ 1 û B_3 ≥ 0 bixwazin. Hevkêşeya (8) pereyên destpêka demê yên herî kêm 3 dide. Rêzeke lênêrînê ya pêkanbar (1,1,0) ye."
+    },
+    {
+      "id": "b067",
+      "kind": "paragraph",
+      "en": "**Table 2. Constructed path with opening cash 3; receipts arrive at period end**",
+      "kmr": "**Tablo 2. Rêya çêkirî bi pereyên destpêkê 3; dahat di dawiya demê de tên**"
+    },
+    {
+      "id": "b068",
+      "kind": "table",
+      "en": "| Period | Opening B | K | Due d | Maintenance m | Prepayment | Receipt | Closing B | Next K |\n|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| 0 | 3 | 2 | 1 | 1 | 3 | 4 | 4 | 2 |\n| 1 | 4 | 2 | 2 | 1 | 4 | 4 | 4 | 2 |\n| 2 | 4 | 2 | 2 | 0 | 2 | 4 | 6 | 1 |",
+      "kmr": "| Dem | B ya destpêkê | K | d ya ku dema wê hatiye | Lênêrîn m | Dayîna pêşîn | Dahat | B ya dawiyê | K ya paşîn |\n|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| 0 | 3 | 2 | 1 | 1 | 3 | 4 | 4 | 2 |\n| 1 | 4 | 2 | 2 | 1 | 4 | 4 | 4 | 2 |\n| 2 | 4 | 2 | 2 | 0 | 2 | 4 | 6 | 1 |"
+    },
+    {
+      "id": "b069",
+      "kind": "paragraph",
+      "en": "In the first comparison only η changes, to zero; opening cash remains 3 and total demand remains 5. With or without maintenance, K_1 = 1, so the second period's two service units cannot be supplied. Because extra money cannot create capacity in this submodel, no opening cash amount repairs that physical gap. The result does not assert that maintenance is generally ineffective. It exposes the logical mistake of equating a maintenance payment with its capacity effect.",
+      "kmr": "Di berawirdkirina yekem de tenê η dibe sifir; pereyên destpêkê 3 û daxwaza tevahî 5 dimînin. Bi lênêrînê an bê lênêrînê, K_1 = 1 e, ji ber vê yekê du yekeyên xizmetê yên dema duyem nikarin bên dabînkirin. Ji ber ku pereyên zêde di vê binmodelê de kapasîteyê çênakin, tu mîqdara pereyên destpêkê vê kêmasiya fizîkî rast nake. Encam nayê wê wateyê ku lênêrîn bi giştî bêbandor e. Ew şaşiya mentiqî ya yekgirtina dayîna lênêrînê bi bandora wê ya li ser kapasîteyê eşkere dike."
+    },
+    {
+      "id": "b070",
+      "kind": "paragraph",
+      "en": "In the second comparison only deadlines change, to d = (2,1,2); total demand is still 5 and opening cash still 3. Since the last period requires two capacity units, maintenance is necessary in both preceding periods. Yet the first service payment and maintenance together cost 4. Skipping maintenance irreversibly reduces subsequent capacity. Thus 3 is insufficient and the minimum reserve is 4. Neither total demand nor an undisclosed initial endowment explains the difference between the calendars.",
+      "kmr": "Di berawirdkirina duyem de tenê demên dawî diguherin û dibin d = (2,1,2); daxwaza tevahî hêj 5 û pereyên destpêkê hêj 3 ne. Ji ber ku dema dawî du yekeyên kapasîteyê dixwaze, lênêrîn di her du demên berê de pêwîst e. Lê dayîna xizmeta yekem û lênêrîn bi hev re 4 xerç dikin. Derbaskirina lênêrînê kapasîteya paşîn bi awayekî nevegerbar kêm dike. Ji ber vê yekê 3 têrê nake û rezerva herî kêm 4 e. Ne daxwaza tevahî û ne jî sermayeya destpêkê ya veşartî cudahiya di navbera salnameyan de rave dike."
+    },
+    {
+      "id": "b071",
+      "kind": "paragraph",
+      "en": "These comparisons do more than append a period to an externally specified revenue sequence. Capacity simultaneously determines service and future receipts, separating a cash gap from physical infeasibility. They do not measure a real holding's income technology. An asset with repair or purchasable expansion options could produce a different result.",
+      "kmr": "Ev berawirdkirin ji tenê zêdekirina demekê li rêzeke dahatê ya ji derve diyarkirî wêdetir diçin. Kapasîte xizmetê û dahata pêşerojê di heman demê de diyar dike, û kêmasiya pereyên amade ji nepêkanbûna fizîkî cuda dike. Ew teknolojiya dahata holdingeke rastîn napîvin. Maleke bi bijartiyên sererastkirinê an mezinbûna bi kirînê dikare encameke cuda bide."
+    },
+    {
+      "id": "b072",
+      "kind": "heading",
+      "en": "## 9. Disturbances, terminal targets and computational checking",
+      "kmr": "## 9. Hejandin, armancên dawiyê û kontrola hesabkirinê"
+    },
+    {
+      "id": "b073",
+      "kind": "paragraph",
+      "en": "Retain demand (1,2,2) and allow w ∈ {0,1} in every period. A decision cannot depend on its period's still-unobserved w. Changing the permitted revenue-loss magnitude gives:",
+      "kmr": "Daxwaza (1,2,2) biparêzin û di her demê de w ∈ {0,1} destûr bidin. Biryar nikare girêdayî w ya wê demê be ku hêj nehatiye dîtin. Guherandina mezinahiya windabûna dahatê ya destûrdayî ev encaman dide:"
+    },
+    {
+      "id": "b074",
+      "kind": "paragraph",
+      "en": "**Table 3. Exact opening cash for the declared disturbance paths only**",
+      "kmr": "**Tablo 3. Pereyên destpêkê yên tam, tenê ji bo rêyên hejandinê yên diyarkirî**"
+    },
+    {
+      "id": "b075",
+      "kind": "table",
+      "en": "| Loss magnitude ℓ | Lowest period receipt at K = 2 | Required B_0 | Scope |\n|---:|---:|---:|---|\n| 0 | 4 | 3 | Base construction |\n| 1 | 3 | 4 | Every binary disturbance path |\n| 2 | 2 | 5 | Every binary disturbance path |\n| 3 | 1 | 7 | Every binary disturbance path |",
+      "kmr": "| Mezinahiya windabûnê ℓ | Dahata herî kêm a demê dema K = 2 | B_0 ya pêwîst | Kapsam |\n|---:|---:|---:|---|\n| 0 | 4 | 3 | Avahiya bingehîn |\n| 1 | 3 | 4 | Her rêya hejandina du nirxî |\n| 2 | 2 | 5 | Her rêya hejandina du nirxî |\n| 3 | 1 | 7 | Her rêya hejandina du nirxî |"
+    },
+    {
+      "id": "b076",
+      "kind": "paragraph",
+      "en": "For ℓ = 2 and B_0 = 5, adverse revenue in every period produces cash 5 → 4 → 2 → 2 and capacity 2 → 2 → 2 → 1. All eight binary disturbance paths across the three periods are checked. Expanding a disturbance set cannot enlarge the set of feasible decisions; with other conditions fixed, extending the robustness requirement cannot reduce the necessary reserve. This qualitative implication does not establish a real-world distribution of losses.",
+      "kmr": "Ji bo ℓ = 2 û B_0 = 5, dahata nebaş di her demê de rêza pereyên amade 5 → 4 → 2 → 2 û kapasîteya 2 → 2 → 2 → 1 çêdike. Hemû heşt rêyên hejandina du nirxî di sê deman de tên kontrolkirin. Firehkirina koma hejandinan nikare koma biryarên pêkanbar mezin bike; bi şertên din ên sabît, dirêjkirina daxwaza berxwedêriyê nikare rezerva pêwîst kêm bike. Ev derxistina qalîteyî belavbûneke windabûnên cîhana rastîn destnîşan nake."
+    },
+    {
+      "id": "b077",
+      "kind": "paragraph",
+      "en": "The terminal target also matters. With base revenue, jointly strengthening the target to K_3 ≥ 2 and B_3 ≥ 6 raises the threshold to 5. The first example's K_3 = 1 does not meet that stronger target. Ending maintenance in the final period can satisfy a finite target; it does not establish indefinite continuity. An indefinite obligation requires additional invariance or extended-horizon and renewal conditions.",
+      "kmr": "Armanca dawiyê jî girîng e. Bi dahata bingehîn, xurtkirina bi hev re ya armancê bo K_3 ≥ 2 û B_3 ≥ 6 sînorê dibe 5. K_3 = 1 ya mînaka yekem wê armanca xurttir pêk nayîne. Dawîanîna lênêrînê di dema dawî de dikare armanceke bi dawî pêk bîne; ew domdariya bêdawî destnîşan nake. Erka bêdawî şertên din ên neguherbarî, an ufqa dirêjkirî û nûkirinê dixwaze."
+    },
+    {
+      "id": "b078",
+      "kind": "paragraph",
+      "en": "Two separate implementations use exact integer calculations. The first computes (8) backwards. The second uses no threshold formula: at every observation node it directly examines whether one decision works under every subsequent disturbance. Twenty-seven three-period demand calendars, two maintenance effects, three losses, two revenue coefficients, three maintenance costs, two service costs and two terminal capacity floors produce 3,888 configurations. Four opening capacities and 21 cash values, including 0 and 20, are checked for each: 326,592 comparisons with no discrepancy. This grid exhausts neither all mathematical cases nor independent external review. The propositions provide the general reasoning; the grid checks the implementations for errors.",
+      "kmr": "Du pêkanînên hesabkirinê yên cuda hesabên tam ên hejmarên tam bi kar tînin. Ya yekem (8) ji dawiyê ber bi destpêkê hesab dike. Ya duyem tu formula sînorê bi kar nayîne: di her girêka dîtinê de rasterast dinirxîne ka yek biryar dikare li hember hemû hejandinên paşîn bixebite an na. Bîst û heft salnameyên daxwazê yên sê demî, du bandorên lênêrînê, sê windabûn, du koefîsiyentên dahatê, sê xerçên lênêrînê, du xerçên xizmetê û du sînorên jêrîn ên kapasîteya dawiyê 3,888 avahiyan çêdikin. Ji bo her yekê çar kapasîteyên destpêkê û 21 nirxên pereyên amade, di nav de 0 û 20, tên kontrolkirin: 326,592 berawirdkirin bê nakokî. Ev tora parametreyan ne hemû rewşên matematîkî diqedîne û ne jî nirxandina serbixwe ya derveyî ye. Pêşniyar gerekçeya giştî didin; tor pêkanînan ji bo xeletiyan kontrol dike."
+    },
+    {
+      "id": "b079",
+      "kind": "heading",
+      "en": "## 10. The tax-free objective, solidarity and consolidation",
+      "kmr": "## 10. Armanca bê bac, hevkarî û yekgirtina hesaban"
+    },
+    {
+      "id": "b080",
+      "kind": "paragraph",
+      "en": "An institution collecting no taxes and covering every cost from its own revenue are separate conditions. A fictional institution with own revenue 3, costs 5 and external support 2 has a balanced account, but not without that support. Whether the support comes from taxation, gifts or another institution's revenue must be disclosed at the system boundary. The analysis does not determine any country's legal definition of a tax; it examines whether resources and burdens are concealed.",
+      "kmr": "Saziyeke ku bac berhev nake û saziyek ku hemû xerçên xwe bi dahata xwe veşêre du şertên cuda ne. Saziyeke xeyalî bi dahata xwe 3, xerçên 5 û piştgiriya derveyî 2 hesabeke hevseng hildigire, lê bê wê piştgiriyê na. Divê were eşkerekirin ka piştgirî ji bacê, diyariyan an dahata saziyeke din tê, li ser sînora pergalê. Analîz pênaseya hiqûqî ya bacê ya tu welatekî diyar nake; ew dinirxîne ka çavkanî û bar tên veşartin an na."
+    },
+    {
+      "id": "b081",
+      "kind": "paragraph",
+      "en": "Internal transfers create no aggregate cash when consistently consolidated. For net transfers E_i received by institution i within a closed group:",
+      "kmr": "Veguhastinên navxweyî, dema hesab bi awayekî hevaheng tên yekgirtin, pereyên amade yên tevahî çênakin. Ji bo veguhastinên net E_i yên ku saziya i di komeke girtî de werdigire:"
+    },
+    {
+      "id": "b082",
+      "kind": "equation-number",
+      "en": "**(9)**",
+      "kmr": "**(9)**"
+    },
+    {
+      "id": "b083",
+      "kind": "equation",
+      "en": "$$\n\\sum_i E_i=0.\n$$",
+      "kmr": "$$\n\\sum_i E_i=0.\n$$"
+    },
+    {
+      "id": "b084",
+      "kind": "paragraph",
+      "en": "This does not make solidarity unnecessary. Timely movement of money and service capacity can meet a local gap. But when an income disturbance affects all institutions, an aggregate deficit cannot be eliminated by internal transfers alone. The authority, delay and conditions of transfer, and access to physical service capacity, remain additional requirements.",
+      "kmr": "Ev hevkariyê nepêwîst nake. Guhastina biwext a pereyan û kapasîteya xizmetê dikare kêmasiyeke herêmî pêk bîne. Lê dema hejandina dahatê bandorê li hemû saziyan bike, kêmasiyeke tevahî tenê bi veguhastinên navxweyî nikare ji holê rabe. Desthilat, derengmayîn û şertên veguhastinê, û gihîştina kapasîteya fizîkî ya xizmetê, daxwazên din dimînin."
+    },
+    {
+      "id": "b085",
+      "kind": "paragraph",
+      "en": "Opening assets, free public land, conditional donations, compulsory user payments, deferred wages or undisclosed borrowing cannot be hidden outside the account. Each has a source, opportunity cost and bearer of the burden. A positive result in a model without taxation does not show that every compulsory burden or distributional problem has disappeared from society.",
+      "kmr": "Malên destpêkê, erdê giştî yê belaş, bexşên bi şert, dayînên mecbûrî yên bikarhêneran, mûçeyên paşxistî an deynwergirtina veşartî nikarin li derveyî hesabê bên veşartin. Her yek çavkanî, lêçûna derfetê û yê ku barê wê hildigire hene. Encameke erênî di modelekê de ku bacê hildinagre nîşan nade ku her barekî mecbûrî an pirsgirêka dabeşkirinê ji civakê rabûye."
+    },
+    {
+      "id": "b086",
+      "kind": "paragraph",
+      "en": "Financial feasibility also supplies neither ethical appropriateness nor legitimate spending authority. Changing a service obligation is not merely a technical reduction of a person's right. The set V concerns the satisfiability of specified conditions. Choosing the right, identifying the decision maker or defending priorities under scarcity requires separate reasons. Rasterast preserves a trace of correction; it does not automatically become an office with budgetary powers.",
+      "kmr": "Pêkanbûna darayî ne guncawiya ahlakî û ne jî desthilata rewa ya xerckirinê dide. Guherandina erka xizmetê ne tenê kêmkirineke teknîkî ya mafê kesekî ye. Koma V bi pêkanîna şertên diyarkirî re têkildar e. Hilbijartina mafê, diyarkirina biryarder an parastina pêşîniyan di bin kêmasiyê de gerekçeyên cuda dixwaze. Rasterast şopa rastkirinê diparêze; ew bixwe nabe dezgeheke bi desthilatên bûdçeyê."
+    },
+    {
+      "id": "b087",
+      "kind": "heading",
+      "en": "## 11. Data and alternative explanations for an actual test",
+      "kmr": "## 11. Dane û ravekirinên alternatîf ji bo ceribandineke rastîn"
+    },
+    {
+      "id": "b088",
+      "kind": "paragraph",
+      "en": "No real institution's income, asset and service data are available in this study, so η, ρ and ℓ are not estimated. Absent evidence is different from a new measurement equal to zero. Applied investigation should first collect payment dates, unrestricted and restricted cash, functional asset condition, maintenance operations and dated service obligations within the same institutional boundary. The person, location, time and quality of delivered service require verification separately from financial totals.",
+      "kmr": "Di vê lêkolînê de daneyên dahat, mal û xizmetê yên tu saziyeke rastîn tune ne, ji ber vê yekê η, ρ û ℓ nayên texmînkirin. Dayanaka tune ji pîvaneke nû ya bi nirxa sifir cuda ye. Vekolîna sepandî divê pêşî demên dayînê, pereyên amade yên bê asteng û bi asteng, rewşa karî ya malan, karên lênêrînê û erkên xizmetê yên bi demên diyarkirî di nav sînora heman saziyê de berhev bike. Kes, cih, dem û qalîteya xizmeta dabînkirî divê ji tevahiyên darayî bi cuda bên verastkirin."
+    },
+    {
+      "id": "b089",
+      "kind": "paragraph",
+      "en": "Testing maintenance effects requires definitions of the operation, delay, cost, initial damage and actual intensity of use. Well-managed institutions might both maintain assets more and earn more revenue; that association alone does not identify η. Demand composition, management quality, staff loss, price changes and external support are alternative explanations. Without a suitable comparison design and visible missing records, a fictional threshold must not be transferred to a real institution.",
+      "kmr": "Ceribandina bandorên lênêrînê pênaseyên kar, derengmayîn, xerç, zirara destpêkê û tundiya rastîn a bikaranînê dixwaze. Saziyên baş tên rêvebirin dibe ku hem zêdetir lênêrîna malan bikin û hem zêdetir dahatê bistînin; ev pêwendî bi serê xwe η diyar nake. Pêkhateya daxwazê, qalîteya rêveberiyê, windabûna personelê, guherînên nirxan û piştgiriya derveyî ravekirinên alternatîf in. Bê sêwirana berawirdkirinê ya guncaw û qeydên kêm ên eşkere, sînoreke xeyalî divê ji saziyeke rastîn re neyê veguhastin."
+    },
+    {
+      "id": "b090",
+      "kind": "paragraph",
+      "en": "Alternative financing arrangements should be compared on the same scope, opening endowment, service obligation, price basis and disturbance scenarios. Superiority of a common budget, foundation income, cooperative production or another income structure cannot be inferred from its name. Outcomes include timely service, unmet amounts, capacity loss, outside support and who carries the risk, alongside closing cash. These records can investigate whether financial autonomy, solidarity and service rights are jointly preserved.",
+      "kmr": "Rêkûpêkên alternatîf ên fînansê divê li ser heman kapsam, sermayeya destpêkê, erka xizmetê, bingeha nirxan û senaryoyên hejandinê bên berawirdkirin. Serweriya bûdçeyeke hevpar, dahata weqfê, hilberîna kooperatîf an avahiyeke din a dahatê ji navê wê nayê derxistin. Encam, li kêleka pereyên amade yên dawiyê, xizmeta biwext, mîqdarên pêknehatî, windabûna kapasîteyê, piştgiriya derveyî û kesê ku rîskê hildigire hildigirin. Ev qeyd dikarin lêkolîn bikin ka xweseriya darayî, hevkarî û mafên xizmetê bi hev re tên parastin an na."
+    },
+    {
+      "id": "b091",
+      "kind": "paragraph",
+      "en": "The strongest objection is that the system represents only a small part of a real economy. This is correct: price formation, general equilibrium, employment, scale and environmental effects are not modelled. A second objection is that robust analysis may demand large reserves because of extremely adverse paths. Justifying the disturbance set is therefore essential. A probabilistic alternative must specify the distribution and acceptable service risk; selecting favourable disturbances after seeing the result is not a solution.",
+      "kmr": "Rexneya herî bihêz ew e ku pergal tenê beşeke biçûk a ekonomiyeke rastîn nîşan dide. Ev rast e: çêbûna nirxan, hevsengiya giştî, îstihdam, pîvan û bandorên hawirdorê nehatine modelkirin. Rexneya duyem ew e ku analîza li hember hemû hejandinên diyarkirî dikare rezervên mezin bixwaze ji ber rêyên pir nebaş. Ji ber vê yekê, gerekçedarkirina koma hejandinan bingehîn e. Alternatîfeke îhtîmalî divê belavbûn û rîska xizmetê ya qebûlkirî diyar bike; hilbijartina hejandinên baş piştî dîtina encamê çareserî nîne."
+    },
+    {
+      "id": "b092",
+      "kind": "heading",
+      "en": "## 12. Conclusion",
+      "kmr": "## 12. Encam"
+    },
+    {
+      "id": "b093",
+      "kind": "paragraph",
+      "en": "Investigating tax-free services requires more than asset size or a single period's profit. Maintenance effects on later capacity and receipts, service deadlines, collection order, decision information and the terminal target must be specified together. Backward feasibility identifies policies satisfying these conditions in the finite model; the special submodel yields an exact opening reserve.",
+      "kmr": "Vekolîna xizmetên bê bac ji mezinahiya malan an qezenca tenê demekê zêdetir dixwaze. Bandorên lênêrînê li ser kapasîte û dahata paşîn, demên dawî yên xizmetê, rêza berhevkirina dahatê, agahiyên biryardanê û armanca dawiyê divê bi hev re bên diyarkirin. Hesabkirina pêkanbûnê ji dawiyê ber bi destpêkê rêgezên biryardanê yên ku van şertan di modela bi dawî de pêk tînin diyar dike; binmodela taybet rezerva tam a destpêkê dide."
+    },
+    {
+      "id": "b094",
+      "kind": "paragraph",
+      "en": "The constructed comparisons show that common opening money and total demand do not specify the problem adequately. Money can remedy some gaps; no amount of money can remedy certain physical gaps within this model. The distinction locates the missing condition while preserving the institution's service responsibility. The result is an explicit, falsifiable and correctable set of conditions for investigating a claim, rather than a judgement that an actual tax-free economy has succeeded or failed.",
+      "kmr": "Berawirdkirinên çêkirî nîşan didin ku heman pereyên destpêkê û daxwaza tevahî pirsgirêkê bi têr diyarnakin. Pere dikarin hin kêmasiyan rast bikin; di nav vê modelê de tu mîqdara pereyan nikare hin kêmasiyên fizîkî rast bike. Ev cudahî şerta kêm diyar dike û di heman demê de berpirsiyariya saziyê ya xizmetê diparêze. Encam komeke şertên eşkere, têkbirinbar û rastkirinbar ji bo vekolîna îdiayekê ye, ne hukmek ku ekonomiyeke rastîn a bê bac serkeftî an têkçûyî ye."
+    },
+    {
+      "id": "b095",
+      "kind": "heading",
+      "en": "## Research and contribution statement",
+      "kmr": "## Beyana lêkolîn û beşdariyê"
+    },
+    {
+      "id": "b096",
+      "kind": "paragraph",
+      "en": "The conceptual and normative framework is the author's work. Formalisation, computation and bilingual writing were developed with AI assistance; the detailed model and record procedure are not presented as implemented founder legislation. No human-participant data, new field observations, revenue forecasts or real parameter fits are used. Calculations are synthetic; agreement between two internal implementations is not independent external evaluation.",
+      "kmr": "Çarçoveya têgehî û normatîf karê nivîskar e. Formalkirin, hesabkirin û nivîsandina duzimanî bi alîkariya AI hatine pêşxistin; modela bi hûrgilî û rêbaza qeydkirinê wek qanûnên kurucî yên hatine bicihanîn nayên pêşkêşkirin. Daneyên beşdarên mirovî, çavdêriyên nû yên qadê, pêşbîniyên dahatê an lihevhatinkirinên parametreyên rastîn nayên bikaranîn. Hesab sentetîk in; lihevhatina du pêkanînên navxweyî ne nirxandina serbixwe ya derveyî ye."
+    },
+    {
+      "id": "b097",
+      "kind": "heading",
+      "en": "## Statements and Declarations",
+      "kmr": "## Beyan û daxuyanî"
+    },
+    {
+      "id": "b098",
+      "kind": "heading",
+      "en": "### Funding",
+      "kmr": "### Fînansekirin"
+    },
+    {
+      "id": "b099",
+      "kind": "paragraph",
+      "en": "This research received no external funding or support.",
+      "kmr": "Vê lêkolînê tu fînansekirin an piştgiriya derveyî wernegirtiye."
+    },
+    {
+      "id": "b100",
+      "kind": "heading",
+      "en": "### Competing interests",
+      "kmr": "### Nakokiyên berjewendiyan"
+    },
+    {
+      "id": "b101",
+      "kind": "paragraph",
+      "en": "The author is the originator of the conceptual framework discussed in this article and declares no other competing interests.",
+      "kmr": "Nivîskar damezrînerê çarçoveya têgehî ya di vê gotarê de tê nîqaşkirin e û tu nakokiya din a berjewendiyan nade zanîn."
+    },
+    {
+      "id": "b102",
+      "kind": "heading",
+      "en": "### Data availability",
+      "kmr": "### Berdestbûna daneyan"
+    },
+    {
+      "id": "b103",
+      "kind": "paragraph",
+      "en": "This study uses constructed examples and synthetic finite-model calculations, not institutional or human-participant data. The model equations, parameter grid and summary comparison counts are described in the manuscript. No separate dataset or code supplement accompanies this submission.",
+      "kmr": "Ev lêkolîn mînakên çêkirî û hesabên sentetîk ên modela bi dawî bi kar tîne, ne daneyên saziyan an beşdarên mirovî. Hevkêşeyên modelê, tora parametreyan û hejmara kurt a berawirdkirinan di nivîsê de tên ravekirin. Tu daneya cuda an pêveka kodê bi vê şandinê re tune ye."
+    },
+    {
+      "id": "b104",
+      "kind": "heading",
+      "en": "## References",
+      "kmr": "## Çavkanî"
+    },
+    {
+      "id": "b105",
+      "kind": "bibliography",
+      "en": "1. Ben-Tal, A., Goryashko, A., Guslitzer, E., & Nemirovski, A. (2004). Adjustable robust solutions of uncertain linear programs. *Mathematical Programming*, 99, 351-376. https://doi.org/10.1007/s10107-003-0454-y. Compared: §1, Example 1.1 and the information basis of decisions. Author's university copy: https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf.\n2. Bertsekas, D. P., & Rhodes, I. B. (1971). On the minimax reachability of target sets and target tubes. *Automatica*, 7(2), 233-247. https://doi.org/10.1016/0005-1098(71)90066-5. Compared: §§2-3, printed pp. 234-237. Full-text copy: https://tahashafa.com/assets/PDFs/On_the_Minimax_Reachability_of_Target_Sets_and_Target_Tubes.pdf.\n3. International Monetary Fund (2018). *Fiscal Monitor: Managing Public Wealth*. Washington, DC, October. Compared: Chapter 1, printed pp. 2-3, liquidity and restrictions on use. https://www.imf.org/-/media/files/publications/fiscal-monitor/2018/october/pdf/fm1802.pdf.\n4. Kalaitzidakis, P., & Kalyvitis, S. (2004). On the macroeconomic implications of maintenance in public capital. *Journal of Public Economics*, 88(3-4), 695-712. https://doi.org/10.1016/S0047-2727(02)00221-9. Compared: §2.1, (5)-(7). Author's university copy: https://www2.aueb.gr/users/kalyvitis/page/JPubEc2004.pdf.",
+      "kmr": "1. Ben-Tal, A., Goryashko, A., Guslitzer, E., & Nemirovski, A. (2004). Adjustable robust solutions of uncertain linear programs. *Mathematical Programming*, 99, 351-376. https://doi.org/10.1007/s10107-003-0454-y. Hat berawirdkirin: §1, Mînak 1.1 û bingeha agahiyê ya biryaran. Kopyeya zanîngehê ya nivîskar: https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf.\n2. Bertsekas, D. P., & Rhodes, I. B. (1971). On the minimax reachability of target sets and target tubes. *Automatica*, 7(2), 233-247. https://doi.org/10.1016/0005-1098(71)90066-5. Hat berawirdkirin: §§2-3, rûpelên çapkirî 234-237. Kopyeya metna tam: https://tahashafa.com/assets/PDFs/On_the_Minimax_Reachability_of_Target_Sets_and_Target_Tubes.pdf.\n3. International Monetary Fund (2018). *Fiscal Monitor: Managing Public Wealth*. Washington, DC, October. Hat berawirdkirin: Beşa 1, rûpelên çapkirî 2-3, şilehî û sînorên bikaranînê. https://www.imf.org/-/media/files/publications/fiscal-monitor/2018/october/pdf/fm1802.pdf.\n4. Kalaitzidakis, P., & Kalyvitis, S. (2004). On the macroeconomic implications of maintenance in public capital. *Journal of Public Economics*, 88(3-4), 695-712. https://doi.org/10.1016/S0047-2727(02)00221-9. Hat berawirdkirin: §2.1, (5)-(7). Kopyeya zanîngehê ya nivîskar: https://www2.aueb.gr/users/kalyvitis/page/JPubEc2004.pdf."
+    }
+  ],
+  "scope": "Complete 105 paired source-body blocks from abstract through references. Front matter is retained in complete Markdown. Structural and numeric checks are internal; no independent linguistic review or final human translation acceptance is claimed."
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "zanistarast.original-preprint-metadata.v1",
+  "article_id": "Y03-MABUN-FIN-01",
+  "version": "v02",
+  "title": "Multiperiod Obligations and Resilience in Tax-Free Service Financing",
+  "creators": [
+    {
+      "name": "Veysi yê MALA SAF",
+      "given_name": "Veysi",
+      "family_name": "yê MALA SAF",
+      "orcid": "0009-0000-8560-6826"
+    }
+  ],
+  "language": "en",
+  "resource_type": "Preprint",
+  "doi": "10.5281/zenodo.24729959",
+  "licence": "CC-BY-4.0",
+  "copyright": "© 2026 Veysi yê MALA SAF",
+  "abstract": "Owning income-producing assets is different from meeting future service obligations when they fall due. This article examines the Mabûn Economic Model’s objective of tax-free services and gradual institutional financial autonomy in a finite system where maintenance decisions change subsequent income and service capacity. Cash, operable capacity and obligations with specified deadlines are kept distinct. For finite decision and disturbance sets, backward feasibility is shown to be necessary and sufficient for a feedback policy that meets the represented obligations. Constructed comparisons with the same initial money and total demand show that maintenance effectiveness, or changing deadlines alone, can change feasibility. Two separate computational implementations agree on 326,592 initial states across 3,888 finite parameter configurations. These results are neither institutional data, a probabilistic success forecast nor proof that a tax-free society has been achieved. The constructed comparisons show that common opening money and total demand do not specify the problem adequately. No new general control theorem is claimed.",
+  "keywords": [
+    "Mabûn",
+    "service obligation",
+    "maintenance",
+    "cash timing",
+    "feedback",
+    "robust feasibility"
+  ],
+  "description": "Submitted manuscript. This version has not been accepted or independently peer reviewed. The original English article presents conceptual and synthetic finite-model research; no new institutional or human-participant data are claimed.",
+  "journal_submission": {
+    "journal": "Systemic Practice and Action Research",
+    "status_as_observed_on": "2026-12-01",
+    "status": "Technical Check",
+    "journal_acceptance_claimed": false
+  },
+  "translation": false,
+  "translation_DOI": false,
+  "independent_external_peer_review_claimed": false,
+  "AI_assistance": "The conceptual and normative framework is the author's work. Formalisation, computation and bilingual writing were developed with AI assistance. Agreement between internal implementations is not independent external evaluation. ChatGPT/Codex assisted submission and preprint presentation.",
+  "funding": "This research received no external funding or support.",
+  "competing_interests": "The author is the originator of the conceptual framework discussed in this article and declares no other competing interests.",
+  "data_availability": "This study uses constructed examples and synthetic finite-model calculations, not institutional or human-participant data. The model equations, parameter grid and summary comparison counts are described in the manuscript. No separate dataset or code supplement accompanies this submission.",
+  "files": [
+    "Y03-MABUN-FIN-01-v02-EN.md",
+    "Y03-MABUN-FIN-01-v02-EN.pdf",
+    "Y03-MABUN-FIN-01-v02-fulltext-en.json",
+    "Y03-MABUN-FIN-01-v02-metadata.json",
+    "Y03-MABUN-FIN-01-v02-README.md"
+  ]
+}
