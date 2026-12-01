@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the original English preprint; the Kurmanci text is a separately labelled translation."
+type: article
+title: "Representation in Rabûn and the Route to a Contestable Decision"
+authors:
+  - given-names: "Veysi"
+    family-names: "yê MALA SAF"
+    orcid: "https://orcid.org/0009-0000-8560-6826"
+version: v08
+doi: 10.5281/zenodo.24712241
+license: CC-BY-4.0
+date-released: 2026-12-01
+url: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/

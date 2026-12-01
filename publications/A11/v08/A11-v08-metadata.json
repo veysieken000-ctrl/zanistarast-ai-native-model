@@ -1,0 +1,50 @@
+{
+  "schema": "zanistarast.original-preprint-metadata.v1",
+  "article_id": "A11",
+  "version": "v08",
+  "title": "Representation in Rabûn and the Route to a Contestable Decision",
+  "resource_type": "publication-preprint",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Veysi yê MALA SAF",
+      "given_name": "Veysi",
+      "family_name": "yê MALA SAF",
+      "affiliation": "Independent Researcher",
+      "orcid": "https://orcid.org/0009-0000-8560-6826"
+    }
+  ],
+  "sole_author": true,
+  "publication_date": "2026-12-01",
+  "abstract": "A contribution can reach an institution while remaining unusable for the decision it was offered a chance to influence. This article asks when a versioned contribution can enter a contestable Rabûn decision and when a corrective route remains temporally feasible. It distinguishes receipt, substantive examination, usable reasons, documented use and implemented remedy. The extended analysis identifies the last usable start of a two-way clarification, treats parallel support preparation separately from sequential reply and examination, and distinguishes exact admissible histories from rectangular interval bounds. A second horizon identifies the last completion time compatible with preventing a specified loss. Timely reasons and an authorized review can coexist with a remedy completed beyond that horizon. A six-condition evidence record retains unresolved cases and the exact contribution and decision versions. Finite enumeration agrees with interval classifications in 10,000 sequential and 16,000 parallel settings. These are internal synthetic checks. The resulting framework supplies limited evidence for particular opportunities; actual influence, normative justification, institutional performance and practical protection require their own grounds.",
+  "keywords": [
+    "representation",
+    "Rabûn",
+    "decision timing",
+    "reasoned response",
+    "contestability",
+    "participation"
+  ],
+  "license_on_authorized_release": {
+    "id": "cc-by-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "journal_submission": {
+    "journal": "Ethical Theory and Moral Practice",
+    "status": "Technical Check",
+    "peer_review_completed": false,
+    "accepted": false
+  },
+  "ai_assistance": "ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification. Assisted analysis is not independent external peer review.",
+  "funding": "No external funding or support declared.",
+  "competing_interests": "None declared.",
+  "evidence_scope": "Fixed textual sources, selected literature and deterministic synthetic internal checks; not participant observations or measured institutional performance.",
+  "presentation_provenance": {
+    "based_on": "submitted etmp-w01 presentation",
+    "scientific_body_changed": false,
+    "added": "Author/ORCID and clearly labelled preprint status only.",
+    "source_markdown_sha256": "0c05fee8da6ca7ecbd94c55c996f015b632f6b455e5a51884276c192a9a3df7b"
+  },
+  "translations_in_this_release": false,
+  "translation_doi": false
+}

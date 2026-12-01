@@ -1,5 +1,11 @@
 # zanistarast-ai-native-model
 
+**A11 v08 — Representation in Rabûn and the Route to a Contestable Decision** [açık preprint olarak yayımlandı](https://zenodo.org/records/24712241).
+
+- [İngilizce tam metin](publications/A11/v08/en.html) · [Kurmancî tam çeviri v08-ku-t01](publications/A11/v08/ku.html)
+- [Tam metin JSON](publications/A11/v08/MACHINE-READABLE.json) · [JSON-LD](publications/A11/v08/scholarly-article.jsonld) · [Özgün PDF](publications/A11/v08/A11-Rabun-Representation-v08-Preprint.pdf)
+- DOI: https://doi.org/10.5281/zenodo.24712241 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: Ethical Theory and Moral Practice, Technical Check; karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+
 **ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment** [açık preprint olarak yayımlandı](https://zenodo.org/records/24696847).
 
 - [Özgün İngilizce tam metin](publications/ANA-SENTEZ-01/v05/en.html) · [Kurmancî tam çeviri v05-ku-t01](publications/ANA-SENTEZ-01/v05/ku.html)
@@ -75,4 +81,5 @@ güncel yayın veya yeni bağımsız bilimsel sonuç sayılmaz. Kod ve araçlar�
 - [veysieken000-ctrl](https://github.com/veysieken000-ctrl/veysieken000-ctrl) — Yazar profili ve depolar arası başlangıç bağlantıları
 
 Eski lisanslar kendi özgün kapsamlarıyla arşivde korunur. Yeni makale, kod ve veri lisansları ayrı kayıtlarla izlenir.
+
 

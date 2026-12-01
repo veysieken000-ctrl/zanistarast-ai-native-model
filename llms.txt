@@ -1,5 +1,19 @@
 # Zanistarast — current public reading entry
 
+## Current publication: A11 v08 — Representation in Rabûn and the Route to a Contestable Decision
+
+Original English author preprint, A11 v08. ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification; this distribution was prepared with AI assistance. This is not independent external peer review. Submitted to Ethical Theory and Moral Practice; technical checks in progress, editorial decision pending.
+
+Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. Licence CC BY 4.0. Source DOI 10.5281/zenodo.24712241.
+
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/en.html
+Kurmancî v08-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/ku.html
+Full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/MACHINE-READABLE.json
+JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/scholarly-article.jsonld
+
+Translation is AI-assisted; final human translation acceptance is not recorded. It has no independent DOI and is not deposited on Zenodo.
+
+
 ## Current publication: ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment
 Original source DOI: https://doi.org/10.5281/zenodo.24696847
 Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
@@ -64,4 +78,5 @@ Open author preprint (CC BY 4.0). Journal submission does not imply peer review 
 
 New manuscripts follow a journal-first release sequence and are not published by this index.
 Distinguish founder definitions, analogies, hypotheses, conditional formal results and observational evidence. Cite the actual version. This file is reading guidance; it does not install an algorithm or retrain another model.
+
 

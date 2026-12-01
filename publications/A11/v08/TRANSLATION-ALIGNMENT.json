@@ -1,0 +1,37 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "A11",
+  "source_version": "v08",
+  "translation_version": "v08-ku-t01",
+  "original_source_doi": "10.5281/zenodo.24712241",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "AI_assisted": true,
+  "human_final_acceptance": "NOT_RECORDED",
+  "independent_external_translation_review": false,
+  "source_blocks": 119,
+  "translation_blocks": 119,
+  "headings_per_language": 32,
+  "tables_per_language": 3,
+  "table_data_rows": [
+    9,
+    4,
+    4
+  ],
+  "display_equations_per_language": 2,
+  "bibliography_entries": 7,
+  "appendix_entries": 6,
+  "numeric_role_preservation": true,
+  "numeric_sentence_reordering": [
+    {
+      "block": 39,
+      "kind": "Sentence order only; announcement 15, implementation 16, error confirmation 10 preserved."
+    }
+  ],
+  "source_identifiers_and_urls_preserved_per_block": true,
+  "source_markdown_sha256": "74c53ac762d7ad031864d88b3fa6c7af81851e25088ef7da3cdc0396c327ad4c",
+  "translation_markdown_sha256": "0da0a306adb9ca7c397eb0abbf0059f4606badde12e614d1dacbdd7a5e658c17",
+  "checks": "Block-by-block translation compared with the complete source; headings, table dimensions, exact equation lines, source IDs, link targets and numeric roles checked. These are internal checks, not independent external translation review."
+}

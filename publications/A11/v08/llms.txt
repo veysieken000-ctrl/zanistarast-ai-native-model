@@ -1,0 +1,12 @@
+# A11 v08 — Representation in Rabûn and the Route to a Contestable Decision
+
+Original English author preprint, A11 v08. ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification; this distribution was prepared with AI assistance. This is not independent external peer review. Submitted to Ethical Theory and Moral Practice; technical checks in progress, editorial decision pending.
+
+Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. Licence CC BY 4.0. Source DOI 10.5281/zenodo.24712241.
+
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/en.html
+Kurmancî v08-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/ku.html
+Full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/MACHINE-READABLE.json
+JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v08/scholarly-article.jsonld
+
+Translation is AI-assisted; final human translation acceptance is not recorded. It has no independent DOI and is not deposited on Zenodo.

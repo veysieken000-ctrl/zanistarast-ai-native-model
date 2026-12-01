@@ -1,0 +1,106 @@
+{
+  "schema": "zanistarast.public-article-distribution.v1",
+  "article_id": "A11",
+  "version": "v08",
+  "title": "Representation in Rabûn and the Route to a Contestable Decision",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "source_doi": "10.5281/zenodo.24712241",
+  "source_record": "https://zenodo.org/records/24712241",
+  "licence": "CC-BY-4.0",
+  "publication_date": "2026-12-01",
+  "journal": {
+    "name": "Ethical Theory and Moral Practice",
+    "status": "Technical Check",
+    "decision": "Pending"
+  },
+  "translation": {
+    "version": "v08-ku-t01",
+    "language": "kmr",
+    "AI_assisted": true,
+    "human_final_acceptance": "NOT_RECORDED",
+    "independent_DOI": null,
+    "translationOfWork": "https://doi.org/10.5281/zenodo.24712241"
+  },
+  "main_sections": 6,
+  "headings": 32,
+  "tables": 3,
+  "display_equations": 2,
+  "bibliography_entries": 7,
+  "appendix_entries": 6,
+  "files": {
+    "A11-Rabun-Representation-v08-Preprint.pdf": {
+      "bytes": 220265,
+      "sha256": "6daf8958711c180c1f6d33a4009e4d760abb36598f585e9b1610893408ad64c5",
+      "git_blob": "8eb0c35379d8c243bfda8b45e3e4226faa0ddd85"
+    },
+    "A11-Rabun-Representation-v08-ku.md": {
+      "bytes": 48097,
+      "sha256": "0da0a306adb9ca7c397eb0abbf0059f4606badde12e614d1dacbdd7a5e658c17",
+      "git_blob": "285ab2062d9d3c652d45ec5ed3f8a64b573176b3"
+    },
+    "A11-Rabun-Representation-v08.md": {
+      "bytes": 44433,
+      "sha256": "74c53ac762d7ad031864d88b3fa6c7af81851e25088ef7da3cdc0396c327ad4c",
+      "git_blob": "a2d32f2cc5e7837ae60d16dd3aaf8585ab09f3f7"
+    },
+    "A11-v08-README.md": {
+      "bytes": 1369,
+      "sha256": "800878e106eab8b050dc356f2c6e11e62ab084c8917d6ac98161dfc8334590e0",
+      "git_blob": "f6bd367f4ff5139587cf4d55a24277c584058aaf"
+    },
+    "A11-v08-metadata.json": {
+      "bytes": 3086,
+      "sha256": "295252153082b82e067b86bed1cffe2a89ac7980c456edbbe86b280e4cd41783",
+      "git_blob": "23faa5004158ebefb06945911c1642b4eb41fbb2"
+    },
+    "CITATION.cff": {
+      "bytes": 506,
+      "sha256": "8552e9db060a29ff857281c450825ef2c86982777f30702eb1b5805daf408f8b",
+      "git_blob": "207368a83150d86d3a0ba5c1abd59fa0faad9891"
+    },
+    "MACHINE-READABLE.json": {
+      "bytes": 230056,
+      "sha256": "ba8b68b8010baa23a3ab02c6bf5ee7683401abb809255131eb154b591de4a902",
+      "git_blob": "800651cb915b9996734770db2ab334179775fba8"
+    },
+    "README.md": {
+      "bytes": 1937,
+      "sha256": "8f2858d3c23f71fd34f016fdb11c17c398455312b9d8181db6143d61358c4a25",
+      "git_blob": "56cbec86993d819b9b862640109edcf4641878dc"
+    },
+    "TRANSLATION-ALIGNMENT.json": {
+      "bytes": 1331,
+      "sha256": "272b7bc9ce01f76ed7c597062b7b898a4a64db23b6344fdac4874b2f8d8c5121",
+      "git_blob": "d77215cf89d878f1d9338e748f4e2907fe823035"
+    },
+    "en.html": {
+      "bytes": 57560,
+      "sha256": "afd3dbb728604922127f7daf2d2ef87f1bd70887e8db6138fc4e292102cf8219",
+      "git_blob": "3a8b1ab38c799e8b16071f8e20dedcb05c9e2ac3"
+    },
+    "index.html": {
+      "bytes": 14444,
+      "sha256": "19cb7a410d1a5bcbc8d874fe92c4b98d3e184f87074eeae3de727116a72531b1",
+      "git_blob": "a70d9b2759063a5d5b6539c8ec2b125d1a1b8f40"
+    },
+    "ku.html": {
+      "bytes": 61051,
+      "sha256": "100b063d0c95ee807ef9c179fd72095847433df366dc97e17bb2be6e87395738",
+      "git_blob": "39dbfc3222cae1c82ae886f06f00df372fb2647c"
+    },
+    "llms.txt": {
+      "bytes": 1148,
+      "sha256": "5725c3f4b2a779f9a0924a0d38131001b770fc8bd10c14bcc05e201d96ab59fa",
+      "git_blob": "fcbb453508c6d5924773b118175e13af11be5a67"
+    },
+    "scholarly-article.jsonld": {
+      "bytes": 97753,
+      "sha256": "56a1b3b68e6fe04af7ac8220b34ef9e119be817c5f1d0a0ca59d48c0d8f3deaf",
+      "git_blob": "f2d6e9d3db40e4afeda5c4d398cc15b320bc0031"
+    }
+  },
+  "note": "Original Zenodo deposit unchanged. Kurmancî translation distributed only through the authorized public repositories/site/Medium. No independent translation DOI. Exact original companion metadata describes original-only source scope."
+}
