@@ -1,5 +1,11 @@
 # zanistarast-ai-native-model
 
+**Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24716766).
+
+- [İngilizce tam metin](publications/ZAMAN-SAPMASI-NUH-01/v03/en.html) · [Kurmancî tam çeviri v03-ku-t01](publications/ZAMAN-SAPMASI-NUH-01/v03/ku.html)
+- [Tam metin JSON](publications/ZAMAN-SAPMASI-NUH-01/v03/MACHINE-READABLE.json) · [JSON-LD](publications/ZAMAN-SAPMASI-NUH-01/v03/scholarly-article.jsonld) · [Özgün PDF](publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-EN.pdf) · [Araştırma eki](publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-research-supplement.zip)
+- DOI: https://doi.org/10.5281/zenodo.24716766 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: Zygon, gönderim 34719; karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+
 **A11 v08 — Representation in Rabûn and the Route to a Contestable Decision** [açık preprint olarak yayımlandı](https://zenodo.org/records/24712241).
 
 - [İngilizce tam metin](publications/A11/v08/en.html) · [Kurmancî tam çeviri v08-ku-t01](publications/A11/v08/ku.html)

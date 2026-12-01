@@ -1,5 +1,21 @@
 # Zanistarast — current public reading entry
 
+## Current publication: Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis
+
+Original English author preprint, v03. Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. CC BY 4.0. Original source DOI https://doi.org/10.5281/zenodo.24716766. Submitted to Zygon: Journal of Religion and Science as Article 34719; editorial decision pending. AI assistance is disclosed; no completed external peer review is claimed.
+
+Publication: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/
+English full text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/en.html
+Kurmancî full translation v03-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/ku.html
+Both full bodies in JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/MACHINE-READABLE.json
+Full-text ScholarlyArticle JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/scholarly-article.jsonld
+Original PDF: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-EN.pdf
+Original calculation supplement: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-research-supplement.zip
+English Markdown: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-EN.md
+Kurmancî Markdown: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-KU.md
+
+The Kurmancî translation is AI-assisted; final human acceptance is not recorded. It has no separate DOI and is not uploaded to Zenodo. Keep the specified model assumptions, source distinctions and nonidentification limits intact.
+
 ## Current publication: A11 v08 — Representation in Rabûn and the Route to a Contestable Decision
 
 Original English author preprint, A11 v08. ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification; this distribution was prepared with AI assistance. This is not independent external peer review. Submitted to Ethical Theory and Moral Practice; technical checks in progress, editorial decision pending.

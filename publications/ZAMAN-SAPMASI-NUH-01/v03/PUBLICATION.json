@@ -1,0 +1,113 @@
+{
+  "schema": "zanistarast.public-article-distribution.v1",
+  "article_id": "ZAMAN-SAPMASI-NUH-01",
+  "version": "v03",
+  "title": "Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "source_doi": "10.5281/zenodo.24716766",
+  "source_record": "https://zenodo.org/records/24716766",
+  "licence": "CC-BY-4.0",
+  "publication_date": "2026-12-01",
+  "journal": {
+    "name": "Zygon: Journal of Religion and Science",
+    "submission_id": "34719",
+    "status": "Unassigned",
+    "decision": "Pending"
+  },
+  "translation": {
+    "version": "v03-ku-t01",
+    "language": "kmr",
+    "AI_assisted": true,
+    "human_final_acceptance": "NOT_RECORDED",
+    "independent_DOI": null,
+    "translationOfWork": "https://doi.org/10.5281/zenodo.24716766"
+  },
+  "main_sections": 9,
+  "headings": 25,
+  "tables": 5,
+  "display_equations": 12,
+  "all_math_expressions": 58,
+  "bibliography_entries": 18,
+  "source_blocks_per_language": 118,
+  "files": {
+    "CITATION.cff": {
+      "bytes": 558,
+      "sha256": "5dc3755a16fc9300e806793909209138349355caa66a72878145f719b0cd9714",
+      "git_blob": "67a37c735afcc1159a6ab0efae8b9c22845381b8"
+    },
+    "MACHINE-READABLE.json": {
+      "bytes": 575444,
+      "sha256": "811a41e2755f1f77442435ec6c9105e3aa6a12247da6ed4bd733a56f0a6ae43c",
+      "git_blob": "617431c02a7a2454d7206cc2584414091467701e"
+    },
+    "NUH-v03-EN.md": {
+      "bytes": 39271,
+      "sha256": "ecc2355fd2434d2d3d74409de31a20348337164e146897739dff3c85ebafa8eb",
+      "git_blob": "c8c5e1c30063ec8166dc1e0cf5272000b256b31c"
+    },
+    "NUH-v03-EN.pdf": {
+      "bytes": 196926,
+      "sha256": "b00ce13694197ea6b96e3b35ed7a5483f00b0cc0291276b4fd5da7cf7b8ef55d",
+      "git_blob": "38af4ede635f26c9cb5e067117091316ab93c6c4"
+    },
+    "NUH-v03-KU.md": {
+      "bytes": 43241,
+      "sha256": "eb84ff639a4946344ea36b43dde92eecd8b0b1b73c90dd8cc8296e0978702c23",
+      "git_blob": "21f530be54927bd0b88c64063a98e1a57f0e5e12"
+    },
+    "NUH-v03-Zenodo-README.md": {
+      "bytes": 2279,
+      "sha256": "148260ebe5ecbddebcd010857afc4f7f06f8ca661b5a8f61bb575aa9f73c0d67",
+      "git_blob": "6d476761706c4cdfe4b5c53c0078e2c54784fd09"
+    },
+    "NUH-v03-metadata.json": {
+      "bytes": 43277,
+      "sha256": "ef51ac24b1848a4f2bdda4c07765581653920e658c97a3af2afe128b576c8589",
+      "git_blob": "13a45c20f62ae2485f4365253d31a3a67e147fa1"
+    },
+    "NUH-v03-research-supplement.zip": {
+      "bytes": 17772,
+      "sha256": "9e5c7a0ce594aaaabf1be11e5c9ee7e35d40269b6677aed3dc8ddde057a825b5",
+      "git_blob": "5c17ba0d1d3361ac4638277c0e8e76b640f57b6c"
+    },
+    "README.md": {
+      "bytes": 2256,
+      "sha256": "7720bf600902ac5cd69d640a759aab19651b8e10060ab91cd4a417e968a7b07c",
+      "git_blob": "8c14821fa93ea2a0f9dd189bd96994979bdde995"
+    },
+    "TRANSLATION-ALIGNMENT.json": {
+      "bytes": 30610,
+      "sha256": "d7fce5318ce687b335122590c90541e7fc83e62e53104c972c3d2c5ed34fb6b0",
+      "git_blob": "8f2f6b7731408dd70f0a81d98cb0eec11acbb585"
+    },
+    "en.html": {
+      "bytes": 77971,
+      "sha256": "8e117bb3c918207c436105466a79237eae35fb65df3404f2224d967b03539a93",
+      "git_blob": "113ebd97d46e1d3789fcd538a7f13682307b7f61"
+    },
+    "index.html": {
+      "bytes": 17290,
+      "sha256": "90daaac99ea437cdd49ae0c4e2399f3f0ea3d60dc192da4373e62f3f44cf2b9f",
+      "git_blob": "a40b524371831b9f1ff503e1eaeabd5a517e3940"
+    },
+    "ku.html": {
+      "bytes": 82076,
+      "sha256": "09736aa2c18a0116a1534321b93b9c521b2e28d8909ca4391d8ffae4e6438e68",
+      "git_blob": "1b763e1ba2ddfaa74cccf64aba770b37709be4a7"
+    },
+    "llms.txt": {
+      "bytes": 1147,
+      "sha256": "ae9e6eaf497c2c1255ed3590095957acb6ff2e11f3800d47afa250d73229e3f7",
+      "git_blob": "39c8bab847278235629d494e2e5acbb724ab1ca6"
+    },
+    "scholarly-article.jsonld": {
+      "bytes": 89581,
+      "sha256": "fdffc493191ebcfb4c727b3404101340d4d7d0bad4c06d960dc685bbf6e28572",
+      "git_blob": "a86205a887b7386586fc4656767458c20cb5bad3"
+    }
+  },
+  "note": "Original-only Zenodo deposit unchanged; English canonical source bytes preserved. Full Kurmanci translation has no separate DOI and no recorded final human acceptance."
+}

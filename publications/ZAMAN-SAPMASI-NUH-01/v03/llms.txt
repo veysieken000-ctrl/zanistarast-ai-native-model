@@ -1,0 +1,20 @@
+# Nûh v03
+
+Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis
+
+Author: Veysi yê MALA SAF; ORCID: https://orcid.org/0009-0000-8560-6826
+Original source DOI: https://doi.org/10.5281/zenodo.24716766
+Status: author preprint; Zygon submission 34719; editorial decision pending.
+Licence: CC BY 4.0.
+
+## Full text
+- [English Markdown](NUH-v03-EN.md)
+- [Kurmancî full translation](NUH-v03-KU.md): AI-assisted v03-ku-t01; final human acceptance not recorded; no separate DOI.
+- [Bilingual structured full-text JSON](MACHINE-READABLE.json)
+- [ScholarlyArticle JSON-LD with both full bodies](scholarly-article.jsonld)
+- [English semantic HTML and native MathML](en.html)
+- [Kurmancî semantic HTML and native MathML](ku.html)
+- [Original research supplement](NUH-v03-research-supplement.zip)
+- [Citation](CITATION.cff)
+
+The specified water models do not explain large chronological discrepancies. No historical Flood reconstruction, new archaeological measurement, sample recalibration or completed external peer review is claimed. Preserve these limits when quoting or reasoning from the work.
