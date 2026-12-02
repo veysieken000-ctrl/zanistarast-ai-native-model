@@ -1,0 +1,164 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "H04",
+  "version": "v14",
+  "title": "Six-plus-Tek: From Possibility to Responsibility",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "doi": "10.5281/zenodo.24740320",
+  "record": "https://zenodo.org/records/24740320",
+  "date_published": "2026-12-02",
+  "licence": "CC-BY-4.0",
+  "status": "AUTHOR_PREPRINT",
+  "journal": "Sophia",
+  "journal_status": "Technical Check",
+  "journal_acceptance_implied": false,
+  "translation": {
+    "version": "v14-ku-t01",
+    "language": "kmr",
+    "AI_assisted": true,
+    "human_final_acceptance": "NOT_RECORDED",
+    "independent_DOI": null,
+    "translationOfWork": "https://doi.org/10.5281/zenodo.24740320",
+    "source_sha256": "16c8d9e4b8b8dc820d45126ad8d706102bb9dccc9f71b1dbfa66433955ac07f5",
+    "method": "Complete paragraph-aligned translation; same assistant structural checks are not independent linguistic review."
+  },
+  "original_source_files_unchanged": true,
+  "documents": [
+    {
+      "id": "H04-original",
+      "language": "en",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/en.html",
+      "sha256": "16c8d9e4b8b8dc820d45126ad8d706102bb9dccc9f71b1dbfa66433955ac07f5",
+      "complete_text": true
+    },
+    {
+      "id": "H04-translation",
+      "language": "kmr",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/ku.html",
+      "sha256": "3c293a58926a26b5eb46e125ff382a97ea7ef0317e406412ff2054bd5b71165d",
+      "complete_text": true
+    },
+    {
+      "id": "source-cj-original",
+      "language": "tr",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/source-cj-tr.html",
+      "sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef",
+      "complete_text": true
+    },
+    {
+      "id": "source-cj-translation",
+      "language": "kmr",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/source-cj-ku.html",
+      "sha256": "8b78b2d2c8876210e9f1a44cd29ed16ded66d2aa46c83190e0246ccc2ae24908",
+      "complete_text": true
+    }
+  ],
+  "files": [
+    {
+      "name": "CITATION.cff",
+      "size": 387,
+      "sha256": "3d7ea7186415773f1d1bb88046243efc9fd43fda6e96e92fdf9f22b64583ff13"
+    },
+    {
+      "name": "H04-v14-EN.docx",
+      "size": 36557,
+      "sha256": "d32b2b600b0a1fe82e58cc1d5b9c10c85b805f51842a535cb1cf61b99cbbfe83"
+    },
+    {
+      "name": "H04-v14-EN.md",
+      "size": 56463,
+      "sha256": "16c8d9e4b8b8dc820d45126ad8d706102bb9dccc9f71b1dbfa66433955ac07f5"
+    },
+    {
+      "name": "H04-v14-EN.pdf",
+      "size": 279353,
+      "sha256": "ebef24fc37a41b63b15f4556a36452d327b33434f801952cdab4dee1a975677c"
+    },
+    {
+      "name": "H04-v14-KU.md",
+      "size": 58052,
+      "sha256": "3c293a58926a26b5eb46e125ff382a97ea7ef0317e406412ff2054bd5b71165d"
+    },
+    {
+      "name": "H04-v14-README.md",
+      "size": 1848,
+      "sha256": "cb03ae1f12e50a306c3dcdef87d64cf3e33f7b30f2dadf01079e578c11adcba9"
+    },
+    {
+      "name": "H04-v14-Source-Cj-KU.md",
+      "size": 6651,
+      "sha256": "8b78b2d2c8876210e9f1a44cd29ed16ded66d2aa46c83190e0246ccc2ae24908"
+    },
+    {
+      "name": "H04-v14-Source-Cj-original-tr.md",
+      "size": 6424,
+      "sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef"
+    },
+    {
+      "name": "H04-v14-Source-Cj-original-tr.pdf",
+      "size": 74164,
+      "sha256": "9364b8d620e4962164381639ed5589d5c78154ffddb4513252b80491c57b2eb4"
+    },
+    {
+      "name": "H04-v14-fulltext-en.json",
+      "size": 118509,
+      "sha256": "708e255eb0e71ff7601ce5992718d378ac49f233343dbbba011f388b2526c846"
+    },
+    {
+      "name": "H04-v14-metadata.json",
+      "size": 4155,
+      "sha256": "e53cf25d6ba7d9c86f37194f6982c3a1c8e17d3c33f0d8baf1eab90a0abdfcdd"
+    },
+    {
+      "name": "MACHINE-READABLE.json",
+      "size": 291340,
+      "sha256": "15ad38c3e988d4f013db8af46cbdebc044048e43c11e531ec3b7eac054de1690"
+    },
+    {
+      "name": "README.md",
+      "size": 942,
+      "sha256": "36a6fee538ef6a2a03d0845c44496626e4dfd1eb97c8af2e68d6582ed90c6b42"
+    },
+    {
+      "name": "TRANSLATION-ALIGNMENT.json",
+      "size": 61866,
+      "sha256": "a3e51af409ea054c42f5d35cda725c7bdd6297d4db02bed867b61903e6104b9d"
+    },
+    {
+      "name": "en.html",
+      "size": 84600,
+      "sha256": "108aa6c5e4f225d65530c01edb1fffe8cc5c77ec8f46bd6312d79361c1f266ff"
+    },
+    {
+      "name": "index.html",
+      "size": 16485,
+      "sha256": "e461b28b092ed8203e2662a22bc54a8d06aacab832dcc32884c728bc69bbf665"
+    },
+    {
+      "name": "ku.html",
+      "size": 85972,
+      "sha256": "524b967137909a12dedba103b4f0e3ce961657f6cc48f253eceb85d8eb7b1689"
+    },
+    {
+      "name": "llms.txt",
+      "size": 1617,
+      "sha256": "f87bf34e5dd701a69fd99685d47d820eb6a190f129a7e45ecf26351e0db1a7b1"
+    },
+    {
+      "name": "scholarly-article.jsonld",
+      "size": 133720,
+      "sha256": "b6f7f959d48a27295ac807a5afdcc649d3a2a68579f67aed590ff7e1460e6bd8"
+    },
+    {
+      "name": "source-cj-ku.html",
+      "size": 18920,
+      "sha256": "b812d504ccfc015fbd156f75bba23f245c7fb77f1bc7b12b7bee11128eff68cc"
+    },
+    {
+      "name": "source-cj-tr.html",
+      "size": 18406,
+      "sha256": "99093dbd721e84bc5e9b0a869c0f89434861a6a8f9aedead4beb95d56eb99996"
+    }
+  ]
+}

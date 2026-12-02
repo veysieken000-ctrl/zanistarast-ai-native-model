@@ -14,7 +14,8 @@
       "H01",
       "H02",
       "Y03-KOTULUK-01",
-      "Y03-MABUN-FIN-01"
+      "Y03-MABUN-FIN-01",
+      "H04"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -106,6 +107,22 @@
       ],
       "kurmanci_translation": "v02-ku-t01; AI-assisted; human final acceptance not recorded",
       "machine_readable": "publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json"
+    },
+    {
+      "article_id": "H04",
+      "version": "v14",
+      "title": "Six-plus-Tek: From Possibility to Responsibility",
+      "doi": "10.5281/zenodo.24740320",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/H04/v14/PUBLICATION.json",
+      "reading_page": "publications/H04/v14/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "original_supplement_language": "tr",
+      "kurmanci_translation": "v14-ku-t01; AI-assisted; human final acceptance not recorded",
+      "machine_readable": "publications/H04/v14/MACHINE-READABLE.json"
     }
   ]
 }

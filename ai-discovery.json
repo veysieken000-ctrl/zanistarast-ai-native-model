@@ -1,16 +1,23 @@
 {
   "schema": "zanistarast.ai-discovery.v2",
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-12-02",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
     "name": "Veysi yê MALA SAF",
     "orcid": "https://orcid.org/0009-0000-8560-6826"
   },
-  "release_policy": "JOURNAL_FIRST",
+  "release_policy": "JOURNAL_FIRST_WITH_POLICY_COMPLIANT_AUTHOR_PREPRINT_SHARING",
   "new_manuscripts": {
-    "publicly_released_here": false,
-    "status": "PRIVATE_JOURNAL_PREPARATION"
+    "publicly_released_here": true,
+    "article_ids": [
+      "H01",
+      "H02",
+      "Y03-KOTULUK-01",
+      "Y03-MABUN-FIN-01",
+      "H04"
+    ],
+    "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
   "public_context": {
     "version": "v04",
@@ -59,5 +66,23 @@
     "epistemic_scope": "Labelled conceptual model; publication checks do not constitute empirical validation.",
     "canonical_context": "docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md",
     "agent_instructions": "AGENTS.md"
-  }
+  },
+  "publications": [
+    {
+      "article_id": "H04",
+      "version": "v14",
+      "title": "Six-plus-Tek: From Possibility to Responsibility",
+      "doi": "10.5281/zenodo.24740320",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/H04/v14/PUBLICATION.json",
+      "reading_page": "publications/H04/v14/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "original_supplement_language": "tr",
+      "kurmanci_translation": "v14-ku-t01; AI-assisted; human final acceptance not recorded",
+      "machine_readable": "publications/H04/v14/MACHINE-READABLE.json"
+    }
+  ]
 }

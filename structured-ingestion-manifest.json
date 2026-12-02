@@ -15,7 +15,10 @@
     "publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld",
     "publications/Y03-MABUN-FIN-01/v02/PUBLICATION.json",
     "publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json",
-    "publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld"
+    "publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld",
+    "publications/H04/v14/PUBLICATION.json",
+    "publications/H04/v14/MACHINE-READABLE.json",
+    "publications/H04/v14/scholarly-article.jsonld"
   ],
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,

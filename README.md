@@ -1,5 +1,13 @@
 # zanistarast-ai-native-model
 
+**H04 v14 — Six-plus-Tek: From Possibility to Responsibility** [açık preprint](https://zenodo.org/records/24740320), CC BY 4.0.
+
+- [İngilizce tam metin](publications/H04/v14/en.html) · [Kurmancî tam çeviri v14-ku-t01](publications/H04/v14/ku.html)
+- [Özgün Türkçe Cj](publications/H04/v14/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/H04/v14/source-cj-ku.html)
+- [Tam metin JSON](publications/H04/v14/MACHINE-READABLE.json) · [Tam metin JSON-LD](publications/H04/v14/scholarly-article.jsonld) · [Özgün PDF](publications/H04/v14/H04-v14-EN.pdf)
+
+Sophia: Technical Check; kabul veya bağımsız dış hakemlik sonucu değildir. AI destekli çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+
 **Y03-MABUN-FIN-01 v02 — Multiperiod Obligations and Resilience in Tax-Free Service Financing** [açık preprint olarak yayımlandı](https://zenodo.org/records/24729959).
 
 - [İngilizce tam metin](publications/Y03-MABUN-FIN-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](publications/Y03-MABUN-FIN-01/v02/ku.html)

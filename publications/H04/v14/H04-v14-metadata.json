@@ -1,0 +1,70 @@
+{
+  "schema": "zanistarast.original-author-preprint-metadata.v1",
+  "article_id": "H04",
+  "version": "v14",
+  "title": "Six-plus-Tek: From Possibility to Responsibility",
+  "doi": "10.5281/zenodo.24740320",
+  "record_url": "https://zenodo.org/records/24740320",
+  "resource_type": {
+    "id": "publication-preprint",
+    "title": "Preprint"
+  },
+  "publication_date": "2026-12-02",
+  "creators": [
+    {
+      "name": "Veysi yê MALA SAF",
+      "given_name": "Veysi",
+      "family_name": "yê MALA SAF",
+      "orcid": "0009-0000-8560-6826",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "main_language": "en",
+  "original_source_supplement_language": "tr",
+  "translations_included": false,
+  "rights": {
+    "id": "cc-by-4.0",
+    "title": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "description": "A tool’s capacity does not by itself establish a person’s access, responsible use or moral fault. This article reconstructs those transitions within the Zanistarast six-plus-Tek framework, distinguishing cosmic domains from the layers of an integrated person. Fixed-source analysis, philosophical and empirical comparisons, and constructed counterexamples identify the additional grounds a case requires. Conditional cases examine protected access under resource constraints, unequal usability of equal resources, shared contributors and reachable information. They distinguish a feasible option from warranted certification and actual implementation. A timed access model identifies the latest usable start and shows that identical marginal windows can support different judgments about whether a timely option was available. For the integrated human being, fıtrî ahlak concerns physics–biology–mind and iradî ahlak essence–emotion–reason; mind–knowledge–power remains a functional inquiry vocabulary, rather than a measured psychological partition. The contribution specifies factual, normative and attribution bridges from given possibility to responsible action, relating knowledge and responsible action to the aim of Kemal. The complete account distinguishes death as the founder’s natural D3-to-D4 passage for all minded beings from the human judgment’s final accountability in D6 at resurrection. The temporal proof also distinguishes an option in each admissible history from one start that works across all histories.",
+  "keywords": [
+    "fıtrat",
+    "Tek and Yek",
+    "agency",
+    "access",
+    "moral responsibility",
+    "technology",
+    "Zanistarast"
+  ],
+  "publication_status": "Author preprint; submitted to Sophia on 2026-12-02 and at technical checks at preparation time.",
+  "journal_acceptance_claimed": false,
+  "independent_external_peer_review_claimed": false,
+  "empirical_validation_claimed": false,
+  "source_Cj": {
+    "title": "Source Cj: Essence, reason, two moral systems and continuity",
+    "edition": "Founder clarification of 17 November 2026",
+    "language": "tr",
+    "original_source_material": true,
+    "translation": false
+  },
+  "AI_assistance": "ChatGPT/Codex was used as an assisting tool for editing, translation and checking formal calculations. The calculations are constructed models under the stated assumptions.",
+  "funding": "No external funding declared.",
+  "competing_interests": "No competing interests declared.",
+  "contact_details_included": false,
+  "publisher": "Zenodo",
+  "original_source_filenames": [
+    "H04-v14-EN.md",
+    "H04-v14-EN.pdf",
+    "H04-v14-EN.docx",
+    "H04-v14-Source-Cj-original-tr.md",
+    "H04-v14-Source-Cj-original-tr.pdf"
+  ],
+  "source_file_sha256": {
+    "H04-v14-EN.md": "16c8d9e4b8b8dc820d45126ad8d706102bb9dccc9f71b1dbfa66433955ac07f5",
+    "H04-v14-EN.pdf": "ebef24fc37a41b63b15f4556a36452d327b33434f801952cdab4dee1a975677c",
+    "H04-v14-EN.docx": "d32b2b600b0a1fe82e58cc1d5b9c10c85b805f51842a535cb1cf61b99cbbfe83",
+    "H04-v14-Source-Cj-original-tr.md": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef",
+    "H04-v14-Source-Cj-original-tr.pdf": "9364b8d620e4962164381639ed5589d5c78154ffddb4513252b80491c57b2eb4"
+  }
+}
