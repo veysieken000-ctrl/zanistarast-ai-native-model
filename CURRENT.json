@@ -15,7 +15,8 @@
       "H02",
       "Y03-KOTULUK-01",
       "Y03-MABUN-FIN-01",
-      "H04"
+      "H04",
+      "L2-K03"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -43,7 +44,15 @@
     "publications/Y03-MABUN-FIN-01/v02/README.md",
     "publications/Y03-MABUN-FIN-01/v02/PUBLICATION.json",
     "publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json",
-    "publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld"
+    "publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld",
+    "publications/L2-K03/v09/README.md",
+    "publications/L2-K03/v09/index.html",
+    "publications/L2-K03/v09/PUBLICATION.json",
+    "publications/L2-K03/v09/MACHINE-READABLE.json",
+    "publications/L2-K03/v09/fulltext-en.json",
+    "publications/L2-K03/v09/fulltext-ku.json",
+    "publications/L2-K03/v09/en.jsonld",
+    "publications/L2-K03/v09/ku.jsonld"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -123,6 +132,21 @@
       "original_supplement_language": "tr",
       "kurmanci_translation": "v14-ku-t01; AI-assisted; human final acceptance not recorded",
       "machine_readable": "publications/H04/v14/MACHINE-READABLE.json"
+    },
+    {
+      "article_id": "L2-K03",
+      "version": "v09",
+      "title": "Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility",
+      "doi": "10.5281/zenodo.24759830",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/L2-K03/v09/PUBLICATION.json",
+      "reading_page": "publications/L2-K03/v09/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v09-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/L2-K03/v09/MACHINE-READABLE.json"
     }
   ]
 }

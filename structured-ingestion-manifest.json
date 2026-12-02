@@ -18,7 +18,15 @@
     "publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld",
     "publications/H04/v14/PUBLICATION.json",
     "publications/H04/v14/MACHINE-READABLE.json",
-    "publications/H04/v14/scholarly-article.jsonld"
+    "publications/H04/v14/scholarly-article.jsonld",
+    "publications/L2-K03/v09/README.md",
+    "publications/L2-K03/v09/index.html",
+    "publications/L2-K03/v09/PUBLICATION.json",
+    "publications/L2-K03/v09/MACHINE-READABLE.json",
+    "publications/L2-K03/v09/fulltext-en.json",
+    "publications/L2-K03/v09/fulltext-ku.json",
+    "publications/L2-K03/v09/en.jsonld",
+    "publications/L2-K03/v09/ku.jsonld"
   ],
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,

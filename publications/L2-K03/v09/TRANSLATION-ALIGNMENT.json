@@ -1,0 +1,1196 @@
+{
+  "article_id": "L2-K03",
+  "version": "v09",
+  "translation_version": "v09-ku-t01",
+  "source_blocks": 131,
+  "translation_blocks": 131,
+  "headings_each": 31,
+  "tables_each": 4,
+  "math_expressions_each": 50,
+  "references_each": 10,
+  "all_math_preserved_by_block": true,
+  "all_references_exact": true,
+  "automated_checks_are_not_human_translation_acceptance": true,
+  "blocks": [
+    {
+      "block_id": "b000",
+      "source_sha256": "ad0e723c870a322e391626842a87df9da13dd67aa8da8e82acd1663f9fdeed12",
+      "translation_sha256": "e5a50db778a7b82c9c9475d15de4c1b10f443ef47e13749449414007b947bcdc",
+      "source_heading": "# Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility",
+      "translation_heading": "# Nîşankerên Serdemên Arkeolojîk û Kirdekarîya Ahlakî: Dîrok, Pratîk û Berpirsiyarî",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b001",
+      "source_sha256": "ec2fa59c5802fcf151f8918d5580983541c21a7d6855a3ffdc2c8e5af22a6db2",
+      "translation_sha256": "ef41afca9f5d58e557de41847374c4a1088b983cfc5699de450351c342a85bff",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b002",
+      "source_sha256": "266c21b810ae65751fa70f388a867e94d180e79fd15c69ed54dae7df1d29166b",
+      "translation_sha256": "02777492430c3e8ad682995c34fb26b7db171ffa31be0600b8e9b8b8fa42159c",
+      "source_heading": "## Abstract",
+      "translation_heading": "## Kurte",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b003",
+      "source_sha256": "6daa0e451ca9166b11a4ec158c00d471b2c3526ce7dfe6b6b6f5d64c31749847",
+      "translation_sha256": "6053e40a96f54c475da27e9ff8de89259b352c6f495e4dfeca9c11f5d5a33945",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b004",
+      "source_sha256": "d26db9179605748a5ce515b48629ccfcbc66b4637a7e8b20cd5d66da84169c64",
+      "translation_sha256": "2de5f474fcae5e7fc2456e42a4a9b584e7160fedecbfee2820d8f9fb7dd9dea0",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b005",
+      "source_sha256": "f2b7d4af6ca2ffb2087213f4c6fa5c49bf2faa59c3ea186b6d602af7e95c024e",
+      "translation_sha256": "e0dde90a52cf7841fd6ba482ae72650a82040ef0f29fe6d3718febc6eefd1f73",
+      "source_heading": "## 1. Research question and contribution",
+      "translation_heading": "## 1. Pirsa lêkolînê û beşdarî",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b006",
+      "source_sha256": "e114909cf257a36b8b1c1cb2a2fcfbc37121995e70e434022bca8b4531be0d60",
+      "translation_sha256": "dee81c28b1cc127916d1412e04e96b53c78c2acc6370cb82b1c707b218ef32c7",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b007",
+      "source_sha256": "8f183ac1c91e7506c8e0cef812302f80b52cc4daf561eb61194a3853c376d940",
+      "translation_sha256": "02744c54e9bc7b18181bbee774af1bfe917d5c3810653080246165dafa240831",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b008",
+      "source_sha256": "39b4271f886d1f6fef9fd8b95f7bf781b502d99652ce5552b769ca366a442ded",
+      "translation_sha256": "83527b7f4dafec85b3172591fbb76fdc8e754e19d2114666d8cbd8425c301a02",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b009",
+      "source_sha256": "ee5c72db5634968945259fe1d40e43f7c7a60bffe34c9cd38365a8148334bb19",
+      "translation_sha256": "263a0b540e48ad78e5f2a8aa464c59d592e454682f0d265c8b0a361c4ad698e7",
+      "source_heading": "## 2. Sources, method and argument",
+      "translation_heading": "## 2. Çavkanî, rêbaz û arguman",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b010",
+      "source_sha256": "321c7cc8b4b83ebf2432052423f35ee001f490dcfadda4a30b4893260aa8c403",
+      "translation_sha256": "c552fc602f8429e66eeddc8607f0ee285c4586a115f036679c459a400972a47b",
+      "source_heading": "### 2.1 The founder account and the scope of the comparison",
+      "translation_heading": "### 2.1 Vegotina kurûyî û qada berawirdiyê",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b011",
+      "source_sha256": "d89fdddf36f0bf92dbb3a905ab57929953a51040bf7baf043d8be81c911203d6",
+      "translation_sha256": "0445e47136bd72a011f915e3ece8707a35a4eef030c3ef7157e1a9a1723d3100",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b012",
+      "source_sha256": "32be49b21dd63cd896ebffd6a55d27c4a49bc27fab5e0fd4212c19c9fdb0fcc2",
+      "translation_sha256": "9edba10d7824737d7f79127277ea431f04c273967f47fd902a16ddda37a13034",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b013",
+      "source_sha256": "4331228a9873c251bb16bca516aa19aefb6ad5ce561f8bbbdaf7e1b544758b6f",
+      "translation_sha256": "66169c11769ff72b1009f2f4b1c0aab5c2db3ebadf6fd504976df25ac8d08545",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b014",
+      "source_sha256": "74075054a1e621a2d051599b9793bab249f8dfd7941d7a1701f580fc3d6c7773",
+      "translation_sha256": "0aacd9ce22f7ce3aea5705a4a9f0240ccc4915d160e51ac6d1bca8820a0841e3",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b015",
+      "source_sha256": "a7615dff2c61573c13f7d43d1ddc3f80372511b295adb48bfa55f04075b8f725",
+      "translation_sha256": "6cc24cb1053db24337fb7297272ed5e2a5efcb47aad9d330482ff99d3387253b",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b016",
+      "source_sha256": "16ef0319ad5876b92b779f8fd46159de45e7bc730f3c4b8cb427193e6e70bead",
+      "translation_sha256": "73ea10d86bb1c10d39f47d3a19dae60e69bd42c134efa7147f50741674796ff9",
+      "source_heading": "### 2.2 Define the strength of the claim before using the date",
+      "translation_heading": "### 2.2 Berî bikaranîna dîrokê hêza daxuyaniyê diyar bike",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b017",
+      "source_sha256": "21ca1d4bc4ff2ceca79e27e59c0bdd7553ac1863415185f94eaec4f8e570de87",
+      "translation_sha256": "ee96f387110f99ec716b31b2ca69262c5180d956d0d48b3b3e829e38e53f26cd",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 3
+    },
+    {
+      "block_id": "b018",
+      "source_sha256": "2d4668833980bc5b0cd03a0617fe1812089820bf4a203dedd8aed657bd44d7a0",
+      "translation_sha256": "a75a87d62465fe00ae356c46d8459a201ff7bf774724326513679b738ab06bee",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b019",
+      "source_sha256": "5b0eaa2760bd3df2dfd907f5dc26a7074e670dce3263326592556399ad73dba7",
+      "translation_sha256": "d3ef0c0cf1b3303f2b9594155cc3dbc8e9e4b1e23e9efb53322f3111b5e62427",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b020",
+      "source_sha256": "b9fd82263ef21a29b2319b9078e5f69fe6990ba64baaf42ae01144ec06b74672",
+      "translation_sha256": "4edbf4164253c14c613282311df734a5046b6163bea0de164048cfd88f150a0b",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b021",
+      "source_sha256": "5be453a9f9ce2060e441a19cae08b41b9c0061f313740745f359bc2877adadd1",
+      "translation_sha256": "d31f8400ecec10f297b86d3a0a5d361fec80e4e45ee70f171ac3019c999f33f6",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b022",
+      "source_sha256": "21c5c7106237aaade88db6d8f9049a70676a8f261647ca965112b2b009a8dccf",
+      "translation_sha256": "feb11fbafefad87973ce4062d67d84e2631e68737c04dd284dff2dca4668b128",
+      "source_heading": "### 2.3 Align calendar references before classifying a context",
+      "translation_heading": "### 2.3 Berî senifandina çarçoveyekê referansên salnameyî li hev bîne",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b023",
+      "source_sha256": "5bfc589a253bd6a4f9a8241e097dff87c29a1c52991156357880d7e339742ec2",
+      "translation_sha256": "933a2a40036290b940610388202cebf79ec1d345083a20fa8fdecb2d072d2a8d",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 3
+    },
+    {
+      "block_id": "b024",
+      "source_sha256": "809dbdf3d063ccf56c46b1fbf3769b2d242bf932bcea391e51df7df532331480",
+      "translation_sha256": "809dbdf3d063ccf56c46b1fbf3769b2d242bf932bcea391e51df7df532331480",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 1
+    },
+    {
+      "block_id": "b025",
+      "source_sha256": "7dc5784297f17fc9234b6fba2b5d8ce01f90f454a2d411bb4427f479c31b34c2",
+      "translation_sha256": "ddcaf1f2cd2bf0c9e4262f87edda333f92a50c0011826b02321d20c46c0e026d",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b026",
+      "source_sha256": "3ed432378998002db54ea41ac000236a1aae12efcff2d8a51c727206c7500d37",
+      "translation_sha256": "3644af68e9ea7de78527304763ff7bc22ca53facbc718a77d528bb541c84f797",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 4
+    },
+    {
+      "block_id": "b027",
+      "source_sha256": "7d3645f60e646db1ec0e8b413d43754556a76a50d32aa69c6d59bde4cc2b2b89",
+      "translation_sha256": "ea7e4204d75b194eecfecdeb97e2155ed00173718d01c00cf4da9c2811adffce",
+      "source_heading": "### 2.4 Source selection and method",
+      "translation_heading": "### 2.4 Hilbijartina çavkaniyan û rêbaz",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b028",
+      "source_sha256": "870da842ae91936c348d706ecab76e4e551992bb1ddf0a8af50795af8031abc1",
+      "translation_sha256": "ac514652a80e903d75362a2fbf9ebb54dedcb53bc5e5db8222718cde9f79b8c3",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b029",
+      "source_sha256": "df8e19430dd380cb992207655a889ed48bf889f60bc26663e591418387cdc913",
+      "translation_sha256": "86d54912748678af8a8eb4506c58e1f6da4618cabadd54d76e385941a84cf9e0",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b030",
+      "source_sha256": "ff22d53669b2542da86612bd19f229d91686a036b5d1d39e5dedfcac26924f5c",
+      "translation_sha256": "9cef70c4e9d1af18070a75c00a18a9add900372b4aa026effe796458270795ee",
+      "source_heading": "### 2.5 Joint chronological constraints and the meaning of a range",
+      "translation_heading": "### 2.5 Qeydên hevbeş ên kronolojîk û wateya navberekê",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b031",
+      "source_sha256": "af7d1ac1421f385048940f94c36ccf4fb6fe68bb913ab3ef650d4b6f5b9f3993",
+      "translation_sha256": "3b6fff2ad7052c045b33410f0e541b219d2db07b28cca9dcf0cb16f8df41de91",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b032",
+      "source_sha256": "b637b7ab42d984c55cba278cf8b105fd653d5b3e5f96c8ea92dcbcfe249b8a23",
+      "translation_sha256": "97722a888bab43d3e46fd369ea52802f1561aac9c25fe55fac79bfdaabd42db4",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b033",
+      "source_sha256": "c270a9910d0cd157fa89c7d1be433c27123df61b44a83af6c1e53398fc576b6b",
+      "translation_sha256": "a5a08707c5aa15c61cf01677353e91833c17ffb75740f67b940396d2d2234a0a",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b034",
+      "source_sha256": "cac08c70fff7e78cfa362ac8d015bcae4e9d515c2dad2909e62a748f24a2f583",
+      "translation_sha256": "6f7a6f4a1f3cb4ca176dae0b8af9d78e353bc1ac84cb984a046ffdd2bd288c0d",
+      "source_heading": "### 2.6 Observing an indicator and estimating its underlying frequency",
+      "translation_heading": "### 2.6 Dîtina nîşankerekê û texmîna frekansa bingehîn a wê",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b035",
+      "source_sha256": "4819fdeb656a97f50c2b4441a843662afd02ab13a5286b7f62eeb22cb02f7cda",
+      "translation_sha256": "c1c4a837dab911d540680d34a506b465b48d2524e2f747203881b9c39d0e667e",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 1
+    },
+    {
+      "block_id": "b036",
+      "source_sha256": "ffc2c4fa89e92ba5c56385189feac0db1d65f2e07c32ead4b84a610756367a20",
+      "translation_sha256": "3b6b6e7a3807eaa9c3db28cf5825ee4da73b48ff5781cf5c703a849f0c8eb038",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b037",
+      "source_sha256": "af49de6d2ee71312eadf1a355d2e7783268d1b78984f6726e7e91b77138c1a1b",
+      "translation_sha256": "deb526b5704d12961f797494ebd18474a65866fb155dac72fc6bfa1aad11d8d2",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b038",
+      "source_sha256": "f7ca1dc8fa3ae660d93d7208a4b284a76160104b73bfb066408ff16eb4a9a658",
+      "translation_sha256": "903da10b222a62725f50aff9a2acd2ccfc9b345a0772fb1a8776ffed53987197",
+      "source_heading": "### 2.7 An identification rule for moral attribution",
+      "translation_heading": "### 2.7 Rêgezeke diyarkirinê ji bo veberdana ahlakî",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b039",
+      "source_sha256": "db84ab48aae5c1923249e0c987ca30991461430d9eaf88066beb66bbd618315e",
+      "translation_sha256": "a131a8f6fce73c388dea7f9386dae9c98163d2d7313042fb6903b81c6e9495a8",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b040",
+      "source_sha256": "d99376c89f62a83718012f9e109445cd9cacb6a3a2a331cc44f13cdb93b045d0",
+      "translation_sha256": "d99376c89f62a83718012f9e109445cd9cacb6a3a2a331cc44f13cdb93b045d0",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 1
+    },
+    {
+      "block_id": "b041",
+      "source_sha256": "ea451844d3b070acce763af40701d3f7c08f08fa5e97b97bad4633b0645cb8c2",
+      "translation_sha256": "694aa683d0211c80750d63d29190fd5e3ac5684e8c2801e98650070aa3fe6058",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b042",
+      "source_sha256": "216aadd6b997f9473dbec161f7f64e4ad8dc30138d7839e612aab67d563ebb45",
+      "translation_sha256": "5fa4847f8b7a92e514d5d612447ae4a2cc96176ce15b02efe844c59adb9f517c",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b043",
+      "source_sha256": "38d293b44dcf660aeb059b11439814a17275c8eb989c75d70d012336bf055ae2",
+      "translation_sha256": "b61e6dea7b5ed6bef8bc059a08a78b0cca58c3eeb84369943bfd3612ca77e658",
+      "source_heading": "## 3. Analytical results",
+      "translation_heading": "## 3. Encamên analîtîk",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b044",
+      "source_sha256": "d8cbdd07cdb7426d642b27d3fdeba0fecf9d8980c4d70bdd92337e86fd88cbbc",
+      "translation_sha256": "e8004b9c084759bcbf6da956f00158ad6e057a7eee1284306de6d2c317ba6834",
+      "source_heading": "### 3.1 The Shubayqa 1 context and the earlier occurrence",
+      "translation_heading": "### 3.1 Çarçoveya Shubayqa 1 û hebûna berêtir",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b045",
+      "source_sha256": "3e621eeaa787834c61dcdb0cb30e6571d1b30c53cf1df3499294d8798888376a",
+      "translation_sha256": "ede0cc4d5f65e53928514ac4385c9f0e8c5f3568f0dcb91fffe9b3b996687a45",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b046",
+      "source_sha256": "c78ba25db69aaba680cd1d0859738c813d74dc0be64949e5c291a113a517a2dd",
+      "translation_sha256": "df55628ded9475705865cd729d2c2759db3dd73d37c52f3dd790aa6ac940fedc",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b047",
+      "source_sha256": "b7d19a2942d7364302d5e9f236bbed225a9bc7ad6b95791a2e879e836dc04fb5",
+      "translation_sha256": "ba0df9d631c7239e54a9682d6468ba98b7e4ad1733a2e066e3bb0c6d7cf5ddab",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b048",
+      "source_sha256": "783ab9c694c454a9a73433239318e84efb65552cd9e4d18e3347eb054f76dc2b",
+      "translation_sha256": "f17bedbb823d2f8534b9abd536ffd6484f9e46339748b97df9c3a475e50e3d01",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b049",
+      "source_sha256": "3f34e04d63a6e18d9be6459d8227bb0dd1ff7dda349f652b540452a25333303d",
+      "translation_sha256": "93897d7644409359a8a65c4b3f6dfde5b761ca0880cc9066a85979d5e72d0ff6",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b050",
+      "source_sha256": "1d4f7513c4e082f616b7d21539994701ab40644a1074bc7e8e8b90c983648259",
+      "translation_sha256": "cb3bf85fd75338e078e83557f2b939750df8e81775973d371fda139a1d09837e",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b051",
+      "source_sha256": "96a1e235b4e75729d2ebdac18abb5481279d641fab593b2240f0486552f4f13d",
+      "translation_sha256": "e9a25bb218da9639ed35d2af7d45db1b7d8324b6876331a9aee57e4a09b45dfb",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b052",
+      "source_sha256": "21192c765797d2a86aef6c91f9fd6f04ad80c2dd829ea996bf1e12483ff37b6d",
+      "translation_sha256": "4e379ac9045a44ab233721c214bfa2fb023c5131dc46f45ad9dbbbe5df1ad2c4",
+      "source_heading": "### 3.2 Frequency remains open after an exclusivity counterexample",
+      "translation_heading": "### 3.2 Piştî mînaka berevajî ya taybetbûnê frekans vekirî dimîne",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b053",
+      "source_sha256": "35aad5105e5c463bbbc80a4c5cd430cb9472d86f16a750e152e229465fe0c0bb",
+      "translation_sha256": "a07603ee9d7c4d6f2c730b9d7067e5ce4b1280451c33099cb597c463a52a7f3a",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 4
+    },
+    {
+      "block_id": "b054",
+      "source_sha256": "47d3daeb7fbf857513388136e539c6c5b58f132db9ad317e48d0d092b8c5ac75",
+      "translation_sha256": "23cd6a3528df9b716ec0635470b46428e0f5f095a7df4fc53095b11a075f07f1",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b055",
+      "source_sha256": "81b631f8137109d3a3472cdd60f68d1ef104822f4d21e19ce6109fda13d7bece",
+      "translation_sha256": "e22b24cb5651bc105035441c89b5e419701f39433aa99b5a2ab88f8d190f68b2",
+      "source_heading": "### 3.3 Anatomy, social support and the reach of a trace",
+      "translation_heading": "### 3.3 Anatomî, piştgiriya civakî û sînorê şopekê",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b056",
+      "source_sha256": "5d893c3bf7cf46f4bc4f8d9c2b508729340147b1c729bf756a59c13f25e3b97d",
+      "translation_sha256": "3b1cab6ae2a987bab63f6d11d8c64c6c389feab51d17347e0c304594995a3055",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b057",
+      "source_sha256": "0a6da4ce7fd85785a26ff9af41ae7b2a5472f814215118f62fafd6e585f10157",
+      "translation_sha256": "8f279e8717fdcac1db52ea8ea37c45e9b6eb4d9d0db68987ca8c966d89710779",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b058",
+      "source_sha256": "7087240afe6b3352346612d250b135b3c2843d1b524ced6113b69193148f8e3c",
+      "translation_sha256": "47401b3b17cd30111d1de76d7fa2ed9cfd9060d25ec8f0cbb08471dbc6691aa9",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b059",
+      "source_sha256": "3dd8f4ceb51b1e00fb86ce7ccf7e3f56d41500c6387aea186361057041a33dbc",
+      "translation_sha256": "67bff1cf6e90f22293f9491b81631f5e4d8d9f9bdc030cc62e42768162005e59",
+      "source_heading": "### 3.4 Overlapping marginal dates can preserve a definite order",
+      "translation_heading": "### 3.4 Dîrokên marjînal ên li hev dikevin dikarin rêzeke teqez biparêzin",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b060",
+      "source_sha256": "6cac6f23997653d7d4aec81f0511e0cd0e1000f20c21606b4b9709139d8f8fec",
+      "translation_sha256": "d313e89fab939c2ea8c2fa83f350d26485fe6aec9aa8af8592ae272b632dae2e",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 2
+    },
+    {
+      "block_id": "b061",
+      "source_sha256": "4b5346a93100dfc744b23a7672cdb7ab5ef7188f301c183c1cc8f03675b3b4e9",
+      "translation_sha256": "cfede8302450c608950a854018032da4a31e905add03198a7921c67afd87eeb5",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b062",
+      "source_sha256": "b0b94de555d428bafd57dcb9d20b6ed7bc4aedbf7ed86738d3a06ec066c35751",
+      "translation_sha256": "6eb415538ea41862c4783121ec4e5802ac297af98be70e41efb279ad5cb4dde2",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b063",
+      "source_sha256": "0c2549b04da3150ab157f00d90473858a714d1eec22b5cbfe955c45283f9dce6",
+      "translation_sha256": "6d21447af6df5080071af1b42f306d70f0ba771225ccbc323104db98e5dbe5ff",
+      "source_heading": "### 3.5 The same positive fractions can reflect opposite frequency changes",
+      "translation_heading": "### 3.5 Heman parên erênî dikarin guherînên berevajî yên frekansê nîşan bidin",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b064",
+      "source_sha256": "ae2661590a615372217c47e8c662fec4475551a9d0d0171e32d028d0273d1198",
+      "translation_sha256": "575275f1bc8819ceba42c1f0ae64f2dc456303026bbdaacb6814dd09f92445ee",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b065",
+      "source_sha256": "6fd7934baa34f43b86bcef744ffbaafe073770002a8190285296c9eb25f416c2",
+      "translation_sha256": "ed9c6a7633e3e9609ed90083ae9dff3c2c6528aa42c317a6d1630fae32ddbb5b",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b066",
+      "source_sha256": "64ae63cec95b8444e896020c887c1cdeb7cf3535729a1ee92ea9124f8ceac2a3",
+      "translation_sha256": "62c1eadae1117b71c36381c83245712c1086ba7e6e6ce03b1d9a65fbad04791c",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b067",
+      "source_sha256": "6e658cd9a4dc6075aa94f97be8e6b92a4712abc3019910575b89fff4065f3d33",
+      "translation_sha256": "1e93d531f2c6ff5f4c59fb7fc3738abfb30ad4da3d271d7a300cea459ae1d6f8",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b068",
+      "source_sha256": "936808d1ec6e5b21738d1a8178865743974d0aceeb839d61da39e277f4efa9ce",
+      "translation_sha256": "d2df6846fb0de5d577e0c94a38f606394a0dc50d5d0ba2ccef57705e2a96ec75",
+      "source_heading": "### 3.6 Comparing periods at a common mix of contexts",
+      "translation_heading": "### 3.6 Berawirdiya serdeman bi pêkhateyeke hevbeş a çarçoveyan",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b069",
+      "source_sha256": "55f21ed0bdfc5d30c227cca3e2e95e71d6529e9ce3c0c591a757ea0283a1af0a",
+      "translation_sha256": "a71ee2ac3c35fee77a4fc76d95243f92b125334ac11799cae05771a3fb08a417",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 7
+    },
+    {
+      "block_id": "b070",
+      "source_sha256": "b2eb351155e0cf636adc783c9970ec163a225bc347ae528b69274155c1d758fb",
+      "translation_sha256": "8ab45e1f83eaed59a2511e313a34653f934e57172f0adb85c0623a5b8c63bb4c",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b071",
+      "source_sha256": "587f6f85e02be674032f18466805a453d8874a18d72efaf1ca537ef058711002",
+      "translation_sha256": "9fcc0244b11ea3990a03d46662c3f24f8e9d6a10b92fe8d8eddcaa298f814523",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b072",
+      "source_sha256": "bb9bddf9843d60c52df30dd6d0cd96fb7458d1f77d36aa3719bb4e58081d36f0",
+      "translation_sha256": "a1061b8e5c02fd4a979c8a598d57bbcf93377473b9dbc5dbe15738ed798cdb71",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 9
+    },
+    {
+      "block_id": "b073",
+      "source_sha256": "4c0f4a886ee08aa9ceff01ebd2277ab6b990740705b1cc813ca451fb71261795",
+      "translation_sha256": "1d011ea55b5b0d2e428b860359a8db19ea12a90ce77aeb8e6f9a5ffb9f11c0a4",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b074",
+      "source_sha256": "14daf82037ca4e3efcb0996b7b233f0425b823ecb4261458c6adb000f9da4679",
+      "translation_sha256": "ea82d9a772a06a6a11379b918126e1f0aae8c35b34f71dad3e07a50ab67a0347",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 3
+    },
+    {
+      "block_id": "b075",
+      "source_sha256": "fc55c1d21461512ca4dc88c119b22faf6d9ab6b0a16ea2d37de98388f07ccfd5",
+      "translation_sha256": "68c25aeeaafd7e0b502b55f358aa8114bf9a003d22c83a1cf81cdfd1ce5c0e2e",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 9
+    },
+    {
+      "block_id": "b076",
+      "source_sha256": "a5bea3fac8c2ef8168bf4a5d4deb41dd4a9d4440c4bad88d347ab81c1940498d",
+      "translation_sha256": "d62fa812a0026cd7a27a8f9ec6a0c77e2d3d78d69a87043c5e44b5ec3f6484f1",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b077",
+      "source_sha256": "69769dad51cd573f29d513e96633b30340930453a62b579b894009d6e680ddf0",
+      "translation_sha256": "1c9c9529e2e420a9c8abb3343ef18b43f9593d9c771c7db33a82758e898207c0",
+      "source_heading": "### 3.7 Same trace, different normative histories",
+      "translation_heading": "### 3.7 Heman şop, dîrokên normatîf ên cuda",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b078",
+      "source_sha256": "f9bc78df2a6e31e2fc053032017992f85df25e27c6e98c62e6f3794ebf134a94",
+      "translation_sha256": "275450561bd6a6c8b68e412651d3603e5369a140c983bcb9268238a86faa48d6",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b079",
+      "source_sha256": "7761ee3ff8cc80b674716235bf806e59771f2b5af9ffa92b586c405b4f68f723",
+      "translation_sha256": "49e39052852a0eba2be8e16deeb9184edf86e3d7c3d6474d2f4a78828eedc6f9",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b080",
+      "source_sha256": "b74049b107bc7ad53f8b7e71ed87db66a1b712574d7563107875b14ac4b4eb47",
+      "translation_sha256": "f87b4fc37ac7ea11af4311435c1d46ef3c916f552f5549d1311e38821bdf7356",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b081",
+      "source_sha256": "797aa856434285adc39eb87332ad91eba6262088198d99f9e7aee8d6a665d97d",
+      "translation_sha256": "49dacda7094abb75dfb93d27775cfd6d1d3735b6a7d0c123b454d22e55a19b86",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b082",
+      "source_sha256": "97895893021c1023015388f919eaa31ca635c31a630f28dda7b78a215413098b",
+      "translation_sha256": "60a165825c1579524306b203c8e0aa7478d8ca0eba84efb7a1c72e9fc9c653e6",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b083",
+      "source_sha256": "df2c73358e96e3e08ad73bed73e9e674d0cd21f6a0e8b18785469899127b57b2",
+      "translation_sha256": "756cdbc008bed60776d57f8aa3c590dd23b9429c03efddbdf43dfa8cdba2b5df",
+      "source_heading": "## 4. Discussion",
+      "translation_heading": "## 4. Nîqaş",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b084",
+      "source_sha256": "482c509e592e42ae51b1d9c17170600534e4d95c242c65718cab45db836bbd73",
+      "translation_sha256": "a22551713590a16bbf2e0677258ca97893a244620804c3ece2cb8aa6cd35e366",
+      "source_heading": "### 4.1 A record for comparing historical evidence",
+      "translation_heading": "### 4.1 Qeydek ji bo berawirdiya delîlên dîrokî",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b085",
+      "source_sha256": "df92466a302d2f7cf92f5e08b4c9e80ed84537a192f35ed07ef2a1c34636c4ef",
+      "translation_sha256": "50de0699073966afa10debef3abc5bc8fd99e24cd0178e6b594ee118efc370ed",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b086",
+      "source_sha256": "e302799c1cf0b6dbc2e8f2a1d9785b2a499cac75d2cdfdff9cc8d0aee1c19e90",
+      "translation_sha256": "a82bd305e07d04d84fdd95dd5e534b8acf0b93a1f808065ce2597a2f0be27954",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b087",
+      "source_sha256": "5118d233709f9a8920d33edef8b4241db9e97000d8b4048043386584642a862b",
+      "translation_sha256": "4c0757f2a1a3fbb84990a5fff8b4b36227e01436e4a34b25ba619447a190c04d",
+      "source_heading": "### 4.2 Voluntary judgment, human worth and the handoff to time research",
+      "translation_heading": "### 4.2 Darizandina îradî, nirxa mirovî û derbasbûna ber bi lêkolîna demê",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b088",
+      "source_sha256": "fed6990bb6a4780206f4a684589d336cabe99bb6a9a284eab3bf1dbeaea440fd",
+      "translation_sha256": "6ae0aae7e52832c4373e277eb09fc0ae994c4de707130027643b853cdb0cc7d3",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b089",
+      "source_sha256": "2fce9eb1ff24bbc3dfac23695ad275eb61cc80f208a762acff9707cb79783b7d",
+      "translation_sha256": "43c882d0c5a5334b61f9eeb6dc98cf53cc04e2635e884219a6334b44f378c6bb",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b090",
+      "source_sha256": "c0bff4111f5cdd377b73ec43c9b8cbfa69baa03cdfeac34512b10e29a21ebf66",
+      "translation_sha256": "5d2afbc2ffa9d39f1ccb0c632c4ddc31bfc74e126f996815bcbc1f8d550dc401",
+      "source_heading": "### 4.3 How an earlier counterexample should change a period claim",
+      "translation_heading": "### 4.3 Mînakeke berevajî ya berê divê çawa daxuyaniya serdemekê biguherîne",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b091",
+      "source_sha256": "d02351ba765f113f8f8b2e40daf4e3f52f72ba325cea868db91e7a2c14f18884",
+      "translation_sha256": "aa1be4e3581a165e9f42527eeb37d29d81994afe1f242e2a09985708739e44c3",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b092",
+      "source_sha256": "3eeb7eba553ea3e7cd0525818e8b8ba5dd5f11015f24f4e1c547dbedf8840d01",
+      "translation_sha256": "6d2e8e6fdd97d95031287a6e265df86c8c074b72ad8c6dbdf83b60a2d097b35d",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b093",
+      "source_sha256": "d08f9e05a60f398fe7394c6114de4ff500b5ee932dea79b13616cdc87e00ba0f",
+      "translation_sha256": "25c8a95c9b907360c9785d2601962a54d8d06d90eb6a40daff18867253a1f16c",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 3
+    },
+    {
+      "block_id": "b094",
+      "source_sha256": "04456d894736c93d77a7ea05376c8846e4b6736ef284e2961689bb1541001fb3",
+      "translation_sha256": "e9499550c72378496eaee6455f78a91602827d3762a629062f0500f04be180d7",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b095",
+      "source_sha256": "85be401837d25db28892e248b00b86d20c894472229727b22b28d85262812917",
+      "translation_sha256": "5e82cab61c5b13f8f6ca32e6bab050034f1af523c5304430056f20193fbc91cb",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b096",
+      "source_sha256": "4bcbc8cd59b3b67db8df8d1c044680fc8fb0ad084925c35ba63bde6cf60236a0",
+      "translation_sha256": "d91b7d6cad6ef0109d9394408fdff5d27ca6d9b33ce2f51bbbe9c3259b64302b",
+      "source_heading": "### 4.4 From an inferred action to responsibility",
+      "translation_heading": "### 4.4 Ji kiryareke ku tê derxistin ber bi berpirsiyariyê",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b097",
+      "source_sha256": "e230459a1f04127698415a37020f5816ae6ca5eda96a81618a0549888a66a35c",
+      "translation_sha256": "a042503b5c750cb59bbef9f497ec7b580ee28c02722a8cbf4b8b92c101f3f296",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b098",
+      "source_sha256": "e68637e1dcdf98e9f2708fe4ce2456ceba780c84f27a2caa3b3cb20867713339",
+      "translation_sha256": "83cb8dce7eaca47d3e090a4cdf354ad7ee5c439fd81e21bba0f82ba615139ba2",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b099",
+      "source_sha256": "f578e1c1c3361cd73ce33eba9456c478c5df97f8cf14965f4fc45fd62a09c9f1",
+      "translation_sha256": "cde2385434bf466e995b6d99b5fc8e648fb1aa315840c34cebb60569babf7120",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b100",
+      "source_sha256": "54454387e18f5431697bee6755fb7441fffe9e1f30f3901b3da7abe647336c89",
+      "translation_sha256": "626ad5a0aa94ab5d24171d47d3ed09c2f3d61c487fcda3e0b130f64385d09e7c",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b101",
+      "source_sha256": "cb4c6a2dd152ca8d6ddd8c7e9bafbb58babfb028878faf3ed81c79c1c4e91c32",
+      "translation_sha256": "c66bd405c678dbf3a48d4b60db56f99387c74cdc623c78bcd4781f177a580151",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b102",
+      "source_sha256": "465b74d104ef52fd1605e59d282ed0ff3ed1c6635c7415b49d3a4a08b1cb230f",
+      "translation_sha256": "328fe0879b5b1ee42c8b1b6512198b7592469dbaaa3b3307a20f4bbe07722b5c",
+      "source_heading": "### 4.5 Cumulative correction of a bounded inference",
+      "translation_heading": "### 4.5 Rastkirina berhev a derxistineke sînorkirî",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b103",
+      "source_sha256": "48c1db496b7b5d5d013f3bdcdf1b52a633425b9d35d443f99407a7675ba32391",
+      "translation_sha256": "1429b13a626714978dac96cd07b2c8ece62a623497bf2a5c0e6564d5272144bb",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b104",
+      "source_sha256": "5568882fffa07d998d13226734d8e2e5d49baad6648b955c7b2f5060dd1a1cd2",
+      "translation_sha256": "bf299fcbceb9ff31de94b2cb5e239d078456a5313b89d473c21d0be5514c0b21",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b105",
+      "source_sha256": "897d765ac984ed56dd0f5fe619d6f8ea53f9ea0c1d20f52343e08e07f022dfb8",
+      "translation_sha256": "fd00298927b8f8d86bcf28062577cfae59e54c78cffdcf56bbcab9712bd1a75b",
+      "source_heading": "### 4.6 Reading human action with its centre and environment",
+      "translation_heading": "### 4.6 Xwendina kiryara mirovî bi navend û jîngeha wê re",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b106",
+      "source_sha256": "ee5d59306bd62225d2fe2be4af3fecc838fca215fe92586ab9410202d4ff23c8",
+      "translation_sha256": "9499440bf921ad2e83cd37d3a8a7d14fac7c7d0d0b7a3433c45550783b49fe8d",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b107",
+      "source_sha256": "0fd28d5e4904fcce055944c686db573f03e4c930ff517b58d2220671a6995330",
+      "translation_sha256": "5bf2d7a31604a8adec6e3c4251a3ae471e9f1a9ef8f60034b197cfa7bd024e68",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b108",
+      "source_sha256": "2bbb73ca6cb82a00ab523c2d58a9c6ceb1cf70888c5675676d048aa4b7bb76dc",
+      "translation_sha256": "80478cb53933e9a99e8790ccd202beeadbeac3134f10a288070ac9bd784348d9",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b109",
+      "source_sha256": "a362baadac49db592593c99a9b59b6290f324dc77727ad2868131657186ae9e3",
+      "translation_sha256": "25ccfc0ca7014e7e4f32bfef2e35bf06c368a8905e2efaf243c74c53c3a5c104",
+      "source_heading": "### 4.7 A comparison capable of changing the conclusion",
+      "translation_heading": "### 4.7 Berawirdiyeke ku dikare encamê biguherîne",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b110",
+      "source_sha256": "ed6e271cb409184caf82a4de623b17f2b5c35cb1d814053c2d560dba6cd9c6f6",
+      "translation_sha256": "b5cef69a328dc6110d42bdb0bcff031f66c1e1ea90d7a1908078105cccf457b7",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b111",
+      "source_sha256": "a81d2d7e56202c4b9c5ca8e54d9e5ca3bc0314a63b67e486aba1d03fdbc90e06",
+      "translation_sha256": "11e27d61a8f1090f52cd645f2ad7e23756ff6d1b1787f744995a880d6b322212",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b112",
+      "source_sha256": "bc1a7012243c4ecaa5594725f9221acf9d24259daeb30397358dd793d039cfe0",
+      "translation_sha256": "cf148b444bf127867b602c307783ad8eb15266a6e619f3b105004afd41b40628",
+      "source_heading": "## 5. Limitations",
+      "translation_heading": "## 5. Sînor",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b113",
+      "source_sha256": "442d245994e8f774b6b0384b94df46f418100da0c97d6ed1f42da36b7428f1c0",
+      "translation_sha256": "a1e680b1ed9df4213ee782f098465a275f7af4c1de14e848c3c49764eb5512ce",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b114",
+      "source_sha256": "dc64200d82ea5b006dd4d3206a5df096d6306f921fe91d7f6f5d9802f00bc640",
+      "translation_sha256": "98d2f3ba6b258dcd0231da1c68b0327a53f7f3561655ef39f12f8737a0b0aaf8",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b115",
+      "source_sha256": "858de5bb77487dd753dbaccb60ea266f80189d8c76873ece2e1b5e2e1a4d9279",
+      "translation_sha256": "44797bcce6358fbae1ba19592040e21495f46f0554c33a79d88669ef616402ed",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b116",
+      "source_sha256": "275a8d5d1bd50a11fad4bde4c6b31f8823e85ddc1af9cfdf1b9bce0f4bcdd07e",
+      "translation_sha256": "a62ddf4d2a301e9b1b38a0d3acd77e9968727ae96f0b0586f85ef4585131ca3c",
+      "source_heading": "## 6. Conclusion",
+      "translation_heading": "## 6. Encam",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b117",
+      "source_sha256": "01d6b255f9c06e0a02d59044b9ccbb389fd7e9087a552def728cadabf68c743d",
+      "translation_sha256": "987a26cf83249f7edb4be3497d26798684369888717e4b6e4aeb70507b0d3bab",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b118",
+      "source_sha256": "bd0612b2e9cb149188c95727bcc3fba86e1c2a0fa59f7269b4c15cfc6e0171eb",
+      "translation_sha256": "d215adc8fd15b7d56b8fc53a568494b6a06a3a23fb336e72e4ad5619f2731efb",
+      "source_heading": "## Declarations",
+      "translation_heading": "## Beyan",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b119",
+      "source_sha256": "4d4bb826ed16459a9874c5f6392c772758dffd53fa6099218115dc72669aa23d",
+      "translation_sha256": "8c2ceaf047d9998608a33b40b4e0e6cbf29694bd255c30c9b9e04377bf87994f",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b120",
+      "source_sha256": "65b72d86eeeb214ab8ca5fd24cb7cd7773e58084e95b670040df03e21e8c6fa7",
+      "translation_sha256": "cb1e08500a39028d9cb1de9a557712c4dd48207dd98fcd6ee0672f5123361ffc",
+      "source_heading": "## References",
+      "translation_heading": "## Çavkanî",
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b121",
+      "source_sha256": "b309d0bca282de1a287fff4f12904ac148ef1f1ed2b8f597f5315527dfac0f11",
+      "translation_sha256": "b309d0bca282de1a287fff4f12904ac148ef1f1ed2b8f597f5315527dfac0f11",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b122",
+      "source_sha256": "f2af4adb6fb0d9ab14f2b83ccf576961ad005ffa7471f56e3f1129e904c39643",
+      "translation_sha256": "f2af4adb6fb0d9ab14f2b83ccf576961ad005ffa7471f56e3f1129e904c39643",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b123",
+      "source_sha256": "df781cd3e0d852d3d8bb9b27b6d9f59744d8bffed1650384c972bf7ca3e57dec",
+      "translation_sha256": "df781cd3e0d852d3d8bb9b27b6d9f59744d8bffed1650384c972bf7ca3e57dec",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b124",
+      "source_sha256": "b81b2fbae95c73aab42c58b9461463b4348873b41ae91a55e625fe675e28b650",
+      "translation_sha256": "b81b2fbae95c73aab42c58b9461463b4348873b41ae91a55e625fe675e28b650",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b125",
+      "source_sha256": "7a09ca063fe151aeb3848ffd443aa25c8966409d81d03e8321394f9cc9d899e9",
+      "translation_sha256": "7a09ca063fe151aeb3848ffd443aa25c8966409d81d03e8321394f9cc9d899e9",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b126",
+      "source_sha256": "df9ff0b3ca15894b5ad76c0f14d47d97af25ad28156a5d767bb2f2750e90e2d6",
+      "translation_sha256": "df9ff0b3ca15894b5ad76c0f14d47d97af25ad28156a5d767bb2f2750e90e2d6",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b127",
+      "source_sha256": "0675d74217219abf425d0cbee89770111c159eb95535600dbe478fe12d8af72b",
+      "translation_sha256": "0675d74217219abf425d0cbee89770111c159eb95535600dbe478fe12d8af72b",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b128",
+      "source_sha256": "fe11c3b489c991522d2a078a3bbef42d9d69c0019a634acd477ee1d61716b195",
+      "translation_sha256": "fe11c3b489c991522d2a078a3bbef42d9d69c0019a634acd477ee1d61716b195",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b129",
+      "source_sha256": "b1a2a0235fb9ed4600e4c64f73357929727fc6678a1739d7b787d72f278059d5",
+      "translation_sha256": "b1a2a0235fb9ed4600e4c64f73357929727fc6678a1739d7b787d72f278059d5",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    },
+    {
+      "block_id": "b130",
+      "source_sha256": "45ea9c2ac5ba9caf0764d2597deea2af87bda658b4778d80aba0ca65065a68e6",
+      "translation_sha256": "45ea9c2ac5ba9caf0764d2597deea2af87bda658b4778d80aba0ca65065a68e6",
+      "source_heading": null,
+      "translation_heading": null,
+      "math_multiset_exact": true,
+      "source_math_count": 0
+    }
+  ],
+  "source_hash_scope": "Public English edition; private archive provenance is excluded."
+}

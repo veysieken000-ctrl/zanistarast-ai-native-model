@@ -1,3 +1,20 @@
+# L2-K03 v09 — Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility
+
+Author: Veysi yê MALA SAF
+ORCID: https://orcid.org/0009-0000-8560-6826
+Original English source DOI: https://doi.org/10.5281/zenodo.24759830
+Licence: CC BY 4.0
+Status: author preprint; submitted to Journal of the Philosophy of History; editorial decision pending. Journal acceptance and independent external peer review are not claimed. Substantive AI assistance is disclosed.
+Kurmancî translation v09-ku-t01: AI-assisted; final human translation acceptance not recorded; no separate DOI; not uploaded to Zenodo.
+Complete English HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/en.html
+Complete Kurmancî HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/ku.html
+Both full bodies in JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/MACHINE-READABLE.json
+English full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/fulltext-en.json
+Kurmancî full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/fulltext-ku.json
+English ScholarlyArticle JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/en.jsonld
+Kurmancî ScholarlyArticle JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/ku.jsonld
+Each edition retains 131 blocks, 31 headings, four tables, 50 mathematical expressions and ten references; HTML includes MathML. Public access does not establish indexing, model training or scientific acceptance.
+
 # H04 v14 — Six-plus-Tek: From Possibility to Responsibility
 
 Original source DOI: https://doi.org/10.5281/zenodo.24740320

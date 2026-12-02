@@ -1,5 +1,12 @@
 # Güncel yayın girişi
 
+**L2-K03 v09 — Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility** [açık preprint](https://zenodo.org/records/24759830), CC BY 4.0.
+
+- [İngilizce tam metin](../publications/L2-K03/v09/en.html) · [Kurmancî tam çeviri v09-ku-t01](../publications/L2-K03/v09/ku.html)
+- [İki dilde tam metin JSON](../publications/L2-K03/v09/MACHINE-READABLE.json) · [İngilizce JSON-LD](../publications/L2-K03/v09/en.jsonld) · [Kurmancî JSON-LD](../publications/L2-K03/v09/ku.jsonld) · [Özgün PDF](../publications/L2-K03/v09/L2-K03-v09-EN.pdf)
+
+DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Journal of the Philosophy of History'ye gönderildi; dergi kararı bekleniyor. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+
 **Y03-MABUN-FIN-01 v02 — Multiperiod Obligations and Resilience in Tax-Free Service Financing** [açık preprint olarak yayımlandı](https://zenodo.org/records/24729959).
 
 - [İngilizce tam metin](../publications/Y03-MABUN-FIN-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](../publications/Y03-MABUN-FIN-01/v02/ku.html)
