@@ -1,5 +1,9 @@
 # zanistarast-ai-native-model
 
+## Y03-GECIS-01 v02 — original preprint and Kurmancî
+
+**Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions** · [DOI](https://doi.org/10.5281/zenodo.24787001) · [English](publications/Y03-GECIS-01/v02/en.html) · [Kurmancî](publications/Y03-GECIS-01/v02/ku.html) · [Machine-readable text](publications/Y03-GECIS-01/v02/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.
+
 ## Y03-KULTUR-DEGER-01 v03 — original preprint and Kurmancî
 
 **Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement** · [DOI](https://doi.org/10.5281/zenodo.24764050) · [English](publications/Y03-KULTUR-DEGER-01/v03/en.html) · [Kurmancî](publications/Y03-KULTUR-DEGER-01/v03/ku.html) · [Machine-readable text](publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.

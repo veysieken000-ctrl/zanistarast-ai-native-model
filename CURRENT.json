@@ -17,7 +17,8 @@
       "Y03-MABUN-FIN-01",
       "H04",
       "L2-K03",
-      "Y03-KULTUR-DEGER-01"
+      "Y03-KULTUR-DEGER-01",
+      "Y03-GECIS-01"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -61,7 +62,17 @@
     "publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN-fulltext.json",
     "publications/Y03-KULTUR-DEGER-01/v03/fulltext-ku.json",
     "publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN-scholarlyarticle.jsonld",
-    "publications/Y03-KULTUR-DEGER-01/v03/ku.jsonld"
+    "publications/Y03-KULTUR-DEGER-01/v03/ku.jsonld",
+    "publications/Y03-GECIS-01/v02/README.md",
+    "publications/Y03-GECIS-01/v02/index.html",
+    "publications/Y03-GECIS-01/v02/PUBLICATION.json",
+    "publications/Y03-GECIS-01/v02/MACHINE-READABLE.json",
+    "publications/Y03-GECIS-01/v02/Y03-GECIS-01-v02-EN-fulltext.json",
+    "publications/Y03-GECIS-01/v02/fulltext-ku.json",
+    "publications/Y03-GECIS-01/v02/Y03-GECIS-01-v02-EN-scholarlyarticle.jsonld",
+    "publications/Y03-GECIS-01/v02/ku.jsonld",
+    "publications/Y03-GECIS-01/v02/en-text-math.html",
+    "publications/Y03-GECIS-01/v02/ku-text-math.html"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -171,6 +182,21 @@
       ],
       "kurmanci_translation": "v03-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
       "machine_readable": "publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json"
+    },
+    {
+      "article_id": "Y03-GECIS-01",
+      "version": "v02",
+      "title": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+      "doi": "10.5281/zenodo.24787001",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/Y03-GECIS-01/v02/PUBLICATION.json",
+      "reading_page": "publications/Y03-GECIS-01/v02/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v02-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/Y03-GECIS-01/v02/MACHINE-READABLE.json"
     }
   ]
 }

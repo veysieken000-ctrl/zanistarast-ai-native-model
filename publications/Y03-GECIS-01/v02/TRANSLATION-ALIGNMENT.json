@@ -1,0 +1,1719 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "Y03-GECIS-01",
+  "source_file": "Y03-GECIS-01-v02-EN-fulltext.json",
+  "translation_version": "v02-ku-t01",
+  "source_doi": "10.5281/zenodo.24787001",
+  "translation_own_doi": null,
+  "ai_assisted": true,
+  "final_human_acceptance": "NOT_RECORDED",
+  "translated_units": 228,
+  "reference_records_retained": 6,
+  "units": [
+    {
+      "id": "u000",
+      "kind": "Para",
+      "source": "AUTHOR PREPRINT · ENGLISH · v02",
+      "translation": "NIVÎSA PÊŞÇAPÊ YA NIVÎSKAR · WERGERA KURMANCÎ · v02-ku-t01",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u001",
+      "kind": "Para",
+      "source": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+      "translation": "Derbasbûnên di Navbera Rehendan de: Nasname, Hilgir û Mercên Astanê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u002",
+      "kind": "Para",
+      "source": "Veysi yê MALA SAF",
+      "translation": "Veysi yê MALA SAF",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u003",
+      "kind": "Para",
+      "source": "Independent Researcher",
+      "translation": "Lêkolînerê serbixwe",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u004",
+      "kind": "Para",
+      "source": "ORCID: 0009-0000-8560-6826",
+      "translation": "ORCID: 0009-0000-8560-6826",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u005",
+      "kind": "Para",
+      "source": "DOI: 10.5281/zenodo.24787001",
+      "translation": "DOI ya çavkaniya İngilîzî: 10.5281/zenodo.24787001; werger DOI ya cuda nagire.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u006",
+      "kind": "Para",
+      "source": "Prepared 3 December 2026",
+      "translation": "Di 3 Kanûna Pêşîn 2026 de hat amadekirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u007",
+      "kind": "Para",
+      "source": "Publication status",
+      "translation": "Rewşa weşanê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u008",
+      "kind": "Para",
+      "source": "Author’s original preprint, v02. Submitted to Philosophia. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.",
+      "translation": "Pêşçapa orîjînal a nivîskar, v02, ji Philosophia re hatiye şandin. Xebat ji aliyê kovarê ve ne hatiye qebûlkirin û ne jî bi awayekî serbixwe ji aliyê hevparan ve hatiye nirxandin. DOI ya depoyê nirxandina hevparan an piştrastkirina ezmûnî nîşan nade. Ev wergera Kurmancî v02-ku-t01 bi alîkariya AI hatiye amadekirin; qebûlkirina wê ya dawî ji aliyê mirovî ve di tomarê de tune ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u009",
+      "kind": "Para",
+      "source": "AI contribution and responsibility",
+      "translation": "Beşdariya AI û berpirsiyarî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u010",
+      "kind": "Para",
+      "source": "ChatGPT/Codex (OpenAI) assisted conceptual organization, drafting and revision, literature processing, translation, and computational checking. The human author reviewed and approved the canonical manuscript and takes responsibility for the submitted work. AI-assisted checking does not constitute independent peer review or empirical verification.",
+      "translation": "ChatGPT/Codex (OpenAI) di rêxistina têgehan, nivîsandina reşnivîsê û sererastkirinê, xebitandina lîteraturê, wergerê û kontrola hesabkirinê de alîkarî kir. Nivîskarê mirovî destnivîsa kanonîk nirxand û qebûl kir û berpirsiyariya xebata şandî digire ser xwe. Kontrola bi alîkariya AI nirxandina serbixwe ya hevparan an piştrastkirina ezmûnî pêk nayîne. Qebûlkirina dawî ya vê wergerê ji aliyê mirovî ve nehatiye tomarkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u011",
+      "kind": "Para",
+      "source": "Rights",
+      "translation": "Maf",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u012",
+      "kind": "Para",
+      "source": "Copyright © 2026 Veysi yê MALA SAF. Creative Commons Attribution 4.0 International (CC BY 4.0).",
+      "translation": "Mafê nivîsê © 2026 Veysi yê MALA SAF. Creative Commons Attribution 4.0 International (CC BY 4.0).",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u013",
+      "kind": "Para",
+      "source": "This public cover precedes the complete 16-page author manuscript. Its scientific body, four tables, 64 mathematical expressions, references and AI disclosure are preserved.",
+      "translation": "Ev rûpela pêşîn a vekirî ji metna tam a çavkaniya nivîskar a 16 rûpelî re hat zêdekirin. Di wergerê de hemû beşên zanistî, çar tablo, 64 îfadeyên matematîkî, çavkanî û beyana AI têne parastin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u014",
+      "kind": "Para",
+      "source": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+      "translation": "Derbasbûnên di Navbera Rehendan de: Nasname, Hilgir û Mercên Astanê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u015",
+      "kind": "Header",
+      "source": "Abstract",
+      "translation": "Kurte",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u016",
+      "kind": "Para",
+      "source": "The expression transition between dimensions can refer to an individual persisting through change, the formation of a new individual, organizational transformation, the cessation of a function, or a change in explanatory level. Unless these meanings are distinguished, crossing a threshold can be taken to entail the necessary emergence of a particular higher order, while continuity of lineage or traces can be mistaken for individual persistence. This article develops a typed transition contract within Hebûn ontology’s concepts of dimension, essence, and integrated being. The contract specifies the source and target domains, carrier relation, realization conditions, continuity type, and evidential basis together. Finite graph analysis distinguishes the closure of an old function from target reachability and from arrival at the target along every permitted history. Dead ends and cycles outside the target provide explicit countercases to necessary transition. Keeping individual, lineage, functional, and representational continuity separate prevents two distinct successors from both being identified with one original individual and prevents links of different types from being treated as a single identity chain. Black holes, multicellular organization, an indicator of consciousness, and postmortem persistence are compared according to their respective evidential roles. The transition from D3 to D4 at death and the orientation of human judgment toward final D6 accountability are developed in their constitutive theological meanings. The mathematical result does not provide empirical confirmation of those ontological claims. It supplies a conceptual and conditional criterion for the additional conditions required to defend a specified transition.",
+      "translation": "Îfadeya derbasbûna di navbera rehendan de dikare domdariya heman ferdî di nav guherînê de, çêbûna ferdekî nû, veguherîna rêxistinê, sekinîna fonksiyonekê an guherîna asta ravekirinê nîşan bide. Ger ev wate neyên ji hev veqetandin, derbaskirina astanekê dikare wek encama pêwîst a derketina rêkûpêkiyeke diyarkirî ya bilindtir were girtin; di heman demê de berdewamiya rêza nifşê an şopan dikare bi domdariya ferdî re were tevlihevkirin. Ev gotar di çarçoveya têgehên rehend, Tek û hebûna yekgirtî ya ontolojiya Hebûnê de peymaneke derbasbûnê ya bi cureyên diyar pêş dixe. Peyman qada çavkanî û ya armancê, têkiliya hilgirê, mercên pêkhatinê, cureya berdewamiyê û bingeha delîlê bi hev re diyar dike. Analîza grafên dawî veqetandina fonksiyona kevn ji gihîştbarîya armancê û ji gihîştina armancê li ser her dîroka destûrdayî cuda dike. Rêyên bêderketin û çerxên li derveyî armancê mînakên dijber ên eşkere ji bo derbasbûna pêwîst pêşkêş dikin. Cudagirtina berdewamiya ferdî, rêza nifşê, fonksiyonî û temsîlî rê nade ku du cîgirên ji hev cuda her du jî wek heman ferda destpêkê bên nasîn û ku girêdanên bi cureyên cuda wek yek zincîra nasnameyê bên girtin. Kunên reş, rêxistina pirşaneyî, nîşandereke hişmendiyê û domdariya piştî mirinê li gor rolên wan ên delîlî têne berhevdan. Derbasbûna ji D3 bo D4 di mirinê de û arastebûna hûkmê mirovî ber bi berpirsiyariya dawî ya D6 ve di wateyên wan ên teolojîk ên avaker de têne pêşxistin. Encama matematîkî van îdiayên ontolojîk bi awayê ezmûnî piştrast nake. Ew pîvaneke têgehî û mercî ji bo mercên zêde yên pêwîst ji bo parastina derbasbûneke diyarkirî peyda dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u017",
+      "kind": "Para",
+      "source": "Keywords: Hebûn; dimensional transition; individual identity; carrier; threshold; continuity.",
+      "translation": "Peyvên sereke: Hebûn; derbasbûna rehendan; nasnameya ferdî; hilgir; astan; berdewamî.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u018",
+      "kind": "Header",
+      "source": "1. Research problem and contribution",
+      "translation": "1. Pirsgirêka lêkolînê û beşdarî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u019",
+      "kind": "Header",
+      "source": "1.1 What follows from a threshold?",
+      "translation": "1.1 Piştî astanekê çi tê?",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u020",
+      "kind": "Para",
+      "source": "The inability of an order to persist under specified conditions is an event requiring explanation. Reorganization, dispersal, the formation of a new individual, or the beginning of another function may follow. Yet the definition of the first event does not itself determine which of these outcomes occurs. If transition at the beginning of a sentence becomes the necessary persistence of the same being at a higher level by its end, the relation that needs to be demonstrated has disappeared from the argument.",
+      "translation": "Nekarîna rêkûpêkiyekê ku di bin mercên diyarkirî de bidome bûyereke ku ravekirin dixwaze ye. Dibe ku ji nû ve rêxistin, belavbûn, çêbûna ferdekî nû an destpêka fonksiyoneke din jê peyda bibe. Lê pênaseya bûyera yekem bi serê xwe diyar nake ka ji van encaman kîjan pêk tê. Ger derbasbûn di destpêka hevokekê de di dawiya wê de bibe domdariya pêwîst a heman hebûnê li asteke bilindtir, têkiliya ku divê were nîşandan ji argumanê winda bûye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u021",
+      "kind": "Para",
+      "source": "The research question is: when a being or order is said to undergo a dimensional transition, under what conditions can persistence of the same individual, formation of a new individual, functional change, and a change of explanatory level be distinguished; and is reaching the limit of a lower order sufficient for transition to a higher one? Both parts must be considered together. The presence of something at the target does not establish that it is the original individual. Individual persistence does not establish persistence of every function or entry into a new ontological domain.",
+      "translation": "Pirsa lêkolînê ev e: dema tê gotin ku hebûnek an rêkûpêkiyek derbasbûneke rehendan dibore, di bin çi mercan de dikarin domdariya heman ferdî, çêbûna ferdekî nû, guherîna fonksiyonî û guherîna asta ravekirinê ji hev bên veqetandin; û gelo gihîştina sînorê rêkûpêkiyeke jêrîn ji bo derbasbûna li ya bilindtir têr dike? Her du beş divê bi hev re bên nirxandin. Hebûna tiştekî li armancê nîşan nade ku ew heman ferda destpêkê ye. Domdariya ferdî jî domdariya her fonksiyonê an têketina qadeke ontolojîk a nû nîşan nade.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u022",
+      "kind": "Para",
+      "source": "The article argues that an adequate account of transition cannot be constructed solely from a loss at the source. It must specify the positive target, the relation that realizes or ontologically grounds it, the identity criterion, and the justification for that relation. Transition then becomes an examinable relational claim, rather than merely an arrow between two labels.",
+      "translation": "Gotar dibêje ku ravekirineke têrker a derbasbûnê nikare tenê li ser windabûnekê li çavkaniyê were avakirin. Divê armanca erênî, têkiliya ku wê pêk tîne an ji aliyê ontolojîk ve bingeha wê dide, pîvana nasnameyê û sedema rastdarîya wê têkiliyê diyar bike. Hingê derbasbûn dibe îdiayeke têkilî ya ku dikare were lêkolîn, ji tenê tîreke di navbera du etîketan de wêdetir.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u023",
+      "kind": "Header",
+      "source": "1.2 Bounded contribution and method",
+      "translation": "1.2 Beşdariya sînordar û rêbaz",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u024",
+      "kind": "Para",
+      "source": "The contribution is not proof that different domains share one mechanism. It is the joint application of four distinctions through a typed transition record: closure and positive target formation; possibility and necessity; individual identity and lineage or function; and an ontological proposition and the grounds for knowing it. These distinctions show what inference a particular application can support and what obligation remains open.",
+      "translation": "Beşdarî piştrastkirina vê yekê nîne ku qadên cuda heman mekanîzmayê parve dikin. Ew sepandina hevbeş a çar cudahiyan bi rêya tomareke derbasbûnê ya bi cureyên diyar e: girtin û çêbûna armanca erênî; îmkan û pêwîstî; nasnameya ferdî û rêza nifşê an fonksiyon; û pêşniyareke ontolojîk û bingehên zanîna wê. Ev cudahî nîşan didin ku sepandineke taybet dikare piştgirîya kîjan encamgirtinê bike û kîjan erk vekirî dimîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u025",
+      "kind": "Para",
+      "source": "The method combines conceptual analysis, proofs with explicit premises, finite countermodels, and comparison with selected primary literature. Graph methods and the logical properties of identity are not presented as newly discovered methods. Their contribution here is to make the target, carrier, and evidential burden of a dimensional-transition claim explicit within the same analysis. The study is not an inventory of all metaphysical transitions, a new experiment on the origin of life, or a taxonomy of every cognitive capacity.",
+      "translation": "Rêbaz analîza têgehî, îsbatên bi pêşmercên eşkere, modêlên dijber ên dawî û berhevdana bi lîteratura bingehîn a bijartî re digihîne hev. Rêbazên grafê û taybetmendiyên mantiqî yên nasnameyê wek rêbazên nûhatî-keşfkirin nayên pêşkêşkirin. Beşdariya wan li vir ew e ku armanc, hilgir û barê delîlê yê îdiaya derbasbûna rehendan di heman analîzê de eşkere bikin. Lêkolîn ne lîsteya hemû derbasbûnên metafizîkî ye, ne ceribandineke nû li ser destpêka jiyanê ye, ne jî dabeşkirina hemû şiyanên zanînî ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u026",
+      "kind": "Header",
+      "source": "2. Dimensions, layers, and constitutive direction",
+      "translation": "2. Rehend, qat û arasteya avaker",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u027",
+      "kind": "Header",
+      "source": "2.1 The meaning of dimension in Hebûn",
+      "translation": "2.1 Wateya rehendê di Hebûnê de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u028",
+      "kind": "Para",
+      "source": "In Hebûn, Ehad is the uncreated constitutive source and the horizon of final judgment. Tek denotes essence; Yek denotes an integrated being in a specified context. Calling Ehad Yek does not make Ehad a created composite. An individual human’s integration through essence and layers likewise does not turn that human into the uncreated source. Shared terminology does not remove the ontological difference between these contexts.",
+      "translation": "Di Hebûnê de Ehad çavkaniya avaker a neafirandî û asoya hûkmê dawî ye. Tek cevherê nîşan dide; Yek hebûneke yekgirtî di çarçoveyeke diyarkirî de nîşan dide. Gotina Ehad wek Yek, Ehad nake pêkhateyeke afirandî. Yekgirtina mirovê ferdî bi rêya Tek û qatan jî wî mirovî naguherîne çavkaniya neafirandî. Termên hevbeş cudahiya ontolojîk a di navbera van çarçoveyan de ranakin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u029",
+      "kind": "Para",
+      "source": "Dimension here names a domain of being, organization, or judgment. A dimension’s more encompassing role does not mean that it is an additional physical spatial coordinate. A human’s six layers concern the integration of the same person, whereas the research layers L1-L6 organize scholarly work. Identifying these three axes on the basis of their numerical order obscures what the proposed transition is between.",
+      "translation": "Rehend li vir navek ji bo qadeke hebûnê, rêxistinê an hûkmê ye. Rola hûrgirtir a rehendekê nayê wê wateyê ku ew koordînata fizîkî ya fezayî ya zêde ye. Şeş qatên mirovî li ser yekgirtina heman kesî ne, lê qatên lêkolînê L1-L6 xebata zanistî rêxistin dikin. Yekkirina van her sê teweran tenê li gor rêza wan a hejmarî veşêre ku derbasbûna pêşniyarkirî di navbera çi de ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u030",
+      "kind": "Para",
+      "source": "Table 1. Cosmic domains and distinctions to preserve in transition claims",
+      "translation": "Tablo 1. Qadên kozmîk û cudahiyên ku divê di îdiayên derbasbûnê de bên parastin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u031",
+      "kind": "Plain",
+      "source": "Table 1. Columns: Domain; Constitutive scope; Condition on interpretation",
+      "translation": "Tablo 1. Stûn: Qad; Qada avaker; Mercê şîrovekirinê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u032",
+      "kind": "Plain",
+      "source": "Domain",
+      "translation": "Qad",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u033",
+      "kind": "Plain",
+      "source": "Constitutive scope",
+      "translation": "Qada avaker",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u034",
+      "kind": "Plain",
+      "source": "Condition on interpretation",
+      "translation": "Mercê şîrovekirinê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u035",
+      "kind": "Plain",
+      "source": "D1",
+      "translation": "D1",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u036",
+      "kind": "Plain",
+      "source": "Physical being and operation",
+      "translation": "Hebûn û xebitîna fizîkî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u037",
+      "kind": "Plain",
+      "source": "Physical state change does not mean an additional spatial dimension.",
+      "translation": "Guherîna rewşa fizîkî nayê wê wateyê ku rehendeke fezayî ya zêde heye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u038",
+      "kind": "Plain",
+      "source": "D2",
+      "translation": "D2",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u039",
+      "kind": "Plain",
+      "source": "Living organization",
+      "translation": "Rêxistina zindî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u040",
+      "kind": "Plain",
+      "source": "Unicellular/multicellular organization differs from sexual/asexual reproduction.",
+      "translation": "Rêxistina yekşaneyî/pirşaneyî ji pirbûna zayendî/bêzayendî cuda ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u041",
+      "kind": "Plain",
+      "source": "D3",
+      "translation": "D3",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u042",
+      "kind": "Plain",
+      "source": "Mind, perception, memory, intelligence, and reason",
+      "translation": "Hiş, têgihiştin, bîr, zîrekî û aqil",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u043",
+      "kind": "Plain",
+      "source": "A change of capacity and the carrier individual’s identity require separate examination.",
+      "translation": "Guherîna şiyanê û nasnameya ferda hilgir divê cuda bên lêkolîn.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u044",
+      "kind": "Plain",
+      "source": "D4",
+      "translation": "D4",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u045",
+      "kind": "Plain",
+      "source": "Spirit and given regulation",
+      "translation": "Ruh û rêkûpêkkirina dayî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u046",
+      "kind": "Plain",
+      "source": "The spirit’s individual role differs from angels’ wider regulatory role.",
+      "translation": "Rola ferdî ya ruh ji rola hûrgirtir a melekên di rêkûpêkkirinê de cuda ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u047",
+      "kind": "Plain",
+      "source": "D5",
+      "translation": "D5",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u048",
+      "kind": "Plain",
+      "source": "Innate and voluntary morality",
+      "translation": "Exlaqê xwezayî û dilxwazî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u049",
+      "kind": "Plain",
+      "source": "Given operation differs from informed choice and responsibility.",
+      "translation": "Xebitîna dayî ji hilbijartina bi zanîn û berpirsiyariyê cuda ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u050",
+      "kind": "Plain",
+      "source": "D6",
+      "translation": "D6",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u051",
+      "kind": "Plain",
+      "source": "Divine judgment and final accountability",
+      "translation": "Hûkmê îlahî û berpirsiyariya dawî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u052",
+      "kind": "Plain",
+      "source": "Human H6 judgment does not become the authority of divine judgment.",
+      "translation": "Hûkmê H6 yê mirovî nabe desthilata hûkmê îlahî.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u053",
+      "kind": "Header",
+      "source": "2.2 Inclusion, phases, and chronology",
+      "translation": "2.2 Hûrgirtin, qonax û kronolojî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u054",
+      "kind": "Para",
+      "source": "The physical realization of biological organization can be considered without reducing the biological question to physical vocabulary. Similarly, the biological carrier of a mental function and the criterion defining a mental capacity are different research tasks. Inclusion does not require every instance of a lower domain to possess all capacities of a higher one. An atom may be a physical constituent of living beings; this does not establish that it possesses human intention.",
+      "translation": "Pêkhatina fizîkî ya rêxistina biyolojîk dikare bê nirxandin bêyî ku pirsa biyolojîk bi ferhenga fizîkî re were sînorkirin. Herwiha hilgirê biyolojîk ê fonksiyoneke hişî û pîvana ku şiyaneke hişî pênase dike du erkên lêkolînê yên cuda ne. Hûrgirtin pêwîst nake ku her nimûneya qadeke jêrîn hemû şiyanên qadeke bilindtir bigire. Atomek dikare beşeke fizîkî ya hebûnên zindî be; ev yek nîşan nade ku ew xwediyê niyeta mirovî ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u055",
+      "kind": "Para",
+      "source": "A phase is a distinction within a given dimension. A lineage history concerning unicellular and multicellular organization is not the same sequence as an ontological account of D2 and D3. Likewise, interpreting six phases of creation does not date six cosmic domains as six successive laboratory events. Qur’an 7:54 states creation in six days (Qur’an, n.d.). A one-to-one correspondence with six ontological domains or six selected cosmological periods does not follow from the number alone; it is an additional interpretation to be defended.",
+      "translation": "Qonax cudahiyeke di nav rehendeke diyarkirî de ye. Dîroka rêza nifşê ya li ser rêxistina yekşaneyî û pirşaneyî ne heman rêza ravekirina ontolojîk a D2 û D3 ye. Herwiha şîrovekirina şeş qonaxên afirandinê şeş qadên kozmîk wek şeş bûyerên laboratuwarî yên li pey hev tarîx nake. Qur’an 7:54 afirandinê di şeş rojan de diyar dike (Qur’an, n.d.). Lihevhatina yek-bi-yek bi şeş qadên ontolojîk an şeş serdemên kozmolojîk ên bijartî re tenê ji hejmarê dernakeve; ew şîrovekirineke zêde ye ku divê were parastin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u056",
+      "kind": "Header",
+      "source": "2.3 From judgment to order and toward judgment",
+      "translation": "2.3 Ji hûkmê ber bi rêkûpêkiyê û ber bi hûkmê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u057",
+      "kind": "Para",
+      "source": "The constitutive direction is that morality proceeds from judgment and reaches judgment. The initial will concerns Ehad’s creative willing; innate morality in created order concerns given capacities and operation; voluntary human morality concerns knowledge, intention, choice, and action. Human judgment becoming the subject of divine evaluation does not mean that humans create final judgment.",
+      "translation": "Arasteya avaker ev e ku exlaq ji hûkmê dest pê dike û digihîje hûkmê. Îradeya destpêkê bi xwestina afirîner a Ehad re têkildar e; exlaqê xwezayî di rêkûpêkiya afirandî de bi şiyan û xebitîna dayî re têkildar e; exlaqê mirovî yê dilxwazî bi zanîn, niyet, hilbijartin û kiryarê re têkildar e. Bûna hûkmê mirovî mijara nirxandina îlahî nayê wê wateyê ku mirov hûkmê dawî diafirînin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u058",
+      "kind": "Para",
+      "source": "This direction can give a transition ontological meaning. The mechanism of a particular physical event still requires explanation. Constitutive grounding, an efficient cause in time, and our grounds for knowing an outcome are different relations. The same contract can record them without turning them into one kind of evidence.",
+      "translation": "Ev araste dikare wateyeke ontolojîk bide derbasbûnekê. Mekanîzmaya bûyereke fizîkî ya taybet hîn jî ravekirin dixwaze. Bingeha avaker, sedema kirdeyî di demê de û bingehên me ji bo zanîna encamekê têkiliyên cuda ne. Heman peyman dikare wan tomar bike bêyî ku wan bike yek cure delîl.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u059",
+      "kind": "Header",
+      "source": "3. A typed transition contract",
+      "translation": "3. Peymana derbasbûnê ya bi cureyên diyar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u060",
+      "kind": "Header",
+      "source": "3.1 Source, target, and carrier",
+      "translation": "3.1 Çavkanî, armanc û hilgir",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u061",
+      "kind": "Para",
+      "source": "Define a transition record as:",
+      "translation": "Tomareke derbasbûnê bi vî awayî pênase bikin:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u062",
+      "kind": "Para",
+      "source": "⟪P000⟫",
+      "translation": "⟪P000⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u063",
+      "kind": "Para",
+      "source": "Here ⟪P001⟫ is the source domain and ⟪P002⟫ the target domain; ⟪P003⟫ selects source beings or states and ⟪P004⟫ selects resulting beings or states. ⟪P005⟫ is the proposed transformation relation, ⟪P006⟫ the conditions, ⟪P007⟫ a carrier or connection witness, ⟪P008⟫ the function under investigation, and ⟪P009⟫ the justificatory basis. The absence of a continuing result individual must also be representable in a termination event, so ⟪P010⟫ may be empty. An empty result set states that the selected being or function does not continue in this record. It does not assert the absolute nothingness of the universe.",
+      "translation": "Li vir ⟪P001⟫ qada çavkaniyê û ⟪P002⟫ qada armancê ye; ⟪P003⟫ hebûn an rewşên çavkaniyê hildibijêre û ⟪P004⟫ hebûn an rewşên ku di encamê de derdikevin hildibijêre. ⟪P005⟫ têkiliya veguherînê ya pêşniyarkirî, ⟪P006⟫ merc, ⟪P007⟫ hilgirek an şahidek ji bo girêdanê, ⟪P008⟫ fonksiyona ku tê lêkolîn û ⟪P009⟫ bingeha rastdarîyê ye. Di bûyera qedandinê de tunebûna ferda encamê ya domdar jî divê bikare were temsîlkirin; ji ber vê yekê ⟪P010⟫ dikare vala be. Koma encaman a vala diyar dike ku hebûn an fonksiyona bijartî di vê tomarê de nadome. Ev yek îdiaya tunebûna mutleq a gerdûnê nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u064",
+      "kind": "Para",
+      "source": "A carrier is not the same kind of entity in every domain. A physical application investigates material and energetic organization, a field, or a continuous physical process; a biological application investigates organisms and lineage relations; a mental application investigates the system realizing a specified capacity. If essence or spirit is proposed as the carrier of theological persistence, that is an ontological commitment. Saying that a carrier exists does not report an instrumental physical measurement unless such a measurement is separately demonstrated.",
+      "translation": "Hilgir di her qadê de ne heman cure hebûn e. Sepandina fizîkî rêxistina madî û enerjîk, qadek an pêvajoyeke fizîkî ya berdewam lêkolîn dike; sepandina biyolojîk organîzma û têkiliyên rêza nifşê lêkolîn dike; sepandina hişî pergala ku şiyaneke diyarkirî pêk tîne lêkolîn dike. Ger Tek an ruh wek hilgirê domdariya teolojîk were pêşniyarkirin, ev pabendiyeke ontolojîk e. Gotina ku hilgirek heye, heta ku pîvaneke wisa bi awayekî cuda neyê nîşandan, rapora pîvaneke fizîkî ya bi amûr nîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u065",
+      "kind": "Header",
+      "source": "3.2 Three roles of conditions",
+      "translation": "3.2 Sê rolên mercan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u066",
+      "kind": "Para",
+      "source": "Enabling conditions, sufficient conditions, and evidence of realization must be identified separately within ⟪P011⟫. Specifying an environment necessary for an organization to develop does not establish that the environment alone will produce the result. Stating a condition shown to be sufficient does not establish that the condition actually held in the event in question. The first role concerns the space of possibilities, the second the inferential connection, and the third its application to an event.",
+      "translation": "Mercên derfetdar, mercên têrker û delîla pêkhatinê divê di nav ⟪P011⟫ de cuda bên nasîn. Diyarkirina jîngeheke pêwîst ji bo pêşketina rêxistinekê nîşan nade ku ew jîngeh bi serê xwe encamê pêk bîne. Gotina mercekî ku têrkeriya wê hatiye nîşandan nîşan nade ku ew merc di bûyera mijarê de bi rastî hebû. Rola yekem bi qada îmkanan, ya duyem bi girêdana encamgirtinê û ya sêyem bi sepandina wê li ser bûyerekê re têkildar e.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u067",
+      "kind": "Para",
+      "source": "For example, organizational formation under selected laboratory conditions does not establish that the same outcome is necessary in every environment. It also does not follow that every application requires a new experiment. A question about logical consequence may be addressed by an explicit-premise proof, while a question about what a text states may be addressed by direct textual reading. Sufficiency is assessed relative to the kind of claim.",
+      "translation": "Mînak, çêbûna rêxistinê di bin mercên bijartî yên laboratuwarê de nîşan nade ku heman encam di her jîngehê de pêwîst e. Herwiha ji vê yekê dernakeve ku her sepandin ceribandineke nû dixwaze. Pirseke li ser encama mantiqî dikare bi îsbateke bi pêşmercên eşkere were bersivandin, lê pirseke li ser gotina metnekê dikare bi xwendina rasterast a metnê were bersivandin. Têrkerî li gor cureya îdiayê tê nirxandin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u068",
+      "kind": "Para",
+      "source": "Accounts of contraction, loss of center, and reorganization are subject to the same distinction. If ontological entropy names loss of meaning or organization, it is not a single quantity measured as physical entropy. Spiral development can describe feedback and the possibility of a previous result becoming the starting point of another relation. The pattern alone does not entail necessary advancement from every crisis or necessary new formation from every closure.",
+      "translation": "Ravekirinên tengbûnê, windabûna navendê û ji nû ve rêxistinê di bin heman cudahiyê de ne. Ger entropiya ontolojîk windabûna wateyê an rêxistinê nav bike, ew ne hejmareke yekane ye ku wek entropiya fizîkî tê pîvan. Pêşketina spiral dikare vegerandinê û îmkana ku encameke berê bibe destpêka têkiliyeke din rave bike. Ev şêwe bi serê xwe pêşketina pêwîst ji her krîzê an çêbûna nû ya pêwîst ji her girtinê nade encam.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u069",
+      "kind": "Header",
+      "source": "3.3 Realization and redescription",
+      "translation": "3.3 Pêkhatin û ji nû ve ravekirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u070",
+      "kind": "Para",
+      "source": "Explaining the same object in new vocabulary is not the object’s transition into a new state. When a physical system is described first through its parts and then through its relations, the explanatory level may change without a corresponding threshold crossing in the object’s history. A claim of actual reorganization must show the criterion distinguishing earlier and later organization.",
+      "translation": "Ravekirina heman tiştî bi peyvên nû ne derbasbûna tiştî bo rewşeke nû ye. Dema pergaleke fizîkî pêşî bi beşên xwe û paşê bi têkiliyên xwe tê ravekirin, asta ravekirinê dikare biguhere bêyî ku derbaskirina astanekê ya lihevhatî di dîroka tiştî de pêk were. Îdiaya ji nû ve rêxistina rastîn divê pîvana ku rêxistina berê û ya paşê ji hev cuda dike nîşan bide.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u071",
+      "kind": "Para",
+      "source": "The record’s ⟪P012⟫ therefore specifies whether the claim concerns a changed object, a newly formed individual, or a changed representation used by an investigator. Representational change can produce new knowledge. Turning that achievement into the object’s physical passage into another realm requires a separate bridging premise.",
+      "translation": "Ji ber vê yekê ⟪P012⟫ ya tomarê diyar dike ka îdia bi tiştekî guherî, ferdekî nûçêbûyî an temsîlekî guherî yê lêkolîner bikar tîne re têkildar e. Guherîna temsîlî dikare zanîneke nû pêk bîne. Guherandina vê destkeftê bo derbasbûna fizîkî ya tiştî bo qadeke din pêşmerceke girêder a cuda dixwaze.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u072",
+      "kind": "Header",
+      "source": "4. Individual, lineage, function, and representation",
+      "translation": "4. Ferd, rêza nifşê, fonksiyon û temsîl",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u073",
+      "kind": "Header",
+      "source": "4.1 A continuity signature",
+      "translation": "4.1 Nîşaneya berdewamiyê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u074",
+      "kind": "Para",
+      "source": "Use a four-component transition signature:",
+      "translation": "Nîşaneyeke derbasbûnê ya çar pêkhateyan bikar bînin:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u075",
+      "kind": "Para",
+      "source": "⟪P013⟫",
+      "translation": "⟪P013⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u076",
+      "kind": "Para",
+      "source": "Here ⟪P014⟫ records persistence of the selected individual, ⟪P015⟫ a lineage connection, ⟪P016⟫ continuation of the defined function, and ⟪P017⟫ preservation of selected recorded or representational content. A question mark indicates an undetermined result. If lineage is inapplicable in a context, the component is not set to 0; inapplicability is recorded separately. Absence differs from the question not applying.",
+      "translation": "Li vir ⟪P014⟫ domdariya ferda bijartî, ⟪P015⟫ girêdana rêza nifşê, ⟪P016⟫ domandina fonksiyona pênasekirî û ⟪P017⟫ parastina naveroka tomarkirî an temsîlî ya bijartî tomar dike. Nîşana pirsê encameke ne diyarkirî nîşan dide. Ger rêza nifşê di çarçoveyekê de ne sepandbar be, pêkhate bi 0 nayê danîn; nesepandbarî cuda tê tomarkirin. Tunebûn ji vê yekê cuda ye ku pirs li wê derê nayê sepandin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u077",
+      "kind": "Para",
+      "source": "These components do not imply one another. A child has a lineage connection with a parent but is not the same individual. An individual can persist after losing a function. A person’s record can persist after that person’s life has ended. The realization of a similar function in another carrier does not establish persistence of the original individual. A single label of continuing is therefore insufficient to specify the continuity at issue.",
+      "translation": "Ev pêkhate hevûdu nade encam. Zarok bi dê an bav re xwediyê girêdana rêza nifşê ye, lê ne heman ferd e. Ferdek dikare piştî windakirina fonksiyonekê bidome. Tomara kesekî dikare piştî bidawîbûna jiyana wî kesî bidome. Pêkhatina fonksiyoneke mîna wê di hilgirekî din de domdariya ferda destpêkê nîşan nade. Ji ber vê yekê yek etîketa domandinê ji bo diyarkirina berdewamiya mijarê têrê nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u078",
+      "kind": "Header",
+      "source": "4.2 Keeping the identity criterion explicit",
+      "translation": "4.2 Eşkerekirina pîvana nasnameyê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u079",
+      "kind": "Para",
+      "source": "Locke treats the sameness of a mass of matter, an organism, and a person as different questions, assigning consciousness a distinctive role in personal identity (Locke, 1690, II.xxvii, §§3-4, 9, 15-18). This comparison highlights the dependence of a criterion on the kind of entity investigated. Locke’s consciousness criterion is not identified here with Hebûn’s persistence of essence. Neither provides empirical proof of the other.",
+      "translation": "Locke hemaniya girseyeke madeyê, organîzmayekê û kesekî wek pirsên cuda digire û di nasnameya kesî de roleke taybet dide hişmendiyê (Locke, 1690, II.xxvii, §§3-4, 9, 15-18). Ev berhevdan girêdayîbûna pîvanê bi cureya hebûna ku tê lêkolîn re eşkere dike. Pîvana hişmendiyê ya Locke li vir bi domdariya Tek a Hebûnê re nayê yeknasîn. Tu yek jî îsbata ezmûnî ya ya din peyda nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u080",
+      "kind": "Para",
+      "source": "Persistence of essence is a constitutive metaphysical commitment in Hebûn. That commitment does not automatically solve every epistemic question about which observed body or successor is the same individual. Conversely, an inadequate tracking instrument does not establish the absence of essence. Ontological identity and the conditions under which we can know identity are different investigative aspects of the same transition.",
+      "translation": "Domdariya Tek di Hebûnê de pabendiyeke metafizîkî ya avaker e. Ew pabendî bixweber hemû pirsên zanînî li ser wê yekê çareser nake ku kîjan laşê dîtî an cîgir heman ferd e. Berevajî vê yekê, amûreke şopandinê ya netêrker tunebûna Tek nîşan nade. Nasnameya ontolojîk û mercên ku em bi wan dikarin nasnameyê bizanin aliyên lêkolînê yên cuda yên heman derbasbûnê ne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u081",
+      "kind": "Header",
+      "source": "4.3 Branching and mixed chains",
+      "translation": "4.3 Şaxbûn û zincîrên tevlihev",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u082",
+      "kind": "Para",
+      "source": "Proposition 1. Under classical numerical identity, two distinct result individuals cannot both be the single original individual:",
+      "translation": "Pêşniyar 1. Di bin nasnameya hejmarî ya klasîk de, du ferdên encamê yên ji hev cuda nikarin her du jî heman ferda yekane ya destpêkê bin:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u083",
+      "kind": "Para",
+      "source": "⟪P018⟫",
+      "translation": "⟪P018⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u084",
+      "kind": "Para",
+      "source": "The proof follows by symmetry and transitivity. Thus, in branching with ⟪P019⟫, labeling both links as the same individual is inconsistent. The remedy is to distinguish identity from another relation, such as lineage or psychological similarity. The proposition does not decide which account of identity to adopt in every instance of cell division; it specifies the logical burden of the chosen account.",
+      "translation": "Îsbat ji simetrî û derbasdarîyê derdikeve. Ji ber vê yekê, di şaxbûna bi ⟪P019⟫ de, etîketkirina her du girêdanan wek heman ferdî nakok e. Çare veqetandina nasnameyê ji têkiliyeke din, mîna rêza nifşê an wekheviya derûnî, ye. Pêşniyar biryar nade ku di her mînaka dabeşbûna şaneyê de kîjan ravekirina nasnameyê were girtin; ew barê mantiqî yê ravekirina bijartî diyar dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u085",
+      "kind": "Para",
+      "source": "The same care is required along a chain. Let two temporally separated parent stages belong to one individual, and let the second stage have a lineage connection to a child. The composite connection between the initial parent stage and the child is not individual identity. An identity edge followed by a lineage edge does not make the entire chain an identity relation. Transitivity of identity does not apply to a mixture of relations of different types.",
+      "translation": "Di dirêjahiya zincîrekê de heman baldarî pêwîst e. Bila du qonaxên dê an bav ên di demê de ji hev cuda yên heman ferdî bin û qonaxa duyem bi zarokekî re xwediyê girêdana rêza nifşê be. Girêdana pêkhatî ya di navbera qonaxa destpêkê ya dê an bav û zarokê de nasnameya ferdî nîne. Kenareke nasnameyê ku kenareke rêza nifşê li pey wê tê hemû zincîrê nake têkiliya nasnameyê. Derbasdarîya nasnameyê li tevliheviya têkiliyên bi cureyên cuda nayê sepandin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u086",
+      "kind": "Para",
+      "source": "Table 2. Continuity questions in selected events",
+      "translation": "Tablo 2. Pirsên berdewamiyê di bûyerên bijartî de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u087",
+      "kind": "Plain",
+      "source": "Table 2. Columns: Event; Relation that may persist; Result still requiring establishment",
+      "translation": "Tablo 2. Stûn: Bûyer; Têkiliya ku dikare bidome; Encama ku hîn îsbatkirin dixwaze",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u088",
+      "kind": "Plain",
+      "source": "Event",
+      "translation": "Bûyer",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u089",
+      "kind": "Plain",
+      "source": "Relation that may persist",
+      "translation": "Têkiliya ku dikare bidome",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u090",
+      "kind": "Plain",
+      "source": "Result still requiring establishment",
+      "translation": "Encama ku hîn îsbatkirin dixwaze",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u091",
+      "kind": "Plain",
+      "source": "Capacity change in one organism",
+      "translation": "Guherîna şiyanê di yek organîzmayê de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u092",
+      "kind": "Plain",
+      "source": "Individual persistence",
+      "translation": "Domdariya ferdî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u093",
+      "kind": "Plain",
+      "source": "The criterion identifying the changed capacity",
+      "translation": "Pîvana ku şiyana guherî nas dike",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u094",
+      "kind": "Plain",
+      "source": "A new offspring or colony",
+      "translation": "Zarokek an koloniyeke nû",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u095",
+      "kind": "Plain",
+      "source": "Lineage and some functions",
+      "translation": "Rêza nifşê û hin fonksiyon",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u096",
+      "kind": "Plain",
+      "source": "The new individual’s boundary; whether the parent also persists",
+      "translation": "Sînorê ferda nû; gelo dê an bav jî didome",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u097",
+      "kind": "Plain",
+      "source": "Similar function in another carrier",
+      "translation": "Fonksiyoneke mîna wê di hilgirekî din de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u098",
+      "kind": "Plain",
+      "source": "Functional similarity",
+      "translation": "Wekheviya fonksiyonî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u099",
+      "kind": "Plain",
+      "source": "An additional criterion for individual identity",
+      "translation": "Pîvaneke zêde ji bo nasnameya ferdî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u100",
+      "kind": "Plain",
+      "source": "A record or effect remaining",
+      "translation": "Mayîna tomarekê an bandorekê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u101",
+      "kind": "Plain",
+      "source": "Trace or representational continuity",
+      "translation": "Berdewamiya şopî an temsîlî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u102",
+      "kind": "Plain",
+      "source": "Persistence of the source’s subjective life",
+      "translation": "Domdariya jiyana subjektîf a çavkaniyê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u103",
+      "kind": "Plain",
+      "source": "A new account of the same event",
+      "translation": "Ravekirineke nû ya heman bûyerê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u104",
+      "kind": "Plain",
+      "source": "Representational change",
+      "translation": "Guherîna temsîlî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u105",
+      "kind": "Plain",
+      "source": "Whether actual organizational change occurred",
+      "translation": "Gelo guherîna rêxistinî ya rastîn pêk hat",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u106",
+      "kind": "Header",
+      "source": "5. From closure to a positive target",
+      "translation": "5. Ji girtinê ber bi armanceke erênî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u107",
+      "kind": "Header",
+      "source": "5.1 Possible, necessary, and actual",
+      "translation": "5.1 Îmkan, pêwîstî û rastînî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u108",
+      "kind": "Para",
+      "source": "Represent permitted continuations by a finite directed graph ⟪P020⟫. Let ⟪P021⟫ contain states, ⟪P022⟫ permitted transitions, and ⟪P023⟫ states satisfying the specified target. The graph is an explicitly selected model, not the physical universe itself. Possibility of the target from initial state ⟪P024⟫ means:",
+      "translation": "Domandinên destûrdayî bi grafeke arastekirî ya dawî ⟪P020⟫ temsîl bikin. Bila ⟪P021⟫ rewşan, ⟪P022⟫ derbasbûnên destûrdayî û ⟪P023⟫ rewşên ku armanca diyarkirî pêk tînin bigire. Graf modêlek e ku bi awayekî eşkere hatiye hilbijartin, ne gerdûna fizîkî bixwe ye. Îmkana armancê ji rewşa destpêkê ⟪P024⟫ vê wateyê dide:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u109",
+      "kind": "Para",
+      "source": "⟪P025⟫",
+      "translation": "⟪P025⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u110",
+      "kind": "Para",
+      "source": "Necessary arrival means:",
+      "translation": "Gihîştina pêwîst vê wateyê dide:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u111",
+      "kind": "Para",
+      "source": "⟪P026⟫",
+      "translation": "⟪P026⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u112",
+      "kind": "Para",
+      "source": "Here ⟪P027⟫ is the set of maximal paths from ⟪P028⟫, and ⟪P029⟫ is the set of states visited along a path. A maximal path includes a finite path ending at a dead end or an infinite path. If the initial state already belongs to ⟪P030⟫, the target is satisfied. The existence of a target-reaching path does not establish that this path occurred. Arrival along every permitted path applies only insofar as the model’s paths are appropriate to the event. An event’s realized history requires additional evidence.",
+      "translation": "Li vir ⟪P027⟫ koma rêyên maksîmal ji ⟪P028⟫ e û ⟪P029⟫ koma rewşên ku li dirêjahiya rêyekê tên serdan e. Rêyeke maksîmal (ya ku nayê dirêjkirin) rêyeke dawî ya ku bi rêyeke bêderketin diqede an rêyeke bêdawî digire. Ger rewşa destpêkê ji xwe endamê ⟪P030⟫ be, armanc hatiye pêkanîn. Hebûna rêyeke gihîştî armancê nîşan nade ku ev rê pêk hat. Gihîştina li ser her rêya destûrdayî tenê heta wê radeyê derbasdar e ku rêyên modêlê ji bo bûyerê guncaw bin. Dîroka pêkhatî ya bûyerekê delîlên zêde dixwaze.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u113",
+      "kind": "Header",
+      "source": "5.2 Why closure is insufficient",
+      "translation": "5.2 Çima girtin netêrker e",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u114",
+      "kind": "Para",
+      "source": "Suppose the old function is absent from every permitted continuation under consideration. This is a strong closure premise. It still does not contain the realization of a specified positive target.",
+      "translation": "Bihesibînin ku fonksiyona kevn di hemû domandinên destûrdayî yên ku tên nirxandin de tune ye. Ev pêşmerceke bihêz a girtinê ye. Lê ew hîn jî pêkhatina armanceke erênî ya diyarkirî nagire.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u115",
+      "kind": "Para",
+      "source": "Proposition 2. Permanent closure of an old function does not, in general, entail even ⟪P031⟫. In a countermodel, state ⟪P032⟫ lacks the old function and its only successor is ⟪P033⟫ again; no edge leads to the separate target state ⟪P034⟫. The old function never returns, and the target is never reached. This model does not describe absolute nonbeing. It shows that a specified positive outcome cannot be silently included in the definition of closure.",
+      "translation": "Pêşniyar 2. Girtina mayînde ya fonksiyoneke kevn bi gelemperî heta ⟪P031⟫ jî nade encam. Di modêlekî dijber de, rewşa ⟪P032⟫ fonksiyona kevn nagire û yekane cîgirê wê dîsa ⟪P033⟫ ye; tu kenar nagihîje rewşa armancê ya cuda ⟪P034⟫. Fonksiyona kevn qet venagere û armanc qet nayê gihîştin. Ev modêl tunebûna mutleq rave nake. Ew nîşan dide ku encameke erênî ya diyarkirî nikare bi bêdengî di pênaseya girtinê de were xistin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u116",
+      "kind": "Para",
+      "source": "Proposition 3. ⟪P035⟫ is insufficient for ⟪P036⟫. Let state ⟪P037⟫ lead either to target ⟪P038⟫ or to nontarget ⟪P039⟫, with ⟪P040⟫ leading only to itself. The target is possible, yet it does not occur on the ⟪P041⟫ path. Similarly, if ⟪P042⟫ can lead either to itself or to the target, necessary arrival is not established unless infinite waiting is excluded. An assertion of eventual transition requires a mechanism removing this cycle or an explicit fairness assumption.",
+      "translation": "Pêşniyar 3. ⟪P035⟫ ji bo ⟪P036⟫ netêrker e. Bila rewşa ⟪P037⟫ an ber bi armanca ⟪P038⟫ an ber bi rewşa nearmanc ⟪P039⟫ ve here, û bila ⟪P040⟫ tenê ber bi xwe ve here. Armanc gengaz e, lê li ser rêya ⟪P041⟫ pêk nayê. Herwiha, ger ⟪P042⟫ bikare an ber bi xwe an ber bi armancê ve here, heta ku bendewariya bêdawî neyê derxistin, gihîştina pêwîst nayê nîşandan. Îdiaya derbasbûna di dawiyê de mekanîzmayeke ku vê çerxê radike an pêşferza eşkere ya dadmendiyê (fairness) dixwaze.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u117",
+      "kind": "Header",
+      "source": "5.3 A sufficient criterion for necessary arrival",
+      "translation": "5.3 Pîvaneke têrker ji bo gihîştina pêwîst",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u118",
+      "kind": "Para",
+      "source": "Define the increasing sequence:",
+      "translation": "Rêza zêdebûyî bi vî awayî pênase bikin:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u119",
+      "kind": "Para",
+      "source": "⟪P043⟫",
+      "translation": "⟪P043⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u120",
+      "kind": "Para",
+      "source": "Proposition 4. In a finite graph, ⟪P044⟫ holds exactly when ⟪P045⟫, where ⟪P046⟫ is the sequence’s fixed point.",
+      "translation": "Pêşniyar 4. Di grafeke dawî de, ⟪P044⟫ tam wê demê derbasdar e ku ⟪P045⟫, ku li vir ⟪P046⟫ xala sabît a rêzê ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u121",
+      "kind": "Para",
+      "source": "For the forward construction, use the first stage at which a state enters the set as its rank. A nontarget state is added only if all successors entered earlier. Every continuation step therefore decreases rank until the target is reached. Requiring a nonempty successor set prevents a dead end from counting as success by default.",
+      "translation": "Ji bo avakirina ber bi pêş ve, qonaxa yekem a ku rewş di wê de dikeve komê wek rêza wê bikar bînin. Rewşeke nearmanc tenê dema tê zêdekirin ku hemû cîgirên wê berê ketibin komê. Ji ber vê yekê her gavê domandinê rêzê kêm dike heta ku armanc tê gihîştin. Pêwîstkirina koma cîgiran a nevala rê nade ku rêyeke bêderketin bixweber wek serkeftin were jimartin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u122",
+      "kind": "Para",
+      "source": "For the converse, suppose ⟪P047⟫. It is outside the target. Either it has no successor, giving a maximal path that avoids the target, or it has a successor outside the fixed point. Repeating this choice in a finite graph eventually produces a dead end or a repeated state. In the latter case, an infinite target-avoiding path can be constructed. Consequently, not every maximal path reaches the target. This proof supplies no duration, speed, or physical force law.",
+      "translation": "Ji bo aliyê berevajî, ⟪P047⟫ bihesibînin. Ew li derveyî armancê ye. An tu cîgirê wê tune ye, ku rêyeke maksîmal a ji armancê dûr peyda dike, an jî cîgirekê wê li derveyî xala sabît heye. Dubarekirina vê hilbijartinê di grafeke dawî de di dawiyê de rêyeke bêderketin an rewşeke dubarekirî pêk tîne. Di rewşa duyem de, rêyeke bêdawî ya ku ji armancê dûr dimîne dikare were avakirin. Ji ber vê yekê ne her rêya maksîmal digihîje armancê. Ev îsbat ne demdirêjî, ne lez û ne jî qanûneke hêza fizîkî peyda dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u123",
+      "kind": "Header",
+      "source": "5.4 Model families and robustness",
+      "translation": "5.4 Malbatên modêlan û ragirtina encamê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u124",
+      "kind": "Para",
+      "source": "When an observation fits more than one model, necessity in one selected graph cannot become a necessary consequence of the observation. A stronger condition for an admissible model family ⟪P048⟫ is:",
+      "translation": "Dema çavdêriyek bi ji yekê zêdetir modêlan re li hev tê, pêwîstiya di grafeke bijartî de nikare bibe encama pêwîst a çavdêriyê. Ji bo malbateke modêlan a pejirandbar ⟪P048⟫ merceke bihêztir ev e:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u125",
+      "kind": "Para",
+      "source": "⟪P049⟫",
+      "translation": "⟪P049⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u126",
+      "kind": "Para",
+      "source": "In this formula the models share the definitions of ⟪P050⟫, ⟪P051⟫, and ⟪P052⟫, while their permitted edges may differ. If another admissible model permits a continuation avoiding the target, robust necessity is not established. Yet not every imagined graph is an admissible alternative. Membership in the family requires justification through compatibility with observations, initial conditions, and domain knowledge. The task is to examine genuine rival explanations without confusing them with arbitrary possibilities.",
+      "translation": "Di vê formûlê de modêl pênaseyên ⟪P050⟫, ⟪P051⟫ û ⟪P052⟫ parve dikin, lê kenarên wan ên destûrdayî dikarin cuda bin. Ger modêlekî din ê pejirandbar destûrê bide domandinekê ku ji armancê dûr dimîne, pêwîstiya ragirtî nayê nîşandan. Lê ne her grafa xeyalkirî vebijarkeke pejirandbar e. Endambûna malbatê rastdarîya bi rêya guncawbûna bi çavdêrî, mercên destpêkê û zanîna qadê re dixwaze. Erk lêkolîna ravekirinên reqîb ên rastîn e bêyî ku ew bi îmkanên keyfî re bên tevlihevkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u127",
+      "kind": "Header",
+      "source": "6. Justificatory type and scrutiny",
+      "translation": "6. Cureya rastdarîyê û lêkolîna rexneyî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u128",
+      "kind": "Header",
+      "source": "6.1 Different burdens behind one conclusion",
+      "translation": "6.1 Barên cuda li pişt yek encamê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u129",
+      "kind": "Para",
+      "source": "A claim’s logical derivation from premises does not by itself establish those premises as factual. An experimental outcome under particular conditions does not establish universal necessity across every case. A theological text’s account of persistence is assessed with respect to what the text states and the interpretive framework in which it is accepted. All can provide reasons without providing the same kind of reason.",
+      "translation": "Derxistina mantiqî ya îdiayekê ji pêşmercan bi serê xwe wan pêşmercan wek rastiyên bûyerî saz nake. Encama ceribandinê di bin mercên taybet de pêwîstiya gerdûnî di hemû rewşan de saz nake. Ravekirina domdariyê di metneke teolojîk de li gor gotina metnê û çarçoveya şîrovekirinê ya ku ew tê de tê qebûlkirin tê nirxandin. Hemû dikarin sedeman peyda bikin bêyî ku heman cure sedemê peyda bikin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u130",
+      "kind": "Para",
+      "source": "In Zanabûn, a claim formed by the first knower is examined in a second assessment through evidence, conditions, and counterexplanations. The assessment can support, reject, or leave the claim open. Two endorsements do not create a carrier or replace a new observation. Ontological responsiveness is likewise not reduced to this methodological second assessment.",
+      "translation": "Di Zanabûnê de, îdiayeke ku zanerê yekem çêkiriye bi delîl, merc û ravekirinên dijber di nirxandineke duyem de tê lêkolîn. Nirxandin dikare piştgirîya îdiayê bike, wê red bike an vekirî bihêle. Du pejirandin hilgirekê çênakin û cihê çavdêriyeke nû nagirin. Bersivdariya ontolojîk jî bi vê nirxandina duyem a rêbazî re nayê sînorkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u131",
+      "kind": "Header",
+      "source": "6.2 Applying Rasterast",
+      "translation": "6.2 Sepandina Rasterast",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u132",
+      "kind": "Para",
+      "source": "Rasterast is applied through reading, tracing, criticism, evaluation, and correction. First, the actual claim is read; then its source-target and carrier connections are traced; counterhistories are sought; the scope of justification is evaluated; and, if necessary, only the affected claim is corrected. Discovering that a sentence was misreported differs from scientifically falsifying its content.",
+      "translation": "Rasterast bi xwendin, şopandin, rexne, nirxandin û sererastkirinê tê sepandin. Pêşî îdiaya rastîn tê xwendin; paşê girêdanên wê yên çavkanî-armanc û hilgirê tên şopandin; dîrokên dijber tên lêgerîn; qada rastdarîyê tê nirxandin; û heke pêwîst be, tenê îdiaya ku bandor lê bûye tê sererastkirin. Dîtina ku hevokek bi şaşî hatiye ragihandin ji redkirina zanistî ya naveroka wê cuda ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u133",
+      "kind": "Para",
+      "source": "Another summary of the same data, or an account in a second language, does not create an independent evidential root. It is also legitimate for the same evidence to be relevant to different questions. A black-hole observation can address a physical object and model comparison, while a claim of spiritual persistence can address theological and metaphysical reasons. Presenting the former as a direct measurement of the latter changes the evidential target.",
+      "translation": "Kurteyeke din a heman daneyan an ravekirina bi zimanekî duyem re kokeke delîlî ya serbixwe çênake. Herwiha rewa ye ku heman delîl bi pirsên cuda re têkildar be. Çavdêriya kuneke reş dikare tiştekî fizîkî û berhevdana modêlan mijar bike, lê îdiaya domdariya ruhî dikare sedemên teolojîk û metafizîkî mijar bike. Pêşkêşkirina ya yekem wek pîvana rasterast a ya duyem armanca delîlê diguherîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u134",
+      "kind": "Header",
+      "source": "7. A physical threshold: black holes",
+      "translation": "7. Astaneke fizîkî: kunên reş",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u135",
+      "kind": "Header",
+      "source": "7.1 Event horizons and curvature",
+      "translation": "7.1 Asoyên bûyerê û kevîbûn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u136",
+      "kind": "Para",
+      "source": "For the ideal nonrotating, uncharged Schwarzschild solution, the event-horizon radius and curvature invariant are (Tong, n.d., §6.1.2):",
+      "translation": "Ji bo çareseriya îdeal a Schwarzschild a bêzivirîn û bêbarê elektrîkî, nîvqatira asoya bûyerê û neguhêrbarê kevîbûnê ev in (Tong, n.d., §6.1.2):",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u137",
+      "kind": "Para",
+      "source": "⟪P053⟫",
+      "translation": "⟪P053⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u138",
+      "kind": "Para",
+      "source": "⟪P054⟫",
+      "translation": "⟪P054⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u139",
+      "kind": "Para",
+      "source": "For ⟪P055⟫, the horizon value is finite. Here ⟪P056⟫ is the gravitational constant, ⟪P057⟫ the speed of light, ⟪P058⟫ mass, and ⟪P059⟫ areal radius; ⟪P060⟫ has dimensions of inverse fourth power of length. A difficulty in selected coordinates at the horizon is not the divergence of this curvature invariant. Regular coordinates can describe horizon crossing within the same spacetime (Tong, n.d., §§6.1.3-6.1.4). Physical four-dimensional spacetime is therefore not the same designation as D4 meaning spirit.",
+      "translation": "Ji bo ⟪P055⟫, nirxa li asoyê dawî ye. Li vir ⟪P056⟫ sabîta kişandina gerdûnî, ⟪P057⟫ leza ronahiyê, ⟪P058⟫ girse û ⟪P059⟫ nîvqatira rûberî ye; ⟪P060⟫ xwediyê pîvanên berevajîya hêza çarem a dirêjahiyê ye. Zehmetiyeke di koordînatên bijartî de li asoyê ne bêdawîbûna vî neguhêrbarê kevîbûnê ye. Koordînatên rêkûpêk dikarin derbaskirina asoyê di heman dem-fezayê de rave bikin (Tong, n.d., §§6.1.3-6.1.4). Ji ber vê yekê dem-fezaya fizîkî ya çarrehendî ne heman navkirina D4 ya bi wateya ruh e.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u140",
+      "kind": "Para",
+      "source": "The EHT study of M87 compares emission data with geometric and general-relativistic models to infer properties of the central object’s shadow and mass (Event Horizon Telescope Collaboration, 2019). Its target is not the identity of an individual passing into another ontological realm. A separate claim of such passage requires a mechanism and an observable consequence distinguishing it from the physical model.",
+      "translation": "Lêkolîna EHT ya M87 daneyên derdana tîrêjan bi modêlên geometrîk û yên nîsbetiya giştî re berhev dike da ku taybetmendiyên siya tişta navendî û girseya wê derxe (Event Horizon Telescope Collaboration, 2019). Armanca wê ne nasnameya ferdekî ye ku derbasî qadeke ontolojîk a din dibe. Îdiayeke cuda ya derbasbûneke wisa mekanîzmayekê û encameke çavdêrbar dixwaze ku wê ji modêla fizîkî cuda bike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u141",
+      "kind": "Header",
+      "source": "7.2 An ontological interpretation of the threshold",
+      "translation": "7.2 Şîrovekirineke ontolojîk a astanê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u142",
+      "kind": "Para",
+      "source": "The existence of a black hole’s physical effects makes describing it as absolute nothingness inadequate. Yet not being nothing and the same individual necessarily persisting in a higher dimension are different propositions. The second requires a target domain and a persistence criterion. The horizon does not replace these additional premises.",
+      "translation": "Hebûna bandorên fizîkî yên kuneke reş ravekirina wê wek tunebûna mutleq netêrker dike. Lê ne-tunebûn û domdariya pêwîst a heman ferdî di rehendeke bilindtir de du pêşniyarên cuda ne. Ya duyem qadeke armancê û pîvaneke domdariyê dixwaze. Aso cihê van pêşmercên zêde nagire.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u143",
+      "kind": "Para",
+      "source": "Considering a black hole as a threshold to a new order can be a philosophical research direction. A productive interpretation specifies its distinctive claim rather than filling an unknown region with an already settled outcome. It must show the connection proposed between a physical model’s limit and ontological persistence. Singularity, horizon, and the question of the first created physical Tek can then be distinguished. This article does not settle their physical identity.",
+      "translation": "Nirxandina kuneke reş wek astana ber bi rêkûpêkiyeke nû dikare arasteyeke lêkolîna felsefî be. Şîrovekirineke hilberîner îdiaya xwe ya cuda diyar dike, li şûna ku qadeke nenas bi encameke ji berê ve biryardayî tijî bike. Divê girêdana pêşniyarkirî ya di navbera sînorê modêlekî fizîkî û domdariya ontolojîk de nîşan bide. Hingê tekîllî (singularity), aso û pirsa Tek a fizîkî ya yekem a afirandî dikarin ji hev bên veqetandin. Ev gotar nasnameya wan a fizîkî diyar nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u144",
+      "kind": "Header",
+      "source": "8. Biological organization and mental function",
+      "translation": "8. Rêxistina biyolojîk û fonksiyona hişî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u145",
+      "kind": "Header",
+      "source": "8.1 A new unit in multicellular organization",
+      "translation": "8.1 Yekeyeke nû di rêxistina pirşaneyî de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u146",
+      "kind": "Para",
+      "source": "Ratcliff and colleagues investigated yeast clusters formed through postdivision adhesion under selected settling conditions and the release of daughter clusters (Ratcliff et al., 2012, Results and Figure 3). This example permits joint specification of organization and the reproductive unit. It does not establish that all unicellular organisms must reach the same outcome or that the resulting cluster is the same individual as the ancestral single cell.",
+      "translation": "Ratcliff û hevkarên wî komên hevîrtirşkê yên ku bi girêdana piştî dabeşbûnê di bin mercên bijartî yên niştecihbûnê de çêbûn û serbestbûna komên keçik lêkolîn kirin (Ratcliff et al., 2012, Results and Figure 3). Ev mînak diyar dike ku rêxistin û yekeya pirbûnê dikarin bi hev re bên diyarkirin. Ew nîşan nade ku hemû organîzmayên yekşaneyî divê bigihîjin heman encamê an ku koma encamê heman ferdê şaneya bavkal a yekane ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u147",
+      "kind": "Para",
+      "source": "A transition record must first select the tracked unit: a single cell, a cell lineage, a cluster, or a reproducing colony. Defining a unit at a new organizational level does not require its lower-level constituents to remain entirely unchanged or all to disappear. Different individuals of a lineage and different organizational levels can coexist. This distinction allows unicellular/multicellular phases to be considered without confusing them with reproductive modes.",
+      "translation": "Tomareke derbasbûnê divê pêşî yekeya ku tê şopandin hilbijêre: şaneyeke yekane, rêza nifşê ya şaneyan, komek an koloniyeke ku pir dibe. Pênasekirina yekeyekê li asteke rêxistinê ya nû pêwîst nake ku pêkhateyên wê yên asta jêrîn bi tevahî neguhêrbar bimînin an hemû winda bibin. Ferdên cuda yên rêza nifşê û astên cuda yên rêxistinê dikarin bi hev re hebin. Ev cudahî rê dide ku qonaxên yekşaneyî/pirşaneyî bên nirxandin bêyî ku ew bi şêwazên pirbûnê re bên tevlihevkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u148",
+      "kind": "Header",
+      "source": "8.2 The emergence of a capacity and identity",
+      "translation": "8.2 Derketina şiyanekê û nasname",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u149",
+      "kind": "Para",
+      "source": "A system’s ability to solve a new problem is a functional achievement. Whether it arises through learning within one individual, development of another individual, or the organization of a community requires separate investigation. A new function does not itself mean a new essence, and the same essence does not mean that every capacity is invariant.",
+      "translation": "Şiyana pergalekê ya çareserkirina pirsgirêkeke nû destkefteke fonksiyonî ye. Gelo ew ji fêrbûna di heman ferdî de, pêşketina ferdekî din an rêxistina civakekê derdikeve, lêkolîneke cuda dixwaze. Fonksiyoneke nû bi serê xwe nayê wateya Tekeke nû û heman Tek jî nayê wê wateyê ku her şiyan neguhêrbar e.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u150",
+      "kind": "Para",
+      "source": "Casali and colleagues’ PCI study compares the complexity of TMS-evoked cortical responses in specified states of consciousness (Casali et al., 2013, Introduction and Results). The operational indicator acquires meaning within its stimulation, recording, and analysis conditions. The study does not measure spirit or test postmortem subjective persistence. Explaining a difference in brain responses and determining metaphysical identity are different tasks.",
+      "translation": "Lêkolîna PCI ya Casali û hevkarên wî tevliheviya bersivên korteksê yên bi TMS hatine derxistin di rewşên diyarkirî yên hişmendiyê de berhev dike (Casali et al., 2013, Introduction and Results). Nîşandera operasyonal di nav mercên xwe yên hişyarkirinê, tomarkirinê û analîzê de wate distîne. Lêkolîn ruh napîve û domdariya subjektîf a piştî mirinê naceribîne. Ravekirina cudahiyeke di bersivên mejî de û diyarkirina nasnameya metafizîkî du erkên cuda ne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u151",
+      "kind": "Header",
+      "source": "8.3 Necessity from the limits of biology to mind",
+      "translation": "8.3 Pêwîstî ji sînorên biyolojiyê ber bi hiş ve",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u152",
+      "kind": "Para",
+      "source": "The claim that biological organization is no longer sufficient and therefore mind must emerge carries two additional burdens. It must explain the respect in which insufficiency is defined and the mechanism or ontological premise enabling a minded outcome. Necessity is not established without showing why another biological organization, behavioral change, or termination of the system cannot meet or end the problem.",
+      "translation": "Îdiaya ku rêxistina biyolojîk êdî têrê nake û ji ber vê yekê hiş divê derkeve, du barên zêde hildigire. Divê aliyê ku netêrkerî lê tê pênasekirin û mekanîzma an pêşmerca ontolojîk a derfetdana encameke xwedî hiş rave bike. Heta ku neyê nîşandan çima rêxistineke din a biyolojîk, guherîna tevgerê an qedandina pergalê nikare pirsgirêkê bersiv bide an bi dawî bike, pêwîstî nayê nîşandan.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u153",
+      "kind": "Para",
+      "source": "This conclusion does not deny mental reality. It distinguishes appropriate evidence for a capacity’s existence from the claim that this capacity is the inevitable product of every biological limit. Treating each new capacity as the same physical dimensional passage loses the details of biological and mental questions. Different explanatory levels can be connected; the scope of that connection requires additional justification.",
+      "translation": "Ev encam rastîya hişî înkar nake. Ew delîla guncaw ji bo hebûna şiyanekê ji îdiaya ku ev şiyan berhema neçar a her sînorê biyolojîk e cuda dike. Girtina her şiyana nû wek heman derbasbûna fizîkî ya rehendan hûrguliyên pirsên biyolojîk û hişî winda dike. Astên cuda yên ravekirinê dikarin bên girêdan; qada vê girêdanê rastdarîya zêde dixwaze.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u154",
+      "kind": "Header",
+      "source": "9. Death, Barzakh, and final judgment",
+      "translation": "9. Mirin, Berzex û hûkmê dawî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u155",
+      "kind": "Header",
+      "source": "9.1 The constitutive persistence claim",
+      "translation": "9.1 Îdiaya domdariya avaker",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u156",
+      "kind": "Para",
+      "source": "In Hebûn’s current theological account, all minded beings pass innately from D3 to D4 at death. The claim is not restricted to humans. The spirit’s role in individual integration differs from angels’ wider role in given regulation. Ehad’s constitutive and sustaining judgment is accepted as the ontological ground of this persistence. In this meaning, the claim does not derive a new physical law from bodily functional loss.",
+      "translation": "Di ravekirina niha ya teolojîk a Hebûnê de, hemû hebûnên xwedî hiş di mirinê de bi awayekî xwezayî ji D3 bo D4 derbas dibin. Îdia bi mirovan re ne sînordar e. Rola ruh di yekgirtina ferdî de ji rola hûrgirtir a melekên di rêkûpêkkirina dayî de cuda ye. Hûkmê avaker û domdar ê Ehad wek bingeha ontolojîk a vê domdariyê tê qebûlkirin. Di vê wateyê de îdia ji windabûna fonksiyona laş qanûneke fizîkî ya nû dernaxe.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u157",
+      "kind": "Para",
+      "source": "Persistence of essence in this account is stronger than preservation of personal records or effects on others. Traces and records do not themselves entail persistence of the original subjective being. Reducing spiritual persistence solely to remaining traces would therefore alter the claim. Equally, invoking persistence of essence must not be taken to imply the existence of a physical instrument measuring it.",
+      "translation": "Domdariya Tek di vê ravekirinê de ji parastina tomarên kesî an bandorên li ser kesên din bihêztir e. Şop û tomar bi serê xwe domdariya hebûna subjektîf a destpêkê nade encam. Ji ber vê yekê sînorkirina domdariya ruhî tenê bi şopên mayî îdiayê diguherîne. Herwiha divê banga domdariya Tek wek nîşana hebûna amûreke fizîkî ya pîvana wê neyê girtin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u158",
+      "kind": "Header",
+      "source": "9.2 Textual basis and interpretation",
+      "translation": "9.2 Bingeha metnî û şîrovekirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u159",
+      "kind": "Para",
+      "source": "Qur’an 23:99-100 addresses Barzakh between death and resurrection; 39:42 addresses the taking of souls in death and sleep; 36:78-79 relates renewed life to first creation (Qur’an, n.d.). These passages provide a direct textual basis for theological comparison. The numerical D3-D4-D6 mapping and the generalization to all minded beings are not directly numbered statements of these verses; they are Hebûn’s constitutive interpretation.",
+      "translation": "Qur’an 23:99-100 Berzexa di navbera mirin û vejînê de mijar dike; 39:42 standina ruhan di mirin û xewê de mijar dike; 36:78-79 jiyana nûkirî bi afirandina yekem ve girê dide (Qur’an, n.d.). Ev beş bingeheke metnî ya rasterast ji bo berhevdana teolojîk peyda dikin. Nexşekirina hejmarî ya D3-D4-D6 û giştîkirina li hemû hebûnên xwedî hiş gotinên hejmarkirî yên rasterast ên van ayetan nînin; ew şîrovekirina avaker a Hebûnê ne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u160",
+      "kind": "Para",
+      "source": "Reasoning has the positive task of showing under which premises the persistence claim is coherent and explanatory. If Ehad’s creative and sustaining power, persistence of essence, and resurrection are accepted, bodily functional loss at death does not logically exclude that persistence. Observing bodily functional loss alone, however, does not prove these premises or the persistence event. Logical consistency, actual occurrence, and justification within faith are assessed separately.",
+      "translation": "Aqilkirin erkê erênî heye ku nîşan bide di bin kîjan pêşmercan de îdiaya domdariyê hevgirtî û raveker e. Ger hêza afirîner û domdar a Ehad, domdariya Tek û vejîn bên qebûlkirin, windabûna fonksiyona laş di mirinê de wê domdariyê ji aliyê mantiqî ve dernaxe. Lê çavdêriya windabûna fonksiyona laş bi serê xwe van pêşmercan an bûyera domdariyê îsbat nake. Hevgirtina mantiqî, pêkhatina rastîn û rastdarîya di nav baweriyê de cuda tên nirxandin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u161",
+      "kind": "Header",
+      "source": "9.3 Human judgment and D6",
+      "translation": "9.3 Hûkmê mirovî û D6",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u162",
+      "kind": "Para",
+      "source": "Voluntary human morality is the person’s own judgment expressed through knowledge, intention, choice, and action. Speech and deeds can carry indications of that judgment; not every external movement is evidence of known intention or full responsibility. The orientation of human judgment toward D6 accountability at resurrection does not make the person the final judge. Human judgment as evaluated and divine judgment as evaluating are different.",
+      "translation": "Exlaqê dilxwazî yê mirovî hûkmê kesî bixwe ye ku bi zanîn, niyet, hilbijartin û kiryarê tê vegotin. Axaftin û kiryar dikarin nîşanên wê hûkmê hilgirin; ne her tevgera derveyî delîla niyeta zanî an berpirsiyariya tam e. Arastebûna hûkmê mirovî ber bi berpirsiyariya D6 di vejînê de kes nake dadwerê dawî. Hûkmê mirovî wek yê ku tê nirxandin û hûkmê îlahî wek yê ku dinirxîne cuda ne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u163",
+      "kind": "Para",
+      "source": "Passage into D4 at death and final accountability at resurrection are not the same event. Their ordering does not itself supply a measured time interval or physical distance. Nor does the account entail that a being of D4’s first phase must become an angel of its second phase. Two roles within a dimension do not make their bearers successive states of one individual.",
+      "translation": "Derbasbûna D4 di mirinê de û berpirsiyariya dawî di vejînê de ne heman bûyer in. Rêza wan bi serê xwe navbereke demî ya pîvankirî an dûrahiyeke fizîkî peyda nake. Herwiha ravekirin nade encam ku hebûneke qonaxa yekem a D4 divê bibe meleka qonaxa wê ya duyem. Du rolên di nav rehendekê de hilgirên wan nakin rewşên li pey hev ên heman ferdî.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u164",
+      "kind": "Header",
+      "source": "10. Countercases and verification",
+      "translation": "10. Mînakên dijber û piştrastkirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u165",
+      "kind": "Header",
+      "source": "10.1 Different continuations at the same threshold",
+      "translation": "10.1 Domandinên cuda li heman astanê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u166",
+      "kind": "Para",
+      "source": "Table 3. Discriminating cases in the finite target model",
+      "translation": "Tablo 3. Mînakên cudaker di modêla armanca dawî de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u167",
+      "kind": "Plain",
+      "source": "Table 3. Columns: Structure; Possible target; Necessary target",
+      "translation": "Tablo 3. Stûn: Avahî; Armanca gengaz; Armanca pêwîst",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u168",
+      "kind": "Plain",
+      "source": "Structure",
+      "translation": "Avahî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u169",
+      "kind": "Plain",
+      "source": "Possible target",
+      "translation": "Armanca gengaz",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u170",
+      "kind": "Plain",
+      "source": "Necessary target",
+      "translation": "Armanca pêwîst",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u171",
+      "kind": "Plain",
+      "source": "No path from the start to the target",
+      "translation": "Ji destpêkê ber bi armancê tu rê tune ye",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u172",
+      "kind": "Plain",
+      "source": "No",
+      "translation": "Na",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u173",
+      "kind": "Plain",
+      "source": "No",
+      "translation": "Na",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u174",
+      "kind": "Plain",
+      "source": "Choice of target or nontarget cycle",
+      "translation": "Hilbijartina armancê an çerxeke nearmanc",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u175",
+      "kind": "Plain",
+      "source": "Yes",
+      "translation": "Erê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u176",
+      "kind": "Plain",
+      "source": "No",
+      "translation": "Na",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u177",
+      "kind": "Plain",
+      "source": "A finite chain leading only to the target",
+      "translation": "Zincîreke dawî ku tenê digihîje armancê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u178",
+      "kind": "Plain",
+      "source": "Yes",
+      "translation": "Erê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u179",
+      "kind": "Plain",
+      "source": "Yes",
+      "translation": "Erê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u180",
+      "kind": "Plain",
+      "source": "A nontarget dead end",
+      "translation": "Rêyeke bêderketin a nearmanc",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u181",
+      "kind": "Plain",
+      "source": "No",
+      "translation": "Na",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u182",
+      "kind": "Plain",
+      "source": "No",
+      "translation": "Na",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u183",
+      "kind": "Plain",
+      "source": "Waiting loop and a target option",
+      "translation": "Çerxa bendewariyê û vebijarka armancê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u184",
+      "kind": "Plain",
+      "source": "Yes",
+      "translation": "Erê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u185",
+      "kind": "Plain",
+      "source": "No without an additional restriction",
+      "translation": "Bê sînorkirineke zêde, na",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u186",
+      "kind": "Plain",
+      "source": "Initial state already at the target",
+      "translation": "Rewşa destpêkê ji xwe li armancê ye",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u187",
+      "kind": "Plain",
+      "source": "Yes",
+      "translation": "Erê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u188",
+      "kind": "Plain",
+      "source": "Yes",
+      "translation": "Erê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u189",
+      "kind": "Para",
+      "source": "These models do not falsify an ontological claim in the actual world. They examine the logical sufficiency of premises used for a conclusion. A particular ontology may, for instance, have an additional premise connecting every admissible history to the target, excluding a nontarget cycle from its model. The discussion then concerns what that additional premise is and how it is justified. Silently removing the cycle and deriving the result from closure alone is insufficient.",
+      "translation": "Ev modêl îdiayeke ontolojîk a di cîhana rastîn de red nakin. Ew têrkeriya mantiqî ya pêşmercên ku ji bo encamekê tên bikaranîn lêkolîn dikin. Mînak, ontolojiyeke taybet dikare pêşmerceke zêde hebe ku her dîroka pejirandbar bi armancê ve girê dide û çerxeke nearmanc ji modêla xwe derdixe. Hingê nîqaş li ser wê yekê ye ku ew pêşmerca zêde çi ye û çawa tê rastdarkirin. Rakirina çerxê bi bêdengî û derxistina encamê tenê ji girtinê netêrker e.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u190",
+      "kind": "Header",
+      "source": "10.2 Scope of the finite calculations",
+      "translation": "10.2 Qada hesabkirinên dawî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u191",
+      "kind": "Para",
+      "source": "All directed graphs with one, two, and three states were enumerated, including self-loops and the empty target set. The 530 graphs yield 12,420 graph-target-start cases. Fixed-point calculations of possible and necessary target sets agree with a separate depth-first path procedure in 24,840 predicate comparisons. The procedure treats a nontarget dead end as failure, a nontarget cycle as an avoiding path, and an initial target as success. Seven named countermodels were also checked (Online Resource 1).",
+      "translation": "Hemû grafên arastekirî yên bi yek, du û sê rewşan hatin hejmartin, çerxên xwebixwe û koma armancê ya vala jî tê de. Ev 530 graf 12,420 rewşên graf-armanc-destpêkê pêk tînin. Hesabkirinên xala sabît ên komên armancê yên gengaz û pêwîst di 24,840 berhevdanên predîkatan de bi pêvajoyeke cuda ya rêya kûrahî-pêşî re li hev tên. Pêvajo rêyeke bêderketin a nearmanc wek têkçûn, çerxeke nearmanc wek rêyeke dûrmayînê û armanca destpêkê wek serkeftin digire. Herwiha heft modêlên dijber ên binavkirî hatin kontrolkirin (Online Resource 1).",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u192",
+      "kind": "Para",
+      "source": "These figures count no new observations, participants, or scientific sources. They show agreement between code and the specified semantics on small finite cases. Enumeration is not substituted for the general proof: Proposition 4 is justified separately for every finite graph. The calculations do not show that a physical dimensional transition occurred.",
+      "translation": "Ev hejmar tu çavdêrî, beşdar an çavkaniyên zanistî yên nû najimêrin. Ew di rewşên biçûk ên dawî de lihevhatina kodê bi semantîka diyarkirî re nîşan didin. Hejmartin cihê îsbata giştî nagire: Pêşniyar 4 ji bo her grafeke dawî bi awayekî cuda tê rastdarkirin. Hesabkirin nîşan nadin ku derbasbûneke fizîkî ya rehendan pêk hatiye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u193",
+      "kind": "Header",
+      "source": "10.3 Matching claims and grounds",
+      "translation": "10.3 Lihevkirina îdia û bingehan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u194",
+      "kind": "Para",
+      "source": "Table 4. Positive results and remaining burdens by application",
+      "translation": "Tablo 4. Encamên erênî û barên mayî li gor sepandinê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u195",
+      "kind": "Plain",
+      "source": "Table 4. Columns: Application; Bounded justified result; Separate burden",
+      "translation": "Tablo 4. Stûn: Sepandin; Encama sînordar a rastdarkirî; Barê cuda",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u196",
+      "kind": "Plain",
+      "source": "Application",
+      "translation": "Sepandin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u197",
+      "kind": "Plain",
+      "source": "Bounded justified result",
+      "translation": "Encama sînordar a rastdarkirî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u198",
+      "kind": "Plain",
+      "source": "Separate burden",
+      "translation": "Barê cuda",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u199",
+      "kind": "Plain",
+      "source": "Finite graph",
+      "translation": "Grafa dawî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u200",
+      "kind": "Plain",
+      "source": "Target-arrival criterion over specified paths",
+      "translation": "Pîvana gihîştina armancê li ser rêyên diyarkirî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u201",
+      "kind": "Plain",
+      "source": "Adequacy of paths for a real event",
+      "translation": "Guncawiya rêyan ji bo bûyereke rastîn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u202",
+      "kind": "Plain",
+      "source": "Black hole",
+      "translation": "Kuna reş",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u203",
+      "kind": "Plain",
+      "source": "Threshold distinction in a specified physical geometry",
+      "translation": "Cudahiya astanê di geometriyeke fizîkî ya diyarkirî de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u204",
+      "kind": "Plain",
+      "source": "A new ontological domain and individual persistence",
+      "translation": "Qadeke ontolojîk a nû û domdariya ferdî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u205",
+      "kind": "Plain",
+      "source": "Multicellular organization",
+      "translation": "Rêxistina pirşaneyî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u206",
+      "kind": "Plain",
+      "source": "Organization and lineage under selected conditions",
+      "translation": "Rêxistin û rêza nifşê di bin mercên bijartî de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u207",
+      "kind": "Plain",
+      "source": "Universal necessity and an individual criterion",
+      "translation": "Pêwîstiya gerdûnî û pîvaneke ferdî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u208",
+      "kind": "Plain",
+      "source": "Consciousness indicator",
+      "translation": "Nîşandera hişmendiyê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u209",
+      "kind": "Plain",
+      "source": "A specified operational response comparison",
+      "translation": "Berhevdana diyarkirî ya bersivên operasyonal",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u210",
+      "kind": "Plain",
+      "source": "Essence and postmortem persistence",
+      "translation": "Tek û domdariya piştî mirinê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u211",
+      "kind": "Plain",
+      "source": "Theological persistence",
+      "translation": "Domdariya teolojîk",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u212",
+      "kind": "Plain",
+      "source": "Explicit-premise interpretation and consistency",
+      "translation": "Şîrovekirina bi pêşmercên eşkere û hevgirtin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u213",
+      "kind": "Plain",
+      "source": "Numerical domain mapping and any empirical-confirmation claim",
+      "translation": "Nexşekirina hejmarî ya qadan û her îdiaya piştrastkirina ezmûnî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u214",
+      "kind": "Header",
+      "source": "11. Limitations and research implications",
+      "translation": "11. Sînor û encamên ji bo lêkolînê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u215",
+      "kind": "Header",
+      "source": "11.1 Three objections",
+      "translation": "11.1 Sê îtiraz",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u216",
+      "kind": "Para",
+      "source": "The first objection is that a general contract might lose the important details of each domain. This objection is sound: if the contract replaces the mechanism, its explanatory value declines. Its purpose is instead to expose a missing mechanism, identity criterion, or target domain. Each application’s ⟪P061⟫, ⟪P062⟫, and ⟪P063⟫ must be filled with domain-specific detail.",
+      "translation": "Îtiraza yekem ev e ku peymaneke giştî dikare hûrguliyên girîng ên her qadê winda bike. Ev îtiraz rast e: ger peyman cihê mekanîzmayê bigire, nirxa wê ya ravekirinê kêm dibe. Armanca wê li şûna vê yekê eşkerekirina mekanîzma, pîvana nasnameyê an qada armancê ya kêmas e. ⟪P061⟫, ⟪P062⟫ û ⟪P063⟫ yên her sepandinê divê bi hûrguliyên taybet ên qadê bên tijîkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u217",
+      "kind": "Para",
+      "source": "The second objection is that an unrestricted search for alternatives makes necessity impossible to establish. The criterion does not demand consideration of every imaginable world. It demands an explicitly justified model family and claim scope. A conditional proposition can give a valid result insofar as it carries its stated conditions. A broader burden for an unconditional natural or metaphysical claim follows from that claim’s scope, not from the contract itself.",
+      "translation": "Îtiraza duyem ev e ku lêgerîna bê sînor a vebijarkan nîşandana pêwîstiyê ne gengaz dike. Pîvan daxwaza nirxandina her cîhana ku dikare were xeyalkirin nake. Ew malbateke modêlan û qadeke îdiayê ya bi awayekî eşkere rastdarkirî dixwaze. Pêşniyareke mercî heta wê radeyê dikare encameke derbasdar bide ku mercên xwe yên gotî bi xwe re hilbigire. Barê firehtir ê îdiayeke xwezayî an metafizîkî ya bêmerc ji qada wê îdiayê derdikeve, ne ji peymanê bixwe.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u218",
+      "kind": "Para",
+      "source": "The third objection is that separating kinds of justification leaves science and theology unrelated. The distinction does not prevent connection; it makes clear which premises lead to which conclusions. One event may raise questions about physical mechanism, persistence of essence, and moral meaning. Connecting these questions does not require presenting their answers as one measurement.",
+      "translation": "Îtiraza sêyem ev e ku veqetandina cureyên rastdarîyê zanist û teolojiyê bê têkilî dihêle. Cudahî pêşiya girêdanê nagire; ew eşkere dike ku kîjan pêşmerc digihîjin kîjan encaman. Yek bûyer dikare pirsên li ser mekanîzmaya fizîkî, domdariya Tek û wateya exlaqî derxe. Girêdana van pirsan pêwîst nake ku bersivên wan wek yek pîvan bên pêşkêşkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u219",
+      "kind": "Header",
+      "source": "11.2 Discriminating conditions for further research",
+      "translation": "11.2 Mercên cudaker ji bo lêkolîna paşê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u220",
+      "kind": "Para",
+      "source": "A physical application must specify the proposed carrier’s type and units, initial and environmental conditions, and an observable consequence differing from a rival model. A biological application must specify the tracked unit, lineage and individual criteria, and the conditions sustaining organization. A mental application requires a capacity definition, validity of the indicator, and alternative functional explanations. A theological application separately justifies direct text, interpretation, and constitutive metaphysical premises.",
+      "translation": "Sepandineke fizîkî divê cure û yekeyên hilgirê pêşniyarkirî, mercên destpêkê û yên jîngehê û encameke çavdêrbar a ji modêlekî reqîb cuda diyar bike. Sepandineke biyolojîk divê yekeya ku tê şopandin, pîvanên rêza nifşê û ferdî û mercên domandina rêxistinê diyar bike. Sepandineke hişî pênaseya şiyanê, derbasdariya nîşanderê û ravekirinên fonksiyonî yên alternatîf dixwaze. Sepandineke teolojîk metna rasterast, şîrovekirin û pêşmercên metafizîkî yên avaker cuda rastdar dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u221",
+      "kind": "Para",
+      "source": "The shared result of cross-domain comparison is that a common functional pattern does not require the same individual, mechanism, or evidential type. Its positive consequence is that a well-defined transition becomes investigable: one can ask from which source, to which target, through which carrier, preserving which relation, and on which grounds it occurs.",
+      "translation": "Encama hevbeş a berhevdana navqadan ev e ku şêweyeke fonksiyonî ya hevbeş heman ferd, mekanîzma an cureya delîlê pêwîst nake. Encama wê ya erênî ev e ku derbasbûneke baş-pênasekirî dibe lêkolînbar: mirov dikare bipirse ku ji kîjan çavkaniyê, ber bi kîjan armancê, bi rêya kîjan hilgirê, bi parastina kîjan têkiliyê û li ser kîjan bingehan pêk tê.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u222",
+      "kind": "Header",
+      "source": "12. Conclusion",
+      "translation": "12. Encam",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u223",
+      "kind": "Para",
+      "source": "Explaining dimensional transition requires more than showing that a threshold exists. Closure of an old function, possibility of a specified target, arrival at that target along all permitted continuations, and an observed event’s realization of that target are different results. The finite model shows how nontarget dead ends and cycles discriminate positive-target claims. The continuity signature prevents lineage, functional, or recorded persistence from being treated as individual identity.",
+      "translation": "Ravekirina derbasbûna rehendan ji nîşandana hebûna astanekê zêdetir dixwaze. Girtina fonksiyoneke kevn, îmkana armanceke diyarkirî, gihîştina wê armancê li ser hemû domandinên destûrdayî û pêkanîna wê armancê di bûyereke çavdêrkirî de encamên cuda ne. Modêla dawî nîşan dide ka rêyên bêderketin û çerxên nearmanc çawa îdiayên armanca erênî ji hev cuda dikin. Nîşaneya berdewamiyê rê nade ku domdariya rêza nifşê, fonksiyonî an tomarkirî wek nasnameya ferdî were girtin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u224",
+      "kind": "Para",
+      "source": "Hebûn’s relations of essence, Yek, dimension, and judgment can be explained together with these distinctions. Constitutive claims concerning death and final accountability retain their theological grounds; physical and biological examples perform their own bounded evidential roles. The shared contract yields neither one mechanism for every domain nor a completed universal law of transition. It yields a research criterion making explicit the additional conditions under which a particular transition’s positive target and continuity can be defended.",
+      "translation": "Têkiliyên Tek, Yek, rehend û hûkmê yên Hebûnê dikarin bi van cudahiyan re bên ravekirin. Îdiayên avaker ên li ser mirin û berpirsiyariya dawî bingehên xwe yên teolojîk diparêzin; mînakên fizîkî û biyolojîk rolên xwe yên delîlî yên sînordar pêk tînin. Peymana hevbeş ne yek mekanîzmayê ji bo her qadê peyda dike û ne jî qanûneke gerdûnî ya derbasbûnê ya temamkirî. Ew pîvaneke lêkolînê peyda dike ku mercên zêde yên ku di bin wan de armanca erênî û berdewamiya derbasbûneke taybet dikarin bên parastin eşkere dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u225",
+      "kind": "Header",
+      "source": "Use of generative AI",
+      "translation": "Bikaranîna AI ya hilberîner",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u226",
+      "kind": "Para",
+      "source": "ChatGPT/Codex (OpenAI) assisted conceptual organization, drafting and revision, literature processing, translation, and computational checking. The human author reviewed and approved the canonical manuscript and takes responsibility for the submitted work. AI-assisted checking does not constitute independent peer review or empirical verification.",
+      "translation": "ChatGPT/Codex (OpenAI) di rêxistina têgehan, nivîsandina reşnivîsê û sererastkirinê, xebitandina lîteraturê, wergerê û kontrola hesabkirinê de alîkarî kir. Nivîskarê mirovî destnivîsa kanonîk nirxand û qebûl kir û berpirsiyariya xebata şandî digire ser xwe. Kontrola bi alîkariya AI nirxandina serbixwe ya hevparan an piştrastkirina ezmûnî pêk nayîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u227",
+      "kind": "Header",
+      "source": "References",
+      "translation": "Çavkanî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u228",
+      "kind": "Para",
+      "source": "Casali, A. G., et al. (2013). A theoretically based index of consciousness independent of sensory processing and behavior. Science Translational Medicine, 5(198), 198ra105. ⟪P064⟫. Sections used: Abstract, Introduction, and the PCI definition in Results; publication pages 1-2. ⟪P065⟫.",
+      "translation": "Casali, A. G., et al. (2013). A theoretically based index of consciousness independent of sensory processing and behavior. Science Translational Medicine, 5(198), 198ra105. ⟪P064⟫. Sections used: Abstract, Introduction, and the PCI definition in Results; publication pages 1-2. ⟪P065⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u229",
+      "kind": "Para",
+      "source": "Event Horizon Telescope Collaboration. (2019). First M87 Event Horizon Telescope Results. VI. The Shadow and Mass of the Central Black Hole. The Astrophysical Journal Letters, 875, L6. ⟪P066⟫. Access used for this comparison: author abstract, ⟪P067⟫.",
+      "translation": "Event Horizon Telescope Collaboration. (2019). First M87 Event Horizon Telescope Results. VI. The Shadow and Mass of the Central Black Hole. The Astrophysical Journal Letters, 875, L6. ⟪P066⟫. Access used for this comparison: author abstract, ⟪P067⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u230",
+      "kind": "Para",
+      "source": "Locke, J. (1690). An Essay Concerning Human Understanding, Book II, Chapter XXVII, §§3-4, 9, 15-18. J. Bennett’s modern English adaptation (2017), selected passages. ⟪P068⟫.",
+      "translation": "Locke, J. (1690). An Essay Concerning Human Understanding, Book II, Chapter XXVII, §§3-4, 9, 15-18. J. Bennett’s modern English adaptation (2017), selected passages. ⟪P068⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u231",
+      "kind": "Para",
+      "source": "Qur’an. (n.d.). 7:54; 23:99-100; 36:78-79; 39:42. Selected verses compared through the Arabic text and Mustafa Khattab’s English translation, The Clear Quran. ⟪P069⟫, ⟪P070⟫, ⟪P071⟫, ⟪P072⟫. Accessed November 15, 2026. Textual grounds, constitutive interpretation, and empirical evidence perform different roles.",
+      "translation": "Qur’an. (n.d.). 7:54; 23:99-100; 36:78-79; 39:42. Selected verses compared through the Arabic text and Mustafa Khattab’s English translation, The Clear Quran. ⟪P069⟫, ⟪P070⟫, ⟪P071⟫, ⟪P072⟫. Accessed November 15, 2026. Textual grounds, constitutive interpretation, and empirical evidence perform different roles.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u232",
+      "kind": "Para",
+      "source": "Ratcliff, W. C., Denison, R. F., Borrello, M., & Travisano, M. (2012). Experimental evolution of multicellularity. Proceedings of the National Academy of Sciences, 109(5), 1595-1600. ⟪P073⟫. Sections used: Results, Figure 3, and Discussion. ⟪P074⟫.",
+      "translation": "Ratcliff, W. C., Denison, R. F., Borrello, M., & Travisano, M. (2012). Experimental evolution of multicellularity. Proceedings of the National Academy of Sciences, 109(5), 1595-1600. ⟪P073⟫. Sections used: Results, Figure 3, and Discussion. ⟪P074⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u233",
+      "kind": "Para",
+      "source": "Tong, D. (n.d.). General Relativity, Chapter 6: Black Holes, §§6.1.2-6.1.4. University of Cambridge, DAMTP; selected sections. ⟪P075⟫. Accessed November 15, 2026.",
+      "translation": "Tong, D. (n.d.). General Relativity, Chapter 6: Black Holes, §§6.1.2-6.1.4. University of Cambridge, DAMTP; selected sections. ⟪P075⟫. Accessed November 15, 2026.",
+      "bibliographic_record_retained": true
+    }
+  ],
+  "preserved_math_tex": [
+    "\\tau = \\left( \\mathcal{A},\\mathcal{B},X,Y,R,K,C,F,e \\right).",
+    "\\mathcal{A}",
+    "\\mathcal{B}",
+    "X",
+    "Y",
+    "R",
+    "K",
+    "C",
+    "F",
+    "e",
+    "Y",
+    "K",
+    "R",
+    "\\sigma(\\tau) = (i,\\ell,f,r),\\quad\\quad i,\\ell,f,r \\in \\{ 0,1,?\\}.",
+    "i",
+    "\\ell",
+    "f",
+    "r",
+    "(x = y\\mspace{6mu} \\land \\mspace{6mu} x = z) \\Rightarrow y = z.",
+    "y \\neq z",
+    "G = (V,E)",
+    "V",
+    "E",
+    "B \\subseteq V",
+    "x",
+    "P_{B}(x) \\Leftrightarrow \\exists\\pi \\in \\Pi_{\\max}(x):Vis(\\pi) \\cap B \\neq \\varnothing.",
+    "N_{B}(x) \\Leftrightarrow \\forall\\pi \\in \\Pi_{\\max}(x):Vis(\\pi) \\cap B \\neq \\varnothing.",
+    "\\Pi_{\\max}(x)",
+    "x",
+    "Vis(\\pi)",
+    "B",
+    "P_{B}(x)",
+    "a",
+    "a",
+    "b",
+    "P_{B}(x)",
+    "N_{B}(x)",
+    "a",
+    "b",
+    "d",
+    "d",
+    "d",
+    "a",
+    "A_{0} = B,\\quad\\quad A_{n + 1} = A_{n} \\cup \\{ x:Succ(x) \\neq \\varnothing,\\ Succ(x) \\subseteq A_{n}\\}.",
+    "N_{B}(x)",
+    "x \\in A_{*}",
+    "A_{*}",
+    "x \\notin A_{*}",
+    "\\mathcal{G}",
+    "N_{B}^{rob}(x) \\Leftrightarrow \\forall G \\in \\mathcal{G},\\ N_{B,G}(x).",
+    "V",
+    "B",
+    "x",
+    "r_{s} = \\frac{2GM}{c^{2}}.",
+    "\\mathcal{K} = \\frac{48G^{2}M^{2}}{c^{4}r^{6}},\\quad\\quad\\mathcal{K}\\left( r_{s} \\right) = \\frac{3c^{8}}{4G^{4}M^{4}}.",
+    "M > 0",
+    "G",
+    "c",
+    "M",
+    "r",
+    "\\mathcal{K}",
+    "K",
+    "C",
+    "F"
+  ],
+  "preserved_note_count": 0
+}

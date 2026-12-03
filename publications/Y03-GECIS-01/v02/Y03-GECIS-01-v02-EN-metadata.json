@@ -1,0 +1,55 @@
+{
+  "article_id": "Y03-GECIS-01",
+  "version": "v02",
+  "language": "en",
+  "title": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+  "resource_type": "preprint",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "given_name": "Veysi",
+    "family_name": "yê MALA SAF",
+    "orcid": "0009-0000-8560-6826",
+    "affiliation": "Independent Researcher"
+  },
+  "doi": "10.5281/zenodo.24787001",
+  "date": "2026-12-03",
+  "abstract": "The expression transition between dimensions can refer to an individual persisting through change, the formation of a new individual, organizational transformation, the cessation of a function, or a change in explanatory level. Unless these meanings are distinguished, crossing a threshold can be taken to entail the necessary emergence of a particular higher order, while continuity of lineage or traces can be mistaken for individual persistence. This article develops a typed transition contract within Hebûn ontology’s concepts of dimension, essence, and integrated being. The contract specifies the source and target domains, carrier relation, realization conditions, continuity type, and evidential basis together. Finite graph analysis distinguishes the closure of an old function from target reachability and from arrival at the target along every permitted history. Dead ends and cycles outside the target provide explicit countercases to necessary transition. Keeping individual, lineage, functional, and representational continuity separate prevents two distinct successors from both being identified with one original individual and prevents links of different types from being treated as a single identity chain. Black holes, multicellular organization, an indicator of consciousness, and postmortem persistence are compared according to their respective evidential roles. The transition from D3 to D4 at death and the orientation of human judgment toward final D6 accountability are developed in their constitutive theological meanings. The mathematical result does not provide empirical confirmation of those ontological claims. It supplies a conceptual and conditional criterion for the additional conditions required to defend a specified transition.",
+  "keywords": [
+    "Hebûn",
+    "dimensional transition",
+    "individual identity",
+    "carrier",
+    "threshold",
+    "continuity"
+  ],
+  "license": {
+    "id": "cc-by-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "copyright": "Copyright © 2026 Veysi yê MALA SAF.",
+  "publication_status": "author_original_preprint_submitted_not_peer_reviewed",
+  "journal_submission": {
+    "journal": "Philosophia",
+    "accepted": false
+  },
+  "AI_assistance": "ChatGPT/Codex (OpenAI) assisted conceptual organization, drafting and revision, literature processing, translation, and computational checking. The human author reviewed and approved the canonical manuscript and takes responsibility for the submitted work. AI-assisted checking does not constitute independent peer review or empirical verification.",
+  "limitations": "Author’s original preprint, v02. Submitted to Philosophia. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.",
+  "funding": "None declared.",
+  "competing_interests": "None declared.",
+  "new_human_data_collected": false,
+  "contains_translation": false,
+  "mathematical_expressions": 64,
+  "tables": 4,
+  "displayed_equations": 9,
+  "footnotes": 0,
+  "files": [
+    "Y03-GECIS-01-v02-EN.pdf",
+    "Y03-GECIS-01-v02-EN.docx",
+    "Y03-GECIS-01-v02-EN.md",
+    "Y03-GECIS-01-v02-EN-fulltext.json",
+    "Y03-GECIS-01-v02-EN-scholarlyarticle.jsonld",
+    "Y03-GECIS-01-v02-EN-metadata.json",
+    "Y03-GECIS-01-v02-EN-README.md",
+    "Y03-GECIS-01-v02-EN-computational-supplement.zip"
+  ]
+}

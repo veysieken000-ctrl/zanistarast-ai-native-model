@@ -1,0 +1,75 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "Y03-GECIS-01",
+  "version": "v02",
+  "title": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "0009-0000-8560-6826"
+  },
+  "status": "AUTHOR_PREPRINT",
+  "journal": "Philosophia",
+  "submitted": true,
+  "journal_accepted": false,
+  "independently_peer_reviewed": false,
+  "doi": "10.5281/zenodo.24787001",
+  "record_url": "https://zenodo.org/records/24787001",
+  "licence": "CC BY 4.0",
+  "original_language": "en",
+  "translation": {
+    "language": "kmr",
+    "version": "v02-ku-t01",
+    "title": "Derbasbûnên di Navbera Rehendan de: Nasname, Hilgir û Mercên Astanê",
+    "ai_assisted": true,
+    "final_human_acceptance": "NOT_RECORDED",
+    "doi": null,
+    "in_zenodo": false
+  },
+  "reading_pages": {
+    "en": "en.html",
+    "kmr": "ku.html"
+  },
+  "machine_readable": "MACHINE-READABLE.json",
+  "original_files": [
+    {
+      "filename": "Y03-GECIS-01-v02-EN-README.md",
+      "bytes": 2691,
+      "sha256": "211f385da7c52bacd4292dcd1fbf3a1a26d1e30bfb1c843e030ee7ac1f0fca41"
+    },
+    {
+      "filename": "Y03-GECIS-01-v02-EN-computational-supplement.zip",
+      "bytes": 3086,
+      "sha256": "ae89104d54a19d9dd47f9697c3e435c04bb5ec7d046bc9892bbb345b8b1bf6ee"
+    },
+    {
+      "filename": "Y03-GECIS-01-v02-EN-fulltext.json",
+      "bytes": 897495,
+      "sha256": "48e695c37916979bc5a26e532292dfc57610f69c00652bba0f1b3fb51aa8acd2"
+    },
+    {
+      "filename": "Y03-GECIS-01-v02-EN-metadata.json",
+      "bytes": 3880,
+      "sha256": "42487809e7913babeeeaaa7949480692b129f35670ed497621680545e8554a3f"
+    },
+    {
+      "filename": "Y03-GECIS-01-v02-EN-scholarlyarticle.jsonld",
+      "bytes": 44649,
+      "sha256": "6f85ad99993a05f6eb01acd84b15b5482ccc0827bd93de897742d1a63df6d067"
+    },
+    {
+      "filename": "Y03-GECIS-01-v02-EN.docx",
+      "bytes": 31557,
+      "sha256": "9d1e20b6a5c1e426d362b09033a799d5e3648c3c89434a2a5b35afc5e88b6791"
+    },
+    {
+      "filename": "Y03-GECIS-01-v02-EN.md",
+      "bytes": 41719,
+      "sha256": "11418a5a0c080d97389ab58fa9f3cf98d4f178c1bcc8ad5451c1fba18db0f5a1"
+    },
+    {
+      "filename": "Y03-GECIS-01-v02-EN.pdf",
+      "bytes": 175933,
+      "sha256": "daeb35a2bb8514616445b2fefbf701f96e0556524fc57a3531861a7687ab0737"
+    }
+  ]
+}

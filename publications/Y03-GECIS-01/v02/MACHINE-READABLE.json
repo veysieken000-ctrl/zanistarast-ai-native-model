@@ -1,0 +1,34 @@
+{
+  "schema": "zanistarast.machine-readable.v1",
+  "article_id": "Y03-GECIS-01",
+  "source_doi": "10.5281/zenodo.24787001",
+  "licence": "CC BY 4.0",
+  "languages": {
+    "en": {
+      "markdown": "Y03-GECIS-01-v02-EN.md",
+      "fulltext_json": "Y03-GECIS-01-v02-EN-fulltext.json",
+      "jsonld": "Y03-GECIS-01-v02-EN-scholarlyarticle.jsonld",
+      "html_mathml": "en.html"
+    },
+    "kmr": {
+      "markdown": "Y03-GECIS-01-v02-KU.md",
+      "fulltext_json": "fulltext-ku.json",
+      "jsonld": "ku.jsonld",
+      "html_mathml": "ku.html",
+      "version": "v02-ku-t01",
+      "ai_assisted": true,
+      "final_human_translation_acceptance": "NOT_RECORDED",
+      "own_doi": null
+    }
+  },
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "full_text_included": true,
+  "math_expressions": 64,
+  "tables": 4,
+  "notes": 0,
+  "automatic_model_training_implied": false,
+  "complete_text_math_reading_copies": {
+    "en": "en-text-math.html",
+    "kmr": "ku-text-math.html"
+  }
+}
