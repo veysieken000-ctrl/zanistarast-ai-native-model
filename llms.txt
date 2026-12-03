@@ -173,3 +173,14 @@ Both full bodies in JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-nat
 Both full bodies in JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld
 Alignment: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/TRANSLATION-ALIGNMENT.json
 Publication, source and checksums: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v02/PUBLICATION.json
+
+
+## Y03-KULTUR-DEGER-01 v03 — Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement
+- Original DOI: https://doi.org/10.5281/zenodo.24764050
+- Complete English text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN.md
+- Complete Kurmancî text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-KU.md
+- English full text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN-fulltext.json
+- Kurmancî full text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v03/fulltext-ku.json
+- Reading pages: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v03/en.html and https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v03/ku.html
+- Catalogue: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json
+- CC BY 4.0. AI-assisted; no independent peer review or journal acceptance implied. Translation v03-ku-t01: human final acceptance not recorded; no separate DOI. Public presence does not imply model training.

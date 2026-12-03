@@ -1,0 +1,70 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "Y03-KULTUR-DEGER-01",
+  "version": "v03",
+  "title": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "0009-0000-8560-6826"
+  },
+  "status": "AUTHOR_PREPRINT",
+  "journal": "Journal of Moral Philosophy",
+  "submitted": true,
+  "journal_accepted": false,
+  "independently_peer_reviewed": false,
+  "doi": "10.5281/zenodo.24764050",
+  "record_url": "https://zenodo.org/records/24764050",
+  "licence": "CC BY 4.0",
+  "original_language": "en",
+  "translation": {
+    "language": "kmr",
+    "version": "v03-ku-t01",
+    "title": "Nirxandina Nirxê di Navbera Çandan de: Pîvanên Hevpar, Wateya Herêmî û Nelihevhatina Bi Sedem",
+    "ai_assisted": true,
+    "final_human_acceptance": "NOT_RECORDED",
+    "doi": null,
+    "in_zenodo": false
+  },
+  "reading_pages": {
+    "en": "en.html",
+    "kmr": "ku.html"
+  },
+  "machine_readable": "MACHINE-READABLE.json",
+  "original_files": [
+    {
+      "filename": "Y03-KULTUR-DEGER-01-v03-EN-README.md",
+      "bytes": 2362,
+      "sha256": "d7d841fabff93c5cd4a06c5949430b1184b172b78f5766a9c6ba198d4052757b"
+    },
+    {
+      "filename": "Y03-KULTUR-DEGER-01-v03-EN-fulltext.json",
+      "bytes": 1050102,
+      "sha256": "f8124cce2a8b10bae3e8c9587ab6643df540ceef6885f6db6e91343ec3f281b6"
+    },
+    {
+      "filename": "Y03-KULTUR-DEGER-01-v03-EN-metadata.json",
+      "bytes": 3194,
+      "sha256": "1b027da37cce588d327a39d668af75f2c01cdb89d007cce99f1389dbfbe1cb8b"
+    },
+    {
+      "filename": "Y03-KULTUR-DEGER-01-v03-EN-scholarlyarticle.jsonld",
+      "bytes": 50871,
+      "sha256": "21d2b7d68483e79caf3868ba05fa0d752852608c937a4c4ba591dbb08766bd49"
+    },
+    {
+      "filename": "Y03-KULTUR-DEGER-01-v03-EN.docx",
+      "bytes": 34775,
+      "sha256": "993b7048c45070ba5704fc199afc97e5c2b4b138d230dedfaeba21cf5687ac16"
+    },
+    {
+      "filename": "Y03-KULTUR-DEGER-01-v03-EN.md",
+      "bytes": 48238,
+      "sha256": "8b1e7b05ab7eff04c7a58ddb1506c29e87b6f2699262506741dec188d1a3d62c"
+    },
+    {
+      "filename": "Y03-KULTUR-DEGER-01-v03-EN.pdf",
+      "bytes": 224033,
+      "sha256": "0255f714d4b45111f5eb89e43c74c9bf7b36f5ad82f83f185616264794539ce3"
+    }
+  ]
+}

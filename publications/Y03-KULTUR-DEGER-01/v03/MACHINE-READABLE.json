@@ -1,0 +1,30 @@
+{
+  "schema": "zanistarast.machine-readable.v1",
+  "article_id": "Y03-KULTUR-DEGER-01",
+  "source_doi": "10.5281/zenodo.24764050",
+  "licence": "CC BY 4.0",
+  "languages": {
+    "en": {
+      "markdown": "Y03-KULTUR-DEGER-01-v03-EN.md",
+      "fulltext_json": "Y03-KULTUR-DEGER-01-v03-EN-fulltext.json",
+      "jsonld": "Y03-KULTUR-DEGER-01-v03-EN-scholarlyarticle.jsonld",
+      "html_mathml": "en.html"
+    },
+    "kmr": {
+      "markdown": "Y03-KULTUR-DEGER-01-v03-KU.md",
+      "fulltext_json": "fulltext-ku.json",
+      "jsonld": "ku.jsonld",
+      "html_mathml": "ku.html",
+      "version": "v03-ku-t01",
+      "ai_assisted": true,
+      "final_human_translation_acceptance": "NOT_RECORDED",
+      "own_doi": null
+    }
+  },
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "full_text_included": true,
+  "math_expressions": 31,
+  "tables": 5,
+  "notes": 17,
+  "automatic_model_training_implied": false
+}

@@ -1,0 +1,1827 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "Y03-KULTUR-DEGER-01",
+  "source_file": "Y03-KULTUR-DEGER-01-v03-EN-fulltext.json",
+  "translation_version": "v03-ku-t01",
+  "source_doi": "10.5281/zenodo.24764050",
+  "translation_own_doi": null,
+  "ai_assisted": true,
+  "final_human_acceptance": "NOT_RECORDED",
+  "translated_units": 238,
+  "reference_records_retained": 16,
+  "units": [
+    {
+      "id": "u000",
+      "kind": "Para",
+      "source": "AUTHOR PREPRINT · ENGLISH · v03",
+      "translation": "PÊŞÇAPA NIVÎSKAR · KURMANCÎ · v03-ku-t01",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u001",
+      "kind": "Para",
+      "source": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+      "translation": "Nirxandina Nirxê di Navbera Çandan de: Pîvanên Hevpar, Wateya Herêmî û Nelihevhatina Bi Sedem",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u002",
+      "kind": "Para",
+      "source": "Veysi yê MALA SAF",
+      "translation": "Veysi yê MALA SAF",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u003",
+      "kind": "Para",
+      "source": "Independent Researcher",
+      "translation": "Lêkolînerê Serbixwe",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u004",
+      "kind": "Para",
+      "source": "ORCID: 0009-0000-8560-6826",
+      "translation": "ORCID: 0009-0000-8560-6826",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u005",
+      "kind": "Para",
+      "source": "DOI: 10.5281/zenodo.24764050",
+      "translation": "DOI ya çavkaniya İngilîzî: 10.5281/zenodo.24764050",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u006",
+      "kind": "Para",
+      "source": "Prepared 3 December 2026",
+      "translation": "Di 3 Kanûna Pêşîn 2026 de hate amadekirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u007",
+      "kind": "Para",
+      "source": "Publication status",
+      "translation": "Rewşa weşanê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u008",
+      "kind": "Para",
+      "source": "Author’s original preprint, v03. Submitted to the Journal of Moral Philosophy. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.",
+      "translation": "Pêşçapa resen a nivîskar, v03, ji Journal of Moral Philosophy re hatiye şandin. Xebat hê ji aliyê nirxînerên serbixwe ve nehatiye nirxandin an ji aliyê kovarê ve nehatiye qebûlkirin. DOI ya depoyê nirxandina hevpar an piştrastkirina ezmûnî nîşan nade. Ev wergera Kurmancî v03-ku-t01 bi alîkariya AI hatiye amadekirin; qebûlkirina wê ya dawî ji aliyê mirovî ve di tomarê de tune ye. Werger DOI ya serbixwe nagire.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u009",
+      "kind": "Para",
+      "source": "AI contribution and responsibility",
+      "translation": "Beşdariya AI û berpirsiyarî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u010",
+      "kind": "Para",
+      "source": "AI assistance: OpenAI ChatGPT/Codex assisted source examination, drafting, translation, calculation, and editorial checking. This assistance is not independent external peer review. AI is not listed as an author. The human author takes responsibility for the submitted work.",
+      "translation": "Alîkariya AI: OpenAI ChatGPT/Codex di lêkolîna çavkaniyan, nivîsandina reşnivîsê, wergerê, hesabkirin û kontrola edîtorî de alîkarî kir. Ev alîkarî nirxandina derveyî ya serbixwe nîne. AI wek nivîskar nehatiye nivîsandin. Nivîskarê mirovî berpirsiyariya xebata şandî digire ser xwe.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u011",
+      "kind": "Para",
+      "source": "Rights",
+      "translation": "Maf",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u012",
+      "kind": "Para",
+      "source": "Copyright © 2026 Veysi yê MALA SAF. Creative Commons Attribution 4.0 International (CC BY 4.0).",
+      "translation": "Mafê nivîskariyê © 2026 Veysi yê MALA SAF. Creative Commons Attribution 4.0 International (CC BY 4.0).",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u013",
+      "kind": "Para",
+      "source": "This public cover precedes the complete 16-page author manuscript. Its scientific body, five tables, 31 mathematical expressions, references and footnotes are preserved.",
+      "translation": "Ev rûpela giştî li pêşiya wergera tevahiya destnivîsa nivîskar a 16-rûpelî ye. Laşê zanistî, pênc tablo, 31 derbirînên matematîkî, çavkanî û jêrenotên wê têne parastin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u014",
+      "kind": "Para",
+      "source": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+      "translation": "Nirxandina Nirxê di Navbera Çandan de: Pîvanên Hevpar, Wateya Herêmî û Nelihevhatina Bi Sedem",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u015",
+      "kind": "Header",
+      "source": "Abstract",
+      "translation": "Kurte",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u016",
+      "kind": "Para",
+      "source": "What justifies applying a common value principle to different cultural practices? This article distinguishes a norm’s justification, local interpretations, factual grounds, and the translation premise connecting them. Relating common human fitrat to cross-cultural moral patterns, it defends reciprocal dignity without equating cultural forms or ranking peoples. A bounded documentary comparison of Māori hongi and Japanese ojigi distinguishes stated purpose, observed conduct, and evaluation; lip plates test the limits of historical explanation. A conditional model retains factual and interpretive uncertainty. With fixed criteria and nonempty possibilities, support on every criterion defines a preorder whose equivalence classes identify assessment profiles rather than identical practices. Evidence refinement preserves comparisons under explicit conditions, while different priorities can yield different preferences over the same facts. Finite diagnostics check the definitions in a small synthetic domain. Recognition, participation, and authority to use a practice require separate grounds. No new field data are produced.",
+      "translation": "Çi sepandina prensîbeke nirxê ya hevpar li ser pratîkên çandî yên cuda rewa dike? Ev gotar rewakirina normê, şîroveyên herêmî, bingehên rastiyê û pêşferza wergerê ya ku wan bi hev ve girê dide ji hev cuda dike. Fitrata mirovî ya hevpar bi şêweyên exlaqî yên navçandî ve girê dide û bêyî ku formên çandî wek hev bike an gelan rêz bike, rûmeta beramber diparêze. Berawirdkirineke belgeyî ya sînordar a hongiya Māori û ojigiya Japonî armanca ragihandî, tevgera dîtî û nirxandinê ji hev cuda dike; tepsiyên lêvê sînorên ravekirina dîrokî diceribînin. Modeleke bi merc nediyariya rastî û şîroveyê diparêze. Bi pîvanên sabît û îhtîmalên nevala, piştgiriya li ser her pîvanê pêşrêzekê pênase dike; çînên hevnirxiyê yên wê profîlên nirxandinê nîşan didin, ne pratîkên yeknas. Hûrkirina delîlan di bin mercên eşkere de berawirdkirinan diparêze, lê pêşîniyên cuda dikarin li ser heman rastiyan tercîhên cuda çêkin. Kontrolên bi dawî pênaseyan di qadeke çêkirî ya biçûk de diceribînin. Nasîna girîngiyê, beşdarî û desthilata bikaranîna pratîkekê bingehên cuda dixwazin. Daneyên nû yên qadê nayên hilberandin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u017",
+      "kind": "Para",
+      "source": "Keywords: axiology; cross-cultural assessment; human dignity; local meaning; reasoned disagreement.",
+      "translation": "Peyvên sereke: aksiyolojî; nirxandina navçandî; rûmeta mirovî; wateya herêmî; nelihevhatina bi sedem.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u018",
+      "kind": "Header",
+      "source": "1. Problem and limits of the contribution",
+      "translation": "1. Pirsgirêk û sînorên beşdariyê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u019",
+      "kind": "Header",
+      "source": "1.1 The unit of assessment",
+      "translation": "1.1 Yekeya nirxandinê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u020",
+      "kind": "Para",
+      "source": "In receiving a guest, bodily proximity and distance can express respect under different conditions. Inferring shared value from a shared word, or opposed values from different appearances, requires intermediate reasons. The question concerns what the practices do and why that matters under the relevant norm.",
+      "translation": "Di pêşwazîkirina mêvanekî de, nêzîkî û dûrahiya laşî dikarin di mercên cuda de rêzê nîşan bidin. Derxistina nirxekî hevpar ji peyveke hevpar, an nirxên dijber ji xuyangên cuda, sedemên navberê dixwaze. Pirs li ser wê ye ku pratîk çi dikin û çima ew di bin norma têkildar de girîng e.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u021",
+      "kind": "Para",
+      "source": "The unit is a norm–practice–context relation. It specifies the practice’s time, place, participants, stated purpose, and the feature being assessed. Two encounters bearing the same name may occur under different conditions. Assessing one encounter does not assess a tradition’s entire history or the worth of people who belong to its community.",
+      "translation": "Yeke têkiliya norm–pratîk–çerçoveyê ye. Ew dem, cih, beşdar, armanca ragihandî û taybetiya pratîkê ya ku tê nirxandin diyar dike. Du hevdîtinên bi heman navî dikarin di mercên cuda de çêbibin. Nirxandina hevdîtinekê nirxandina tevahiya dîroka kevneşopiyekê an nirxa kesên civaka wê nîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u022",
+      "kind": "Header",
+      "source": "1.2 The distinct contribution",
+      "translation": "1.2 Beşdariya taybet",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u023",
+      "kind": "Para",
+      "source": "An artwork’s aesthetic achievement, a second assessor’s factual correction, and a tradition’s intergenerational transmission raise separate questions. The question here concerns the connecting premise that justifies applying a norm across cultural contexts. Another opinion contributes when it actually examines that connection or the relevant evidence. Many people using the same word do not complete the justification of the connection.",
+      "translation": "Serkeftina estetîk a berhemeke hunerî, sererastkirina rastiyekê ji aliyê nirxînerê duyem ve û veguhestina kevneşopiyekê di navbera nifşan de pirsên cuda derdixin holê. Pirs li vir pêşferza girêdanê ye ku sepandina normekê di çerçoveyên çandî yên cuda de rewa dike. Ramaneke din dema beşdar dibe ku wê girêdanê an delîlên têkildar bi rastî lêkolîn dike. Bikaranîna heman peyvê ji aliyê gelek kesan ve rewakirina girêdanê temam nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u024",
+      "kind": "Para",
+      "source": "The contribution has three parts: making the translation premise explicit; defining a conditional assessment relation that distinguishes an unknown fact from a negative fact; and separating recognition of shared importance from participation and authority to use. These are not presented as a new causal law explaining all cultures.",
+      "translation": "Beşdarî sê beş in: eşkerekirina pêşferza wergerê; pênasekirina têkiliyeke nirxandina bi merc ku rastiyeke nenas ji rastiyeke neyînî cuda dike; û cudakirina nasîna girîngiya hevpar ji beşdarî û desthilata bikaranînê. Ev wek qanûneke sedemî ya nû ya ku hemû çandan rave dike nayên pêşkêşkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u025",
+      "kind": "Header",
+      "source": "2. Justifying a common standard",
+      "translation": "2. Rewakirina pîvaneke hevpar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u026",
+      "kind": "Header",
+      "source": "2.1 The axiological position",
+      "translation": "2.1 Helwesta aksiyolojîk",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u027",
+      "kind": "Para",
+      "source": "In Zanistarast axiology, right, justice, entrusted responsibility, proportion, and refusing to diminish people orient the inquiry into common value. Hebûn concerns being’s ontological ground, Zanabûn the conditions of knowing and justified acceptance, and Rasterast the operations of criticism and correction. The uncreated Ehad, created order, and ultimate judgment form the approach’s philosophical and theological basis. Agreement among human assessors neither measures nor replaces divine judgment.",
+      "translation": "Di aksiyolojiya Zanistarast de, maf, dad, berpirsiyariya emanet, pîvan û redkirina biçûkxistina mirovan lêkolîna nirxê hevpar rêberî dikin. Hebûn bi bingehê ontolojîk ê hebûnê, Zanabûn bi mercên zanîn û qebûlkirina bi delîl, û Rasterast bi kiryarên rexne û sererastkirinê ve girêdayî ne. Ehadê nexuliqandî, nîzama xuliqandî û darizandina dawî bingeha felsefî û teolojîk a nêzîkatiyê pêk tînin. Lihevhatina nirxînerên mirovî ne darizandina Xwedê dipîve ne jî cihê wê digire.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u028",
+      "kind": "Para",
+      "source": "The constitutive and operative meaning of fıtrî ahlak is distinguished from the human exercise of knowledge, intention, and choice in iradî ahlak. Cosmic domains, integrated human constitution, and the research programme’s production layers remain separate axes. A cultural behaviour’s regularity does not by itself establish its moral justification. Zelal retains the meaning of art’s pure, clear first phase; Delal its second phase of integrated richness of content. This distinction supplies no developmental ranking of cultures or people.",
+      "translation": "Wateya damezrîner û karkêr a fıtrî ahlak ji bikaranîna mirovî ya zanîn, niyet û hilbijartinê di iradî ahlak de tê cudakirin. Qadên kozmîk, avahiya mirovî ya yekgirtî û qatên hilberandina bernameya lêkolînê wek eksên cuda dimînin. Birêkûpêkiya tevgera çandî bi serê xwe rewakirina exlaqî ya wê saz nake. Zelal wateya qonaxa yekem a saf û zelal a hunerê diparêze; Delal jî qonaxa wê ya duyem a dewlemendiya naverokê ya yekgirtî ye. Ev cudahî rêzeke pêşketinê ya çandan an mirovan nade.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u029",
+      "kind": "Header",
+      "source": "2.2 An argument from reciprocal justification",
+      "translation": "2.2 Argûmanek ji rewakirina beramber",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u030",
+      "kind": "Para",
+      "source": "The proposed minimum norm for common assessment treats affected people as equal interlocutors whose reasons count. The first premise is that a claim to a common standard cannot rest solely on the assessor’s status. The second is that excluding a similarly situated person’s objection solely because of their origin conflicts with that claim. The third is that a procedure which dismisses participation choices cannot reliably determine the purpose for which the assessed person participates. Accepting these premises makes the ability to give reasons, and freedom from automatically degrading interpretations of refusal, conditions of the assessment procedure.",
+      "translation": "Norma herîkêm a pêşniyarkirî ji bo nirxandina hevpar, kesên bandor li wan dibe wek hevalgotûbêjên wekhev dibîne ku sedemên wan têne hesibandin. Pêşferza yekem ew e ku îdiaya pîvaneke hevpar nikare tenê li ser statûya nirxîner bisekine. Ya duyem ew e ku derxistina îtiraza kesekî di rewşeke wekhev de, tenê ji ber eslê wî, bi wê îdiayê re nakoke. Ya sêyem ew e ku rêbazeke ku hilbijartinên beşdariyê paşguh dike nikare armanca beşdariya kesê ku tê nirxandin bi pêbawerî diyar bike. Qebûlkirina van pêşferzan şiyana dayîna sedeman û azadiya ji şîroveyên ku redkirinê bixweber biçûkxistinê dibînin dike mercên rêbaza nirxandinê.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u031",
+      "kind": "Para",
+      "source": "This is not a proof conclusively settling every moral philosophy. An approach rejecting the second premise is a substantive normative rival, and that disagreement must be recorded. The argument nevertheless supplies a more reciprocal and criticisable basis for common standing than a standard privileging one tradition’s members. Because it is not derived from the gesture to be examined, the standard is not defined to make one example win in advance.",
+      "translation": "Ev delîleke ku her felsefeya exlaqê bi awayekî dawî çareser bike nîne. Nêzîkatiyek ku pêşferza duyem red dike dijbereke normatîf a bingehîn e, û ew nelihevhatin divê bê tomarkirin. Lê argûman ji pîvaneke ku endamên kevneşopiyekê pêşî dixe, bingeheke berambertir û rexnepêkirîtir ji bo statûya hevpar dide. Ji ber ku pîvan ji îşareta ku dê bê lêkolîn dernakeve, ew ji pêş de ji bo serketina nimûneyekê nehatiye pênasekirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u032",
+      "kind": "Para",
+      "source": "UNESCO’s 2001 Declaration defends cultural plurality together with dignity and rights; Articles 4–5 distinguish restrictions of rights in culture’s name from persons’ participation in cultural life.⟪P000⟫ The document serves here as a normative point of comparison. Its existence does not answer every philosophical objection to the proposed norm or automatically decide the legality of a particular practice.",
+      "translation": "Daxuyaniya UNESCO ya 2001 pirrengiya çandî bi rûmet û mafan re diparêze; Maddeyên 4–5 sînordarkirina mafan bi navê çandê ji beşdariya mirovan di jiyana çandî de cuda dikin.⟪P000⟫ Belge li vir xala berawirdkirinê ya normatîf e. Hebûna wê bersiva her îtiraza felsefî ya li dijî norma pêşniyarkirî nade û qanûnîbûna pratîkeke taybet bixweber diyar nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u033",
+      "kind": "Header",
+      "source": "2.3 Minimum conditions and open-ended goods",
+      "translation": "2.3 Mercên herîkêm û başiyên vekirî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u034",
+      "kind": "Para",
+      "source": "Two types of criterion are distinguished. Minimum conditions, such as a person’s not being degraded for declining this encounter, cannot be compensated by achievement elsewhere. Open-ended goods, such as mutual intelligibility or richness of connection, can be debated among practices supported as meeting the minimum. The classification of each feature needs reasons; the words safety, hierarchy, or politeness do not determine the boundary on their own.",
+      "translation": "Du cureyên pîvanan têne cudakirin. Mercên herîkêm, wek biçûk nexistina kesekî ji ber redkirina vê hevdîtinê, bi serkeftina li cihekî din nayên telafîkirin. Başiyên vekirî, wek têgihiştina beramber an dewlemendiya têkiliyê, dikarin di nav pratîkên ku pêkanîna herîkêm ji bo wan tê piştgirîkirin de bên nîqaşkirin. Dabeşkirina her taybetiyê sedeman dixwaze; peyvên ewlehî, hiyerarşî an nezaket bi serê xwe sînorê diyar nakin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u035",
+      "kind": "Para",
+      "source": "A person’s refusal does not create a duty for someone else to accept their every demand. The claims of guest and host are explained together. Without assuming that disagreement will disappear, the common procedure makes visible who is affected and on what grounds.",
+      "translation": "Redkirina kesekî ji bo kesekî din erkeke qebûlkirina her daxwaza wî çênake. Îdiayên mêvan û mazûvan bi hev re têne ravekirin. Bêyî texmîna ku nelihevhatin dê winda bibe, rêbaza hevpar eşkere dike ku bandor li kê dibe û li ser kîjan bingehan.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u036",
+      "kind": "Header",
+      "source": "2.4 Common human fitrat and basic orientations",
+      "translation": "2.4 Fitrata mirovî ya hevpar û meylên bingehîn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u037",
+      "kind": "Para",
+      "source": "The article’s founding thesis is that human fıtrat retains a shared ground within cultural diversity. Orientations concerning being loved, protected, understood, able to trust, and having one’s rights respected acquire different institutions, behaviours, and symbols under environmental and historical conditions. Shared ground is not defined as identical temperament or preference in everyone. Common human constitution and the forms it takes through education, habit, and choice are investigated together. The ontological interpretation of fitrat is the thesis’s philosophical dimension; particular shared behavioural and value patterns can be examined through comparative evidence.",
+      "translation": "Teza damezrîner a gotarê ew e ku fıtrata mirovî di pirrengiya çandî de bingeheke hevpar diparêze. Meylên têkildar bi hezkirinê, parastinê, têgihiştinê, şiyana pêbaweriyê û rêzgirtina mafên kesê, di mercên hawirdorî û dîrokî de sazî, tevger û sembolên cuda distînin. Bingeha hevpar wek mizac an tercîha yeknas di hemû kesan de nayê pênasekirin. Avahiya mirovî ya hevpar û formên ku ew bi perwerde, adet û hilbijartinê digire bi hev re têne lêkolînkirin. Şîroveya ontolojîk a fitratê aliyê felsefî yê tezê ye; şêweyên hevpar ên taybet ên tevger û nirxê dikarin bi delîlên berawirdî bên lêkolînkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u038",
+      "kind": "Para",
+      "source": "Curry, Mullins, and Whitehouse examined seven forms of cooperation in ethnographic records from 60 societies. Widespread positive patterns support inquiry into common moral ground; the study did not establish documentation of every domain in every society, identical priorities, or the metaphysical interpretation of fitrat.⟪P001⟫",
+      "translation": "Curry, Mullins û Whitehouse heft formên hevkariyê di tomarên etnografîk ên 60 civakan de lêkolîn kirin. Şêweyên erênî yên berbelav lêkolîna bingeha exlaqî ya hevpar piştgirî dikin; lê xebatê belgekirina her qadê di her civakê de, pêşîniyên yeknas an şîroveya metafizîk a fitratê saz nekir.⟪P001⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u039",
+      "kind": "Para",
+      "source": "Gächter and Schulz’s experiment with 2,568 students in 23 countries found an association between levels of honest behaviour and societal rule violations.⟪P002⟫ Behaviour’s association with environment does not invalidate the question of common human constitution; it calls for investigating how a shared capacity develops. This sample does not represent all humanity, and the association alone establishes no causal verdict about each individual.",
+      "translation": "Ceribandina Gächter û Schulz bi 2,568 xwendekaran li 23 welatan têkiliyek di navbera astên tevgera rast û binpêkirina rêzikên civakî de dît.⟪P002⟫ Têkiliya tevgerê bi hawirdorê re pirsê li ser avahiya mirovî ya hevpar betal nake; ew lêkolîna ka kapasîteyeke hevpar çawa pêş dikeve dixwaze. Ev nimûne hemû mirovahiyê temsîl nake, û têkilî bi tenê biryareke sedemî li ser her kesî saz nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u040",
+      "kind": "Para",
+      "source": "Sznycer and colleagues’ study with 899 people in 15 small-scale communities reported a similar relationship between anticipated shame and others’ devaluation.⟪P003⟫ This provides a comparison for inquiry into haya, or modest moral restraint, and sensitivity to social appraisal. The presence of shame does not justify the norm that elicits it. Haya requires further examination concerning moral self-regulation and protecting another’s dignity; it cannot simply name every act of communal shaming.",
+      "translation": "Xebata Sznycer û hevkarên wî bi 899 kesan di 15 civakên biçûk de têkiliyeke wekhev di navbera şerma li bendê û kêmkirina nirxê ji aliyê kesên din ve ragihand.⟪P003⟫ Ev ji bo lêkolîna haya, an xweragirtina exlaqî ya bi heyayê, û hesasiyeta li hember nirxandina civakî berawirdkirinekê dide. Hebûna şermê norma ku wê derdixe holê rewa nake. Haya di derbarê xwerêveberiya exlaqî û parastina rûmeta kesekî din de lêkolîna zêdetir dixwaze; ew nikare tenê navê her kiryara şermandina civakî be.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u041",
+      "kind": "Para",
+      "source": "Mehr and colleagues’ song research found music in every society examined while also documenting diversity in form and context.⟪P004⟫ Inquiry into shared expressive and aesthetic capacities therefore need not require the same work or taste. This result establishes neither the identity of every art and beauty judgment nor shared contents of belief.",
+      "translation": "Lêkolîna stranê ya Mehr û hevkarên wî di her civaka lêkolînkirî de muzîk dît û di heman demê de pirrengiya form û çerçoveyê belge kir.⟪P004⟫ Ji ber vê yekê lêkolîna kapasîteyên hevpar ên derbirînî û estetîk ne hewce ye heman berhem an tamê bixwaze. Ev encam ne yeknasiya her darizandina huner û bedewiyê, ne jî naverokên hevpar ên baweriyê saz dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u042",
+      "kind": "Para",
+      "source": "See Table 1.",
+      "translation": "Li Tabloya 1 binêre.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u043",
+      "kind": "Para",
+      "source": "Table 1. Separating shared ground from cultural form in inquiry",
+      "translation": "Tabloya 1. Cudakirina bingeha hevpar ji forma çandî di lêkolînê de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u044",
+      "kind": "Plain",
+      "source": "Table 1. Columns: Domain; Function examined for shared ground; Cultural form requiring separate verification",
+      "translation": "Tabloya 1. Stûn: Qad; Fonksiyona ku ji bo bingeha hevpar tê lêkolînkirin; Forma çandî ya ku piştrastkirina cuda dixwaze",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u045",
+      "kind": "Plain",
+      "source": "Domain",
+      "translation": "Qad",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u046",
+      "kind": "Plain",
+      "source": "Function examined for shared ground",
+      "translation": "Fonksiyona ku ji bo bingeha hevpar tê lêkolînkirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u047",
+      "kind": "Plain",
+      "source": "Cultural form requiring separate verification",
+      "translation": "Forma çandî ya ku piştrastkirina cuda dixwaze",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u048",
+      "kind": "Plain",
+      "source": "Love and care",
+      "translation": "Hezkirin û lênihêrîn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u049",
+      "kind": "Plain",
+      "source": "The value of attending to and supporting others",
+      "translation": "Nirxa guhdarîkirin û piştgirîkirina kesên din",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u050",
+      "kind": "Plain",
+      "source": "Expressions of closeness and scope of obligation",
+      "translation": "Derbirînên nêzîkiyê û berfirehiya berpirsiyariyê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u051",
+      "kind": "Plain",
+      "source": "Trust and honesty",
+      "translation": "Pêbawerî û rastgotin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u052",
+      "kind": "Plain",
+      "source": "Not being deceived, reliable speech, reciprocity",
+      "translation": "Nehatina xapandinê, gotina pêbawer, beramberî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u053",
+      "kind": "Plain",
+      "source": "Direct speech, silence, politeness, conflicts of interest",
+      "translation": "Axaftina rasterast, bêdengî, nezaket, nakokiyên berjewendiyan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u054",
+      "kind": "Plain",
+      "source": "Right and fairness",
+      "translation": "Maf û dadmendî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u055",
+      "kind": "Plain",
+      "source": "Objection to unjust loss and arbitrary privilege",
+      "translation": "Îtiraza li hember windahiya nedadî û îmtiyaza keyfî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u056",
+      "kind": "Plain",
+      "source": "Definitions of possession, sharing rules, competing rights",
+      "translation": "Pênaseyên xwedîtiyê, rêzikên parvekirinê, mafên hevrik",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u057",
+      "kind": "Plain",
+      "source": "Edep, haya, and moral education",
+      "translation": "Edep, haya û perwerdeya exlaqî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u058",
+      "kind": "Plain",
+      "source": "Self-regulation and respecting another’s boundaries",
+      "translation": "Xwerêveberî û rêzgirtina sînorên kesekî din",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u059",
+      "kind": "Plain",
+      "source": "Etiquette, privacy, dress, and educational practices",
+      "translation": "Adab, jiyana taybet, cil û pratîkên perwerdeyê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u060",
+      "kind": "Plain",
+      "source": "Beauty and art",
+      "translation": "Bedewî û huner",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u061",
+      "kind": "Plain",
+      "source": "Relations among form, meaning, and emotional expression",
+      "translation": "Têkiliyên di navbera form, wate û derbirîna hestî de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u062",
+      "kind": "Plain",
+      "source": "Work, technique, style, and criteria of taste",
+      "translation": "Berhem, teknîk, şêwaz û pîvanên tamê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u063",
+      "kind": "Plain",
+      "source": "Thought and belief",
+      "translation": "Raman û bawerî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u064",
+      "kind": "Plain",
+      "source": "Giving reasons, seeking meaning, and orientation",
+      "translation": "Dayîna sedeman, lêgerîna wateyê û arastebûn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u065",
+      "kind": "Plain",
+      "source": "Doctrine, interpretation, belief content, and methods of questioning",
+      "translation": "Doktrîn, şîrove, naveroka baweriyê û rêbazên pirsînê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u066",
+      "kind": "Para",
+      "source": "The table does not list every row as a universal proved by the same evidence. The initial rows connect with comparative moral evidence, and the aesthetic row with selected music research. Thought and belief here identify a conceptual research domain within the common-fitrat thesis; neither identical beliefs nor everyone’s accepting one metaphysical view follows. The comparison unit is a specified function under specified conditions, rather than every difference between people.",
+      "translation": "Tablo her rêzê wek gerdûnîtiyeke ku bi heman delîlê hatiye îspatkirin rêz nake. Rêzên destpêkê bi delîlên exlaqî yên berawirdî, û rêza estetîk bi lêkolîna muzîkê ya hilbijartî ve girêdayî ne. Raman û bawerî li vir qadeke lêkolîna têgînî di teza fitrata hevpar de diyar dikin; ne baweriyên yeknas ne jî qebûlkirina yek dîtina metafizîk ji aliyê herkesî ve ji vê derdikeve. Yekeya berawirdkirinê fonksiyoneke diyarkirî di mercên diyarkirî de ye, ne her cudahiya di navbera mirovan de.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u067",
+      "kind": "Header",
+      "source": "2.5 Shared moral expectations and actual conduct",
+      "translation": "2.5 Hêviyên exlaqî yên hevpar û tevgera rastîn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u068",
+      "kind": "Para",
+      "source": "The examples of theft and lying sharpen the question of shared liking and aversion. Valuing reliability and fairness differs from deceiving for personal advantage. A shared moral expectation does not establish compliance in every situation. Someone’s protesting an injustice to themselves while inflicting similar harm on another creates a problem for reciprocal application of the same standard; it does not remove that person’s humanity or responsibility.",
+      "translation": "Nimûneyên dizî û derewê pirsê li ser hezkirin û nefretê ya hevpar tûjtir dikin. Nirxdayîna pêbawerî û dadmendiyê ji xapandina ji bo berjewendiya kesane cuda ye. Hêviyeke exlaqî ya hevpar lihevhatina tevgerê di her rewşê de saz nake. Protestokirina nedadiyeke li hember xwe ji aliyê kesekî ve, dema ew zirareke wekhev dide kesekî din, ji bo sepandina beramber a heman pîvanê pirsgirêkekê çêdike; ev mirovahî an berpirsiyariya wî ji holê ranake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u069",
+      "kind": "Para",
+      "source": "The study therefore does not announce the exceptionless psychological generalisation that no person ever approves any lie or theft. It separately examines an endorsed principle, felt response, decision under self-interest, and justification of conduct. Disputed possession differs from knowingly wrongful taking; politeness, silence, or withholding information under threat differs from false assertions for personal gain. Changing the actor’s role and the consequences allows inquiry into whether the same standard is retained. These are not results of a new experiment conducted here.",
+      "translation": "Ji ber vê yekê xebat gerdûnîkirina derûnî ya bêîstîsna ya ku tu kes qet tu derew an diziyê napejirîne ranagihîne. Ew prensîbeke pejirandî, bersiveke hestkirî, biryara di bin berjewendiya kesane de û rewakirina tevgerê cuda lêkolîn dike. Xwedîtiya nakok ji girtina bi zanebûn a neheq cuda ye; nezaket, bêdengî an veşartina agahiyê di bin gefê de ji îdiayên derew ji bo berjewendiya kesane cuda ne. Guhertina rola kirdeyê û encaman rê dide lêkolîna ka heman pîvan tê parastin. Ev encamên ceribandineke nû ya ku li vir hatibe kirin nînin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u070",
+      "kind": "Para",
+      "source": "The testable core is that cultures can find common ground in human needs concerning trust, reciprocity, and fairness; some differences concern interpretations of who owes what to whom under which conditions, and pressure from interests. The common-fitrat position does not classify every behaviour as good. It preserves voluntary responsibility together with the possibility of acting consistently or inconsistently with a common standard. Shared dignity also rules out dividing people into superior and inferior kinds of human according to liked and disliked behaviours.",
+      "translation": "Navika ku dikare bê ceribandin ew e ku çand dikarin di hewcedariyên mirovî yên pêbawerî, beramberî û dadmendiyê de bingeheke hevpar bibînin; hin cudahî li ser şîroveyên wê ne ku kî di kîjan mercan de deyndarê çi ye li hember kê, û li ser zexta berjewendiyan. Helwesta fitrata hevpar her tevgerê wek baş dabeş nake. Ew berpirsiyariya îradî bi îhtîmala tevgerîna lihevhatî an nelihevhatî bi pîvaneke hevpar re diparêze. Rûmeta hevpar her wiha dabeşkirina mirovan li gor tevgerên ku têne hezkirin an jê nefretkirin bo cureyên mirovî yên bilind û nizm red dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u071",
+      "kind": "Header",
+      "source": "3. Source selection and interpretation",
+      "translation": "3. Hilbijartin û şîrovekirina çavkaniyan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u072",
+      "kind": "Header",
+      "source": "3.1 A purposive and bounded comparison",
+      "translation": "3.1 Berawirdkirineke armancdar û sînordar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u073",
+      "kind": "Para",
+      "source": "Hongi and ojigi were selected to examine the connection between an encounter’s bodily form and its meaning of respect. This is not representative sampling. The first context is the welcome described in Moeraki Marae’s own published pōwhiri guide. The second consists of greeting and service encounters specified in Japanese research. Hongi is not equated with the whole pōwhiri process, nor ojigi with the whole Japanese order of etiquette.",
+      "translation": "Hongi û ojigi ji bo lêkolîna girêdana di navbera forma laşî ya hevdîtinekê û wateya wê ya rêzgirtinê de hatin hilbijartin. Ev nimûnegirtina temsîlkar nîne. Çerçoveya yekem pêşwaziya ku di rêbera pōwhiri ya weşandî ya Moeraki Marae bixwe de tê ravekirin e. Ya duyem hevdîtinên silavdan û xizmetê yên ku di lêkolîna Japonî de hatine diyarkirin e. Hongi bi tevahiya pêvajoya pōwhiri re, û ojigi bi tevahiya nîzama adabê ya Japonî re wekhev nayê girtin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u074",
+      "kind": "Para",
+      "source": "See Table 2.",
+      "translation": "Li Tabloya 2 binêre.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u075",
+      "kind": "Para",
+      "source": "Table 2. The sources’ roles in the inquiry",
+      "translation": "Tabloya 2. Rolên çavkaniyan di lêkolînê de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u076",
+      "kind": "Plain",
+      "source": "Table 2. Columns: Record; Material read; Evidential role and limit",
+      "translation": "Tabloya 2. Stûn: Tomar; Materyala xwendî; Rola delîlî û sînor",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u077",
+      "kind": "Plain",
+      "source": "Record",
+      "translation": "Tomar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u078",
+      "kind": "Plain",
+      "source": "Material read",
+      "translation": "Materyala xwendî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u079",
+      "kind": "Plain",
+      "source": "Evidential role and limit",
+      "translation": "Rola delîlî û sînor",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u080",
+      "kind": "Plain",
+      "source": "Moeraki guide⟪P005⟫",
+      "translation": "Rêbera Moeraki⟪P005⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u081",
+      "kind": "Plain",
+      "source": "Section on hongi and alternative greetings",
+      "translation": "Beşa li ser hongi û silavên alternatîf",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u082",
+      "kind": "Plain",
+      "source": "A community’s stated procedure; not observation of every actual encounter",
+      "translation": "Rêbaza ku civakek ragihandiye; ne çavdêriya her hevdîtina rastîn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u083",
+      "kind": "Plain",
+      "source": "Dawes and colleagues⟪P006⟫",
+      "translation": "Dawes û hevkarên wî⟪P006⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u084",
+      "kind": "Plain",
+      "source": "Methods, selected findings, discussion",
+      "translation": "Rêbaz, dîtinên hilbijartî, nîqaş",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u085",
+      "kind": "Plain",
+      "source": "Accounts of the specified participants; not data from Moeraki participants",
+      "translation": "Vegotinên beşdarên diyarkirî; ne daneyên beşdarên Moeraki",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u086",
+      "kind": "Plain",
+      "source": "Shibata and colleagues⟪P007⟫",
+      "translation": "Shibata û hevkarên wî⟪P007⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u087",
+      "kind": "Plain",
+      "source": "Japanese introduction, methods, and results",
+      "translation": "Destpêk, rêbaz û encamên bi Japonî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u088",
+      "kind": "Plain",
+      "source": "Impression and appropriateness judgments in the experiments",
+      "translation": "Darizandinên bandora li ser kesan û guncanbûnê di ceribandinan de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u089",
+      "kind": "Plain",
+      "source": "Takeda and colleagues⟪P008⟫",
+      "translation": "Takeda û hevkarên wî⟪P008⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u090",
+      "kind": "Plain",
+      "source": "Japanese §§1–3 and discussion",
+      "translation": "Beşên Japonî §§1–3 û nîqaş",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u091",
+      "kind": "Plain",
+      "source": "Impression assessment in a service setting",
+      "translation": "Nirxandina bandora li ser kesan di çerçoveya xizmetê de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u092",
+      "kind": "Plain",
+      "source": "Arita and Hashimoto⟪P009⟫",
+      "translation": "Arita û Hashimoto⟪P009⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u093",
+      "kind": "Plain",
+      "source": "Original Japanese abstract",
+      "translation": "Kurteya resen a Japonî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u094",
+      "kind": "Plain",
+      "source": "Reasons reported by employees; full interview transcripts were not read",
+      "translation": "Sedemên ku xebatkaran ragihandine; transkrîptên tevahî yên hevpeyvînan nehatine xwendin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u095",
+      "kind": "Header",
+      "source": "3.2 Language and limits of translation",
+      "translation": "3.2 Ziman û sînorên wergerê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u096",
+      "kind": "Para",
+      "source": "The local terms ojigi, aisatsu, and omotenashi are retained; bowing, greeting, and attending to a guest are contextual renderings. The Māori example uses the community’s own chosen English explanation with Māori terms. That source is not represented as a text written entirely in te reo Māori. Hongi, pōwhiri, and mauri are not reduced to a single psychological term. Having purpose and context explanations in these languages does not establish that every local meaning of either practice has been translated.",
+      "translation": "Têgînên herêmî ojigi, aisatsu û omotenashi têne parastin; tewandin, silavdan û lênihêrîna mêvanekî wergerên girêdayî çerçoveyê ne. Nimûneya Māori ravekirina İngilîzî ya ku civakê bixwe hilbijartiye bi têgînên Māori re bi kar tîne. Ew çavkanî wek nivîseke ku bi tevahî bi te reo Māori hatiye nivîsandin nayê nîşandan. Hongi, pōwhiri û mauri bo yek têgîna derûnî nayên kêmkirin. Hebûna ravekirinên armanc û çerçoveyê bi van zimanan saz nake ku her wateya herêmî ya her du pratîkan hatiye wergerandin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u097",
+      "kind": "Para",
+      "source": "The Turkish and English explanations are working translations for this inquiry. They are not claimed to have been approved by community representatives or independent language specialists. A new semantic objection may reopen a specific connection. The two named practices have local explanations sufficient for this bounded documentary question; this does not verify the whole original-language tradition or every member’s view.",
+      "translation": "Ravekirinên Tirkî û İngilîzî wergerên xebatê ji bo vê lêkolînê ne. Nayê îdiakirin ku ew ji aliyê nûnerên civakê an pisporên zimanî yên serbixwe ve hatine pejirandin. Îtirazeke wateyî ya nû dikare girêdaneke taybet ji nû ve veke. Her du pratîkên navkirî ravekirinên herêmî yên têrker ji bo vê pirsa belgeyî ya sînordar hene; ev tevahiya kevneşopiya bi zimanê resen an dîtina her endamî piştrast nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u098",
+      "kind": "Header",
+      "source": "3.3 Interpretation, value, and measurement",
+      "translation": "3.3 Şîrove, nirx û pîvandin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u099",
+      "kind": "Para",
+      "source": "Davidson’s argument linking interpretation and belief shows how a shared background can make meaningful disagreement possible.⟪P010⟫ It does not establish that all values are identical. Schwartz’s distinction between value structures and individuals’ value priorities challenges the inference from a shared value name to one priority arrangement.⟪P011⟫ Putnick and Bornstein’s treatment of measurement equivalence clarifies the burden concerning equivalent meaning in quantitative group comparisons.⟪P012⟫",
+      "translation": "Argûmana Davidson ku şîrove û baweriyê bi hev ve girê dide nîşan dide ka paşxaneyeke hevpar çawa dikare nelihevhatineke watedar mimkun bike.⟪P010⟫ Ew yeknasiya hemû nirxan saz nake. Cudakirina Schwartz a avahiyên nirxan ji pêşîniyên nirxan ên kesan, derxistina yek rêzîkirina pêşîniyê ji navekî nirxê yê hevpar dike bin pirsê.⟪P011⟫ Lêkolîna Putnick û Bornstein a hevnirxiya pîvandinê barê delîlê yê têkildar bi wateya hevnirx di berawirdkirinên hejmarî yên koman de zelal dike.⟪P012⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u100",
+      "kind": "Para",
+      "source": "This article administers no psychometric instrument. A qualitative translation argument is not represented as a statistical measurement-invariance test. The literature comparison addresses a selected question; it claims neither originality across the entire field nor the superiority of a universal translation method.",
+      "translation": "Ev gotar tu amûra psîkometrîk bi kar nayîne. Argûmaneke wergerê ya çawaniyî wek testeke statîstîkî ya neguherbariya pîvandinê nayê pêşkêşkirin. Berawirdkirina edebiyata zanistî pirseke hilbijartî digire dest; ew ne nûbûna li seranserê qadê ne jî serdestîya rêbazeke wergerê ya gerdûnî îdia dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u101",
+      "kind": "Header",
+      "source": "4. Documentary comparison",
+      "translation": "4. Berawirdkirina belgeyî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u102",
+      "kind": "Header",
+      "source": "4.1 The Moeraki welcome",
+      "translation": "4.1 Pêşwaziya Moeraki",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u103",
+      "kind": "Para",
+      "source": "Moeraki’s guide explains hongi through sharing breath and mauri. The same section accepts contact-free greetings in relation to people’s needs and comfort (Te Rūnanga o Moeraki n.d.). This is a local record against treating contact alone as a necessary sign of respect. Its stated options do not establish that every person freely chooses in actual practice.",
+      "translation": "Rêbera Moeraki hongiyê bi parvekirina nefes û mauri rave dike. Heman beş silavên bê têkiliya laşî li gor hewcedarî û rehetiya mirovan qebûl dike (Te Rūnanga o Moeraki, bê dîrok). Ev tomareke herêmî ye li dijî dîtina têkiliya laşî bi tenê wek nîşaneke pêwîst a rêzê. Vebijarkên wê yên ragihandî saz nakin ku her kes di pratîka rastîn de bi azadî hilbijêre.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u104",
+      "kind": "Para",
+      "source": "The assessment target must be narrowed: “this document states acceptance of alternatives” and “refusal was not belittled in this encounter” are different claims. The former can be assessed from the text, the latter from evidence concerning that encounter. When participation changes form, which local meanings remain is a further question; compatibility with one norm does not require equality of all meanings.",
+      "translation": "Armanca nirxandinê divê bê tengkirin: ‘ev belge qebûlkirina alternatîfan ragihîne’ û ‘di vê hevdîtinê de redkirin nehat biçûkxistin’ du îdiayên cuda ne. Ya yekem dikare ji nivîsê, ya duyem ji delîlên têkildar bi wê hevdîtinê re bê nirxandin. Dema beşdarî formê diguherîne, kîjan wateyên herêmî dimînin pirseke din e; lihevhatina bi normekê re wekheviya hemû wateyan naxwaze.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u105",
+      "kind": "Header",
+      "source": "4.2 Ojigi and context",
+      "translation": "4.2 Ojigi û çerçove",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u106",
+      "kind": "Para",
+      "source": "Shibata and colleagues’ experiments examine how the appropriateness of bowing features changes across greeting, gratitude, and apology contexts (Shibata, Takahashi, and Gyoba 2015). Takeda and colleagues report that impressions during service greetings can change with the presence of other people (Takeda et al. 2017). Arita and Hashimoto’s original abstract reports that some employees justify separating spoken greeting and bow through eye contact and attention to the recipient’s timing (Arita and Hashimoto 2021).",
+      "translation": "Ceribandinên Shibata û hevkarên wî lêkolîn dikin ka guncanbûna taybetiyên tewandinê çawa di çerçoveyên silavdan, spasdarî û lêborînxwestinê de diguhere (Shibata, Takahashi û Gyoba 2015). Takeda û hevkarên wî radigihînin ku bandorên li ser kesan di silavên xizmetê de dikarin bi amadebûna kesên din biguherin (Takeda û hevkarên wî 2017). Kurteya resen a Arita û Hashimoto radigihîne ku hin xebatkar cudakirina silava devkî û tewandinê bi têkiliya çavan û guhdarîkirina dema kesê beramber rewa dikin (Arita û Hashimoto 2021).",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u107",
+      "kind": "Para",
+      "source": "These records do not warrant making one outward form superior in every encounter. A movement the researcher calls appropriate, a participant’s preference, and an employee’s explanation provide different grounds. None alone establishes the absence of pressure in an actual encounter or measures people’s moral worth. Shared Japanese terminology likewise does not establish that every practitioner shares one classification or justification.",
+      "translation": "Ev tomar rewa nakin ku yek forma derveyî di her hevdîtinê de serdest bê dîtin. Tevgereke ku lêkolîner guncan dibîne, tercîha beşdarekî û ravekirina xebatkarekî bingehên cuda didin. Tu yek bi tenê nebûna zextê di hevdîtineke rastîn de saz nake an nirxa exlaqî ya mirovan napîve. Têgînên Japonî yên hevpar jî saz nakin ku her bikarîner heman dabeşkirin an rewakirinê parve bike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u108",
+      "kind": "Header",
+      "source": "4.3 Internal difference and the negative case",
+      "translation": "4.3 Cudahiya hundirîn û rewşa dijber",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u109",
+      "kind": "Para",
+      "source": "Dawes and colleagues’ research with 23 kaumātua from Tai Tokerau and Waikato-Tainui shows that adaptation to reduced contact and loss of bodily and social connection can coexist in the accounts. Participants’ views and objections to exclusion from decisions are retained together (Dawes et al. 2021, methods; results; discussion). These are not Moeraki data; the pandemic-period material is not used outside that context as current behavioural advice.",
+      "translation": "Lêkolîna Dawes û hevkarên wî bi 23 kaumātua ji Tai Tokerau û Waikato-Tainui nîşan dide ku lihevhatina bi kêmkirina têkiliya laşî û windakirina girêdana laşî û civakî dikarin di vegotinan de bi hev re hebin. Dîtinên beşdaran û îtirazên wan ên li dijî derxistina ji biryaran bi hev re têne parastin (Dawes û hevkarên wî 2021, rêbaz; encam; nîqaş). Ev ne daneyên Moeraki ne; materyala serdema pandemiyê li derveyî wê çerçoveyê wek şîreta tevgerê ya niha nayê bikaranîn.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u110",
+      "kind": "Para",
+      "source": "A negative case need not be an accusation from outside. Someone who accepts a change’s purpose while describing a loss limits a one-dimensional success narrative. Observed adaptation does not mean that no meaning was lost. Conversely, experiencing loss does not show that every adaptation is disrespectful. Retaining fact, meaning, and priority questions together blocks both inferences.",
+      "translation": "Rewşeke dijber ne hewce ye sûcdarkirineke ji derve be. Kesek ku armanca guhertinekê qebûl dike û di heman demê de windahiyekê rave dike, çîroka serkeftinê ya yekalî sînordar dike. Lihevhatina ku hatiye dîtin nayê wateya ku tu wate winda nebûye. Berevajî, hestkirina windahiyê nîşan nade ku her lihevhatin bêhurmetî ye. Parastina pirsên rastî, wate û pêşîniyê bi hev re her du derxistinan asteng dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u111",
+      "kind": "Header",
+      "source": "4.4 Lip plates: historical explanation and present assessment",
+      "translation": "4.4 Tepsiyên lêvê: ravekirina dîrokî û nirxandina niha",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u112",
+      "kind": "Para",
+      "source": "Mursi women’s lip plates illustrate the limit of moving from appearance to moral judgment. Turton’s field records do not support the claim that plate size determines bridewealth; nor do they verify protection from slave raiders as the local historical explanation.⟪P013⟫ In particular, these sources do not establish avoidance of rape as the practice’s historical origin. A conceivable cause is not a documented event.",
+      "translation": "Tepsiyên lêvê yên jinên Mursi sînorê derbasbûna ji xuyangê bo darizandina exlaqî nîşan didin. Tomarên qadê yên Turton îdiaya ku mezinahiya tepsiyê qelenê diyar dike piştgirî nakin; her wiha parastina ji êrişkarên kolegiran wek ravekirina dîrokî ya herêmî piştrast nakin.⟪P013⟫ Bi taybetî, ev çavkanî xweparastina ji tecawizê wek eslê dîrokî yê pratîkê saz nakin. Sedemeke ku dikare bê xeyalkirin bûyereke belgekirî nîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u113",
+      "kind": "Para",
+      "source": "Mursi Online notes that women without lip plates can marry and that choice and peer pressure need consideration together.⟪P014⟫ LaTosky’s original abstract highlights the problem of protective campaigns proceeding without attending to local experiences.⟪P015⟫ These records call for respecting people independently of appearance; they do not establish that every instance is unpressured or harmless.",
+      "translation": "Mursi Online destnîşan dike ku jinên bê tepsiyên lêvê dikarin bizewicin û hilbijartin û zexta hevalan divê bi hev re bên fikirîn.⟪P014⟫ Kurteya resen a LaTosky pirsgirêka kampanyayên parastinê yên ku bê guhdarîkirina ezmûnên herêmî pêş diçin derdixe pêş.⟪P015⟫ Ev tomar rêzgirtina mirovan serbixwe ji xuyangê dixwazin; ew saz nakin ku her mînak bê zext an bê zirar e.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u114",
+      "kind": "Para",
+      "source": "The idea that a practice may eventually be regarded as honour, propriety, or cleanliness is a general normative possibility examined here; these three meanings have not been verified as Mursi women’s own explanation. The same origin is not automatically attributed to Suri or other peoples. Inquiry into historical causes proceeds together with responsibility to reassess present justification.",
+      "translation": "Ramana ku pratîkek di dawiyê de dikare wek namûs, guncanî an paqijî bê dîtin, îhtîmaleke normatîf a giştî ye ku li vir tê lêkolînkirin; ev her sê wate wek ravekirina jinên Mursi bixwe nehatine piştrastkirin. Heman esl bixweber ji Suri an gelên din re nayê danîn. Lêkolîna sedemên dîrokî bi berpirsiyariya ji nû ve nirxandina rewakirina niha re pêş diçe.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u115",
+      "kind": "Header",
+      "source": "5. Translation premise and inference",
+      "translation": "5. Pêşferza wergerê û derxistin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u116",
+      "kind": "Header",
+      "source": "5.1 Recording the comparison",
+      "translation": "5.1 Tomarkirina berawirdkirinê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u117",
+      "kind": "Para",
+      "source": "Let an assessment record contain the following elements:",
+      "translation": "Bila tomareke nirxandinê van hêmanan bihewîne:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u118",
+      "kind": "Para",
+      "source": "⟪P016⟫",
+      "translation": "⟪P016⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u119",
+      "kind": "Para",
+      "source": "Here ⟪P017⟫ is the norm with its stated justification, ⟪P018⟫ the practice, ⟪P019⟫ the context, ⟪P020⟫ the set of live local interpretations, ⟪P021⟫ the translation premise, ⟪P022⟫ factual grounds, ⟪P023⟫ objection, ⟪P024⟫ reasoned assessment, and ⟪P025⟫ a separate record of participation or use authority. This is not a requirement to complete a form during ordinary cultural interaction. It is a demand for clarity proportionate to the researcher’s broader claim.",
+      "translation": "Li vir ⟪P017⟫ norm bi rewakirina wê ya ragihandî ye, ⟪P018⟫ pratîk, ⟪P019⟫ çerçove, ⟪P020⟫ koma şîroveyên herêmî yên hê mimkun, ⟪P021⟫ pêşferza wergerê, ⟪P022⟫ bingehên rastiyê, ⟪P023⟫ îtiraz, ⟪P024⟫ nirxandina bi sedem, û ⟪P025⟫ tomareke cuda ya beşdarî an desthilata bikaranînê ye. Ev ne hewcedariya tijîkirina formekê di danûstandina çandî ya rojane de ye. Ev daxwaza zelaliyê ye ku bi îdiaya berfirehtir a lêkolîner re rêjedar e.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u120",
+      "kind": "Para",
+      "source": "The translation premise has this form: “In this context, this feature under this interpretation matters for this reason under the relevant norm.” The same greeting function can, for example, be compared without claiming that one community’s spiritual meaning is identical to every counterpart elsewhere. Comparability under a norm is not complete translatability of meaning.",
+      "translation": "Pêşferza wergerê vê formê digire: ‘Di vê çerçoveyê de, ev taybetî di bin vê şîroveyê de, ji ber vê sedemê, li gor norma têkildar girîng e.’ Mînak, heman fonksiyona silavdanê dikare bê berawirdkirin bêyî îdiaya ku wateya giyanî ya civakekê bi her hevtaya wê ya li cihekî din re yeknas e. Berawirdpêkirin di bin normekê de ne wergerandina tevahî ya wateyê ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u121",
+      "kind": "Header",
+      "source": "5.2 Four distinct transitions",
+      "translation": "5.2 Çar derbasbûnên cuda",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u122",
+      "kind": "Para",
+      "source": "See Table 3.",
+      "translation": "Li Tabloya 3 binêre.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u123",
+      "kind": "Para",
+      "source": "Table 3. Additional grounds required by an inference",
+      "translation": "Tabloya 3. Bingehên zêde yên ku derxistinek dixwaze",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u124",
+      "kind": "Plain",
+      "source": "Table 3. Columns: Starting point; Proposed conclusion; Further grounds needed",
+      "translation": "Tabloya 3. Stûn: Xala destpêkê; Encama pêşniyarkirî; Bingehên din ên pêwîst",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u125",
+      "kind": "Plain",
+      "source": "Starting point",
+      "translation": "Xala destpêkê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u126",
+      "kind": "Plain",
+      "source": "Proposed conclusion",
+      "translation": "Encama pêşniyarkirî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u127",
+      "kind": "Plain",
+      "source": "Further grounds needed",
+      "translation": "Bingehên din ên pêwîst",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u128",
+      "kind": "Plain",
+      "source": "A local document states a purpose",
+      "translation": "Belgeyeke herêmî armancekê ragihîne",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u129",
+      "kind": "Plain",
+      "source": "The encounter achieved that purpose",
+      "translation": "Hevdîtin gihîşt wê armancê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u130",
+      "kind": "Plain",
+      "source": "The encounter’s conditions and relevant outcome",
+      "translation": "Mercên hevdîtinê û encama têkildar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u131",
+      "kind": "Plain",
+      "source": "Two forms differ",
+      "translation": "Du form ji hev cuda ne",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u132",
+      "kind": "Plain",
+      "source": "They differ in value under the norm",
+      "translation": "Di bin normê de di nirxê de ji hev cuda ne",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u133",
+      "kind": "Plain",
+      "source": "A connection between the difference and the relevant norm",
+      "translation": "Girêdaneke di navbera cudahiyê û norma têkildar de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u134",
+      "kind": "Plain",
+      "source": "The same facts are accepted",
+      "translation": "Heman rastî têne qebûlkirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u135",
+      "kind": "Plain",
+      "source": "The same preference is required",
+      "translation": "Heman tercîh pêwîst e",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u136",
+      "kind": "Plain",
+      "source": "Sufficient determination of interpretation and priorities as well",
+      "translation": "Her wiha diyarkirina têrker a şîrove û pêşîniyan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u137",
+      "kind": "Plain",
+      "source": "Shared importance is recognised",
+      "translation": "Girîngiya hevpar tê nasîn",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u138",
+      "kind": "Plain",
+      "source": "Authority to use or compel follows",
+      "translation": "Desthilata bikaranîn an mecbûrkirinê ji wê derdikeve",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u139",
+      "kind": "Plain",
+      "source": "Separate authority grounds concerning affected people and institutions",
+      "translation": "Bingehên desthilatê yên cuda li ser kes û sazîyên ku bandor li wan dibe",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u140",
+      "kind": "Para",
+      "source": "Defending a translation requires keeping at least one rival explanation visible. Proximity can signify connection or pressure; distance can signify care or exclusion. The gesture alone does not settle which interpretation applies. A reasoned objection may reopen the norm, local interpretation, or application connection at different points.",
+      "translation": "Parastina wergerê dixwaze ku herîkêm ravekirineke hevrik bê parastin û dîtin. Nêzîkî dikare girêdanê an zextê nîşan bide; dûrahî dikare lênihêrînê an derxistinê nîşan bide. Îşaret bi tenê diyar nake ka kîjan şîrove derbasdar e. Îtirazeke bi sedem dikare normê, şîroveya herêmî an girêdana sepandinê li xalên cuda ji nû ve veke.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u141",
+      "kind": "Header",
+      "source": "6. A conditional assessment model",
+      "translation": "6. Modeleke nirxandina bi merc",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u142",
+      "kind": "Header",
+      "source": "6.1 Live possibilities and minimum conditions",
+      "translation": "6.1 Îhtîmalên hê vekirî û mercên herîkêm",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u143",
+      "kind": "Para",
+      "source": "Let ⟪P026⟫ be a common set of possible situations consistent with the specified evidence and defensible interpretations. In each possibility, the practices are assessed under the same norm version. The set cannot consist of a few convenient interpretations arbitrarily selected by the researcher; reasons for excluding relevant alternatives must be given. A missing fact leaves both its occurrence and nonoccurrence open where appropriate.",
+      "translation": "Bila ⟪P026⟫ komeke hevpar a rewşên mimkun be ku bi delîlên diyarkirî û şîroveyên ku dikarin bên parastin re lihevhatî ne. Di her îhtîmalê de pratîk di bin heman guhertoya normê de têne nirxandin. Kom nikare tenê ji çend şîroveyên rehet ên ku lêkolîner bi keyfî hilbijartiye pêk bê; ji bo derxistina alternatîfên têkildar divê sedem bên dayîn. Li cihê guncan, rastiyeke kêm hem pêkhatin hem jî nepêkhatina wê vekirî dihêle.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u144",
+      "kind": "Para",
+      "source": "Let ⟪P027⟫ be 1 when minimum condition ⟪P028⟫ holds in that situation and 0 otherwise. Binary notation does not mean that the evidence is certain; evidential uncertainty is retained across possibilities. Define the compatibility indicator:",
+      "translation": "Bila ⟪P027⟫ dema ku mercê herîkêm ⟪P028⟫ di wê rewşê de pêk tê 1 be, û di rewşên din de 0. Nîşandana du nirxan nayê wateya ku delîl piştrast in; nediyariya delîlan di nav îhtîmalan de tê parastin. Nîşandera lihevhatinê wiha pênase bike:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u145",
+      "kind": "Para",
+      "source": "⟪P029⟫",
+      "translation": "⟪P029⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u146",
+      "kind": "Para",
+      "source": "On a nonempty set, compatibility is supported if ⟪P030⟫ throughout; the contrary is supported if ⟪P031⟫ throughout; a mixture leaves compatibility unresolved. Unresolved means neither success nor failure. If ⟪P032⟫ is empty, the record is inconsistent. Vacuous truth over an empty set must not be used to announce compatibility.",
+      "translation": "Li ser komeke nevala, heke li seranserê wê ⟪P030⟫ be, lihevhatin tê piştgirîkirin; heke li seranserê wê ⟪P031⟫ be, berevajiyê wê tê piştgirîkirin; tevlihevî lihevhatinê neçareserkirî dihêle. Neçareserkirî ne serkeftin e ne jî têkçûn. Heke ⟪P032⟫ vala be, tomar nakok e. Rastiya vala li ser komeke vala divê ji bo ragihandina lihevhatinê neyê bikaranîn.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u147",
+      "kind": "Header",
+      "source": "6.2 Support on every criterion",
+      "translation": "6.2 Piştgirî li ser her pîvanê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u148",
+      "kind": "Para",
+      "source": "For practices supported as meeting the minimum and comparable under common criteria, let ⟪P033⟫ be the ordered assessment on criterion ⟪P034⟫. Criteria are fixed and justified, and an order is defined for each criterion. Define common support as follows:",
+      "translation": "Ji bo pratîkên ku pêkanîna herîkêm ji bo wan tê piştgirîkirin û di bin pîvanên hevpar de tên berawirdkirin, bila ⟪P033⟫ nirxandina rêzkirî li ser pîvana ⟪P034⟫ be. Pîvan sabît û rewakirî ne, û ji bo her pîvanê rêzek tê pênasekirin. Piştgiriya hevpar wiha pênase bike:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u149",
+      "kind": "Para",
+      "source": "⟪P035⟫",
+      "translation": "⟪P035⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u150",
+      "kind": "Para",
+      "source": "This relation produces no single score. Strength on one criterion does not automatically cancel weakness on another. Actual cases whose minimum compatibility remains uncertain must first disclose that limitation; the relation cannot then announce overall superiority. Model values are not numbers assigned to real peoples.",
+      "translation": "Ev têkilî puaneke yekane çênake. Hêza li ser pîvanekê lawaziya li ser pîvaneke din bixweber betal nake. Rewşên rastîn ên ku lihevhatina wan a herîkêm hê nepiştrast e divê pêşî wê sînorê eşkere bikin; têkilî paşê nikare serdestîya giştî ragihîne. Nirxên modelê ne hejmarên ku ji gelên rastîn re hatine dayîn in.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u151",
+      "kind": "Para",
+      "source": "Proposition 1. On a fixed, nonempty assessment domain, the relation is reflexive and transitive. Reflexivity follows because every value equals itself. If ⟪P036⟫ is at least as good as ⟪P037⟫ and ⟪P038⟫ at least as good as ⟪P039⟫ at each situation and criterion, transitivity of the ordering makes ⟪P040⟫ at least as good as ⟪P041⟫. Different practices may nevertheless have the same profile. Antisymmetry therefore holds for the following equivalence classes rather than practice identities:",
+      "translation": "Pêşniyara 1. Li ser qadeke nirxandinê ya sabît û nevala, têkilî vegerok û derbasok e. Vegerokî ji wê derdikeve ku her nirx bi xwe re wekhev e. Heke di her rewş û pîvanê de ⟪P036⟫ herîkêm bi qasî ⟪P037⟫ baş be û ⟪P038⟫ herîkêm bi qasî ⟪P039⟫ baş be, derbasokiya rêzê dike ku ⟪P040⟫ herîkêm bi qasî ⟪P041⟫ baş be. Dîsa jî pratîkên cuda dikarin heman profîlê hebin. Ji ber vê yekê dijsimetrî ji bo çînên hevnirxiyê yên jêrîn derbasdar e, ne ji bo yeknasiya pratîkan:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u152",
+      "kind": "Para",
+      "source": "⟪P042⟫",
+      "translation": "⟪P042⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u153",
+      "kind": "Para",
+      "source": "This equivalence is not identity of spiritual meaning, history, or persons. It is equality of profiles under the selected norm and criteria. Changing a practice’s cultural name while keeping all relevant inputs fixed leaves the relation unchanged. If the name supplies new contextual information, the fixed-input condition no longer holds.",
+      "translation": "Ev hevnirxî ne yeknasiya wateya giyanî, dîrokê an kesan e. Ew wekheviya profîlan di bin norm û pîvanên hilbijartî de ye. Guhertina navê çandî yê pratîkekê, dema ku hemû têketinên têkildar sabît dimînin, têkiliyê naguherîne. Heke nav agahiya çerçoveyî ya nû bide, mercê têketinên sabît êdî derbasdar nîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u154",
+      "kind": "Header",
+      "source": "6.3 Evidence refinement and reopening",
+      "translation": "6.3 Hûrkirina delîlan û ji nû ve vekirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u155",
+      "kind": "Para",
+      "source": "Proposition 2. If evidence eliminates some alternatives without changing the norm, value assignments, or criteria:",
+      "translation": "Pêşniyara 2. Heke delîl hin alternatîfan ji holê rake, bêyî guhertina normê, nirxdanan an pîvanan:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u156",
+      "kind": "Para",
+      "source": "⟪P043⟫",
+      "translation": "⟪P043⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u157",
+      "kind": "Para",
+      "source": "Proof: an inequality holding in all old situations also holds in those retained. For the same reason, determinate compatibility or its contrary cannot reverse through this kind of refinement alone; an unresolved state may resolve. A new source changing a criterion’s interpretation or an earlier value assignment breaks the assumption. Such a correction can genuinely reopen the old conclusion. The model does not claim that all learning moves in one direction.",
+      "translation": "Îspat: newekheviyeke ku di hemû rewşên berê de derbasdar e di rewşên parastî de jî derbasdar e. Ji ber heman sedemê, lihevhatina diyarkirî an berevajiyê wê nikare tenê bi vê cureya hûrkirinê berevajî bibe; rewşeke neçareserkirî dikare çareser bibe. Çavkaniyeke nû ya ku şîroveya pîvanekê an nirxdaneke berê diguherîne pêşferzê dişikîne. Sererastkirineke wisa dikare encama berê bi rastî ji nû ve veke. Model îdia nake ku hemû fêrbûn di yek arasteyê de diçe.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u158",
+      "kind": "Header",
+      "source": "6.4 Different preferences over the same facts",
+      "translation": "6.4 Tercîhên cuda li ser heman rastiyan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u159",
+      "kind": "Para",
+      "source": "Proposition 3. Factual agreement does not require a single preference order. In a constructed example, let two practices have two contestable goods ⟪P044⟫ and ⟪P045⟫. Assume separately that both meet the minimum. Under two explicit priority arrangements:",
+      "translation": "Pêşniyara 3. Lihevhatina li ser rastiyan yek rêza tercîhê naxwaze. Di nimûneyeke çêkirî de, bila du pratîk du başiyên ku dikarin bên nîqaşkirin ⟪P044⟫ û ⟪P045⟫ hebin. Bi awayekî cuda ferz bike ku her du herîkêmê pêk tînin. Di bin du rêzîkirinên pêşîniyê yên eşkere de:",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u160",
+      "kind": "Para",
+      "source": "⟪P046⟫",
+      "translation": "⟪P046⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u161",
+      "kind": "Para",
+      "source": "These values construct a counterexample only. They do not score real greetings. Two people can accept the same facts and reach opposite preferences by giving one good greater priority. The equation does not prove either weighting morally defensible. Reasoned disagreement additionally requires an explicit defence of priorities, responses to relevant objections, and compatibility with the minimum norm. Incomparability under the relation does not make every reason equally good.",
+      "translation": "Ev nirx tenê nimûneyeke dijber çêdikin. Ew silavên rastîn puan nakin. Du kes dikarin heman rastiyan qebûl bikin û bi dayîna pêşîniya zêdetir ji yek başiyê re bigihîjin tercîhên berevajî. Hevkêşe îspat nake ku yek ji her du girankirinan exlaqî dikare bê parastin. Nelihevhatina bi sedem her wiha parastineke eşkere ya pêşîniyan, bersivên îtirazên têkildar û lihevhatina bi norma herîkêm re dixwaze. Neberawirdpêkirin di bin têkiliyê de her sedemê wek hev baş nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u162",
+      "kind": "Header",
+      "source": "6.5 Finite diagnostics",
+      "translation": "6.5 Kontrolên bi dawî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u163",
+      "kind": "Para",
+      "source": "Sixteen assessment profiles were generated for two binary criteria and two possible situations. Universal comparison and a separate counterexample-search calculation were compared on three nonempty situation domains. The general propositions are proved above; this enumeration checks their implementation only in the small domain.",
+      "translation": "Ji bo du pîvanên du-nirxî û du rewşên mimkun şazdeh profîlên nirxandinê hatin çêkirin. Berawirdkirina li hemû rewşan û hesabkirineke cuda ya lêgerîna nimûneya dijber li ser sê qadên rewşê yên nevala hatin berawirdkirin. Pêşniyarên giştî li jor hatine îspatkirin; ev hejmartin tenê sepandina wan di qadeke biçûk de diceribîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u164",
+      "kind": "Para",
+      "source": "See Table 4.",
+      "translation": "Li Tabloya 4 binêre.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u165",
+      "kind": "Para",
+      "source": "Table 4. Reproducible synthetic diagnostics",
+      "translation": "Tabloya 4. Kontrolên çêkirî yên dubarekirinbar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u166",
+      "kind": "Plain",
+      "source": "Table 4. Columns: Diagnostic unit; Count; Result",
+      "translation": "Tabloya 4. Stûn: Yekeya kontrolê; Hejmar; Encam",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u167",
+      "kind": "Plain",
+      "source": "Diagnostic unit",
+      "translation": "Yekeya kontrolê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u168",
+      "kind": "Plain",
+      "source": "Count",
+      "translation": "Hejmar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u169",
+      "kind": "Plain",
+      "source": "Result",
+      "translation": "Encam",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u170",
+      "kind": "Plain",
+      "source": "Profile-pair comparison",
+      "translation": "Berawirdkirina cotên profîlan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u171",
+      "kind": "Plain",
+      "source": "768",
+      "translation": "768",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u172",
+      "kind": "Plain",
+      "source": "No difference between the two calculations",
+      "translation": "Di navbera her du hesabkirinan de tu cudahî tune",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u173",
+      "kind": "Plain",
+      "source": "Transitivity condition on profile triples",
+      "translation": "Mercê derbasokiyê li ser sêyên profîlan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u174",
+      "kind": "Plain",
+      "source": "12,288",
+      "translation": "12,288",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u175",
+      "kind": "Plain",
+      "source": "No counterexample",
+      "translation": "Tu nimûneya dijber tune",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u176",
+      "kind": "Plain",
+      "source": "Refinement to a nonempty subdomain",
+      "translation": "Hûrkirin bo binqadeke nevala",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u177",
+      "kind": "Plain",
+      "source": "512",
+      "translation": "512",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u178",
+      "kind": "Plain",
+      "source": "No preservation violation",
+      "translation": "Tu binpêkirina parastinê tune",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u179",
+      "kind": "Plain",
+      "source": "Status calculation for three minimum conditions",
+      "translation": "Hesabkirina rewşê ji bo sê mercên herîkêm",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u180",
+      "kind": "Plain",
+      "source": "192",
+      "translation": "192",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u181",
+      "kind": "Plain",
+      "source": "Supported 17; contrary 161; unresolved 14",
+      "translation": "Piştgirîkirî 17; berevajî 161; neçareserkirî 14",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u182",
+      "kind": "Plain",
+      "source": "Empty-domain and noncompensation examples",
+      "translation": "Nimûneyên qada vala û netelafîkirinê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u183",
+      "kind": "Plain",
+      "source": "2 types",
+      "translation": "2 cure",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u184",
+      "kind": "Plain",
+      "source": "Inconsistency and a failed condition retained",
+      "translation": "Nakokî û mercê pêknehatî hatin parastin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u185",
+      "kind": "Plain",
+      "source": "Recognition/permission truth assignments",
+      "translation": "Nirxdanên rastiyê yên nasîn/destûrê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u186",
+      "kind": "Plain",
+      "source": "4",
+      "translation": "4",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u187",
+      "kind": "Plain",
+      "source": "Recognition without permission is possible",
+      "translation": "Nasîn bê destûr mimkun e",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u188",
+      "kind": "Para",
+      "source": "The units are profiles, situations, and logical assignments. They are not new human participants, cultural samples, or independent empirical validations. The synthetic inequalities establish no observed difference in value between two societies.",
+      "translation": "Yeke profîl, rewş û nirxdanên mantiqî ne. Ew ne beşdarên mirovî yên nû, nimûneyên çandî an piştrastkirinên ezmûnî yên serbixwe ne. Newekheviyên çêkirî tu cudahiya nirxê ya dîtî di navbera du civakan de saz nakin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u189",
+      "kind": "Header",
+      "source": "7. Objections and evidential burdens",
+      "translation": "7. Îtiraz û barên delîlê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u190",
+      "kind": "Header",
+      "source": "7.1 Does a common standard erase locality?",
+      "translation": "7.1 Pîvaneke hevpar herêmîtiyê ji holê radike?",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u191",
+      "kind": "Para",
+      "source": "The strongest objection is that an apparently neutral common standard centres one local form. The response must explain the norm independently of the gesture and direct the same question toward the assessor’s tradition. The translation premise must disclose both its connection and the meanings it leaves outside its scope. Comparing two practices under a particular respect question does not translate entire ways of life into one language.",
+      "translation": "Îtiraza herî xurt ew e ku pîvaneke hevpar a ku bêalî dixuye yek forma herêmî dixe navendê. Bersiv divê normê serbixwe ji îşaretê rave bike û heman pirsê ber bi kevneşopiya nirxîner ve bibe. Pêşferza wergerê divê hem girêdana xwe hem jî wateyên ku li derveyî qada xwe dihêle eşkere bike. Berawirdkirina du pratîkan di bin pirseke taybet a rêzgirtinê de tevahiya şêweyên jiyanê bo yek zimanî nawergerîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u192",
+      "kind": "Para",
+      "source": "Full contextualism is also a substantive alternative: it may leave normative assessment entirely to local standards. Its difficulty is explaining why a person dissenting from a local majority should have less standing solely because of origin. This proposal regards local knowledge as indispensable and local majority approval as insufficient on its own. An outside assessor bears the same burden of justification.",
+      "translation": "Çerçoveperestiya tam jî alternatîfeke bingehîn e: ew dikare nirxandina normatîf bi tevahî bihêle ji pîvanên herêmî re. Zehmetiya wê ravekirina vê ye ku çima kesekî ku bi piraniya herêmî re nelihev e tenê ji ber eslê xwe divê statûyeke kêmtir hebe. Ev pêşniyar zanîna herêmî wek pêwîst û qebûlkirina piraniya herêmî bi tenê wek netêrker dibîne. Nirxînerê ji derve heman barê rewakirinê hilgirê ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u193",
+      "kind": "Header",
+      "source": "7.2 Who represents internal objection?",
+      "translation": "7.2 Kî îtiraza hundirîn temsîl dike?",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u194",
+      "kind": "Para",
+      "source": "An institution’s published guide does not replace every member’s consent. A published interview supports what a particular person said at a particular time; it gives no distribution of views among other members. The researcher must retain an accessible official explanation and contrary testimony without presenting them as the same kind of source. Silence is not coded as agreement. Failing to find an objection does not demonstrate its absence.",
+      "translation": "Rêbera weşandî ya saziyeke cihê razîbûna her endamî nagire. Hevpeyvîneke weşandî gotina kesekî taybet di demeke taybet de piştgirî dike; ew dabeşkirina dîtinan di nav endamên din de nade. Lêkolîner divê ravekirineke fermî ya gihîştinbar û şahidiya dijber biparêze bêyî ku wan wek heman cureya çavkaniyê pêşkêş bike. Bêdengî wek lihevhatinê nayê kodkirin. Nedîtina îtirazekê nebûna wê nîşan nade.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u195",
+      "kind": "Para",
+      "source": "The limited conclusion from the two examples is therefore that similar purposes of respect can be justified through different forms. The complete equivalence of two actual encounters under every normative condition has not been established. That claim would require comparable records of choice, consequences of refusal, and participants’ explanations of meaning in both encounters.",
+      "translation": "Ji ber vê yekê encama sînordar ji her du nimûneyan ew e ku armancên rêzgirtinê yên wekhev dikarin bi formên cuda bên rewakirin. Hevnirxiya tevahî ya du hevdîtinên rastîn di bin her mercê normatîf de nehatiye saz kirin. Îdiayeke wisa tomarên berawirdbar ên hilbijartinê, encamên redkirinê û ravekirinên beşdaran ên wateyê di her du hevdîtinan de dixwaze.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u196",
+      "kind": "Header",
+      "source": "7.3 Preference, harm, and measurement",
+      "translation": "7.3 Tercîh, zirar û pîvandin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u197",
+      "kind": "Para",
+      "source": "Liking, understanding, and morally defending a behaviour are distinct targets. Participant impressions provide evidence only for the relevant question. Quantitative cultural comparison would additionally require definitions, sampling, language adaptation, missing-data treatment, and a comparison model. The qualitative analysis here does not declare measurement equivalence in their place.",
+      "translation": "Hezkirina tevgerê, têgihiştina wê û parastina wê ya exlaqî armancên cuda ne. Bandorên li ser beşdaran tenê ji bo pirsa têkildar delîl didin. Berawirdkirina çandî ya hejmarî her wiha pênase, nimûnegirtin, lihevkirina zimanî, muameleya bi daneyên kêm re û modeleke berawirdkirinê dixwaze. Analîza çawaniyî ya li vir li şûna wan hevnirxiya pîvandinê ranagihîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u198",
+      "kind": "Para",
+      "source": "A minimum-condition claim is also open to examination: it must specify which refusal met which consequence, who described what as pressure, and how a rival explanation was assessed. Where different intentions, misunderstanding, or uncertain context remain possible, the justified status remains open. This need not turn every harm into a matter of interpretation alone; clear, relevant counterevidence can genuinely defeat a compatibility claim.",
+      "translation": "Îdiaya mercê herîkêm jî ji lêkolînê re vekirî ye: ew divê diyar bike kîjan redkirin bi kîjan encamê re rûbirû bû, kî çi wek zextê rave kir û ravekirina hevrik çawa hat nirxandin. Li cihê ku niyetên cuda, şaştêgihiştin an çerçoveya nepiştrast hê mimkun in, rewşa rewakirî vekirî dimîne. Ev ne hewce ye her zirarê tenê bike mijara şîroveyê; delîlên dijber ên zelal û têkildar dikarin îdiaya lihevhatinê bi rastî têk bibin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u199",
+      "kind": "Header",
+      "source": "7.4 Not imposing the past’s burden on the future",
+      "translation": "7.4 Nedanîna barê rabirdûyê li ser pêşerojê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u200",
+      "kind": "Para",
+      "source": "The principle that the past should not burden the future proposes preserving historical experience without binding a later generation’s body and choices to a past necessity. Even where a response to a threat has been historically documented, continuing the same burden after conditions change requires fresh justification. This conditional inference is not historical evidence that lip plates originated in that way.",
+      "translation": "Prensîba ku rabirdû divê nebe bar li ser pêşerojê, parastina ezmûna dîrokî pêşniyar dike bêyî girêdana laş û hilbijartinên nifşekî paşîn bi pêwîstiyeke berê ve. Tevî dema ku bersiva gefekê bi dîrokî hatiye belgekirin, domandina heman barî piştî guhertina mercan rewakirineke nû dixwaze. Ev derxistina bi merc ne delîla dîrokî ye ku tepsiyên lêvê bi wî awayî derketine holê.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u201",
+      "kind": "Para",
+      "source": "Naturalness is understood here as an orientation attentive to bodily integrity, development, informed choice, and dignity together. Being old, widespread, or spontaneous does not confer moral adequacy. Nor does the article declare every bodily intervention wrong merely because it is an intervention. Assessment examines reasons concerning purpose, need, consequence, and voluntary participation. Where children are affected, their interests, developing decision capacities, and adults’ responsibilities require separate consideration; group approval cannot replace them.",
+      "translation": "Xwezayîtî li vir wek meyleke ku bi hev re guhdarî yekparçeyiya laşî, pêşketinê, hilbijartina agahdar û rûmetê dike tê fêmkirin. Kevnbûn, berbelavbûn an xwebexşbûn guncaniya exlaqî nadin. Gotar her destwerdana laşî jî tenê ji ber ku destwerdan e şaş ranagihîne. Nirxandin sedemên li ser armanc, hewcedarî, encam û beşdariya dilxwazî lêkolîn dike. Li cihê ku bandor li zarokan dibe, berjewendiyên wan, kapasîteyên wan ên biryardayînê yên di pêşketinê de û berpirsiyariyên mezinan lêkolîna cuda dixwazin; qebûlkirina komê nikare cihê wan bigire.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u202",
+      "kind": "Para",
+      "source": "People choosing to continue a tradition should not be degraded for their appearance; people choosing to leave it should not be branded dishonourable, indecent, or unclean. This is the reciprocal dignity principle defended here, not a field finding that these labels are used in the community concerned. Cultural change does not diminish earlier generations’ humanity. Meeting on common fitrat allows different forms and reasoned change while seeking common good. What is retained is a human value whose grounds can be defended; the historical form’s permanence has not thereby been proved.",
+      "translation": "Kesên ku hilbijêrin kevneşopiyekê bidomînin divê ji ber xuyanga xwe neyên biçûkxistin; kesên ku hilbijêrin jê derkevin divê bênamûs, bêedep an nepaqij neyên binavkirin. Ev prensîba rûmeta beramber e ku li vir tê parastin, ne dîtineke qadê ya ku ev etîket di civaka têkildar de têne bikaranîn. Guhertina çandî mirovahiya nifşên berê kêm nake. Hevdîtina li ser fitrata hevpar formên cuda û guhertina bi sedem dihêle, di heman demê de li başiya hevpar digere. Ya tê parastin nirxeke mirovî ye ku bingehên wê dikarin bên parastin; mayîndeya forma dîrokî bi vê nehatiye îspatkirin.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u203",
+      "kind": "Header",
+      "source": "8. Recognition, use, and correction",
+      "translation": "8. Nasîn, bikaranîn û sererastkirin",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u204",
+      "kind": "Header",
+      "source": "8.1 Shared importance and authority",
+      "translation": "8.1 Girîngiya hevpar û desthilat",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u205",
+      "kind": "Para",
+      "source": "Finding a practice significant for humanity does not adequately justify anyone’s representing it anywhere, commercialising it, or compelling participation. Value assessment supports a particular claim; personal participation, use of works and records, community representation, and institutional sanctions raise additional questions. Their authority requires separate examination. This distinction is neither advice about a particular legal case nor the granting of an existing permission.",
+      "translation": "Dîtina pratîkekê wek girîng ji bo mirovahiyê, rewakirina têrker nade ku her kes wê li her derê temsîl bike, bike bazirganî an beşdariyê mecbûr bike. Nirxandina nirxê îdiayeke taybet piştgirî dike; beşdariya kesane, bikaranîna berhem û tomaran, temsîla civakê û cezayên sazî pirsên zêde derdixin holê. Desthilata wan lêkolîna cuda dixwaze. Ev cudahî ne şîreta li ser dozeke hiqûqî ya taybet e ne jî dayîna destûreke heyî ye.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u206",
+      "kind": "Para",
+      "source": "See Table 5.",
+      "translation": "Li Tabloya 5 binêre.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u207",
+      "kind": "Para",
+      "source": "Table 5. Four separate decisions",
+      "translation": "Tabloya 5. Çar biryarên cuda",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u208",
+      "kind": "Plain",
+      "source": "Table 5. Columns: Decision; Relevant question; What it does not provide on its own",
+      "translation": "Tabloya 5. Stûn: Biryar; Pirsa têkildar; Ya ku bi tenê nade",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u209",
+      "kind": "Plain",
+      "source": "Decision",
+      "translation": "Biryar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u210",
+      "kind": "Plain",
+      "source": "Relevant question",
+      "translation": "Pirsa têkildar",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u211",
+      "kind": "Plain",
+      "source": "What it does not provide on its own",
+      "translation": "Ya ku bi tenê nade",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u212",
+      "kind": "Plain",
+      "source": "Recognising value",
+      "translation": "Nasîna nirxê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u213",
+      "kind": "Plain",
+      "source": "Which feature matters, and why?",
+      "translation": "Kîjan taybetî girîng e, û çima?",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u214",
+      "kind": "Plain",
+      "source": "Permission for every use",
+      "translation": "Destûra her bikaranînê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u215",
+      "kind": "Plain",
+      "source": "Personal participation",
+      "translation": "Beşdariya kesane",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u216",
+      "kind": "Plain",
+      "source": "What does this person accept?",
+      "translation": "Ev kes çi qebûl dike?",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u217",
+      "kind": "Plain",
+      "source": "Representation of an entire community",
+      "translation": "Temsîla tevahiya civakekê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u218",
+      "kind": "Plain",
+      "source": "Use in a new context",
+      "translation": "Bikaranîn di çerçoveyeke nû de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u219",
+      "kind": "Plain",
+      "source": "What grounds the transfer and authority?",
+      "translation": "Çi bingeh dide veguhestin û desthilatê?",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u220",
+      "kind": "Plain",
+      "source": "Preservation of every original meaning",
+      "translation": "Parastina her wateya resen",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u221",
+      "kind": "Plain",
+      "source": "Institutional application",
+      "translation": "Sepandina sazî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u222",
+      "kind": "Plain",
+      "source": "Who decides through which procedure?",
+      "translation": "Kî bi kîjan rêbazê biryar dide?",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u223",
+      "kind": "Plain",
+      "source": "Correct assessment or identical preference in everyone",
+      "translation": "Nirxandina rast an tercîha yeknas di herkesî de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u224",
+      "kind": "Header",
+      "source": "8.2 Correction in both directions",
+      "translation": "8.2 Sererastkirin di her du arasteyan de",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u225",
+      "kind": "Para",
+      "source": "Within Rasterast, Xwendin reads source and meaning; Şopandin tracks source dependence; Rexne examines inference and objection; Nirxandin gives a reasoned scope decision; Sererastkirin carries the necessary correction into relevant uses. These functions operate with feedback. A second reading based on the same source does not make the source root more independent.",
+      "translation": "Di Rasterast de, Xwendin çavkanî û wateyê dixwîne; Şopandin girêdana bi çavkaniyan re dişopîne; Rexne derxistin û îtirazê lêkolîn dike; Nirxandin biryareke bi sedem a li ser berfirehiyê dide; Sererastkirin sererastkirina pêwîst dixe bikaranînên têkildar. Ev fonksiyon bi vegerîna agahiyê dixebitin. Xwendineke duyem a li ser heman çavkaniyê bingeha çavkaniyê serbixwetir nake.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u226",
+      "kind": "Para",
+      "source": "New evidence reopens the conclusion to which it is connected. A local guide’s revision may affect a specific translation premise without automatically falsifying the whole common norm. A problem with the norm’s justification may instead require reassessing other applications dependent on that norm. Earlier and later reasons remain separately preserved. A factual correction does not conceal the value disagreement that remains.",
+      "translation": "Delîla nû encama ku bi wê ve girêdayî ye ji nû ve vedike. Guhertina rêbereke herêmî dikare bandor li pêşferza wergerê ya taybet bike bêyî ku tevahiya norma hevpar bixweber derewîne. Pirsgirêkeke rewakirina normê li şûna vê dikare ji nû ve nirxandina sepandinên din ên girêdayî wê normê bixwaze. Sedemên berê û paşîn cuda têne parastin. Sererastkirina rastiyekê nelihevhatina nirxê ya ku dimîne venaşêre.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u227",
+      "kind": "Header",
+      "source": "8.3 Institutional connection",
+      "translation": "8.3 Girêdana sazî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u228",
+      "kind": "Para",
+      "source": "The assessment can inform questions of common life, education, and cultural transmission. Rabûn’s grounds for governance and law, and Mabûn’s grounds for economy, retain their separate roles. A cultural value report does not automatically create decision or enforcement authority in these areas. Living transmission of an interpretation needs further inquiry; a well-recorded assessment alone is not successful intergenerational learning.",
+      "translation": "Nirxandin dikare ji pirsên jiyana hevpar, perwerde û veguhestina çandî re agahî bide. Bingehên Rabûn ên rêvebirin û hiqûqê, û bingehên Mabûn ên aboriyê rolên xwe yên cuda diparêzin. Rapora nirxê çandî di van qadan de bixweber desthilata biryar an sepandinê çênake. Veguhestina zindî ya şîroveyekê lêkolîna zêdetir dixwaze; nirxandineke baş tomarkirî bi tenê fêrbûna serkeftî ya navbera nifşan nîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u229",
+      "kind": "Header",
+      "source": "9. Limitations and conclusion",
+      "translation": "9. Sînor û encam",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u230",
+      "kind": "Header",
+      "source": "9.1 Scope of the result",
+      "translation": "9.1 Berfirehiya encamê",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u231",
+      "kind": "Para",
+      "source": "The study compares purposively selected documents and develops conditional logical analysis. No new observation, interview, or intervention was conducted. Some sources were used through selected portions of their original full texts, and four through their original abstracts only. Working translations were not verified by local language specialists. An institution’s statement was not equated with all members’ experiences. The study claims neither exhaustive linguistic or social coverage, superior practical performance of the proposed method, nor resolution of all moral disagreement.",
+      "translation": "Xebat belgeyên bi armanc hatine hilbijartin berawird dike û analîza mantiqî ya bi merc pêş dixe. Tu çavdêrî, hevpeyvîn an destwerdana nû nehatiye kirin. Hin çavkanî bi beşên hilbijartî ji nivîsên wan ên resen ên tevahî, û çar jî tenê bi kurteyên wan ên resen hatine bikaranîn. Wergerên xebatê ji aliyê pisporên zimanên herêmî ve nehatine piştrastkirin. Daxuyaniya saziyekê bi ezmûnên hemû endaman re wekhev nehatiye girtin. Xebat ne seranseriya zimanî an civakî, ne serkeftina pratîkî ya serdest a rêbaza pêşniyarkirî, ne jî çareserkirina hemû nelihevhatinên exlaqî îdia dike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u232",
+      "kind": "Para",
+      "source": "The minimum norm’s justification remains philosophically contestable. Finite definitions do not replace that argument. The model clarifies which conclusion may change when a premise changes. Any new empirical study would need to specify sampling, languages, assessment target, consent, and rival explanations before research begins.",
+      "translation": "Rewakirina norma herîkêm ji aliyê felsefî ve hê dikare bê nîqaşkirin. Pênaseyên bi dawî cihê wê argûmanê nagirin. Model zelal dike ka dema pêşferzek diguhere kîjan encam dikare biguhere. Her lêkolîna ezmûnî ya nû divê berî destpêka lêkolînê nimûnegirtin, ziman, armanca nirxandinê, razîbûn û ravekirinên hevrik diyar bike.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u233",
+      "kind": "Header",
+      "source": "9.2 Conclusion",
+      "translation": "9.2 Encam",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u234",
+      "kind": "Para",
+      "source": "The possibility of finding common ground in human fitrat is the central orientation of this inquiry. Research on trust, fairness, care, and responsible expression supports proceeding without assuming that cultural difference removes all shared ground. A common standard loses its justification when it directly identifies a practice’s form with its value. Keeping norm, local meaning, factual grounds, and translation premise explicit permits comparison of different forms under a shared value question. Such comparison can defend shared importance without requiring complete equality of meaning or one compulsory preference. The conditional model retains uncertainty and incomparable profiles. Recognition, participation, use, and institutional decisions proceed on separate grounds. The search for common value thereby remains open both to local criticism and to criticism of its own standard.",
+      "translation": "Îhtîmala dîtina bingeheke hevpar di fitrata mirovî de meyla navendî ya vê lêkolînê ye. Lêkolîna pêbawerî, dadmendî, lênihêrîn û derbirîna berpirsiyar pêşçûnê piştgirî dike bêyî texmîna ku cudahiya çandî hemû bingehên hevpar ji holê radike. Pîvaneke hevpar dema forma pratîkekê rasterast bi nirxa wê re yeknas dike rewakirina xwe winda dike. Eşkere hiştina normê, wateya herêmî, bingehên rastiyê û pêşferza wergerê rê dide berawirdkirina formên cuda di bin pirseke nirxê ya hevpar de. Berawirdkirineke wisa dikare girîngiya hevpar biparêze bêyî xwestina wekheviya tevahî ya wateyê an yek tercîha mecbûrî. Modela bi merc nediyarî û profîlên neberawirdbar diparêze. Nasîn, beşdarî, bikaranîn û biryarên sazî li ser bingehên cuda pêş diçin. Bi vê yekê lêgerîna nirxê hevpar hem ji rexneya herêmî hem jî ji rexneya pîvana xwe re vekirî dimîne.",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u235",
+      "kind": "Header",
+      "source": "Declarations",
+      "translation": "Beyan",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u236",
+      "kind": "Para",
+      "source": "No new human data were collected. The code generates the stated synthetic situations. The author’s declared funding and competing interests are none.⟪P047⟫",
+      "translation": "Tu daneyên mirovî yên nû nehatine berhevkirin. Kod rewşên çêkirî yên ragihandî çêdike. Nivîskar ragihandiye ku fona wî û nakokiyên berjewendiyan tune ne.⟪P047⟫",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u237",
+      "kind": "Header",
+      "source": "References",
+      "translation": "Çavkanî",
+      "bibliographic_record_retained": false
+    },
+    {
+      "id": "u238",
+      "kind": "Para",
+      "source": "Arita, Rina, and Toshiya Hashimoto. 2021. “A basic study of bowing in service encounters” [Japanese; working translation of title]. Proceedings of JITR Annual Conference 36: 269–274. The original abstract was used in this study. ⟪P048⟫.",
+      "translation": "Arita, Rina, and Toshiya Hashimoto. 2021. “A basic study of bowing in service encounters” [Japanese; working translation of title]. Proceedings of JITR Annual Conference 36: 269–274. The original abstract was used in this study. ⟪P048⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u239",
+      "kind": "Para",
+      "source": "Curry, Oliver Scott, Daniel Austin Mullins and Harvey Whitehouse. 2019. “Is It Good to Cooperate? Testing the Theory of Morality-as-Cooperation in 60 Societies.” Current Anthropology 60(1): 47–69. ⟪P049⟫.",
+      "translation": "Curry, Oliver Scott, Daniel Austin Mullins and Harvey Whitehouse. 2019. “Is It Good to Cooperate? Testing the Theory of Morality-as-Cooperation in 60 Societies.” Current Anthropology 60(1): 47–69. ⟪P049⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u240",
+      "kind": "Para",
+      "source": "Davidson, Donald. 1974. “On the Very Idea of a Conceptual Scheme.” Proceedings and Addresses of the American Philosophical Association 47: 5–20. ⟪P050⟫.",
+      "translation": "Davidson, Donald. 1974. “On the Very Idea of a Conceptual Scheme.” Proceedings and Addresses of the American Philosophical Association 47: 5–20. ⟪P050⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u241",
+      "kind": "Para",
+      "source": "Dawes, Tia, et al. 2021. “Hongi, Harirū and Hau: Kaumātua in the time of COVID-19.” Journal of the Royal Society of New Zealand 51(S1): S23–S36. ⟪P051⟫.",
+      "translation": "Dawes, Tia, et al. 2021. “Hongi, Harirū and Hau: Kaumātua in the time of COVID-19.” Journal of the Royal Society of New Zealand 51(S1): S23–S36. ⟪P051⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u242",
+      "kind": "Para",
+      "source": "Gächter, Simon and Jonathan F. Schulz. 2016. “Intrinsic honesty and the prevalence of rule violations across societies.” Nature 531: 496–499. ⟪P052⟫.",
+      "translation": "Gächter, Simon and Jonathan F. Schulz. 2016. “Intrinsic honesty and the prevalence of rule violations across societies.” Nature 531: 496–499. ⟪P052⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u243",
+      "kind": "Para",
+      "source": "LaTosky, Shauna. 2012. “A form of self-harm? Opening the dialogue on harmful cultural practices in southern Ethiopia.” Paideuma 58: 229–244. Original abstract used. ⟪P053⟫.",
+      "translation": "LaTosky, Shauna. 2012. “A form of self-harm? Opening the dialogue on harmful cultural practices in southern Ethiopia.” Paideuma 58: 229–244. Original abstract used. ⟪P053⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u244",
+      "kind": "Para",
+      "source": "Mehr, Samuel A., et al. 2019. “Universality and diversity in human song.” Science 366(6468): eaax0868. Original structured abstract used. ⟪P054⟫.",
+      "translation": "Mehr, Samuel A., et al. 2019. “Universality and diversity in human song.” Science 366(6468): eaax0868. Original structured abstract used. ⟪P054⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u245",
+      "kind": "Para",
+      "source": "Mursi Online. Undated. Lip-plates. Sections on choice, peer pressure, and origin explanations. Accessed 16 November 2026. ⟪P055⟫.",
+      "translation": "Mursi Online. Undated. Lip-plates. Sections on choice, peer pressure, and origin explanations. Accessed 16 November 2026. ⟪P055⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u246",
+      "kind": "Para",
+      "source": "Putnick, Diane L., and Marc H. Bornstein. 2016. “Measurement Invariance Conventions and Reporting: The State of the Art and Future Directions for Psychological Research.” Developmental Review 41: 71–90. ⟪P056⟫ · ⟪P057⟫.",
+      "translation": "Putnick, Diane L., and Marc H. Bornstein. 2016. “Measurement Invariance Conventions and Reporting: The State of the Art and Future Directions for Psychological Research.” Developmental Review 41: 71–90. ⟪P056⟫ · ⟪P057⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u247",
+      "kind": "Para",
+      "source": "Schwartz, Shalom H. 2012. “An Overview of the Schwartz Theory of Basic Values.” Online Readings in Psychology and Culture 2(1). Original abstract. ⟪P058⟫.",
+      "translation": "Schwartz, Shalom H. 2012. “An Overview of the Schwartz Theory of Basic Values.” Online Readings in Psychology and Culture 2(1). Original abstract. ⟪P058⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u248",
+      "kind": "Para",
+      "source": "Shibata, Hiroshi, Junichi Takahashi, and Jiro Gyoba. 2015. “Subjective impressions of bowing actions and their appropriateness in specific social contexts.” The Japanese Journal of Psychology 85(6): 571–578. ⟪P059⟫. The corrected volume year is distinguished from the 2014 advance-publication date.",
+      "translation": "Shibata, Hiroshi, Junichi Takahashi, and Jiro Gyoba. 2015. “Subjective impressions of bowing actions and their appropriateness in specific social contexts.” The Japanese Journal of Psychology 85(6): 571–578. ⟪P059⟫. The corrected volume year is distinguished from the 2014 advance-publication date.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u249",
+      "kind": "Para",
+      "source": "Sznycer, Daniel, et al. 2018. “Cross-cultural invariances in the architecture of shame.” PNAS 115(39): 9702–9707. Selected passages from the original abstract, significance statement, and discussion. ⟪P060⟫.",
+      "translation": "Sznycer, Daniel, et al. 2018. “Cross-cultural invariances in the architecture of shame.” PNAS 115(39): 9702–9707. Selected passages from the original abstract, significance statement, and discussion. ⟪P060⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u250",
+      "kind": "Para",
+      "source": "Takeda, Tomoya, Yuko Kamagahara, Xiaodan Lu, Noriyuki Kida, Tadayuki Hara, and Tomoko Ota. 2017. “Effect of Japanese Style Bowing on the Perception of the Person Receiving the Greeting.” Transactions of Japan Society of Kansei Engineering 16(1): 67–73. ⟪P061⟫.",
+      "translation": "Takeda, Tomoya, Yuko Kamagahara, Xiaodan Lu, Noriyuki Kida, Tadayuki Hara, and Tomoko Ota. 2017. “Effect of Japanese Style Bowing on the Perception of the Person Receiving the Greeting.” Transactions of Japan Society of Kansei Engineering 16(1): 67–73. ⟪P061⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u251",
+      "kind": "Para",
+      "source": "Te Rūnanga o Moeraki. Undated. Pōwhiri. Section “Will I have to do harirū / hongi / kihi?” Accessed 16 November 2026. ⟪P062⟫.",
+      "translation": "Te Rūnanga o Moeraki. Undated. Pōwhiri. Section “Will I have to do harirū / hongi / kihi?” Accessed 16 November 2026. ⟪P062⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u252",
+      "kind": "Para",
+      "source": "Turton, David. 2004. “Lip-plates and the people who take photographs: Uneasy encounters between Mursi and tourists in southern Ethiopia.” Anthropology Today 20(3): 3–8. ⟪P063⟫ · ⟪P064⟫.",
+      "translation": "Turton, David. 2004. “Lip-plates and the people who take photographs: Uneasy encounters between Mursi and tourists in southern Ethiopia.” Anthropology Today 20(3): 3–8. ⟪P063⟫ · ⟪P064⟫.",
+      "bibliographic_record_retained": true
+    },
+    {
+      "id": "u253",
+      "kind": "Para",
+      "source": "UNESCO. 2001. Universal Declaration on Cultural Diversity. Especially Articles 1, 4–5. ⟪P065⟫.",
+      "translation": "UNESCO. 2001. Universal Declaration on Cultural Diversity. Especially Articles 1, 4–5. ⟪P065⟫.",
+      "bibliographic_record_retained": true
+    }
+  ],
+  "preserved_math_tex": [
+    "E = (N,p,c,I,T,F,O,J,A).",
+    "N",
+    "p",
+    "c",
+    "I",
+    "T",
+    "F",
+    "O",
+    "J",
+    "A",
+    "\\Omega",
+    "g_{j}(p,\\omega)",
+    "j",
+    "s(p,\\omega) = \\underset{j = 1}{\\bigwedge^{m}}g_{j}(p,\\omega).",
+    "s = 1",
+    "s = 0",
+    "\\Omega",
+    "v_{k}(p,\\omega)",
+    "k",
+    "p \\succcurlyeq_{\\Omega}q\\quad \\Leftrightarrow \\quad v_{k}(p,\\omega) \\geq v_{k}(q,\\omega)\\quad\\forall\\omega \\in \\Omega,\\ \\forall k.",
+    "p",
+    "q",
+    "q",
+    "r",
+    "p",
+    "r",
+    "p \\sim_{\\Omega}q\\quad \\Leftrightarrow \\quad v_{k}(p,\\omega) = v_{k}(q,\\omega)\\quad\\forall\\omega,k.",
+    "\\varnothing \\neq \\Omega\\prime \\subseteq \\Omega,\\quad p \\succcurlyeq_{\\Omega}q\\  \\Rightarrow \\ p \\succcurlyeq_{\\Omega\\prime}q.",
+    "x = (1,0)",
+    "y = (0,1)",
+    "(2,1) \\cdot x > (2,1) \\cdot y,\\quad\\quad(1,2) \\cdot x < (1,2) \\cdot y."
+  ],
+  "preserved_note_count": 17,
+  "note17_translated": true
+}

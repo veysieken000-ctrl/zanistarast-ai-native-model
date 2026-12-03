@@ -1,5 +1,9 @@
 # zanistarast-ai-native-model
 
+## Y03-KULTUR-DEGER-01 v03 — original preprint and Kurmancî
+
+**Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement** · [DOI](https://doi.org/10.5281/zenodo.24764050) · [English](publications/Y03-KULTUR-DEGER-01/v03/en.html) · [Kurmancî](publications/Y03-KULTUR-DEGER-01/v03/ku.html) · [Machine-readable text](publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.
+
 **L2-K03 v09 — Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility** [açık preprint](https://zenodo.org/records/24759830), CC BY 4.0.
 
 - [İngilizce tam metin](publications/L2-K03/v09/en.html) · [Kurmancî tam çeviri v09-ku-t01](publications/L2-K03/v09/ku.html)

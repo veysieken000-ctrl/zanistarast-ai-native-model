@@ -1,0 +1,52 @@
+{
+  "article_id": "Y03-KULTUR-DEGER-01",
+  "version": "v03",
+  "language": "en",
+  "title": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+  "resource_type": "preprint",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "given_name": "Veysi",
+    "family_name": "yê MALA SAF",
+    "orcid": "0009-0000-8560-6826",
+    "affiliation": "Independent Researcher"
+  },
+  "doi": "10.5281/zenodo.24764050",
+  "date": "2026-12-03",
+  "abstract": "What justifies applying a common value principle to different cultural practices? This article distinguishes a norm’s justification, local interpretations, factual grounds, and the translation premise connecting them. Relating common human fitrat to cross-cultural moral patterns, it defends reciprocal dignity without equating cultural forms or ranking peoples. A bounded documentary comparison of Māori hongi and Japanese ojigi distinguishes stated purpose, observed conduct, and evaluation; lip plates test the limits of historical explanation. A conditional model retains factual and interpretive uncertainty. With fixed criteria and nonempty possibilities, support on every criterion defines a preorder whose equivalence classes identify assessment profiles rather than identical practices. Evidence refinement preserves comparisons under explicit conditions, while different priorities can yield different preferences over the same facts. Finite diagnostics check the definitions in a small synthetic domain. Recognition, participation, and authority to use a practice require separate grounds. No new field data are produced.",
+  "keywords": [
+    "axiology",
+    "cross-cultural assessment",
+    "human dignity",
+    "local meaning",
+    "reasoned disagreement"
+  ],
+  "license": {
+    "id": "cc-by-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "copyright": "Copyright © 2026 Veysi yê MALA SAF.",
+  "publication_status": "author_original_preprint_submitted_not_peer_reviewed",
+  "journal_submission": {
+    "journal": "Journal of Moral Philosophy",
+    "accepted": false
+  },
+  "AI_assistance": "AI assistance: OpenAI ChatGPT/Codex assisted source examination, drafting, translation, calculation, and editorial checking. This assistance is not independent external peer review. AI is not listed as an author. The human author takes responsibility for the submitted work.",
+  "limitations": "Author’s original preprint, v03. Submitted to the Journal of Moral Philosophy. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.",
+  "funding": "None declared.",
+  "competing_interests": "None declared.",
+  "new_human_data_collected": false,
+  "contains_translation": false,
+  "mathematical_expressions": 31,
+  "tables": 5,
+  "footnotes": 17,
+  "files": [
+    "Y03-KULTUR-DEGER-01-v03-EN.pdf",
+    "Y03-KULTUR-DEGER-01-v03-EN.docx",
+    "Y03-KULTUR-DEGER-01-v03-EN.md",
+    "Y03-KULTUR-DEGER-01-v03-EN-fulltext.json",
+    "Y03-KULTUR-DEGER-01-v03-EN-scholarlyarticle.jsonld",
+    "Y03-KULTUR-DEGER-01-v03-EN-metadata.json",
+    "Y03-KULTUR-DEGER-01-v03-EN-README.md"
+  ]
+}

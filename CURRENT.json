@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -16,7 +16,8 @@
       "Y03-KOTULUK-01",
       "Y03-MABUN-FIN-01",
       "H04",
-      "L2-K03"
+      "L2-K03",
+      "Y03-KULTUR-DEGER-01"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -52,7 +53,15 @@
     "publications/L2-K03/v09/fulltext-en.json",
     "publications/L2-K03/v09/fulltext-ku.json",
     "publications/L2-K03/v09/en.jsonld",
-    "publications/L2-K03/v09/ku.jsonld"
+    "publications/L2-K03/v09/ku.jsonld",
+    "publications/Y03-KULTUR-DEGER-01/v03/README.md",
+    "publications/Y03-KULTUR-DEGER-01/v03/index.html",
+    "publications/Y03-KULTUR-DEGER-01/v03/PUBLICATION.json",
+    "publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json",
+    "publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN-fulltext.json",
+    "publications/Y03-KULTUR-DEGER-01/v03/fulltext-ku.json",
+    "publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN-scholarlyarticle.jsonld",
+    "publications/Y03-KULTUR-DEGER-01/v03/ku.jsonld"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -147,6 +156,21 @@
       ],
       "kurmanci_translation": "v09-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
       "machine_readable": "publications/L2-K03/v09/MACHINE-READABLE.json"
+    },
+    {
+      "article_id": "Y03-KULTUR-DEGER-01",
+      "version": "v03",
+      "title": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+      "doi": "10.5281/zenodo.24764050",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/Y03-KULTUR-DEGER-01/v03/PUBLICATION.json",
+      "reading_page": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v03-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json"
     }
   ]
 }
