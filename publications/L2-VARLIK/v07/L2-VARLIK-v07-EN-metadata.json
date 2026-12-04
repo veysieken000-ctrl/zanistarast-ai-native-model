@@ -1,0 +1,42 @@
+{
+  "article_id": "L2-VARLIK",
+  "version": "v07",
+  "language": "en",
+  "title": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
+  "resource_type": "preprint",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "given_name": "Veysi",
+    "family_name": "yê MALA SAF",
+    "orcid": "0009-0000-8560-6826",
+    "affiliation": "Independent Researcher"
+  },
+  "doi": "10.5281/zenodo.24814351",
+  "date": "2026-12-04",
+  "abstract": "Pointwise support between functions with first occurrences implies a weak order of their onsets on a common time scale. Selective recovery can reverse the order of their earliest retained traces. This article distinguishes a positive trace, independently warranted absence and an unobserved time. In a four-time model, one selective record allows seven onset triples. A verified early occurrence and exclusion of the dependent function from the entire earlier window establish a strict order for one pair. Further exclusion narrows the same record to one triple. An isolated later absence leaves earlier occurrences possible. The analysis also separates continuing support from a matched preparation that may have ended before onset. An extension classifies 6,561 three-valued evidence patterns for two functions while leaving the third unobserved; two algorithms agree on every classification. A joint-date example shows why separate date ranges can discard decisive constraints. The results specify what a historical record can establish at a declared resolution and what remains a premise of the proposed history.",
+  "keywords": [
+    "Temporal dependence",
+    "Onset",
+    "Historical inference",
+    "Selective preservation",
+    "Fossil calibration",
+    "Hebûn–Zanabûn"
+  ],
+  "license": {
+    "id": "cc-by-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "publication_status": "author_original_preprint_journal_draft_not_finally_submitted",
+  "journal_target": "Synthese",
+  "journal_submitted": false,
+  "journal_accepted": false,
+  "independent_peer_review_claimed": false,
+  "AI_assistance": "ChatGPT/Codex assisted with bilingual drafting, conceptual comparison, source tracing and construction and execution of the finite checks. This describes generative research and editorial assistance; it is not independent peer review.",
+  "funding": "None declared.",
+  "competing_interests": "None declared.",
+  "contains_translation": false,
+  "tables": 4,
+  "displayed_equations": 3,
+  "source_body_sha256": "3f8a9a6b9688b0b2f740ff1bb3797e329ff5f837d3a29a3b5f3642fb7b185b31",
+  "status_note": "Author’s original English preprint, L2-VARLIK v07. Intended journal: Synthese. Final journal submission has not yet been completed. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation."
+}

@@ -26,7 +26,14 @@
     "publications/L2-K03/v09/fulltext-en.json",
     "publications/L2-K03/v09/fulltext-ku.json",
     "publications/L2-K03/v09/en.jsonld",
-    "publications/L2-K03/v09/ku.jsonld"
+    "publications/L2-K03/v09/ku.jsonld",
+    "publications/L2-VARLIK/v07/index.html",
+    "publications/L2-VARLIK/v07/PUBLICATION.json",
+    "publications/L2-VARLIK/v07/MACHINE-READABLE.json",
+    "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-fulltext.json",
+    "publications/L2-VARLIK/v07/fulltext-ku.json",
+    "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-scholarlyarticle.jsonld",
+    "publications/L2-VARLIK/v07/ku.jsonld"
   ],
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,

@@ -1,0 +1,136 @@
+{
+  "schema": "zanistarast.public-publication.v1",
+  "article_id": "L2-VARLIK",
+  "version": "v07",
+  "title": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "0009-0000-8560-6826"
+  },
+  "published_on": "2026-12-04",
+  "doi": "10.5281/zenodo.24814351",
+  "original_source_record": "https://zenodo.org/records/24814351",
+  "licence": "CC BY 4.0",
+  "status": "AUTHOR_PREPRINT",
+  "journal_target": "Synthese",
+  "journal_finally_submitted": false,
+  "journal_accepted": false,
+  "external_peer_review_claimed": false,
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "translation": {
+    "article_id": "L2-VARLIK",
+    "source_version": "v07",
+    "version": "v07-ku-t01",
+    "title": "Ji Dihewandinê ber bi Destpêkê: Piştgiriya Demî û Şopa Tomarkirî ya Herî Pêşîn",
+    "language": "kmr",
+    "author": {
+      "name": "Veysi yê MALA SAF",
+      "orcid": "0009-0000-8560-6826"
+    },
+    "source_title": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
+    "source_doi": "10.5281/zenodo.24814351",
+    "source_record": "https://zenodo.org/records/24814351",
+    "translation_has_own_doi": false,
+    "translation_in_zenodo": false,
+    "translation_ai_assisted": true,
+    "final_human_translation_acceptance": "NOT_RECORDED",
+    "license": "CC BY 4.0",
+    "status": "labelled_translation_of_author_preprint_journal_draft_not_finally_submitted",
+    "date": "2026-12-04"
+  },
+  "files_excluding_this_manifest": [
+    {
+      "name": "L2-VARLIK-v07-EN-README.md",
+      "bytes": 2469,
+      "sha256": "9c2e443d36d388045ebc1497464df5c2fc79875a817fe157aa610ee1c94915d3"
+    },
+    {
+      "name": "L2-VARLIK-v07-EN-computational-supplement.zip",
+      "bytes": 3342,
+      "sha256": "da9f004de9c27330f0bfc4868b97e13562443003b3d5c6e58384ed964f5c49f8"
+    },
+    {
+      "name": "L2-VARLIK-v07-EN-fulltext.json",
+      "bytes": 709550,
+      "sha256": "6eed364523d2050600c61ba23c17d34a3fad73162a84a080fafb12456e340895"
+    },
+    {
+      "name": "L2-VARLIK-v07-EN-metadata.json",
+      "bytes": 2863,
+      "sha256": "6e1d07c4d3aee1e2fde56772c2642ec4b3e28ed07616879efb95751d9a202bf5"
+    },
+    {
+      "name": "L2-VARLIK-v07-EN-scholarlyarticle.jsonld",
+      "bytes": 34583,
+      "sha256": "23fc177e469c6470014a2a4b6aadb73e9f1e117f7f8de9b58e96b3110e23167d"
+    },
+    {
+      "name": "L2-VARLIK-v07-EN.docx",
+      "bytes": 25151,
+      "sha256": "8fd0b31de9cab22e93568cad19e99440452d0d1f47708be5df2ce85275c33008"
+    },
+    {
+      "name": "L2-VARLIK-v07-EN.md",
+      "bytes": 29649,
+      "sha256": "969714b580305e600a3c6a7ddada57deb5aa96a70e7930953c02a78f8b3c2597"
+    },
+    {
+      "name": "L2-VARLIK-v07-EN.pdf",
+      "bytes": 169861,
+      "sha256": "7ebe2008b3ed01408c5540dec2d7bdd7be79c77b571c7dd44004cddaebc2e98f"
+    },
+    {
+      "name": "MACHINE-READABLE.json",
+      "bytes": 130242,
+      "sha256": "015270e837b0b7cafa3abf2badc954e5fff766e6ff4607331bfcd2936a6a54a4"
+    },
+    {
+      "name": "README.md",
+      "bytes": 1559,
+      "sha256": "4834024caca08e82f8379f5bb991d79a314c934a190dd94a0506a892c325dd19"
+    },
+    {
+      "name": "en.html",
+      "bytes": 72124,
+      "sha256": "c803699cf4fba5cc62d2e858da258889e71f6ffed0f9e84681eba569898a4208"
+    },
+    {
+      "name": "fulltext-ku.json",
+      "bytes": 770385,
+      "sha256": "ffc1fc41650ec704308e68f918f4fc8f6a812a1bfec3ca940558ad3f4792f94d"
+    },
+    {
+      "name": "index.html",
+      "bytes": 4174,
+      "sha256": "e32755c2aebec825979f3701213595edf4833db67ad2c94020568aa8142bc9b3"
+    },
+    {
+      "name": "ku.html",
+      "bytes": 76184,
+      "sha256": "b46d7bc0a914aa1bf4ed64168ccb54d3ae63d32274e7a3f7a797890dfa9e261b"
+    },
+    {
+      "name": "ku.jsonld",
+      "bytes": 35700,
+      "sha256": "a686b51bc8e868059d3c34ccd04e44ce3d6b1519c113006422832643b8aebd7c"
+    },
+    {
+      "name": "ku.md",
+      "bytes": 32555,
+      "sha256": "88d615a5d5264740760fd804547bcbc7fb7209db465b3f53c339e3fc353ac548"
+    },
+    {
+      "name": "medium-en.html",
+      "bytes": 33547,
+      "sha256": "0eae639e045de81ca846095b4d1b684d965941325826337617d15dd142435c0b"
+    },
+    {
+      "name": "medium-ku.html",
+      "bytes": 36237,
+      "sha256": "a0ca41f5d5667f15ee46978b11e6fdec644be07c936ef3e4111d342dbeda4e0c"
+    }
+  ]
+}

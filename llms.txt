@@ -1,3 +1,20 @@
+# L2-VARLIK v07 — From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace
+
+Author: Veysi yê MALA SAF
+ORCID: https://orcid.org/0009-0000-8560-6826
+Original English source DOI: https://doi.org/10.5281/zenodo.24814351
+Licence: CC BY 4.0
+Status: author preprint; intended journal Synthese; final journal submission not completed. No acceptance or independent peer review is claimed.
+Kurmancî v07-ku-t01: AI-assisted translation; final human acceptance not recorded; no translation DOI; not on Zenodo.
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/en.html
+Kurmancî: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/ku.html
+Both complete full texts: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/MACHINE-READABLE.json
+English structured text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-fulltext.json
+Kurmancî structured text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/fulltext-ku.json
+English JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-scholarlyarticle.jsonld
+Kurmancî JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/ku.jsonld
+Four tables and three numbered statements per language; all source references and numerical cells retained. Public access does not establish training or scientific acceptance.
+
 # L2-K03 v09 — Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility
 
 Author: Veysi yê MALA SAF

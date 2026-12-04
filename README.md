@@ -1,5 +1,9 @@
 # zanistarast-ai-native-model
 
+## L2-VARLIK v07 — original preprint and Kurmancî
+
+**From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace** · [DOI](https://doi.org/10.5281/zenodo.24814351) · [English](publications/L2-VARLIK/v07/en.html) · [Kurmancî](publications/L2-VARLIK/v07/ku.html) · [Machine-readable full text](publications/L2-VARLIK/v07/MACHINE-READABLE.json). CC BY 4.0. Intended journal: Synthese; final journal submission has not yet been completed. AI assistance disclosed; final human translation acceptance not recorded.
+
 ## Y03-GECIS-01 v02 — original preprint and Kurmancî
 
 **Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions** · [DOI](https://doi.org/10.5281/zenodo.24787001) · [English](publications/Y03-GECIS-01/v02/en.html) · [Kurmancî](publications/Y03-GECIS-01/v02/ku.html) · [Machine-readable text](publications/Y03-GECIS-01/v02/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.

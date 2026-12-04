@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-04",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -18,7 +18,8 @@
       "H04",
       "L2-K03",
       "Y03-KULTUR-DEGER-01",
-      "Y03-GECIS-01"
+      "Y03-GECIS-01",
+      "L2-VARLIK"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -72,7 +73,15 @@
     "publications/Y03-GECIS-01/v02/Y03-GECIS-01-v02-EN-scholarlyarticle.jsonld",
     "publications/Y03-GECIS-01/v02/ku.jsonld",
     "publications/Y03-GECIS-01/v02/en-text-math.html",
-    "publications/Y03-GECIS-01/v02/ku-text-math.html"
+    "publications/Y03-GECIS-01/v02/ku-text-math.html",
+    "publications/L2-VARLIK/v07/README.md",
+    "publications/L2-VARLIK/v07/index.html",
+    "publications/L2-VARLIK/v07/PUBLICATION.json",
+    "publications/L2-VARLIK/v07/MACHINE-READABLE.json",
+    "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-fulltext.json",
+    "publications/L2-VARLIK/v07/fulltext-ku.json",
+    "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-scholarlyarticle.jsonld",
+    "publications/L2-VARLIK/v07/ku.jsonld"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -197,6 +206,24 @@
       ],
       "kurmanci_translation": "v02-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
       "machine_readable": "publications/Y03-GECIS-01/v02/MACHINE-READABLE.json"
+    },
+    {
+      "article_id": "L2-VARLIK",
+      "version": "v07",
+      "title": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
+      "doi": "10.5281/zenodo.24814351",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/L2-VARLIK/v07/PUBLICATION.json",
+      "reading_page": "publications/L2-VARLIK/v07/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v07-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/L2-VARLIK/v07/MACHINE-READABLE.json",
+      "journal_target": "Synthese",
+      "journal_finally_submitted": false,
+      "release_sequence_exception": "Author instructed preprint sharing before completion of the journal draft."
     }
   ]
 }
