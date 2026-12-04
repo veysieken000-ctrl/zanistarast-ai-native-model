@@ -11,7 +11,7 @@
   "source_record": "https://zenodo.org/records/24814351",
   "licence": "CC BY 4.0",
   "journal_target": "Synthese",
-  "journal_finally_submitted": false,
+  "journal_finally_submitted": true,
   "languages": {
     "en": {
       "version": "v07",
@@ -37,5 +37,7 @@
     "all_table_numeric_cells_preserved": true,
     "bibliography_preserved": true,
     "HTML_has_native_MathML": true
-  }
+  },
+  "journal_submitted_on": "2026-12-04",
+  "journal_status": "Submitted to Synthese; no acceptance or independent peer review claimed"
 }

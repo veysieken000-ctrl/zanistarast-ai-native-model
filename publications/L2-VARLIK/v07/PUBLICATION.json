@@ -13,7 +13,7 @@
   "licence": "CC BY 4.0",
   "status": "AUTHOR_PREPRINT",
   "journal_target": "Synthese",
-  "journal_finally_submitted": false,
+  "journal_finally_submitted": true,
   "journal_accepted": false,
   "external_peer_review_claimed": false,
   "languages": [
@@ -38,7 +38,7 @@
     "translation_ai_assisted": true,
     "final_human_translation_acceptance": "NOT_RECORDED",
     "license": "CC BY 4.0",
-    "status": "labelled_translation_of_author_preprint_journal_draft_not_finally_submitted",
+    "status": "labelled_translation_of_author_preprint_source_submitted_to_journal",
     "date": "2026-12-04"
   },
   "files_excluding_this_manifest": [
@@ -84,18 +84,18 @@
     },
     {
       "name": "MACHINE-READABLE.json",
-      "bytes": 130242,
-      "sha256": "015270e837b0b7cafa3abf2badc954e5fff766e6ff4607331bfcd2936a6a54a4"
+      "bytes": 130376,
+      "sha256": "81c78ca3a45b1d232f5a9f2d528523298924dd3627f395ceff767c345fffc5b9"
     },
     {
       "name": "README.md",
-      "bytes": 1559,
-      "sha256": "4834024caca08e82f8379f5bb991d79a314c934a190dd94a0506a892c325dd19"
+      "bytes": 1520,
+      "sha256": "861bd1a94e2e8f53aa0cba244a9f40148f7f016b569ee788506161cddc49e593"
     },
     {
       "name": "en.html",
-      "bytes": 72124,
-      "sha256": "c803699cf4fba5cc62d2e858da258889e71f6ffed0f9e84681eba569898a4208"
+      "bytes": 72012,
+      "sha256": "d86c13648246e672e75bcfc0f55a18ddf61be3baacd0e251ab015ab120dcf00c"
     },
     {
       "name": "fulltext-ku.json",
@@ -104,18 +104,18 @@
     },
     {
       "name": "index.html",
-      "bytes": 4174,
-      "sha256": "e32755c2aebec825979f3701213595edf4833db67ad2c94020568aa8142bc9b3"
+      "bytes": 4135,
+      "sha256": "c21c1c83bcd4232e6635c8cd60ec3e45e46a20b7d295627f1da3aadf52554530"
     },
     {
       "name": "ku.html",
-      "bytes": 76184,
-      "sha256": "b46d7bc0a914aa1bf4ed64168ccb54d3ae63d32274e7a3f7a797890dfa9e261b"
+      "bytes": 76355,
+      "sha256": "5547e9a50b65212f3c66dd47e64323def34ee0b0f43ab7ba776c075e283f07ae"
     },
     {
       "name": "ku.jsonld",
-      "bytes": 35700,
-      "sha256": "a686b51bc8e868059d3c34ccd04e44ce3d6b1519c113006422832643b8aebd7c"
+      "bytes": 35748,
+      "sha256": "9ffb8887092d9b157c870ec8417e52da911736ccbcbf98a41e63d2d98f51cab6"
     },
     {
       "name": "ku.md",
@@ -124,13 +124,16 @@
     },
     {
       "name": "medium-en.html",
-      "bytes": 33547,
-      "sha256": "0eae639e045de81ca846095b4d1b684d965941325826337617d15dd142435c0b"
+      "bytes": 33508,
+      "sha256": "a94c4d5d3fe468e21a3543986fa06b19506970a9f1d0b833fc008d87b0f2d723"
     },
     {
       "name": "medium-ku.html",
-      "bytes": 36237,
-      "sha256": "a0ca41f5d5667f15ee46978b11e6fdec644be07c936ef3e4111d342dbeda4e0c"
+      "bytes": 36198,
+      "sha256": "d56be4c9839f61084f1f5296b803b4e050cd536d20308ca36875cadbc956ff69"
     }
-  ]
+  ],
+  "journal_submitted_on": "2026-12-04",
+  "journal_status": "Submitted to Synthese; not accepted or independently peer reviewed",
+  "submission_status_updated_on": "2026-12-04"
 }
