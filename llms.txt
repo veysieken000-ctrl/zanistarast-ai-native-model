@@ -212,3 +212,21 @@ Publication, source and checksums: https://veysieken000-ctrl.github.io/zanistara
 - Reading pages: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v02/en.html and https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v02/ku.html
 - Catalogue: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v02/MACHINE-READABLE.json
 - CC BY 4.0. AI-assisted; no independent peer review or journal acceptance implied. Translation v02-ku-t01: human final acceptance not recorded; no separate DOI. Public presence does not imply model training.
+
+
+# VARLIK-TARIHI-01 v08 — Dependence, Chronology, and Responsibility in a History of Being
+Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
+Original English source DOI: https://doi.org/10.5281/zenodo.24833498
+Licence: CC BY 4.0
+Status: Author preprint submitted to Theoria, not accepted or independently peer reviewed.
+English complete text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN.md
+English full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-fulltext.json
+English JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-scholarlyarticle.jsonld
+English HTML with native MathML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/en.html
+Kurmancî translation: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/ku.md
+Kurmancî full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/fulltext-ku.json
+Kurmancî JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/ku.jsonld
+Kurmancî HTML with native MathML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/ku.html
+Translation v08-ku-t01 is AI-assisted; final human translation acceptance not recorded. It has no separate DOI and is not deposited in Zenodo. Cite the original DOI only as its source.
+Complete texts in both languages: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json
+No guaranteed indexing, AI ingestion, model adoption or empirical validation is implied.

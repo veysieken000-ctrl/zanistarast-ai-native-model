@@ -1,0 +1,62 @@
+{
+  "schema": "zanistarast.original-english-preprint-metadata.v1",
+  "article_id": "VARLIK-TARIHI-01",
+  "version": "v08",
+  "public_presentation": "zenodo-en-z01",
+  "title": "Dependence, Chronology, and Responsibility in a History of Being",
+  "language": "en",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "given_name": "Veysi",
+    "family_name": "yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826",
+    "affiliation": "Independent Researcher, Amed, Kürdistan"
+  },
+  "doi": "10.5281/zenodo.24833498",
+  "doi_url": "https://doi.org/10.5281/zenodo.24833498",
+  "doi_state_at_packaging": "RESERVED_IN_UNPUBLISHED_DRAFT",
+  "planned_publication_date": "2026-12-04",
+  "resource_type": "preprint",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "journal_submission": {
+    "journal": "Theoria",
+    "submitted_on": "2026-12-04",
+    "manuscript_number": "THEO-26-00360",
+    "last_observed_status": "In Screening",
+    "journal_acceptance_claimed": false,
+    "peer_review_completed_claimed": false
+  },
+  "abstract": "An account of what a form of organisation depends on can guide historical inquiry while leaving its date of appearance open. This article examines the bridge from ontological dependence to chronology in the Hebûn–Zanabûn account of creation, continuity and responsibility. It distinguishes ongoing support, completed preparation, actual occurrence and surviving evidence. A set-inclusion proof gives a weak order of beginnings under explicit support and minimum assumptions; a matched-predecessor argument supplies a bounded date window without bounding the gap between the earliest occurrences of two types. The analysis then classifies temporal compatibility as excluded, possible or robust over a stated joint uncertainty set and derives exact conditions for rectangular date ranges. A constructed multi-episode history separates a predecessor in every admissible history from one predecessor that works across all histories. These results are applied to the evidential structure of physical, biological and institutional examples. Temporal compatibility remains distinct from a mechanism and from responsibility for harm. The resulting contribution is a conditional method for linking dependence, chronology and accountable historical interpretation; it supplies neither new field dates nor a universal law of historical succession.",
+  "keywords": [
+    "Hebûn",
+    "Zanabûn",
+    "ontological dependence",
+    "chronology",
+    "historical evidence",
+    "responsibility"
+  ],
+  "AI_assistance": "ChatGPT and Codex (OpenAI) assisted source comparison, conceptual analysis, bilingual drafting, formal checks and preparation of the reading documents. This included drafting and developing the written arguments and formal analyses, beyond spelling or grammar correction. The tools are not authors, and their assistance is not independent external peer review. The numerical examples are constructed; no new field observations, experimental measurements or historical date estimates were obtained. The existing research and AI disclosure is retained in section 5.3.",
+  "funding": "No external funding declared",
+  "competing_interests": "None declared",
+  "empirical_data": "No new empirical data; constructed numerical examples and conditional proofs.",
+  "related_distinct_work": {
+    "title": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
+    "article_id": "L2-VARLIK",
+    "version": "v07",
+    "doi": "10.5281/zenodo.24814351",
+    "relation": "Related distinct paper in the same research programme, not another version of this article."
+  },
+  "original_language_only": true,
+  "translation_included": false,
+  "translation_doi": null,
+  "source_main_sha256": "2252d6edac2aebe83d5f4491dd785df41c7feb0a2ae15995473db57457bb249e",
+  "original_source_md_sha256": "e93dbfbfb203f4eb3f273a20d6d9861a53fa58eed4dfa61ebc8a9be931f0a6a5",
+  "scientific_source_content_preserved": true,
+  "native_math_objects": 109,
+  "tables": 5,
+  "author_supplied_ideas_and_original_manuscripts": true,
+  "AI_tools_are_authors": false
+}

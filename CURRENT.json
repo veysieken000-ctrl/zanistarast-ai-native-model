@@ -19,7 +19,8 @@
       "L2-K03",
       "Y03-KULTUR-DEGER-01",
       "Y03-GECIS-01",
-      "L2-VARLIK"
+      "L2-VARLIK",
+      "VARLIK-TARIHI-01"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -81,7 +82,18 @@
     "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-fulltext.json",
     "publications/L2-VARLIK/v07/fulltext-ku.json",
     "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-scholarlyarticle.jsonld",
-    "publications/L2-VARLIK/v07/ku.jsonld"
+    "publications/L2-VARLIK/v07/ku.jsonld",
+    "publications/VARLIK-TARIHI-01/v08/README.md",
+    "publications/VARLIK-TARIHI-01/v08/index.html",
+    "publications/VARLIK-TARIHI-01/v08/PUBLICATION.json",
+    "publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json",
+    "publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-fulltext.json",
+    "publications/VARLIK-TARIHI-01/v08/fulltext-ku.json",
+    "publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-scholarlyarticle.jsonld",
+    "publications/VARLIK-TARIHI-01/v08/ku.jsonld",
+    "publications/VARLIK-TARIHI-01/v08/en.html",
+    "publications/VARLIK-TARIHI-01/v08/ku.html",
+    "publications/VARLIK-TARIHI-01/v08/llms.txt"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -224,6 +236,24 @@
       "journal_target": "Synthese",
       "journal_finally_submitted": false,
       "release_sequence_exception": "Author instructed preprint sharing before completion of the journal draft."
+    },
+    {
+      "article_id": "VARLIK-TARIHI-01",
+      "version": "v08",
+      "title": "Dependence, Chronology, and Responsibility in a History of Being",
+      "doi": "10.5281/zenodo.24833498",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/VARLIK-TARIHI-01/v08/PUBLICATION.json",
+      "reading_page": "publications/VARLIK-TARIHI-01/v08/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v08-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json",
+      "journal_target": "Theoria",
+      "journal_finally_submitted": true,
+      "journal_accepted": false
     }
   ]
 }

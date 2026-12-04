@@ -1,0 +1,84 @@
+{
+  "article_id": "VARLIK-TARIHI-01",
+  "source_version": "v08",
+  "title": "Dependence, Chronology, and Responsibility in a History of Being",
+  "source_record": "https://zenodo.org/records/24833498",
+  "original_seven_files_identical_to_published_Zenodo_bytes": true,
+  "original_files": [
+    {
+      "name": "VARLIK-TARIHI-01-v08-EN-fulltext.json",
+      "bytes": 205674,
+      "md5": "9896b6e98d5c5f9b6040ba446ea2d761",
+      "sha256": "de366c176615e881fac9b32daac061352819cc11485edf6f8b963b29fc2d2a0b",
+      "git_blob": "81c7c04d57809757f7de3fea720662f92e001abc"
+    },
+    {
+      "name": "VARLIK-TARIHI-01-v08-EN-metadata.json",
+      "bytes": 4160,
+      "md5": "6f749e7e4649970e07c7a75f7c13e450",
+      "sha256": "fc7060e4d5d491a5c5738c737f63acd986c1485446a5beefc33c15e36b2b6e5c",
+      "git_blob": "d54620249160e4012176fc350a70f784e54b2f8c"
+    },
+    {
+      "name": "VARLIK-TARIHI-01-v08-EN-README.md",
+      "bytes": 2007,
+      "md5": "b3fa89ba3077e17679338cb7f31c3b09",
+      "sha256": "4be404a512d5b0f26d20ddc46807d9b80ecafcfd1dc29a9e31807622d5198030",
+      "git_blob": "587dfa91e8dac4adaa8e262dbbb0856e6475cf53"
+    },
+    {
+      "name": "VARLIK-TARIHI-01-v08-EN-scholarlyarticle.jsonld",
+      "bytes": 58255,
+      "md5": "5e5f6e117eb53437c3f18e6eb202e0cf",
+      "sha256": "078b442544efd64d8258823c2198790dace05ead38f7217de2a0ca8f466cbaa8",
+      "git_blob": "7c081c87263db9b97a93a3c8b6fb535c8f03a013"
+    },
+    {
+      "name": "VARLIK-TARIHI-01-v08-EN.docx",
+      "bytes": 37568,
+      "md5": "2d3224ff4005033ea419731dcff35e17",
+      "sha256": "0a47a59b418936b6d64a582b14911b080d2d891ad49f0bb84b00a06c046f2491",
+      "git_blob": "a943058332457c8ced33e70d43a2908d25f0cd2b"
+    },
+    {
+      "name": "VARLIK-TARIHI-01-v08-EN.md",
+      "bytes": 55274,
+      "md5": "500eff32f4e74a0e078a5fd4fed58f8c",
+      "sha256": "bf9846e7693bc03879fb3ca231ddb6e3931ddd91fbdb8a1424f2134a6acd9afc",
+      "git_blob": "f7cc85399bb6f1deff111244b77f2231cc5ae000"
+    },
+    {
+      "name": "VARLIK-TARIHI-01-v08-EN.pdf",
+      "bytes": 318389,
+      "md5": "81c235e45b63fe5abd4aa5f1d8b4dd63",
+      "sha256": "725a071def65e6f8000dbf98229df391a0c95c7c5a1e09227366ddb7743d267a",
+      "git_blob": "4ab1cca7c1b0ddfc776e107217402f3ebfb713ca"
+    }
+  ],
+  "translation_checks": {
+    "article_id": "VARLIK-TARIHI-01",
+    "source_version": "v08",
+    "translation_version": "v08-ku-t01",
+    "source_blocks": 140,
+    "translation_blocks": 140,
+    "source_block_coverage_complete": true,
+    "all_109_inline_and_display_mathematical_expressions_unchanged": true,
+    "tables": 5,
+    "table_rows_and_columns_preserved": true,
+    "all_13_bibliography_records_copied_verbatim": true,
+    "translation_language": "kmr",
+    "translation_AI_assisted": true,
+    "final_human_translation_acceptance": "NOT_RECORDED",
+    "translation_has_own_doi": false,
+    "translation_in_Zenodo": false,
+    "source_doi": "10.5281/zenodo.24833498",
+    "source_Markdown_SHA256": "bf9846e7693bc03879fb3ca231ddb6e3931ddd91fbdb8a1424f2134a6acd9afc",
+    "translation_Markdown_SHA256": "7ffe6b0c04733b99baaf3cd0c4501cb27c6d540cdceaaccce0e1344ad7ad62cb"
+  },
+  "English_PDF_pages": 31,
+  "native_math_objects_in_English_DOCX": 109,
+  "native_MathML_expressions_in_each_reading_page": 109,
+  "tables_in_each_language": 5,
+  "scientific_content_rewritten": false,
+  "translations_are_not_Zenodo_files": true
+}

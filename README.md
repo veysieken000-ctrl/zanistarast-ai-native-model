@@ -130,3 +130,12 @@ Eski lisanslar kendi özgün kapsamlarıyla arşivde korunur. Yeni makale, kod v
 
 
 
+
+
+## VARLIK-TARIHI-01 v08 — Dependence, Chronology, and Responsibility in a History of Being
+
+Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.org/10.5281/zenodo.24833498) · CC BY 4.0. Author preprint submitted to Theoria; no journal acceptance or independent external peer-review outcome is claimed.
+
+[English full article](publications/VARLIK-TARIHI-01/v08/en.html) · [Kurmancî full translation](publications/VARLIK-TARIHI-01/v08/ku.html) · [Complete machine-readable texts](publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json) · [Publication metadata](publications/VARLIK-TARIHI-01/v08/PUBLICATION.json).
+
+Kurmancî v08-ku-t01 is an AI-assisted, separately labelled translation; final human translation acceptance is not recorded. It has no separate DOI or Zenodo upload. Both languages retain five tables, 109 mathematical expressions and the bibliography.

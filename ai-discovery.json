@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.ai-discovery.v2",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-04",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -16,7 +16,8 @@
       "Y03-KOTULUK-01",
       "Y03-MABUN-FIN-01",
       "H04",
-      "L2-K03"
+      "L2-K03",
+      "VARLIK-TARIHI-01"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -40,7 +41,18 @@
     "publications/L2-K03/v09/fulltext-en.json",
     "publications/L2-K03/v09/fulltext-ku.json",
     "publications/L2-K03/v09/en.jsonld",
-    "publications/L2-K03/v09/ku.jsonld"
+    "publications/L2-K03/v09/ku.jsonld",
+    "publications/VARLIK-TARIHI-01/v08/README.md",
+    "publications/VARLIK-TARIHI-01/v08/index.html",
+    "publications/VARLIK-TARIHI-01/v08/PUBLICATION.json",
+    "publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json",
+    "publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-fulltext.json",
+    "publications/VARLIK-TARIHI-01/v08/fulltext-ku.json",
+    "publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-scholarlyarticle.jsonld",
+    "publications/VARLIK-TARIHI-01/v08/ku.jsonld",
+    "publications/VARLIK-TARIHI-01/v08/en.html",
+    "publications/VARLIK-TARIHI-01/v08/ku.html",
+    "publications/VARLIK-TARIHI-01/v08/llms.txt"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -107,6 +119,24 @@
       ],
       "kurmanci_translation": "v09-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
       "machine_readable": "publications/L2-K03/v09/MACHINE-READABLE.json"
+    },
+    {
+      "article_id": "VARLIK-TARIHI-01",
+      "version": "v08",
+      "title": "Dependence, Chronology, and Responsibility in a History of Being",
+      "doi": "10.5281/zenodo.24833498",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/VARLIK-TARIHI-01/v08/PUBLICATION.json",
+      "reading_page": "publications/VARLIK-TARIHI-01/v08/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v08-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json",
+      "journal_target": "Theoria",
+      "journal_finally_submitted": true,
+      "journal_accepted": false
     }
   ]
 }

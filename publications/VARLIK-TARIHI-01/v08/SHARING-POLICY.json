@@ -1,0 +1,39 @@
+{
+  "checked_on": "2026-12-04",
+  "work": "VARLIK-TARIHI-01 v08 — Dependence, Chronology, and Responsibility in a History of Being",
+  "version_shared": "Author submitted preprint, not accepted manuscript or Wiley Version of Record",
+  "author_retains_copyright": true,
+  "existing_original_licence": "CC BY 4.0",
+  "copyright_transfer_agreement_signed": false,
+  "destinations": {
+    "GitHub_showcase_and_GitHub_Pages": "Author-controlled personal research website/repository; non-paywalled author preprint",
+    "Medium": "Author personal blog; non-paywalled, clearly labelled preprint and translation"
+  },
+  "primary_sources": [
+    {
+      "url": "https://authors.wiley.com/asset/Article-Sharing-Guidelines.pdf",
+      "finding": "The submitted-version column permits sharing at any time on a personal website, blog and social media."
+    },
+    {
+      "url": "https://authors.wiley.com/author-resources/Journal-Authors/Promotion/article-sharing-policy.html",
+      "finding": "Submitted author versions can be shared at any time on personal websites; journal-specific editorial policies remain relevant."
+    },
+    {
+      "url": "https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html",
+      "finding": "Wiley considers CC BY preprints and asks authors to retain copyright and link later journal publications."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/page/journal/17552567/homepage/forauthors.html",
+      "finding": "Exclusive simultaneous journal submission condition; final CTA/ELA occurs after acceptance. This deposit/distribution is labelled preprint and translation, not a second journal submission."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "finding": "The source licence permits attributed reproduction and adaptation, including translations."
+    }
+  ],
+  "classification_is_inference": true,
+  "classification_note": "GitHub is used as the author-controlled public research showcase and static personal website; Medium is used as the author blog. Neither use is represented as Wiley publication or a separate journal submission. Translation rights derive from the retained author copyright and CC BY source licence. No individual written editor approval is claimed.",
+  "translation_is_separately_labelled": true,
+  "translation_own_DOI": null,
+  "funding_or_payment_commitment": false
+}
