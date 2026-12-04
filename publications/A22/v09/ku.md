@@ -1,0 +1,302 @@
+# Rolên Civakî û Berpirsiyariya Ji Bo Operasyoneke Diyarkirî
+
+**Veysi yê MALA SAF**
+
+Lêkolînerê serbixwe, Diyarbakır, Türkiye
+
+ORCID: https://orcid.org/0009-0000-8560-6826
+
+Wergera Kurmancî v09-ku-t01 ya pêşçapa nivîskar a Îngilîzî v09, 5 Kanûna Pêşîn 2026. Metna resen di 4 Kanûna Pêşîn 2026 de ji Journal of Social Philosophy re hatiye şandin; dergiyê ew qebûl nekiriye û encameke hakemtiya serbixwe ya derveyî nayê îdiakirin.
+
+Ev werger bi alîkariya ChatGPT/Codex (OpenAI) hatiye amadekirin. Alîkariya AI di pêşxistina argûmanan û kontrolên metna çavkanî de jî hatiye bikaranîn; AI ne nivîskar e û kontrola wê ne hakemtiya serbixwe ye. Qebûla dawî ya mirovî ya vê wergerê **nehatiye tomarkirin**. Nasnameya DOI ya jêrê tenê ya metna çavkanî ye; ev werger ne di Zenodo de ye û DOI ya wê ya taybet tune ye.
+
+DOI ya çavkanî: https://doi.org/10.5281/zenodo.24846757
+
+© 2026 Veysi yê MALA SAF. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+## Kurte
+
+Roleke civakî kengê dibe bingehê berpirsiyariya ji bo operasyoneke taybet, û kîjan têkçûn hîn dikarin li saziyê bên barkirin? Ev gotara têgehî ravekirina Zanistarast a kesê yekgirtî bi cudahiyên di nav armanca erkê, peywireke derbasdar, desthilat, amûrên ku dikarin bên bikaranîn, kiryar û barkirina berpirsiyariyê de pêş dixe. Şeş berawirdên mîrasmayî, sê dîrokên sererastkirinê û şeş dîrokên devrkirinê cudahiya di nav erkdayîna derbasdar û kontrola pratîk a di wextê de de diparêzin. Mînakeke din a du operasyonan nîşan dide ku beşdariyên ku bi tena serê xwe pêkan in dikarin plansaziyeke demê ya bi hev re pêkan nebin. Rêyeke pêkanî ya vekolînê dikare vebijêrkeke hevbeş vegerîne, heke veguhastina peyamê, biryar û dabînkirina çavkaniyê di wextê de biqedin. Erkdayîna nenas û çavkaniyên nenas delîlên cuda dixwazin, û dabînkirina paşê peywir û derfetên berê dihêle ji bo tomara wan a cuda. Modeleke dawîdar a jimareyên tam 11,520 konfigurasyonên plansaziya demê yên bi şert danîn li hember jimartina serbixwe kontrol dike. Encam ne sûcdariyê, ne kirdehiya exlaqî ya saziyê û ne jî cezayeke destûrdayî hesab dike. Berawird bi teoriya rolê, çalakiya hevkariyê ya hevbeş, berpirsiyariya rêxistinî û lêkolîna çavdêrî ya hilbijartî re pêşan dide ku ew encamên din kîjan pêşferzan dixwazin. Beşdariya gotarê ravekirineke devrkirinê, hevrêzkirinê û sererastkirinê ye ku li operasyona taybet hestiyar e, kirdehiya kesane diparêze û peywirên piştgiriya saziyê vedike ji bo kontrolê.
+
+**Peyvên sereke:** rola civakî, sêwirana erkê, gihîştinbarî, desthilat, berpirsiyarî, dabeşkirina kar.
+
+## 1. Destpêk û pirsa lêkolînê
+
+Pêdiviya bi materyalên hînkirinê yên gihîştinbar dikare damezrandina erkekê rewa bike. Ew pirsên din li ser wê yekê dihêle vekirî ka kî dikare materyalan amade bike, kî dikare lêçûnan pejirîne û kî dikare piştrast bike ku xwendekar dikare encamê bi kar bîne. Heke radestkirin têk biçe, kesê ku pirsgirêk dîtiye û rapor kiriye dibe ku tu desthilata destûrdayîna sererastkirinê tune bûbe. Di heman demê de, ew kes dibe ku bi temamî rastiya raporê di bin kontrola xwe de girtibe.
+
+Ev gotar dipirse ka çi erkeke civakî ya rewakirî bi peywir û berpirsiyariya kesekî taybet a operasyonekê ve girêdide. Yekeya nirxandinê kes, erk, operasyon û dem e. Operasyon kiryar an biryareke sînordar a di nav erkekê de ye, wekî raporkirina kêmasiyekê, pejirandina daxwazekê an dayîna derseke diyarkirî. Kesek dikare di heman demê de xwendekar, mamoste, xwedîkarê lênêrînê û endamê meclîsê be. Divê sedemên ku ji bo operasyonekê derbasdar in di têkiliya ku ew tê de rû dide de bên bicihkirin.
+
+A21 dipirse kîjan hawîrdor û piştgirî derfetên bikaranînbar didin kesekî. A22 ji wê pirsê ber bi sêwirandin û dabeşkirina erkan ve diçe. A10 û A11 rolên saziyî, paşveagahî û îtirazê ji hev vediqetînin. A13 ravekirina yekgirtî ya mirovî dide. Analîzên niha yên A08, A18, A19 û A20 bi rêzê berpirsiyarî, derbasdarî û şarezayî, bersivên rewakirî û lihevhatina pêkan a hevbeş ji hev vediqetînin. A22 van cudahiyan li dabeşkirina karê civakî bi kar tîne. Bi hev re ew pirseke derbarê kiryareke taybet de derdixin: kîjan peywir derbasdar bû, bi rastî çi pêkan bû, û kîjan beşa operasyonê di bin kontrola kesê de bû? (Zanistarast Academic Corpus 2026, A10, A11, A13 and A21).
+
+## 2. Rêbaz û argûman
+
+### 2.1 Çavkaniyên damezrîner û fonksiyonên cuda
+
+Metna civakî ya vekirî ya hilbijartî kapasîteyên fizîkî, biyolojîk û hişî, jiyana hevbeş, pêdiviyên maddî û manewî, û têkiliya saziyan bi perwerde, tenduristî û qadên din re nîqaş dike. Core 08 têkiliya di nav kesê yekgirtî û çalakiyên cudakirî de berfireh dike. Ji nû ve avakirin her duyan wekî çavkaniyên damezrîner ên bi hev ve girêdayî dixwîne. Ew ravekirina wan a pêdivî û saziyan ji bo çarçoveya sêwirana erkê bi kar tîne û bi cuda dipirse ka kîjan delîl guncanbûna roleke rastîn destnîşan dike (Eken n.d.-a, P65–73, P107–109, P115–119, P137 and P139) (Eken n.d.-b, §§9, 11–12 and 15).
+
+Di ravekirina niha ya damezrîner de Ehad Yekê nehatî-afirandin e. Mirov Yekekî afirandî û yekgirtî ye û di têkiliya bi Ehad re kirdeya duyemîn a zanînê ye. Qatên fizîkî, biyolojîk, hişî û ruhî, exlaqa fıtrî û exlaqa îradî yên heman kesê ne. Öz, hest û aqil di pêkanîna darizandina îradî de beşdar in. *Komel* li tevahiyekê vedigere ku bi têkiliyên di nav Yekên ji hev cihê de pêk hatiye. Di hawîrdoreke civakî de ew têkilî dikarin hînkirin, lênêrîn, hilberîn û rêvebirinê bigirin nav xwe. Dibe ku mamosteyek hewcedarê piştgiriya fizîkî be, û xebatkarê lênêrînê jî aqil û darizandinê bi kar tîne. Ji ber vê yekê fonksiyonên cuda şertên kar ên cuda dixwazin, dema ku pêdivî û qîmeta kesê tevahî di ber çavan de tên girtin (Eken 2026b, 2026d and 2026f) H01 v08 §2.2 (Source R025) · H04 v10 §2.2 (Source R034).
+
+Analojiya avhewayê ya damezrîner balê dikêşe ser hawîrdoreke guncan. Li vir guncanbûn têkiliyeke di nav erk, kes û şertên kar de ye. Tesnîfên dîrokî yên koman ên di çavkaniya vekirî de di tomara çavkanî de tên parastin. Darizandinên li ser kapasîte an jêhatîbûnê delîlên derbarê kes û operasyona taybet de dixwazin. Cudahiya niha ya di nav exlaqa fıtrî û îradî de vê ji nû ve avakirinê bi rê ve dibe. Di zelalkirina 28 Cotmehê de, darizandina îradî ya xelet dikare di dema jiyanê de exlaqa fıtrî ya mirov xera bike. Nirxandina gihîştinê an pêdiviyên piştgiriyê yên kesekî lêkolîneke cuda ji barkirina xeletiyê ye (Eken n.d.-a, P108–109 and P119) (Eken 2026f) (Zanistarast Academic Corpus 2026, A21 §2).
+
+### 2.2 Avakirina erkekê û erkdayîna wê
+
+Sêwirana erkê bi sûdwergir, pêdivî, armanc û operasyona ku dikare wê pêk bîne dest pê dike. Pêşferza normatîf ew e ku divê erk xizmeta van pêdiviyan bikin û di heman demê de pêşketin û qîmeta kesê biparêzin. Biryara din a dayîna erkekê bingehên derbarê şarezayî, perwerdekirin, piştgirî, dem, tercîh û çavkaniya peywirê de dixwaze. Ev pêşniyareke edîtoryal e ji bo sepandina ravekirina çavkanî li erkdayînan (Zanistarast Academic Corpus 2026, A22 v02 §3 and CY-23).
+
+Qadên tomarê, berawirdên mînakî û pêvajoya vekolînê pêşniyareke edîtoryal a bi alîkariya AI ne. Metnên damezrîner pêşferzên li jor diyarkirî didin û tomara çavkaniyan destnîşan dike ku kîjan îdiayên din şîrove ne.
+
+Şarezayî ji bo operasyona taybet e. Heke nirxandinek forma pêşkêşkirinê ya ku kes nikare bigihîje wê bi kar bîne, encam dikare gihîştina wê formê bipîve. Testeke li erkê têkildar derfetekê dixwaze ku zanîn an jêhatîbûna pêwîst were nîşandan. Testeke gihîştinbar hîn dikare kêmasiyeke rastîn nîşan bide û bibe sedemê perwerdekirinê an guherandina erkdayînê.
+
+Sozdariyeke pîşeyî dikare bi lihevkirinê peywirekê biafirîne. Lênêrîn, têkiliyên malbatî û mafên kesên din dikarin li ser bingehên din peywiran derxin holê. Lêkolîn peywira taybet û şertên derbasbûna wê destnîşan dike. Pêşferza pêdiviyan a Mabûn piştgiriya bingehîn bi pêdiviyên kesê ve girêdide, lê nirxandina beşdariyê agahiyên derbarê kapasîte û derfetên rastîn de dixwaze. Hînkirin, lênêrîn û veguhastina ezmûnê di nav beşdariyên ji bo şertên hevbeş de tên jimartin (Eken 2026e and 2026f) (Zanistarast Academic Corpus 2026, A21 §4.3).
+
+### 2.3 Tomarkirina bingehên berpirsiyariyê
+
+Tomara pêşniyarkirî sê beşên wê hene. Ya yekem erkdayîn û bingehên wê destnîşan dike. Ya duyem desthilat, gihîştin û kontrola ji bo operasyonê diyar dike. Ya sêyem pêkanîn û sedemên barkirina berpirsiyariyê tomar dike. Qadên jêrîn van cudahiyan di mînakekê de dikin mijara kontrolê.
+
+Tablo 1 qadên tomara berpirsiyariya taybet a erkê ya pêşniyarkirî rêz dike.
+
+**Tablo 1. Qadên tomara berpirsiyariya taybet a erkê**
+
+| Qad | Pirsa ji bo operasyonê |
+|---|---|
+| Hêviya rolê | Kî ji kesê çi dixwaze, di kîjan têkiliyê de û heta kengê? |
+| Peywira rewakirî | Kîjan norm an sozdarî daxwazê rewa dike û di bin kîjan şertan de? |
+| Derfeta pratîk û kontrol | Kîjan agahî, amûr, dem, piştgirî û vebijêrk bi rastî amade bûn û kes dikaribû kîjan kiryarê kontrol bike? |
+| Desthilat | Kes dikare di derbarê çi de biryar bide an çi bipejirîne, û kîjan kiryar biryarderê din dixwazin? |
+| Pêkanîn | Kîjan kiryar, nekirin, ragihandin an devrkirin bi delîlan hatiye piştgirîkirin? |
+| Berpirsiyarî | Kîjan bingeh peywir, zanîn û kontrolê bi kiryar û encamên wê yên pêşbînîkirinbar ve girêdidin? |
+
+Erkdayînek dikare peywira fêrbûna tiştê pêwîst, kontrolkirina tomarekê an raporkirina astengiyekê jî bigire nav xwe. Nirxandina nekirinekê sedemekê dixwaze ku çima ew gav peywir bû û delîlekê ku kes dikaribû wê gavê bavêje. Berevajî, şiyana veguhastina raporekê rengekî kontrolê yê cuda ji desthilata pejirandina çavkaniyekê dide kesê. Nexşeya rêxistinê dikare rêyeke agahiyê an têkiliya jêrdestiyê destnîşan bike. Divê desthilata biryareke girêder ji bo wê operasyonê were destnîşankirin (Eken 2026g) (Zanistarast Academic Corpus 2026, A10, A11 and CY-23).
+
+Mînakên xeyalî rolek an encamek sabît dihêlin û şertekî girîng a ji bo yek ji van derxistinan diguherînin. Armanca wan ew e ku test bikin ka piştî diyarkirina operasyon û şertên wê, heman etîket an encam dikare piştgiriya nirxandinên cuda bike yan na.
+
+Berawirda din a erkdayînê ji bo her heyama kar operasyon û versiyona peywirê diparêze. Ew bingehên barkirina paşverû bi cuda ji şertên erkeke ku ji nû ve çavkanî ji bo wê hatine dabînkirin test dike. Dîrokên wê yên zêde sepandinên avakirî yên cudahiyên niha yên gihîştin û çareseriyê ne. Piştre berawirda devrkirinê weşandina nehatî-pêkanîn sabît dihêle û erkdayîn û pencereya weşandina pêkan a kirdeyê bi cuda diguherîne.
+
+### 2.4 Peywir, kiryar û operasyona saziyê ya xwe
+
+Ji bo her nirxandinê u = (kes, operasyon, versiyona peywirê, pencereya biryarê) biparêze. Bila D peywireke derbasdar nîşan bide; K zanîna têkildar an peywireke lêkolînê ya bi cuda rewakirî û pêkan; A desthilata ji bo kiryara diyarkirî; F derfetek ku dikare were bikaranîn; X tevgera ku bi rastî delîl jê re heye; û C beşdariya sedemî ya hatî îdiakirin. Tomareke agahiyê dikare yek ji van pêşniyaran piştgirî bike û yên din vekirî bihêle. Navê rolekê rêzikeke derxistinê ji D ber bi K, A, F, X an C ve nade. Desthilat ji bo kiryarên ku destûrekê dixwazin pêwîst e; çêkirina raporeke rast dikare di bin kontrola kesekî de be bêyî desthilata budçeyê.
+
+Dîtineke berendîtir a nepêkanîna sûcdarane standardeke parastî ya berpirsiyariyê dixwaze ku peywireke rewakirî, zanîna têkildar, kontrol û nekirinê bi hev ve girêbide, û peywirên hevrik û hincetên lêborînê jî lêkolîn bike. Ev gotar van wekî pêşferzên mînakên xwe digire. Ew ne her tunebûna vebijêrkekê wekî hinceta giştî ya bêgunehiyê digire, ne jî her vebijêrka pêkan wekî delîla xeletiyê. Wekî A08 diyar dike, hilbijartinên îradî yên berê û peywirên lêkolînê di pencereyên xwe de dikarin bên nirxandin. Berpirsiyariya encamê bi ser de ravekirineke sedemî ya li beşdariya hatî îdiakirin guncan dixwaze; binpêkirina peywira raporkirinê dikare were destnîşankirin, heta dema ku tedbîreke din a ewlehiyê rê li zirarê girtibe.
+
+Sazî dikare operasyonên xwe yên taybet hebin: sêwirandina erkdayînê, amadekirina piştgiriyê, kontrolkirina girêdayîbûnan, wergirtina îtirazan û pêkanîna çareseriyekê. Di bin peywireke dabînkirinê ya diyarkirî de, delîla ku çavkaniyeke pêwîst hatiye girtin dikare berî diyarkirina sûcdariya kesane nepêkanîna saziyê destnîşan bike. Barkirina kirdehiya exlaqî an berpirsiyariya qanûnî li rêxistinê pêşferzên din ên derbarê avahiya biryardayîna wê û standarda derbasdar de dixwaze. Ne têkçûna saziyê û ne jî hinceta kesekî hemû beşdarên din bi heman astê berpirsiyar dike (A08 v08 §§3.2, 5.2; A18 v07 §§1, 10; A19 v08 §4.4).
+
+### 2.5 Dîrokên lihevhatî û planeke hevbeş
+
+Ji bo her dîroka bê-nakokî h, bila Fᵢ(h) destpêkên pêkan ên operasyona i be û çavkanî, destûr, pêşevan û dema dawî ya wê ya rastîn biparêze. Planeke hevbeş tenê wê demê endamê J(h) ye ku destpêkên wê her şerta herêmî û sînorên çavkaniyên hevbeş û girêdayîbûnan pêk bînin. Hebûna destpêkekê ji bo her operasyonê bi tena xwe planeke lihevhatî nade. Dema ku delîl çend dîrokên H bihêlin, îdiayek destnîşankirî ye heke di hemû dîrokên lihevhatî de rast be, astengkirî ye heke di hemûyan de xelet be, û di rewşên din de vekirî ye. H ya vala an di nav xwe de nakok tê nîşankirin ji bo tamîrkirinê; ew serkeftineke giştî nade. Vebijêrkên bi hev ve girêdayî di heman dîrokê de bi hev re dimînin.
+
+Dîtineke paşverû ku di her dîrokê de planeke serkeftî heye, ne pêdivî ye hilbijartineke ku berî cudakirina dîrokan dikare were bikaranîn destnîşan bike. Biryara di wê demê de kiryareke hevbeş an siyaseta şertî ya destûrdayî li gorî agahiyên ku di wê demê de bi rastî hebûn dixwaze. Ev cudahiya çendkeran ji analîza plansaziyê ya corpusê, di nav de A20, hatiye mîras; li vir ne teoremeke giştî ya nû ye. Mînakên jêrîn dema plansaziyeke diyarkirî tê bikaranîn dîrokên çavkaniyan ên zanînbar pêşferz dikin. Ew zanîna ku tenê vekolerê paşê dizane nadin kirdeyê (A20 v07 §§2.2, 3.2–3.3).
+
+## 3. Encam
+
+Saziyeke perwerdeyî ya xeyalî bifikirin. Ji bo hînkirin, amadekirina materyalên gihîştinbar, pejirandina lêçûnan û hevrêzkirina radestkirinê erkên wê yên cuda hene. Heman kes dikare çend erkan bigire ser xwe. Ji bo her berawirdê nirxandin li ser operasyona navborî di dema ku divê bê pêkanîn de ye.
+
+Tablo 2 şeş berawirdên di saziya perwerdeyî ya xeyalî de pêşkêş dike.
+
+**Tablo 2. Şeş berawirdên avakirî yên di saziyeke xeyalî de**
+
+| Mînak | Berawirda kontrolkirî | Tişta ku tomar dikare destnîşan bike |
+|---|---|---|
+| C1. Pêdivî û erkdayîn | Xwendekarek hewcedarê derseke gihîştinbar e. Di her du versiyonan de xebatkarekî jêhatî amade ye. Di yekê de tenê post û sernav hatine tomarkirin. Di ya din de erkdayîneke derbasdar diyar dike ka kî divê dersê bide, kengê û di bin kîjan şertan de. | Pêdivî di her du versiyonan de plansazkirina dersê rewa dike. Tomara duyem bingehên peywireke taybet dide. |
+| C2. Gihîştin û şarezayî | Ji mamosteyekî kor ê xwedî heman zanîna babetê tê xwestin ku heman materyalê hîn bike. Versiyona yekem belgeyeke tenê dîtbar ku mamoste nikare bi kar bîne dide. Ya duyem forma hevqîmet dide ku mamoste dikare bi kar bîne û jê ders bide. | Versiyona yekem astengiyeke ji bo vê erkê destnîşan dike. Ya duyem nîşandana şarezayiya têkildarî erkê dike pêkan. Dabînkirin û hînkirin bi cuda dikarin bên vekolîn. |
+| C3. Raporkirin û desthilata budçeyê | Divê karmendek rapor bike ka materyal dikare were bikaranîn yan na. Di her du versiyonan de desteyek budçeyê kontrol dike. Karmend di yekê de têkçûna gihîştinê bi rastî rapor dike û di ya din de bi zanebûn gihîştina serkeftî rapor dike. | Peywir û agahiyên ji bo raporeke rast bingehê nirxandina ragihandina karmend in. Bersiv û biryara desteyê delîlên xwe dixwazin. |
+| C4. Vekolîn û delîlên serbixwe | Sê endam tomareke rewşê ya hevbeş îmze dikin. Di yekê de hemû pişta xwe bi heman qeyda radestkirinê ya xelet ve girêdidin. Di ya din de budçe, guncanbûna teknîkî û gihîştina rastîn a xwendekar her yek bi delîla guncan a wê pirsê tên lêkolînkirin. | Versiyona yekem sê pejirandinên îdiayeke yekane û rêçeke delîlî ya yekane destnîşan dike. Ya duyem kontrolkirina îdiayên cuda dike pêkan, di nav de ka materyala radestkirî bikaranînbar bû yan na. |
+| C5. Bernameyên demê yên nakok | Hînkirin û lênêrîn dikevin heman demê. Versiyonek tu cîgirê pêkan nade mamoste. Di ya din de dikare di wextê de cîgirek were xwestin û mamoste ji rêyê tê agahdarkirin. | Her du versiyon vekolîna bernameyê dixwazin. Di ya duyem de heke erkdayîn wê dixwaze, peywira daxwazkirina cîgiriyê jî dikare hebe. Her dîtina li ser wê gavê bi delîla zanîn, gihîştin û kiryara pêkanî ve girêdayî ye. |
+| C6. Hevrêzkirin û girêdayîbûn | Du tîm bi heman biryara çavkaniyê ve girêdayî ne. Versiyonek hevrêzkarekî bi gihîştina her du tomarên kar û bi desthilata daxwazkirina vekolînê diyar dike. Ya din heman sernavî dide hevrêzkar lê rêyeke bikaranînbar nade wî ji bo ragihandina girêdayîbûneke ji dest çûyî. | Versiyona yekem peywira şopandin û ragihandina kêmasiyê piştgirî dike. Ya duyem balê dikêşe ser sêwirana erka hevrêzkirinê û kesê ku rêya vekolînê kontrol dike. |
+
+C3 asta ku barkirinek dikare bê piştgirîkirin nîşan dide. Ji bo operasyona raporkirinê rastiyên girîng peywira raporkirinê, zanîna karmend a têkçûna gihîştinê û kontrola wî ya ragihandinê ne. Ragihandineke di wextê de û rast, di şertên diyarkirî de wê peywirê pêk tîne. Ragihandineke bi zanebûn nerast wê binpê dike. Ji bo operasyona budçeyê rastiyên girîng desthilata desteyê, tiştê ku gihîştiye wê, çavkaniyên ku kontrol kiriye û biryara dayî digirin nav xwe. Ka xwendekar materyala bikaranînbar wergirtiye yan na encameke din e ku delîlên xwe hene. Ev cudahî kiryarên sererastkirinê yên cuda destnîşan dikin heta dema ku encama yekser a xwendekar yek be.
+
+Berawird sê kêmasiyên dubare derdixin holê. Erkeke rewa dikare erkdayîneke bê-piştgirî hebe. Erkeke dayî dikare amûrên wê ne amade bin. Kesek dikare peywirekê pêk bîne dema ku operasyoneke girêdayî hîn nehatibe çareserkirin. Ji ber vê yekê tomar dikare sererastkirinê ber bi erkdayîn, şerta gihîştinê, ragihandineke nerast, biryar an devrkirinê ve bibe. Mînak van îmkanên mentiqî di bin şertên diyarkirî de destnîşan dikin.
+
+### 3.1 Berpirsiyarî di erkdayîneke sererastkirî de
+
+Yekeya A22 demê digire nav xwe, ji ber ku heman erk dikare di heyamekê de ji bo kesekî pêkan be û di heyameke din de negihîştinbar be. Ji ber vê yekê sererastkirineke paşê ya çavkaniyan an desthilatê bingehên erkdayîneke nû diguherîne. Ew bi paşverû kontrola kesê berê destnîşan nake. Analîza niha ya A21 kes, çalakî, hawîrdor û heyamê diyar dike; L3-01 encameke pêkanî ji derfeteke kontrolkirî vediqetîne û pencereyên berê yên ji dest çûyî diparêze. Berawirda jêrîn van cudahiyên mîrasmayî li barkirina ji bo operasyoneke kar disepîne A21 v07 §2.4 (Source R069) · L3-01 v06 §3.4 (Source R094).
+
+C3 berfireh bikin. Di saziyeke xeyalî de mamosteyek tê erkdarkirin ku di heyama w1 de derseke gihîştinbar bide. Karmendekî teknîkî tê erkdarkirin ku berî wê dersê kêmasiyekê rapor bike, û desteyek lêçûnan kontrol dike. Şert bikin ku mamoste nikare belgeya dabînkirî biguherîne an destûra kirînekê bide, lê karmend dikare raporeke bikaranînbar veguhêze. Erkdayîneke paşê w2 belgeyeke guncan û heyama hînkirinê ya pêwîst dabîn dike. Peywir û çavkanî yên versiyonên xwe yên diyarkirî ne.
+
+**Tablo 3. Sê tomarên erkdayîneke sererastkirî**
+
+| Dîrok | Delîla derbarê operasyonê de | Tişta ku dikare were barkirin |
+|---|---|---|
+| A. Astengiya heyama yekem a zanînbar | Tê zanîn ku ders di w1 de negihîştinbar e. Karmend wê bi rastî û di wextê de rapor dike. Di w2 de derfeteke dersê ya bikaranînbar tê kontrolkirin. | Peywira raporkirinê di bin pêşferzên xwe de hatiye pêkanîn. Dersa yekem hîn nehatî-pêkanîn dimîne; derfeta paşê destnîşan nake ku mamoste dikaribû dersa yekem bide. |
+| B. Tomara heyama yekem a winda | Rapora karmend tê parastin, lê tomareke têr tune ye li ser tiştê ku mamoste di w1 de dikaribû bi kar bîne. Di w2 de derfeteke dersê ya bikaranînbar tê kontrolkirin. | Derfeta paşê tê piştgirîkirin. Derfeta berê nenas dimîne; tenê ji windabûna tomarê ne xeletiya kesane û ne jî astengiyeke gihîştinê ya nîşandayî derdikeve. |
+| C. Pela rast, bernameya demê ya nelihevhatî | Ji bo w2 belgeyeke bikaranînbar tê radestkirin, lê delîl heye ku xebatkarê piştgiriyê yê pêwîst di dema dersê de li cihekî din peywirdar e. | Sererastkirina teknîkî tê piştgirîkirin. Plana dersê ya hevbeş a diyarkirî ji ber sozdariyeke cuda astengkirî ye; berpirsiyariya çareserkirina wê bi erkdayîn û desthilatên têkildar ve girêdayî ye. |
+
+Di A de, nepêkanîna dersa yekem nikare tenê bi nîşandana sernavê mamoste were barkirin. Di bin pêşferzên diyarkirî yên peywir, gihîştin û kontrolê de, operasyona raporkirinê û operasyona hînkirinê nirxandinên cuda hene. Ka desteyê peywireke din binpê kiriye yan na, bi wergirtina raporê, desthilat, çavkanî, vebijêrk û bersiva wê ve girêdayî ye. Kêmasiyeke saziyî ya zanînbar lêkolînê ber bi wan bingehan ve dibe. Ew bi tena xwe sûcdariya her kesî destnîşan nake.
+
+B rê li encamgîriya bilez a berevajî digire. Nirxanderek dikare bingehên xeletiyê nebe lê di heman demê de hîn hinceteke lêborînê ya li ser astengiyeke zanînbar jî destnîşan nekiribe. Lêkolîna bêtir dikare şerta gihîştinê ya berê çareser bike. Pêşniyara ku divê mamoste zelalkirin bixwesta jî peywir, zanîn û rêyeke pratîk a xwe di w1 de dixwaze. Peywireke ku ji bo w2 hatiye afirandin nikare were bikaranîn wekî ku ji berê ve operasyona yekem bi rê ve biribe.
+
+C nîşan dide ku çima hevrêzkirin karekî bingehîn e. Du erkdayînên ku her yek behsa xebatkarê piştgiriyê yê amade dikin dikarin ji bo heman dema rastîn hevrik bin. Divê tomara hevrêzkar xebatkar, sozdariyên bi ser hev ketî û bersiveke destûrdayî ya pêkan destnîşan bike. Cîgirek, rêyeke din a hînkirinê an derseke ku demê wê hatiye guherandin bingehên xwe dixwaze. Heke rêyek têk biçe û rêyeke din hîn nehatibe lêkolînkirin, îdiaya derfetê vekirî dimîne. Ne etîketên dubare yên çavkaniyê û ne jî pejirandina planekê dabînkirina hevbeş a rastîn destnîşan dike (Zanistarast Academic Corpus 2026, L5-01 v02 §5A).
+
+Dema ku rêya cîgiriyê tê kontrolkirin, tomar bikin ka ew kîjan operasyon û pencereyê pêk tîne. Mînak, delîla heman derfeta bikaranînbar a dersê di w2 de hem bi astengiya zanînbar a dîroka A re û hem jî bi şerta neçareserkirî ya heyama yekem a dîroka B re lihevhatî ye. Ji ber vê yekê tomara xizmeta paşê di her du rewşan de derfeta w2 piştgirî dike. Barkirin di w1 de hîn bi operasyon, biryar, gihîştin û kontrola berê ve girêdayî ye. Berawirda A03 ya postê cîgiriyê cudahiya di nav dawîbûna roleke resen û domandina fonksiyonekê bi rêyeke din de dide. A03 v07 §4.3 (Source R048).
+
+Ji ber vê yekê du tomar hene ku divê ji bo vekolînê bên parastin. Yek peywir, amûr û kiryara heyama berê, di nav de her nekirina bi delîl û dabînkirina nehatî-pêkanîn, diparêze. Ya din tomar dike ka erkdayîna sererastkirî niha çi dike pêkan û çi dixwaze. Delîla derfeta bikaranînbar a tomara duyem hînkirin, amadebûna xwendekar û encama fêrbûnê dihêle ji bo kontrolên wan ên taybet. Ev veqetandina sînordar dihêle sazî rolekê baştir bike bêyî ji nû ve nivîsandina dîroka wê an veguhastina her têkçûna pêvajoyê li ser kesê dawî yê navkirî di zincîrê de.
+
+### 3.2 Devrkirineke bi bandor û amûrên kirinê
+
+A21 rêya bikaranînbar a kesekî ji biryara wî ya bikaranîna wê vediqetîne û alîkariya destûrdayî ji desteserkirina hilbijartina kesê din cuda dike. Li vir pirs ew e ka piştî devrkirineke pêşniyarkirî kîjan kes peywirdarê operasyona kar a navborî ye û ka ew kes dikare wê pêk bîne yan na. Cudahiya A10 ya di nav encameke tomarkirî û desthilata kiryara bingehîn de jî derbasdar e. Bernameyeke demê ya hevbeş an belgeyeke bi nîşana «devrkirî» tenê beşek ji tomara pêwîst dide. A21 v07 §3.2 (Source R070) · A21 v07 §3.3 (Source R071) · A10 v07 §3.6 (Source R054)
+
+Peywirekê ji saziya perwerdeyî ya §3.1 bifikirin. Mamoste T di destpêkê de peywirdar e ku pakêta dersê ya gihîştinbar a versiyona $d_1$ heta dema 7 biweşîne. Mînak rêzikeke herêmî şert dike. Erkdayîn tenê wê demê derbasî cîgir S dibe ku S devrkirina destûrdayî ya wê operasyon û versiyonê heta dema 3, 3 jî tê de, bipejirîne. Pejirandineke ji bo versiyoneke din peywira T li cihê xwe dihêle. Di her dîroka pêkan de kesê peywirdarê weşandinê erkdayînê dizane. Dibe ku vekoler hîn tomara kîjan pejirandinê rû daye nebe. Her du xebatkar destûra giştî ya weşandinê hene. Gihîştina nasnameyên têketinê yên dixebitin û pela çavkanî ya guncan ji bo pêvajoyeke weşandinê ya du yekeyî ya bênavber ji bo her kesî bi cuda tê tomarkirin. Di vê pencereyê de rêya duyem an cîgiriyeke din tune ye.
+
+Bila $a_i$ yekem dema ku kesê $i$ dikare dest bi wê pêvajoyê bike be. Dema ku çavkanî piştî $a_i$ bi domdarî amade ne, weşandin ji bo $i$ pêkan e heke $a_i+2$ herî zêde 7 be. Destpêka herî dereng, sînor jî tê de, 5 e. Rêzika devrkirinê berî sepandina vê testa pêkanbûnê xwediyê peywirê dide. Dema ku dem an bûyereke têkildar neçareserkirî ye, her dîroka lihevhatî ya bi tomarê re bifikirin. Encam di nav wan dîrokan de derbasdar e heke her yek heman bersivê bide pirsa hatî pirsîn.
+
+**Tablo 4. Heman weşandina ji dest çûyî û bingehên cuda yên barkirinê**
+
+| Dîrok | Pejirandin û amûr | Xwediyê peywirê | Xwediyê peywirê dikaribû heta 7 biweşîne? |
+|---|---|---|---|
+| H1. Qebûla dereng | S di 4 de $d_1$ dipejirîne. T dikare di 4 de dest pê bike. | T | Erê. T dikaribû di 6 de biqedîne. |
+| H2. Qebûla di wextê de, amûrên dereng | S di 3 de $d_1$ dipejirîne. T dikare di 4 de û S di 6 de dest pê bike. | S | Na. S dikaribû di 8 de biqedîne. |
+| H3. Qebûl û amûrên di wextê de | S di 3 de $d_1$ dipejirîne. S dikare di 5 de dest pê bike. | S | Erê. S dikaribû di 7 de biqedîne. |
+| H4. Dema qebûlê ya neçareserkirî | S di 3 an 4 de $d_1$ dipejirîne. T dikare di 4 de û S di 5 de dest pê bike. | T an S | Di her du dîrokan de erê. Tomar nasnameyê vekirî dihêle. |
+| H5. Amûrên neçareserkirî | S di 3 de $d_1$ dipejirîne. S dikare di 5 an 6 de dest pê bike. | S | Vekirî ye. Tenê destpêka yekem têrê dike. |
+| H6. Qebûla ji bo versiyoneke din | S di 3 de $d_2$ dipejirîne. T dikare di 4 de dest pê bike. | T | Erê. T dikaribû di 6 de biqedîne. |
+
+Her şeş tomar devrkirineke pêşniyarkirî û tunebûna weşandinê heta 7 nîşan didin. H1 û H2 nîşan didin ka peywir dikare dest biguherîne heta dema ku kesê nû amûrên kirina di wextê de nebe. H3 sînorê test dike. H4 destnîşan dike ku kesê ku peywir digirt dikaribû bike, lê nasnameyê neçareserkirî dihêle. H5 nasnameyê destnîşan dike lê kontrolê vekirî dihêle. H6 nîşan dide çima divê pejirandineke di wextê de behsa heman operasyon û versiyonê bike. Heke S di H2 de astengkirî bû, şiyana teknîkî ya T ya parastî sedemekê dide saziyê ku rêzika devrkirinê an rêkûpêkên paşve-vegerê vekole. Di vê mînakê de ew tu peywira paşve-vegerê ya erkdayî nade.
+
+Nekirin kontrolên cuda dixwazin. Ji bo H4 berî navkirina kirdeyekê tomara qebûl û versiyonê vegerînin. Ji bo H5 piştrast bikin ka kîjan amûr di wextê de bikaranînbar bûn. Di H2 de lêkolîn bikin ka kî ji bo dabînkirina nasnameyên têketinê û çavkaniyan hatibû erkdarkirin. Di H1, H3 û H6 de pêşferz peywir, zanîn, amûrên pratîk û weşandina ji dest çûyî destnîşan dikin. Darizandineke temam a derbarê xeletiyê de hîn standarda berpirsiyariyê ya têkildar û her peywira hevrik an îstîsnayên rewakirî dixwaze. Wekî di A21 de, derfeta kirinê dikare bi hilbijartineke îradî re jî hebe. Dema ku peywireke derbasdar a pêkanîna operasyonê berê hatiye destnîşankirin, wê hilbijartinê wateyeke cuda heye.
+
+### 3.3 Beşdariyên cuda û operasyoneke bi hev re pêkan
+
+Saziyê bi du operasyonên amadekirinê yên pêwîst, P û Q, berfireh bikin. Her du xebatkar erkdayînên xwe dizanin û xwediyê desthilat, jêhatîbûn û agahiyên têkildar in. Her amadekirin du yekeyên demê yên bênavber digire û divê heta 7 biqede. Yekeyeke çavkaniyê dikare di her demê de tenê yek amadekirinê piştgirî bike. Rêyên din, demên rêwîtiyê an cîgirî tune ne. Navber nîvvekirî ne: qedandina di 5 de û destpêka operasyoneke din di 5 de bi ser hev nakevin. Ev pêşferzên modelkirinê yên eşkere ne, ne rastiyên saziyî yên hatine pîvan.
+
+**Tablo 5. Amadekirina hevbeş di bin çavkanî û tomarên cuda de**
+
+| Dîrok | Şert | Nirxandina ji bo pencereya diyarkirî |
+|---|---|---|
+| J1. Astengiya çavkaniya hevbeş | Her du dikarin di 4 de dest pê bikin; yekeyeke çavkaniyê heye. | Her yek bi tena xwe dikare di 6 de biqedîne. Bi hev re qedandina herî zû 8 e, ji ber vê yekê plana tevahî astengkirî ye. |
+| J2. Vebûna hevbeş a zûtir | Her du dikarin di 3 de dest pê bikin; yekeyeke çavkaniyê heye. | P di 3–5 û Q di 5–7 de planeke hevbeş didin, sînorê dema dawî jî tê de. |
+| J3. Yekeya bikaranînbar a zêde | Her du dikarin di 4 de dest pê bikin; du yekeyên çavkaniyê hene. | Her du dikarin di 4–6 de bixebitin. Çavkaniyeke bi cuda piştrastkirî pêkanbûnê diguherîne. |
+| J4. Pêşşerta dereng | P dikare di 4 de dest pê bike; pejirandina pêwîst a Q di 6 de dikeve meriyetê; du yekeyî hene. | Q nikare berî 8 biqedîne. Kapasîteya çavkaniyê ya zêde wê astengiya serbixwe ji holê ranake. |
+| J5. Kapasîteya neçareserkirî | Destpêk 4 in, lê tomar yek an du yekeyên bikaranînbar pêkan dihêle. | Encama hevbeş vekirî ye. Derfetên yekane di her du dîrokan de destnîşankirî ne. |
+| J6. Erkdayîn û kapasîteya neçareserkirî | Pejirandina devrkirinê dibe ku di 3 an 4 de be; kapasîte dibe ku yek an du be. | Delîla xwediyê peywirê û delîla plana hevbeş bersivên pirsên cuda didin. Kapasîte nikare diyar bike ka kî peywirdarê operasyona devrkirî ye. |
+
+Tenê di J6 de, pêşferz bikin ku Q di destpêkê de peywira T ye û heman rêzika pejirandinê ya §3.2 dişopîne. Her du xwediyên pêkan heman pencereya gihîştinê ya diyarkirî ji bo Q hene; her du amadekirin hîn pêwîst in. Ji ber vê yekê tenê guherandina nasnameya kesê erkdayî testa çavkaniyê naguherîne.
+
+Ji bo dirêjiyên demê yên erênî x û y, destpêkên herî zû a û b, dema dawî ya hevbeş d û çavkaniyeke guhertinbar, planeke hevbeş tam wê demê heye ku:
+
+(1) min(max(a + x, b) + y, max(b + y, a) + x) ≤ d.
+
+Îspat: bi yek yekeyî divê operasyoneke bênavber berî ya din were. Her du bêje qedandina herî zû ya her rêzê didin; derengkirina yek ji operasyonan nikare qedandina rêza wê baştir bike. Ji ber vê yekê ya zûtir a her du rêzan heke û tenê heke nerastiya nîşandayî derbasdar be pêkan e. Bi du yekeyên serbixwe pîvan max(a + x, b + y) ≤ d ye. Ev encama bingehîn a plansaziya demê ji bo dubarehilberînbar kirina mînaka civakî tê bikaranîn, bêyî îdiayeke teoriya nû ya plansaziyê.
+
+J1 di bin peywira dabînkirinê ya diyarkirî de kêmasiyeke plana hevbeş destnîşan dike. Ew destnîşan nake ku P an Q beşdariyê red kiriye. Hevrêzkarek ku nakokiyê dizanibû, peywira ragihandina di wextê de ji asta desthilatdar re hebû û dikaribû wê bişîne dibe ku nekirineke raporkirinê ya nirxandinbar hebe. Heke hevrêzkar raporeke rast şandibe, dabeşkirina neçareserkirî ya operasyon û biryarderê kontrolkerê wê ye. Kesek bê-desthilata dabînkirina çavkaniyekê hîn dikare peywira raporeke pêkan hebe; wergirtina agahiyê, vebijêrk û tevgera xwediyê desthilatê delîlên xwe dixwazin.
+
+Mînakên dijber ên girîng hene li hember hinceteke saziyî ya bê-cudakirin. Xebatkarek dikare bi qest rê li gihîştina di wextê de ya yê din bigire, qedandinê bi derew rapor bike an hilbijêre ku derfeteke bikaranînbar tune bike. Ev îdiayên tevger û hilbijartina berê tomara xwe dixwazin. Ew tenê ji têkçûna J1 nayên derxistin û têkçûna hevbeş nikare tevgera xelet a bi serê xwe bi delîl radike. Berevajî, xebatkarek dikare peywira raporkirinê pêk bîne heta dema ku biryareke çavkaniyê ya paşê rê li xizmeta temam bigire. Peywir bi operasyonên xwe yên diyarkirî ve girêdayî ne û dikarin bi ser hev bikevin bêyî ku bibin yek.
+
+### 3.4 Îtirazeke bikaranînbar û sererastkirineke xwedî dema xwe
+
+Pêşferz bikin ku bi rêyeke vekolînê ya destûrdayî çavkaniyeke duyem dikare were dabînkirin. Veguhastina rast yek yekeyî, vekolîn û biryar yek yekeyî, û pêkanîn jî yek yekeyî dem digire. Rapor di r de tê kirin. Yekeya nû di r + 3 de dibe bikaranînbar û amadekirina Q dikare di max(4, r + 3) de dest pê bike. P yekeya resen diparêze û dikare di 4–6 de bixebite. Plana hevbeş a sererastkirî di nav pencereya resen de tam wê demê amade ye ku:
+
+(2) max(4, r + 3) + 2 ≤ 7.
+
+Ji bo demên raporkirinê yên jimareyên tam ên ne-neyînî yên diyarkirî, ev r ≤ 2 ye. Raporkirina di 2 de destpêka amadekirina Q di 5 de vedike û qedandina di 7 de dike pêkan. Raporkirina di 3 de wê di 6 de vedike û qedandina di 8 de dide. Tomara wergirtina di 3 de veguhastina peyamê piştgirî dike; ew destnîşan nake ku yekeya duyem di 5 de hatiye pêkanîn. Vekolîn, pêkanîn û gihîştina sûdwergir her yek delîlên xwe dixwazin. Heke rê tenê çavkaniyekê pêşniyar bike lê wê dabîn neke, hevkêşeya (2) nikare bikaranîna wê piştrast bike.
+
+Ev hesab rêyê di bin pêşferzên wê de dinirxîne. Peywira raporkirina heta 2 dixwaze ku kêmasiya têkildar hatibe nasîn an divê hatibe nasîn, peywireke lêkolînê ya rewakirî derbasdar bûbe û raporkirin heta wê demê pêkan bûbe. Xebatkarek ku nû di 3 de hatiye agahdarkirin tenê ji ber ku vekolerek dikare destpêka herî dereng a zûtir hesab bike sûcdar nabe. Hevrêzkarek ku bi sûcdarî nakokiyeke gihîştinbar di 1 de paşguh kiriye pirseke cuda ya pencereya berê derdixe holê. Cudahiya A20 ya di nav peyameke ku desthilatekê destnîşan dike û kiryareke ku wê ava dike de jî dimîne: divê bersiva vekolînê di bin rêzika rastîn a saziyê de were şîrovekirin, bêyî ku her alindî wekî afirînera dayînekê were pêşferzkirin.
+
+Sererastkirineke dereng hîn dikare di pencereyeke paşê de peywir û biqîmet be. Xizmeta berê ya ji dest çûyî, amûrên kesê yên berê û barên ku derengî afirandine biparêzin. Dabînkirina nû kontrola berê îspat nake û tenê belgeyeke guherandî îspat nake ku kesek dikaribû wê bi kar bîne. Dema bersivek tê pêşniyarkirin, A19 bingehên serbixwe ji bo cure, desthilat û barên kombûyî yên wê dixwaze. Plansaziya demê ya pêkan, nekirineke nîşandayî an lihevhatina bi sînorekî hejmarî re bi tena xwe nikare cezakirinê rewa bike.
+
+### 3.5 Piştrastkirina dawîdar û sînorê wê
+
+Modela pêvekirî destpêkên herî zû yên jimareyên tam a,b di 0–7 de, dirêjiyên demê x,y di 1–3 de, demên dawî d di 0–9 de û kapasîteyên yek an du yekeyî dijmêre. Her yek ji 11,520 konfigurasyonên parametreyan hem bi jimartina rasterast a hemû cotên destpêkê yên pêkan û hem jî bi derbirîna têkildar a qedandina herî zû tê nirxandin. Tu nakokî tune ye. Di 233 konfigurasyonan de her du operasyon bi tena serê xwe pêkan in lê bernameya wan a hevbeş a yek-yekeyî astengkirî ye. Ev konfigurasyonên parametreyan in, ne çavdêrî an texmînên belavbûnê ne. Di 5,760 berawirdên cotkirî de zêdekirina kapasîteyê qet plansaziyeke pêkan ji holê ranake. Heşt testên dema raporkirinê hevkêşeya (2) û sînorê dema dawî ya wê kontrol dikin.
+
+Kod her çar temamkirinên erkdayîn/kapasîteyê yên J6 diparêze û delîla vala bi eşkere nîşan dike. Ew peywirê ji pêkanbûnê an zanînê ji tomara vekoler dernaxe. C1–C6 yên mîrasmayî, dîrokên sererastkirinê A–C û H1–H6 wekî berawirdên têgehî tên parastin. Hesabên wan ên berê û modelên corpusê yên berfirehtir wekî xebitandinên nû nayên îdiakirin. Hesaba nû tenê perçeya plansaziya demê ya dawîdar a diyarkirî test dike: tê de hatinên stoxastîk, westandin, jêhatîbûna derecekirî, rewşên niyetî, modela xeletiya sedemî an nirxandina qanûnî tune ne.
+
+## 4. Nîqaş
+
+### 4.1 Hêviyên rolê, dabeşkirina kar û gihîştin
+
+Komika rolan a Merton çend têkiliyan bi statuyeke yekane ve girêdide. Ji bo mamosteyekî, xwendekar, hevkar û rêvebir her yek dikarin bi sedema heman postê daxwazan bikin. Cudahiya vê ji girtina çend statuyan çavkaniya daxwazekê destnîşan dike. Diyarkirina ka di nakokiyeke wekî C5 de kîjan daxwaz peywirekê diafirîne pêşferzeke normatîf a din û rêyeke kirina pêkan dixwaze (Merton 1957, 110–114).
+
+Nîqaşa Durkheim ya dabeşkirina kar a bi zorê nîşan dide ka newekheviyên derveyî çawa dikarin gihîştina postan şikil bidin û şertên dabeşkirineke fonksiyonan a parastinbar asteng bikin. A22 pirseke têkildar li şertên taybet ên ku tê de şarezayî dikare were nîşandan û bikaranîn disepîne. Peymana Mafên Kesên Xwedî Astengî bi rêya karê bi azadî hilbijartî an pejirandî, gihîştinbarî, perwerdekirin û guncandina maqûl berawirdkareke normatîf a cuda dide. Nirxandina kesekî ji bo erkeke pisporî dikare delîla şarezayiyê û rêyeke gihîştinbar a nîşandana wê bixwaze (Durkheim 1893, book III, chap. 2) (United Nations 2006, art. 27).
+
+Pêdiviyek dikare sedemekê bide saziyê ku dabînkirinê bi rê ve bibe. Her desthilata mecbûrkirina xizmeta kesekî taybet rewakirineke cuda ya derbarê peywira têkildar û desthilatên saziyê de dixwaze. Berawird taybetiyên erkdayîn û derfetan zelal dikin. Ravekirina yekgirtî ya mirovî pêşferzên damezrîner ên xwe hene.
+
+### 4.2 Hevrêzkirin, beşdarî û barkirin
+
+Xebata Ostrom ya li ser rêvebiriya pirnavendî balê dikêşe ser hevbandoriya navendên biryardayînê û karê çavdêriyê yê di pîvanên cuda de. Ji bo A22 pirsa bikêr ew e ka kîjan organ dikare kîjan operasyonê pêk bîne û kî rêyek heye ku kêmasiyeke di nav organan de bibîne û ji asta desthilatdar re ragihîne. Ev berawirdeke pirsên rêxistinî bi rêkûpêkên Rabûn re ye (Ostrom 2010, 641–645 and 657–660).
+
+Duarte, Fernandes û Pereira ji hilbijartina tesadufî ya di nav niştecîhên Lîzbonê yên ji bo du meclîsên welatiyan ên bi pêşengiya hukûmetê tomar bûne sûd werdigirin. Texmînên raporkirî di nav wan beşdarên lêkolînkirî yên ku li gorî erkdayînê tevger kirine de zêdebûna zanîna mijarê ya xwe-raporkirî, girîngiya mijarê û bandorkariya siyasî ya derveyî nîşan didin. Windabûna beşdaran di pîvana dawî de di koma kontrolê de 62.6% û di koma mudaxelekirî de 18.0% bû; hevsengiya taybetiyên çavdêrîkirî hilbijartina li ser taybetiyên neçavdêrîkirî ji holê ranake. Berawirda temamker a di nav beşdaran de jî guherînên hemdem vekirî dihêle. Gotar delîla zêdebûna bandorkariya hundirîn rapor nake. Encama baweriyê nîşander e û li Şaredariyê kom dibe; baweriya saziyî ya berfirehtir nehatî destnîşankirin e. Pêşniyar ne girêder bûn. Ji ber vê yekê ev bandorên beşdariyê yên sînordar bi tena xwe mafên biryardayînê nadin an rewatiya erkdayîneke taybet destnîşan nakin (Duarte, Fernandes, and Pereira 2026, §§2–4).
+
+Ezmûnên Cushman dema darizandinên exlaqî lêkolîn dikin agahiya derbarê rewşa hişî ya kesekî de ji agahiya beşdariya wî ya sedemî vediqetînin. Ew dîtinên derbarê darizandinên bersivderan de ne. Dîtina xeletiyê di C3 de sedemên serbixwe yên derbarê peywira kesê, gihîştina agahiyên têkildar û kontrola raporê de dixwaze (Cushman 2008, experiment 3).
+
+Îtirazek ew e ku diyarkirina operasyonên teng dikare li hember pêvajoyeke ku wekî tevahî têk diçe tu kesî bersivdar nehêle. C6 hevrêzkirinê dike operasyonek xwedî kesê diyarkirî, gihîştina agahiyên girêdayîbûnan, peywira şopandinê û rêyeke ber bi kesekî ku dikare bike ve. Divê sazî jî wê erkdayînê rewa bike, çavkaniyan ji bo wê dabîn bike û rêya îtiraz û sererastkirinê bide. Temambûn delîlekê dixwaze ku girêdayîbûn hatiye çareserkirin û sûdwergirê armancgirtî dikaribû encamê bi kar bîne. Tomara pejirandinê bersiva pirseke din dide.
+
+Patterson û hevkar guherînên vardiyayê di kontrola mîsyonên fezayê, hilberîna nukleer û du cihên şandina tîman de rave dikin. Çavdêriyên wan pratîkên naskirina kengê peywirek dest diguherîne û, bi cuda, pratîkên dabînkirina gihîştina amûr û agahiyên niha tomar dikin. Wan di dema çalakiyên krîtîk de derengiyên demkî yên devrkirinê jî dîtin. Ev cudahî di §3.2 de tomarkirina pejirandin û amûran bi cuda teşwîq dikin. Lêkolîn materyala qadê ku bi piranî ji bo armancên din hatibû berhevkirin analîz kir û bandorkariya pratîkan nepîva. Rêzika dibistanê û demên dawî yên wê ji bo vê gotarê hatine şertkirin (Patterson et al. 2004, 125–126 and 128–131).
+
+### 4.3 Çalakiya hevbeş, berpirsiyariya saziyî û îtiraz
+
+Bratman bersivdariya hevdu, sozdariya ji bo çalakiyeke hevbeş û piştgiriya hevdu ji hev vediqetîne û analîz dike ka binplanên beşdaran çawa dikarin li hev bên. Mînakên wî yên sereke du kirdeyan digirin ku avahiyeke desthilatê ya tevlihev tune ye. Ev ji bo J1–J3 berawirdkarekê dide: dilxwazbûna paralel bi planên nakok re lihevhatî ye. Ew destûreke qanûnî, peywireke taybet a dabînkirina amûran an sûcdariya kirdeyekî taybet destnîşan nake (Bratman 1992, 327–333). Plansaziya demê şerteke lihevhatina maddî lêkolîn dike; helwestên ku hevkariyê pêk tînin hîn pirseke zêde ne.
+
+Pettit argûman dike ku hin kirdeyên komî yên rêxistinkirî dikarin li gel kirdeyên kesane berpirsiyar bin, di nav de dema sûcdariya kesane sivik bibe jî. Argûmana wî ji etîketeke hevbeş an komkirina beşdariyên sedemî bêtir tiştan dixwaze (Pettit 2007, 171–176). Tomara piştgiriya saziyê ya A22 bi lêkolîna wê ravekirinê re lihevhatî ye, lê tenê plansaziyeke astengkirî kirdehiya exlaqî ya rêxistinî îspat nake. Ji bo barkirina nekirineke sûcdarane ya saziyî, sozdariya rêxistinê, agahî û pêvajoyên biryardayînê, bersiva pêkan û standarda derbasdar destnîşan bikin. Zanîn û kontrola kesan bi cuda nirxandinbar dimînin.
+
+Îtirazek ew e ku hûrkirina herî zêde ya operasyonan berpirsiyariyê belav dike. Bersiv ew e ku armanca xizmetê û girêdayîbûnan bên parastin, dema ku berpirsiyariya yekgirtinê wekî operasyoneke rastîn a xwedî çavkanî tê diyarkirin. Hevrêzkarekî diyarkirî desthilatên desteyekê, niyetên her xebatkarî an her peywira saziyî naxe nav xwe. Rola hevrêzkirinê bi xwe agahî, amûr û rêyeke ragihandinê ji asta desthilatdar re dixwaze. Îtiraza duyem ew e ku pêdiviyeke lezgîn destûra desteserkirina nefermî dide. Lezgînî dikare ji bo rêzikeke awarte ya parastî girîng be; ew bi tena xwe desthilateke bê-sînor a girêdana kesekî din naafirîne. Divê vebijêrka pêşferzkirî di şertên xwe de pêkan, rewakirî û di wextê de be.
+
+Îtiraza sêyem ew e ku bernameyeke demê ya ne-amade dikare bibe hinceta paşguhkirinê. Cudahiya di nav nepêkanbûna niha û têkçûna sûcdarane ya berê ya lêkolîn an dabînkirina çavkaniyan de wê fikarê bersiv dide. Divê vekolîn pencereya biryarê ya berê biparêze, li şûna ku yekê bifikire. Îtiraza çarem li ser hiyerarşiyê ye: dayîna rola saziyî ya herî jor ji Exlaqê re dikare kesê dijber bê-îtirazeke bi bandor bihêle. Pêşengiya wê arasteyekê di sêwirana damezrîner de diyar dike. Sepandineke rewakirî hîn bingehên vê biryarê, derfeta kesê bandorlêbûyî ya bersivdanê û rêyeke bi şiyana sererastkirinê dixwaze. Pirsgirêka nakokiyê ya A18 ji bo sedemên naverokî vekirî dimîne; pêvajoyeke temamkirî nikare wê çareser bike.
+
+### 4.4 Pêşketin û devrkirina perwerdeyî
+
+Pêşketina xêzî dikare di wergirtina kapasîteyekê ya kesekî de were dîtin. Pêşketina çerxî dikare wê demê were dîtin ku beşdariya encamdayî dihêle kesên din fêr bibin an bikevin tevgerê û şertên jiyana hevbeş bidomîne. Ev sepandinên civakî yên cudahiya damezrîner in. Rolek dikare were guherandin dema kesek fêr dibe, dema piştgirî diguhere an dema delîl astengiyeke nû derdixe holê. Rapora kesê agahiyê dide saziyê û dabînkirina saziyê diguherîne ka kes dikare kîjan operasyonan pêk bîne (Eken 2026a and 2026g) (Zanistarast Academic Corpus 2026, A21 §4).
+
+Rabûn Meclîsên Exlaq, Hukum û Aboriyê ji hev vediqetîne. Di nav wê sêwirana saziyî de Exlaq xwediyê rola herî jor e. Di ravekirina teolojîk de darizandina dawî ya Ehad e. Perwerde û tenduristî bi Exlaqê re têkildar in û di heman demê de bi rêkûpêkên cuda yên çavkanî û pêkanînê ve girêdayî ne. Zanabûn bingehê zanînî yê darizandineke mirovî digire nav xwe. Rasterast Xwendin, Şopandin, Rexne, Nirxandin (fîltreya herêmî jî tê de) û Sererastkirin (sererastkirina bi sedem) ji hev vediqetîne. Ev fonksiyonên bi hev ve girêdayî delîl û aqilmendiyê kontrol dikin; ew dayîna budçeyê ava nakin an xizmetê pêk naynin. Divê sererastkirin bigihîje erkdayîna bandorlêbûyî û bikaranîna wê ya rastîn (Corpus 2026, canonical Rasterast record, 12 November). Di erkdayîneke şênber de rêya paşveagahiyê, mafê biryardayînê û peywira pêkanînê her yek bingehê diyarkirî dixwaze (Eken 2026c and 2026g) (Zanistarast Academic Corpus 2026, A10 and A11).
+
+Devrkirina perwerdeyî ya ber bi A23 ve armanca fêrbûnê, zanîna destpêkê ya xwendekar, materyal û çalakiya gihîştinbar, delîla fêrbûnê û paşveagahiyê digire. Pêşengiya damezrîner ya pêkhatina exlaqî jî ji bo wê devrkirinê derbasdar e. Çavkanî û pratîkên hînkirinê yên wê yên taybet di nav lêkolîna A23 de ne. A24 dikare tomarê bi kar bîne ji bo lêkolîna ka kîjan biryara hînkirinê ji wê derdikeve. Encama nirxandineke diyarkirî li ser erkê, şertên gihîştinê û delîla ku berhev kiriye diaxive (Eken 2026e) (Zanistarast Academic Corpus 2026, L1-08).
+
+## 5. Sînor û encam
+
+Encama sereke sê astan bi hev ve girêdide. Sêwirana erkê pêdivî û operasyona rewakirî diyar dike. Barkirina taybet a kirdeyê bingehên peywira rastîn a kesê, agahî, desthilat, tevger û kontrola wî dixwaze. Vekolîna saziyî operasyonên erkdayîn, piştgirî û hevrêzkirinê lêkolîn dike ku planeke hevbeş pêkan dikin. Destnîşankirina kêmasiyekê di astekê de lêkolîna bêtir bi rê ve dibe bêyî ku her îdiaya astên din biqedîne. Testa bingehîn a plansaziya demê şahideke eşkere ji bo pêkanîna hevbeş û mînakeke dijber li hember derxistina wê ji derfetên yekane zêde dike.
+
+Sererastkirina erkdayînekê dikare derfeteke nû û peywireke nû ya derbasdar destnîşan bike, dema ku delîla heyama berê ji bo vekolîneke cuda amade dihêle. Heta di nav pencereyeke yekane ya kar de, devrkirineke derbasdar û kontrola pratîk a di wextê de dikarin bi cuda biguherin. Dîtina li ser yekê ya din dihêle ji bo delîla wê ya xwe.
+
+Ji nû ve avakirina nivîskî bi metnên damezrîner ên vekirî yên li versiyona diyarkirî sabîtkirî, pasajên hilbijartî û nûkirinên kanonê yên tomarkirî ve sînordar e. Lihevhatina temam bi weşana Word a dîrokî re hîn vekirî ye. Mînak û tomar testeke têgehî û rêbazeke pêşniyarkirî ne. Bikaranîna di saziyeke rastîn de delîlên derbarê gihîştin, biryar, devrkirin û encamên rastîn de dixwaze, di nav de dabeşkirina bar û sûdan. Piştre xwînerên serbixwe dikarin test bikin ka tomar cudahiyên lihevhatî piştgirî dike û li derveyî çarçoveyên berawirdkirî qîmeteke ravekirinê zêde dike yan na. Ev pêşnivîsa niha tu nirxandina qadê an klînîkî rapor nake.
+
+Encama sînordar li ser berpirsiyariya ji bo operasyoneke diyarkirî ye. Erkeke rewakirî, erkdayîneke rewakirî, amûrên bikaranînbar û kiryara pêkanî her yek delîla guncan a wê pirsê dixwazin. Bingehên barkirina biryar an xeletiyê bi kontrol, zanîn û peywira rastîn a kesê di operasyonê de ve girêdayî ne. Ev nêzîkatî fonksiyonên cudakirî bi pêşketin û qîmeta kesên yekgirtî ve girêdide û ji bo hevrêzkirin û sererastkirinê xwediyên destnîşankirinbar diyar dike.
+
+## Beyan
+
+Fînansman: Vê lêkolînê tu fînansman an piştgiriya derveyî wergirt.
+
+Nakokiya berjewendiyan: Nivîskar dibêje ku tu nakokiya berjewendiyan tune ye.
+
+Nivîskarê vê versiyonê Veysi yê MALA SAF e, ORCID 0009-0000-8560-6826, lêkolînerê serbixwe li Diyarbakır, Türkiye. Nivîskar destnivîsa dawî ya Îngilîzî v09 ya hilbijartî vekolî û qebûl kir û berpirsiyariya argûman, hesab, jêgirtin û naveroka bi alîkariya AI dipejirîne. Codex di 17 Mijdara 2026 de di sentezê, wergera Tirkî, zêdekirinên sînordar, kontrola çavkaniyên bingehîn ên hilbijartî û hesabê dubarehilberînbar de alîkar bû. Îngilîziya mîrasmayî v08 di arşîvê de diparêzê. Tomara erkê û pêvajoya saziyî pêşniyareke edîtoryal a bi alîkariya AI ne ku li ser pêşferzên damezrîner ên diyarkirî ava bûye; ew ne qanûndanîna damezrîner a ku yek bi yek hatiye pejirandin e. Tu amûra AI ne nivîskar e û kontrola bi alîkariya AI ne hakemtiya serbixwe ya derveyî ye. Tu daneya qadê ya nû nayê raporkirin. Destnivîs di 4 Kanûna Pêşîn 2026 de ji Journal of Social Philosophy re hatiye şandin; ev depo pêşçapa nivîskar e, ne gotareke ji aliyê dergiyê ve qebûlkirî an bi forma weşanger e. Lihevhatina Word a dîrokî û vegirtina berfirehtir a çavkaniyan hîn vekirî ne.
+
+Têbîniya vê wergerê: ChatGPT/Codex di 5 Kanûna Pêşîn 2026 de wergera Kurmancî v09-ku-t01 amade kir. Qebûla nivîskar a metna Îngilîzî ya resen ne qebûla dawî ya vê wergera nû ye; qebûla dawî ya mirovî ya wergerê nehatî tomarkirin e. Serê gotarê, pênc tablo, şert û hejmarên modelê, têkiliyên çavkanî û beyana alîkariya AI hatine parastin. Di lîsteya çavkaniyan a jêr de navên berheman, agahiyên bibliyografîk û girêdan di zimanê resen de mane.
+
+## Çavkanî
+
+Bratman, Michael E. 1992. “Shared Cooperative Activity.” *The Philosophical Review* 101 (2): 327–341. [Primary article](https://www.jstor.org/stable/2185537) · [Reading copy](https://danielwharris.com/teaching/fall23/readings/BratmanShared.pdf).
+
+Pettit, Philip. 2007. “Responsibility Incorporated.” *Ethics* 117 (2): 171–201. [DOI](https://doi.org/10.1086/510695) · [Author's copy](https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/Responsibility%20Incorporated.pdf).
+
+Cushman, Fiery. 2008. “Crime and Punishment: Distinguishing the Roles of Causal and Intentional Analyses in Moral Judgment.” *Cognition* 108 (2): 353–80. [DOI](https://doi.org/10.1016/j.cognition.2008.03.006).
+
+Duarte, Mariana C., Jorge M. Fernandes, and Miguel M. Pereira. 2026. “The Effects of Participating in Government-Led Citizens’ Assemblies.” *Political Science Research and Methods*, First View, 1–12. [DOI](https://doi.org/10.1017/psrm.2026.10130).
+
+Durkheim, Émile. 1893. *De la division du travail social*. Book III, chapter 2, “La division du travail contrainte.” Electronic text based on the 1967 Presses Universitaires de France edition, prepared by Jean-Marie Tremblay and corrected by Bertrand Gibier. [Selected edition](https://classiques.uqam.ca/classiques/Durkheim_emile/division_du_travail/division_travail_2.pdf).
+
+Eken, Veysi. n.d.-a. “Birey ve Toplumun Doğal Düzene Uyumu / İnsan ve Toplum.” Pinned public text (Source R115).
+
+Eken, Veysi. n.d.-b. Core 08, “İnsan ve Toplum.” Pinned public text (Source R117).
+
+Eken, Veysi. 2026a. Founder clarification on continuity from judgement through ethics to judgement. Corpus record (Source R010).
+
+Eken, Veysi. 2026b. Founder clarification on dimensions, layers, Ehad and the human being. Corpus record (Source R003).
+
+Eken, Veysi. 2026c. Founder clarification on the role of the Ethics Council. Corpus record (Source R002).
+
+Eken, Veysi. 2026d. Founder clarification on voluntary judgement, öz, emotion and reason. Corpus record (Source R012).
+
+Eken, Veysi. 2026e. Founder framework on law, life, capacity and education. Corpus record (Source R009).
+
+Eken, Veysi. 2026f. Founder milestone on fıtrat, fıtrî ethics and voluntary ethics, with the 28 October clarification. Corpus record (Source R014).
+
+Eken, Veysi. 2026g. Vertical and horizontal system architecture. Corpus record (Source R004).
+
+Merton, Robert K. 1957. “The Role-Set: Problems in Sociological Theory.” *British Journal of Sociology* 8 (2): 106–20. [JSTOR](https://www.jstor.org/stable/587363).
+
+Ostrom, Elinor. 2010. “Beyond Markets and States: Polycentric Governance of Complex Economic Systems.” *American Economic Review* 100 (3): 641–72. [DOI](https://doi.org/10.1257/aer.100.3.641).
+
+Patterson, Emily S., Emilie M. Roth, David D. Woods, Renée Chow, and José Orlando Gomes. 2004. “Handoff Strategies in Settings with High Consequences for Failure: Lessons for Health Care Operations.” *International Journal for Quality in Health Care* 16 (2): 125–132. [DOI](https://doi.org/10.1093/intqhc/mzh026) · [Reading copy](https://interruptions.net/literature/Patterson-IntJQualHealthCare04.pdf).
+
+United Nations. 2006. *Convention on the Rights of Persons with Disabilities*. Article 27, “Work and Employment.” [Official United Nations text](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-27-work-and-employment.html).
+
+Zanistarast Academic Corpus. 2026. Related versions and research records. H01 (Source R024), A10 (Source R053), A11 (Source R060), A13 (Source R062), A21 (Source R067), A22 Turkish predecessor (Source R081), A22 English predecessor (Source R074), CY-23 (Source R020), claim-level attribution (Source R019) and L1-08 (Source R101).
+
+Zanistarast Academic Corpus. 2026. Current dependency versions used in this revision: A08 v08 (Source R052), A10 v09 (Source R055), A18 v07 (Source R064), A19 v08 (Source R065), A20 v07 (Source R066), Zanabûn H02 v10 (Source R029), canonical Rasterast functions (Source R016). Older corpus references identify the provenance of retained passages; current accepted distinctions govern the present analysis.
+

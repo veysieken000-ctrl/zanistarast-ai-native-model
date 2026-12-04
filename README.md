@@ -1,5 +1,9 @@
 # zanistarast-ai-native-model
 
+## A22 v09 — Social Roles and Responsibility for a Specified Operation
+
+**Social Roles and Responsibility for a Specified Operation** · [DOI](https://doi.org/10.5281/zenodo.24846757) · [English](publications/A22/v09/en.html) · [Kurmancî](publications/A22/v09/ku.html) · [Machine-readable full text](publications/A22/v09/MACHINE-READABLE.json). CC BY 4.0. Submitted to Journal of Social Philosophy; editorial decision pending. Substantive AI assistance disclosed. Translation v09-ku-t01 final human acceptance not recorded; no translation DOI.
+
 ## L2-VARLIK v07 — original preprint and Kurmancî
 
 **From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace** · [DOI](https://doi.org/10.5281/zenodo.24814351) · [English](publications/L2-VARLIK/v07/en.html) · [Kurmancî](publications/L2-VARLIK/v07/ku.html) · [Machine-readable full text](publications/L2-VARLIK/v07/MACHINE-READABLE.json). CC BY 4.0. Intended journal: Synthese; final journal submission has not yet been completed. AI assistance disclosed; final human translation acceptance not recorded.
@@ -139,3 +143,4 @@ Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.
 [English full article](publications/VARLIK-TARIHI-01/v08/en.html) · [Kurmancî full translation](publications/VARLIK-TARIHI-01/v08/ku.html) · [Complete machine-readable texts](publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json) · [Publication metadata](publications/VARLIK-TARIHI-01/v08/PUBLICATION.json).
 
 Kurmancî v08-ku-t01 is an AI-assisted, separately labelled translation; final human translation acceptance is not recorded. It has no separate DOI or Zenodo upload. Both languages retain five tables, 109 mathematical expressions and the bibliography.
+

@@ -1,0 +1,154 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "A22",
+  "source_version": "v09",
+  "translation_version": "v09-ku-t01",
+  "headings": [
+    {
+      "en": "# Social Roles and Responsibility for a Specified Operation",
+      "kmr": "# Rolên Civakî û Berpirsiyariya Ji Bo Operasyoneke Diyarkirî"
+    },
+    {
+      "en": "## Abstract",
+      "kmr": "## Kurte"
+    },
+    {
+      "en": "## 1. Introduction and research question",
+      "kmr": "## 1. Destpêk û pirsa lêkolînê"
+    },
+    {
+      "en": "## 2. Methods and argument",
+      "kmr": "## 2. Rêbaz û argûman"
+    },
+    {
+      "en": "### 2.1 Founder sources and differentiated functions",
+      "kmr": "### 2.1 Çavkaniyên damezrîner û fonksiyonên cuda"
+    },
+    {
+      "en": "### 2.2 Establishing a task and assigning it",
+      "kmr": "### 2.2 Avakirina erkekê û erkdayîna wê"
+    },
+    {
+      "en": "### 2.3 Recording the grounds of responsibility",
+      "kmr": "### 2.3 Tomarkirina bingehên berpirsiyariyê"
+    },
+    {
+      "en": "### 2.4 Duties, conduct and the institution's own operation",
+      "kmr": "### 2.4 Peywir, kiryar û operasyona saziyê ya xwe"
+    },
+    {
+      "en": "### 2.5 Compatible histories and a shared plan",
+      "kmr": "### 2.5 Dîrokên lihevhatî û planeke hevbeş"
+    },
+    {
+      "en": "## 3. Results",
+      "kmr": "## 3. Encam"
+    },
+    {
+      "en": "### 3.1 Responsibility across a corrected assignment",
+      "kmr": "### 3.1 Berpirsiyarî di erkdayîneke sererastkirî de"
+    },
+    {
+      "en": "### 3.2 An effective handoff and the means to act",
+      "kmr": "### 3.2 Devrkirineke bi bandor û amûrên kirinê"
+    },
+    {
+      "en": "### 3.3 Separate contributions and a jointly feasible operation",
+      "kmr": "### 3.3 Beşdariyên cuda û operasyoneke bi hev re pêkan"
+    },
+    {
+      "en": "### 3.4 A usable objection and a correction with its own time",
+      "kmr": "### 3.4 Îtirazeke bikaranînbar û sererastkirineke xwedî dema xwe"
+    },
+    {
+      "en": "### 3.5 Finite verification and its boundary",
+      "kmr": "### 3.5 Piştrastkirina dawîdar û sînorê wê"
+    },
+    {
+      "en": "## 4. Discussion",
+      "kmr": "## 4. Nîqaş"
+    },
+    {
+      "en": "### 4.1 Role expectations, division of labour and access",
+      "kmr": "### 4.1 Hêviyên rolê, dabeşkirina kar û gihîştin"
+    },
+    {
+      "en": "### 4.2 Coordination, participation and attribution",
+      "kmr": "### 4.2 Hevrêzkirin, beşdarî û barkirin"
+    },
+    {
+      "en": "### 4.3 Shared activity, institutional responsibility and objections",
+      "kmr": "### 4.3 Çalakiya hevbeş, berpirsiyariya saziyî û îtiraz"
+    },
+    {
+      "en": "### 4.4 Development and the educational handoff",
+      "kmr": "### 4.4 Pêşketin û devrkirina perwerdeyî"
+    },
+    {
+      "en": "## 5. Limitations and conclusion",
+      "kmr": "## 5. Sînor û encam"
+    },
+    {
+      "en": "## Declarations",
+      "kmr": "## Beyan"
+    },
+    {
+      "en": "## References",
+      "kmr": "## Çavkanî"
+    }
+  ],
+  "table_row_counts": {},
+  "source_inline_math_count": 12,
+  "translated_inline_math_count": 12,
+  "inline_math_sequence_exact": true,
+  "numbered_inequalities_preserved": true,
+  "bibliography_verbatim": true,
+  "AI_assisted": true,
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "table_shapes": {
+    "en": [
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "kmr": [
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ]
+  }
+}

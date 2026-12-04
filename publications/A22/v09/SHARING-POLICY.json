@@ -1,0 +1,22 @@
+{
+  "schema": "zanistarast.public-sharing-assessment.v1",
+  "article_id": "A22",
+  "version": "v09",
+  "reviewed_on": "2026-12-05",
+  "scope": "Author-submitted preprint and separately labelled translation; no journal publisher version or private journal materials",
+  "sources": [
+    {
+      "url": "https://authors.wiley.com/author-resources/Journal-Authors/open-access/preprints-policy.html",
+      "finding": "Wiley considers preprints including CC BY preprints; authors retain copyright in their posted preprints; journal-specific conditions also apply."
+    },
+    {
+      "url": "https://authors.wiley.com/author-resources/Journal-Authors/Promotion/article-sharing-policy.html",
+      "finding": "Submitted author versions may be shared, with separate rules for later accepted and publisher versions."
+    }
+  ],
+  "assessment": "Inference from the current Wiley preprint policy and author-retained rights: this original preprint and its CC BY translation may be shared on the author showcase/site and non-paywalled author blog. No signed copyright transfer or individual editor exemption is asserted.",
+  "licence": "CC BY 4.0",
+  "journal_accepted": false,
+  "payment": false,
+  "translation_in_zenodo": false
+}

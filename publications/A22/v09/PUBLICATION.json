@@ -1,0 +1,143 @@
+{
+  "schema": "zanistarast.public-publication.v1",
+  "article_id": "A22",
+  "version": "v09",
+  "title": "Social Roles and Responsibility for a Specified Operation",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "0009-0000-8560-6826"
+  },
+  "affiliation": "Independent researcher, Diyarbakır, Türkiye",
+  "published_on": "2026-12-05",
+  "doi": "10.5281/zenodo.24846757",
+  "original_source_record": "https://zenodo.org/records/24846757",
+  "licence": "CC BY 4.0",
+  "status": "AUTHOR_PREPRINT",
+  "journal_target": "Journal of Social Philosophy",
+  "journal_finally_submitted": true,
+  "journal_submitted_on": "2026-12-04",
+  "journal_accepted": false,
+  "external_peer_review_claimed": false,
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "translation": {
+    "article_id": "A22",
+    "source_version": "v09",
+    "version": "v09-ku-t01",
+    "title": "Rolên Civakî û Berpirsiyariya Ji Bo Operasyoneke Diyarkirî",
+    "source_title": "Social Roles and Responsibility for a Specified Operation",
+    "language": "kmr",
+    "source_doi": "10.5281/zenodo.24846757",
+    "source_record": "https://zenodo.org/records/24846757",
+    "translation_has_own_doi": false,
+    "translation_in_zenodo": false,
+    "translation_ai_assisted": true,
+    "final_human_translation_acceptance": "NOT_RECORDED",
+    "source_Markdown_SHA256": "6a4abc41b44bfd9b6cc31f845c1285ec0091b0e1f9b9ab9d6032af75be2c834b",
+    "translation_Markdown_SHA256": "e840a2f22dcc6e6321189e0b2b71a447d9b1051089806b669eb1eece160a5ee5",
+    "licence": "CC BY 4.0",
+    "author": {
+      "name": "Veysi yê MALA SAF",
+      "orcid": "0009-0000-8560-6826"
+    }
+  },
+  "original_files": [
+    {
+      "name": "A22-v09-EN-README.md",
+      "bytes": 2118,
+      "md5": "86b656b75f55ab7b4f512c041f494d52",
+      "sha256": "9ef6e41ceeb2f243951f0083469e55a9901dda411b751a56ceb14673238fc4df",
+      "git_blob": "6f3d37ce3e19360f630f062121ca071388215b6e",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN-fulltext.json",
+      "bytes": 362814,
+      "md5": "8034a31ac5f90fd979bbbf23806fcbee",
+      "sha256": "e23ae031373cfc5e0ac999f61b57e1d9480f9c7785bdfd294c816c5c4aff7c7d",
+      "git_blob": "976d64058d60c0a91e85210503967e76928aa505",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN-metadata.json",
+      "bytes": 3934,
+      "md5": "5b2db8a1c2ca6b3ccccd10052bbd5840",
+      "sha256": "4882faebc54793f472318f16b2e8ea4c4b8eec24ef61a40a4d2a934ade7e1398",
+      "git_blob": "26086961ef234b64d669d1ae8a92c9de9958cc54",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN-model.py",
+      "bytes": 4803,
+      "md5": "bbe57345f72177d0203ce69af2d31014",
+      "sha256": "15c47f81c6f820c49a588b47e209b0e76291d9a7f6eff0bb6146aebeac6525e3",
+      "git_blob": "abb8bb0fd61a99272465060fe562b9c77ef628e8",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN-scholarlyarticle.jsonld",
+      "bytes": 54146,
+      "md5": "9b15d13cd80d9a406c1e77712274b386",
+      "sha256": "a00c9c68a6c4cac73a5c7ac03d2fedaba9b40673dba89b8bbbd4eec1b5ff493e",
+      "git_blob": "1c3f2a37972b7d20da212cbba19ac99a8c27732d",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN.docx",
+      "bytes": 34107,
+      "md5": "e4a7d5ae47f37e9eec60a7062b4a35dc",
+      "sha256": "f7c9738ed51ea359cdc8f9228f9f47b52d54890fdfd4da726406ee83040abbbb",
+      "git_blob": "a7813242fae1a65f001e01f275d6e6dad0420481",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN.html",
+      "bytes": 62542,
+      "md5": "5748bc64d12834deafa46f7d79bb269d",
+      "sha256": "ec1615e508c4b484e0ce8b9e4733452d4b10dcd47589c4d72a0c7744caadb35e",
+      "git_blob": "6d53a99538a6cc7622ce0adb36d30bdca14ec12d",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN.md",
+      "bytes": 51382,
+      "md5": "9764b892e20ef754ca034ce39be6c311",
+      "sha256": "6a4abc41b44bfd9b6cc31f845c1285ec0091b0e1f9b9ab9d6032af75be2c834b",
+      "git_blob": "8745492e685f8e9bb076e4ab641e5d0516fc7615",
+      "language": "en",
+      "translation": false
+    },
+    {
+      "name": "A22-v09-EN.pdf",
+      "bytes": 249037,
+      "md5": "39ce2a24569e8bc8dfca63f936497a7c",
+      "sha256": "12c751a77d8cf3044734491d26be724e638a40a7c6cf5c605b8a0348dd1efdaa",
+      "git_blob": "eae8d760ac91d533ff7fe0d91b7c1b5d3a12304f",
+      "language": "en",
+      "translation": false
+    }
+  ],
+  "machine_readable": "MACHINE-READABLE.json",
+  "reading_pages": {
+    "en": "en.html",
+    "kmr": "ku.html"
+  },
+  "original_doi_reused_across_channels": true,
+  "no_translation_record_or_doi": true,
+  "AI_assistance": "Codex assisted substantive synthesis, translation, bounded additions, selected primary-source checking and reproducible calculation; this was beyond spelling or grammar correction. AI is not an author or independent peer reviewer. The examples and schedule configurations are constructed, not new field observations.",
+  "medium": {
+    "state": "PREPARED_NOT_SCHEDULED",
+    "timezone": "Europe/Istanbul",
+    "maximum_per_day": 2,
+    "list_status": "PENDING_ACTUAL_PUBLICATION"
+  }
+}

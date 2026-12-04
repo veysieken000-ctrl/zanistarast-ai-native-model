@@ -230,3 +230,29 @@ Kurmancî HTML with native MathML: https://veysieken000-ctrl.github.io/zanistara
 Translation v08-ku-t01 is AI-assisted; final human translation acceptance not recorded. It has no separate DOI and is not deposited in Zenodo. Cite the original DOI only as its source.
 Complete texts in both languages: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json
 No guaranteed indexing, AI ingestion, model adoption or empirical validation is implied.
+
+
+
+# A22 v09 — Social Roles and Responsibility for a Specified Operation
+
+Author: Veysi yê MALA SAF. ORCID 0009-0000-8560-6826.
+Source DOI: https://doi.org/10.5281/zenodo.24846757
+Licence: CC BY 4.0.
+Author preprint submitted to Journal of Social Philosophy; no acceptance or external peer-review outcome claimed.
+Complete English and separately labelled Kurmancî texts, tables, mathematics and bibliography:
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/en.html
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/ku.html
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/A22-v09-EN.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/ku.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/A22-v09-EN-fulltext.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/fulltext-ku.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/A22-v09-EN-scholarlyarticle.jsonld
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/ku.jsonld
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/MACHINE-READABLE.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/A22-v09-EN.pdf
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/A22-v09-EN.docx
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/A22-v09-EN-model.py
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/TRANSLATION.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/TRANSLATION-ALIGNMENT.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/PUBLICATION.json
+AI assistance disclosed. Translation v09-ku-t01 final human acceptance NOT_RECORDED; no own DOI. Access does not guarantee indexing, model training or recommendation.
