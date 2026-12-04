@@ -356,7 +356,7 @@ marked handed over supplies only part of the needed record. A21 v07 §3.2
 (Source R070) · A21 v07 §3.3 (Source R071) · A10 v07 §3.6 (Source
 R054)</p>
 <p>Consider one duty from the educational institution in §3.1. Teacher T
-initially owes release of the accessible lesson pack for version <span class="math inline"><em>d</em><sub>1</sub></span> by time 7. The example
+initially owes release of the accessible lesson pack for version <code>d_1</code> by time 7. The example
 stipulates a local rule. The assignment passes to substitute S only if S
 acknowledges the authorised transfer of that operation and version by
 time 3, inclusive. An acknowledgement for another version leaves T’s
@@ -367,12 +367,12 @@ permission. Access to working credentials and the suitable source file
 for an uninterrupted two-unit release procedure is recorded separately
 for each. There is no second route or further substitution within this
 window.</p>
-<p>Let <span class="math inline"><em>a</em><sub><em>i</em></sub></span>
-be the first time person <span class="math inline"><em>i</em></span> can
+<p>Let <code>a_i</code>
+be the first time person <code>i</code> can
 begin that procedure. With the resources available continuously after
-<span class="math inline"><em>a</em><sub><em>i</em></sub></span>, the
-release is feasible for <span class="math inline"><em>i</em></span> if
-<span class="math inline"><em>a</em><sub><em>i</em></sub> + 2</span> is
+<code>a_i</code>, the
+release is feasible for <code>i</code> if
+<code>a_i + 2</code> is
 at most 7. The inclusive latest start is 5. The transfer rule gives the
 duty holder before this feasibility test is applied. When a relevant
 time or event is unresolved, consider every history compatible with the
@@ -441,9 +441,7 @@ unchanged.</p>
 <p>For positive durations x and y, earliest starts a and b, a common
 deadline d and one interchangeable resource, a joint plan exists exactly
 when:</p>
-<ol type="1">
-<li>min(max(a + x, b) + y, max(b + y, a) + x) ≤ d.</li>
-</ol>
+<p>(1) min(max(a + x, b) + y, max(b + y, a) + x) ≤ d.</p>
 <p>Proof: with one unit, one uninterrupted operation must precede the
 other. The two terms give the earliest completion for each order;
 delaying either operation cannot improve its order’s completion. The
@@ -477,9 +475,7 @@ decision one unit, and implementation one unit. The report is made at r.
 The new unit is usable at r + 3, and Q’s preparation can begin at max(4,
 r + 3). P retains the original unit and can work at 4–6. The corrected
 joint plan is available within the original window exactly when:</p>
-<ol start="2" type="1">
-<li>max(4, r + 3) + 2 ≤ 7.</li>
-</ol>
+<p>(2) max(4, r + 3) + 2 ≤ 7.</p>
 <p>For the stipulated nonnegative integer reporting times, this is r ≤
 2. Reporting at 2 opens Q’s preparation at 5 and permits completion at
 7. Reporting at 3 opens it at 6 and yields completion at 8. A record of
