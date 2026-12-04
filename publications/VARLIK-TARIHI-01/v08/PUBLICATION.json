@@ -103,5 +103,28 @@
   "no_translation_record_or_doi": true,
   "AI_assistance": "ChatGPT and Codex (OpenAI) assisted source comparison, conceptual analysis, bilingual drafting, formal checks and preparation of the reading documents. This included drafting and developing the written arguments and formal analyses, beyond spelling or grammar correction. The tools are not authors, and their assistance is not independent external peer review. The numerical examples are constructed; no new field observations, experimental measurements or historical date estimates were obtained. The existing research and AI disclosure is retained in section 5.3.",
   "sharing_policy_record": "SHARING-POLICY.json",
-  "source_verification": "SOURCE-VERIFICATION.json"
+  "source_verification": "SOURCE-VERIFICATION.json",
+  "medium": {
+    "status": "SCHEDULED_NOT_YET_PUBLIC",
+    "schedule_receipt": "MEDIUM-SCHEDULE.json",
+    "timezone": "Europe/Istanbul",
+    "stories": [
+      {
+        "language": "en",
+        "story_id": "3c7a822cb96e",
+        "scheduled_at": "2026-12-13T09:00:00+03:00",
+        "observed_story_url": "https://medium.com/@veysieken000/3c7a822cb96e",
+        "public_availability_verified": false
+      },
+      {
+        "language": "kmr",
+        "story_id": "492d1eeb0b59",
+        "scheduled_at": "2026-12-13T09:10:00+03:00",
+        "observed_story_url": "https://medium.com/@veysieken000/492d1eeb0b59",
+        "public_availability_verified": false
+      }
+    ],
+    "list_status": "PENDING_ACTUAL_PUBLICATION",
+    "post_publication_verification_scheduled": true
+  }
 }

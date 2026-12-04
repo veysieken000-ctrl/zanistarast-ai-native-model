@@ -1,0 +1,82 @@
+{
+  "schema": "zanistarast.medium-schedule.v1",
+  "article_id": "VARLIK-TARIHI-01",
+  "version": "v08",
+  "title": "Dependence, Chronology, and Responsibility in a History of Being",
+  "source_doi": "10.5281/zenodo.24833498",
+  "verified_on": "2026-12-04",
+  "status": "SCHEDULED_NOT_YET_PUBLIC",
+  "timezone": "Europe/Istanbul",
+  "native_picker_timezone_label": "GMT+3",
+  "native_timing_notice": "Medium states that automatic publication may occur within five minutes of the specified time.",
+  "stories": [
+    {
+      "language": "en",
+      "story_id": "3c7a822cb96e",
+      "title": "Dependence, Chronology, and Responsibility in a History of Being",
+      "scheduled_at": "2026-12-13T09:00:00+03:00",
+      "scheduled_utc": "2026-12-13T06:00:00Z",
+      "observed_story_url": "https://medium.com/@veysieken000/3c7a822cb96e",
+      "public_availability_verified": false,
+      "native_outbox_status": "Scheduled Dec 13, 9:00 AM",
+      "native_word_count": 8168,
+      "saved_draft_reopened_and_compared": true,
+      "blocks_including_title": 158,
+      "complete_source_text_equal": true,
+      "source_code_spans": 110,
+      "source_code_spans_exact_after_outer_whitespace_trim": true,
+      "all_25_source_links_preserved": true,
+      "table_data_rows_preserved_as_labelled_paragraphs": 21
+    },
+    {
+      "language": "kmr",
+      "translation_version": "v08-ku-t01",
+      "story_id": "492d1eeb0b59",
+      "title": "Di Dîroka Hebûnê de Girêdayîbûn, Kronolojî û Berpirsiyarî",
+      "scheduled_at": "2026-12-13T09:10:00+03:00",
+      "scheduled_utc": "2026-12-13T06:10:00Z",
+      "observed_story_url": "https://medium.com/@veysieken000/492d1eeb0b59",
+      "public_availability_verified": false,
+      "native_outbox_status": "Scheduled Dec 13, 9:10 AM",
+      "native_word_count": 8604,
+      "saved_draft_reopened_and_compared": true,
+      "blocks_including_title": 158,
+      "complete_source_text_equal": true,
+      "source_code_spans": 110,
+      "source_code_spans_exact_after_outer_whitespace_trim": true,
+      "all_25_source_links_preserved": true,
+      "table_data_rows_preserved_as_labelled_paragraphs": 21,
+      "has_own_doi": false,
+      "in_zenodo": false,
+      "final_human_translation_acceptance": "NOT_RECORDED"
+    }
+  ],
+  "verification_method": {
+    "server_saved_drafts_reopened": true,
+    "text_comparison_normalization": "Unicode NFKC, curly quotation marks and whitespace only; mathematical code was compared separately without these transformations.",
+    "medium_redirect_links_decoded_for_comparison": true,
+    "source_native_math_expressions_per_language": 109,
+    "source_code_spans_per_language": 110,
+    "administrative_manuscript_id_protected_as_additional_code_span": "THEO-26-00360",
+    "substantive_ai_disclosure_at_start_and_in_sections_2_5_and_5_3": true,
+    "existing_16_story_schedules_5_to_12_December_unchanged": true,
+    "two_story_daily_limit_preserved": true,
+    "total_scheduled_story_rows_after_addition": 18
+  },
+  "list": {
+    "name": "ZANİSTARAST",
+    "id": "4400db3d447a",
+    "status": "PENDING_ACTUAL_PUBLICATION",
+    "native_bookmark_controls_disabled_while_scheduled": true,
+    "membership_verified": false
+  },
+  "post_publication_followup": {
+    "status": "ACTIVE_CONFIRMED",
+    "first_check_at": "2026-12-13T10:00:00+03:00",
+    "maximum_checks": 6,
+    "purpose": "Verify actual public publication of the two existing story IDs, add the published stories to the existing ZANİSTARAST list, verify membership, update this article's two public receipt files, and stop after success."
+  },
+  "original_doi_reused_as_source_reference": true,
+  "new_doi_created": false,
+  "private_corpus_modified": false
+}
