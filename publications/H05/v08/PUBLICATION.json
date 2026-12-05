@@ -1,0 +1,48 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "H05",
+  "version": "v08",
+  "title": "From Existing Knowledge to New Knowledge: Novelty and Akıl",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "source_doi": "10.5281/zenodo.24862928",
+  "source_record": "https://zenodo.org/records/24862928",
+  "original_published_on": "2026-12-05",
+  "licence": "CC BY 4.0",
+  "journal": {
+    "name": "Philosophical Psychology",
+    "status": "SUBMITTED",
+    "submitted_on": "2026-12-05",
+    "acceptance_claimed": false,
+    "independent_external_peer_review_outcome_claimed": false
+  },
+  "translation": {
+    "article_id": "H05",
+    "source_version": "v08",
+    "version": "v08-ku-t01",
+    "title": "Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl",
+    "source_title": "From Existing Knowledge to New Knowledge: Novelty and Akıl",
+    "language": "kmr",
+    "source_doi": "10.5281/zenodo.24862928",
+    "source_record": "https://zenodo.org/records/24862928",
+    "translation_has_own_doi": false,
+    "translation_in_zenodo": false,
+    "translation_ai_assisted": true,
+    "translation_model": "OpenAI Codex (GPT-6)",
+    "prepared_on": "2026-12-05",
+    "final_human_translation_acceptance": "NOT_RECORDED",
+    "source_Markdown_SHA256": "8b3a6ea27f5d793504a571a3d50fada5a1bbc7f6dac0898ddb911050e10cce26",
+    "translation_Markdown_SHA256": "684f27d66a7e28f7eb30aaab42e23dcbfe16e7aba830bd1b621c0bde59a0ff6d",
+    "original_Turkish_source_translation": "Source_Cj_s01-ku-t01.md",
+    "accessible_table_translation": "research-materials-ku.md",
+    "licence": "CC BY 4.0",
+    "author": {
+      "name": "Veysi yê MALA SAF",
+      "orcid": "https://orcid.org/0009-0000-8560-6826"
+    }
+  },
+  "Medium_state": "NOT_YET_SCHEDULED",
+  "intended_public_files_only": true
+}

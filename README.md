@@ -1,5 +1,10 @@
 # zanistarast-ai-native-model
 
+
+## H05 v08 — From Existing Knowledge to New Knowledge: Novelty and Akıl
+
+**From Existing Knowledge to New Knowledge: Novelty and Akıl** · [Original DOI](https://doi.org/10.5281/zenodo.24862928) · [English](publications/H05/v08/en.html) · [Kurmancî](publications/H05/v08/ku.html) · [Complete machine-readable texts](publications/H05/v08/MACHINE-READABLE.json). CC BY 4.0. Author original preprint submitted to Philosophical Psychology on 5 December 2026; journal acceptance and independent external peer-review outcome are not claimed. Complete separately labelled Kurmancî translation **v08-ku-t01 — Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl**; substantive AI assistance disclosed, final human translation acceptance not recorded, no separate DOI or Zenodo translation. All eleven main sections, two tables, two displayed mathematical objects and the bibliography are retained, with original supplements and separately labelled translations.
+
 ## A22 v09 — Social Roles and Responsibility for a Specified Operation
 
 **Social Roles and Responsibility for a Specified Operation** · [DOI](https://doi.org/10.5281/zenodo.24846757) · [English](publications/A22/v09/en.html) · [Kurmancî](publications/A22/v09/ku.html) · [Machine-readable full text](publications/A22/v09/MACHINE-READABLE.json). CC BY 4.0. Submitted to Journal of Social Philosophy; editorial decision pending. Substantive AI assistance disclosed. Translation v09-ku-t01 final human acceptance not recorded; no translation DOI.

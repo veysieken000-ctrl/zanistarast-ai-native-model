@@ -1,0 +1,146 @@
+{
+  "article_id": "H05",
+  "version": "v08",
+  "source_doi": "10.5281/zenodo.24862928",
+  "original_12_files_unchanged": true,
+  "original_file_hashes": [
+    {
+      "name": "H05-v08-EN-README.md",
+      "bytes": 2955,
+      "sha256": "450f96135665370a7574bd3d077a939169264b0ee8f349232bc2ad490c4a4e59",
+      "md5": "d15228b8d156ef59ff340ed20c63719c",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "d15228b8d156ef59ff340ed20c63719c",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN-fulltext.json",
+      "bytes": 926050,
+      "sha256": "6838f5e8a69a7973870b6572ad31d3d35c61111c4507f4f452db413e89d349bd",
+      "md5": "8fa575b5eab2c3097d7b489dc1e8edc2",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "8fa575b5eab2c3097d7b489dc1e8edc2",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN-metadata.json",
+      "bytes": 4219,
+      "sha256": "af76abe81115dc6ab0571a380f978bf291896e652d3d7ac3411423a586c1575c",
+      "md5": "f7da9720f82b097167c2fb519c705435",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "f7da9720f82b097167c2fb519c705435",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN-research-materials.md",
+      "bytes": 3676,
+      "sha256": "13f0abbab5987ab43a472114a45c431b1cb236bc8c7fc1599bb03b21ea0dd2de",
+      "md5": "0b195b9d18a77744de0c2fae0b9342a8",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "0b195b9d18a77744de0c2fae0b9342a8",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN-research-materials.pdf",
+      "bytes": 46962,
+      "sha256": "a5b70e1e193d2b2fa3bf410b185d07ac0b767221a45bddee3f34b28010c6f3b9",
+      "md5": "939f301783a525b3cd829a165ddc4591",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "939f301783a525b3cd829a165ddc4591",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN-scholarlyarticle.jsonld",
+      "bytes": 50633,
+      "sha256": "81e99de6c30a8b01052b289044c2aa4c302ce23f3be626a3609ba6317eb2ad2b",
+      "md5": "39a9abbb96a0ee59a12b5df2f329b4c1",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "39a9abbb96a0ee59a12b5df2f329b4c1",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN.docx",
+      "bytes": 29429,
+      "sha256": "ef2815deffa72de710183cfaca82e69da10fed6f820ffc4b0dd15e5583b8b578",
+      "md5": "f19d4002f4e9e86888bfd878e38c32da",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "f19d4002f4e9e86888bfd878e38c32da",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN.html",
+      "bytes": 54521,
+      "sha256": "377b263c605fd927532e9c903fcd06d6865847ba75b776b843dbed0d1ed4b13f",
+      "md5": "e0af7b955fcfba070cd6400c74857c5d",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "e0af7b955fcfba070cd6400c74857c5d",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN.md",
+      "bytes": 44297,
+      "sha256": "8b3a6ea27f5d793504a571a3d50fada5a1bbc7f6dac0898ddb911050e10cce26",
+      "md5": "2981df694a92468fc26abf922f7287fb",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "2981df694a92468fc26abf922f7287fb",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "H05-v08-EN.pdf",
+      "bytes": 100453,
+      "sha256": "134ffbf8e75fb02973f4ea9db37695da1f539426bc70cb039adccb4ca79fff61",
+      "md5": "98dd20be386e0187efa4b50a220e845d",
+      "language": "en",
+      "translation": false,
+      "server_MD5": "98dd20be386e0187efa4b50a220e845d",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "Source_Cj_s01-TR-original.md",
+      "bytes": 6424,
+      "sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef",
+      "md5": "d719fb67cff9e7e5ee43d02e759a9840",
+      "language": "tr",
+      "translation": false,
+      "server_MD5": "d719fb67cff9e7e5ee43d02e759a9840",
+      "public_file_checksum_verified": true
+    },
+    {
+      "name": "Source_Cj_s01-TR-original.pdf",
+      "bytes": 51529,
+      "sha256": "61919fa9af0858b968d13764c156e077254ed00b1ac0e8944c4ba05b3dfc99e9",
+      "md5": "23b7e0f1d00a7c44304d4bc706085af2",
+      "language": "tr",
+      "translation": false,
+      "server_MD5": "23b7e0f1d00a7c44304d4bc706085af2",
+      "public_file_checksum_verified": true
+    }
+  ],
+  "canonical_scientific_body_preserved": true,
+  "English_original_abstract_words": 206,
+  "table_data_shapes": [
+    [
+      4,
+      3
+    ],
+    [
+      8,
+      2
+    ]
+  ],
+  "main_sections": 11,
+  "display_math_objects": 2,
+  "reference_entries": 11,
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "reading_page_link_resolution": "The founder-clarification link in reading HTML points to the supplied original Turkish Source Cj excerpt; frozen original Markdown bytes are unchanged.",
+  "private_contact_or_portal_evidence_included": false
+}

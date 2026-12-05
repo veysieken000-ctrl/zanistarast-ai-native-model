@@ -1,0 +1,55 @@
+{
+  "article_id": "H05",
+  "version": "v08",
+  "title": "From Existing Knowledge to New Knowledge: Novelty and Akıl",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826",
+    "affiliation": "Independent researcher, Diyarbakır, Türkiye"
+  },
+  "language": "en",
+  "supplement_language": "tr",
+  "abstract": "Under what conditions can applying existing knowledge, producing a new artifact and making a justified contribution to knowledge be distinguished? This article treats akıl as the human capacity to produce knowledge from knowledge and reconsider a problem's framing. The concept is analysed through the relations among self, emotion, zekâ, fıtrat and voluntary judgment. The method combines conceptual argument, comparison with selected primary literature, counterexamples and a mathematical example with explicit assumptions. Novelty is indexed to a person, a specified learning history or a field's dated knowledge base; truth, justification and moral use are assessed separately. Crow cognition studies constrain the identification of observed task success with a cognitive mechanism or a universal species boundary. Bodily regulation examples show that top-down direction and bottom-up feedback can be investigated together; these findings do not experimentally prove the entire ontological scheme. The proposed evaluation record connects premises, an additional claim, a comparison baseline, inference, alternatives, appropriate examination, a scope decision and correction. The contribution is a conceptual method connecting this record with responsibility in knowledge production. A correct output alone is not justified new knowledge, and technical success is not good morality. No new experiment, validated cognitive scale or measured general ranking of humans and artificial intelligence is presented.",
+  "keywords": [
+    "akıl",
+    "zekâ",
+    "novelty",
+    "knowledge production",
+    "justification",
+    "voluntary morality",
+    "feedback"
+  ],
+  "doi": "10.5281/zenodo.24862928",
+  "doi_state": "REGISTERED_ON_ZENODO_PUBLICATION",
+  "publication_state": "AUTHOR_ORIGINAL_PREPRINT",
+  "licence_author_approval": "H05_SPECIFIC_AUTHOR_APPROVAL_RECEIVED_2026_12_05",
+  "journal_submission": {
+    "journal": "Philosophical Psychology",
+    "submitted_on": "2026-12-05",
+    "accepted": false,
+    "independent_external_peer_review_completed_claimed": false
+  },
+  "author_original_source_sha256": "794c5192b1aab4b5ca999df7453af48d60de9d0c07a20b7d216c483b874df20a",
+  "scientific_body_retained": true,
+  "original_abstract_words": 206,
+  "ai_assistance": "The founding ideas and original source manuscripts belong to the author's Zanistarast work over 21 years. OpenAI ChatGPT/Codex assisted conceptual organisation, substantive drafting, translation, source comparison, formalisation, constructed countermodels and internal formal/editorial checks during manuscript preparation and review up to 28 November 2026. Historical ChatGPT/Codex model version numbers were not recorded and are unavailable; no historical version number has been inferred. The author reviewed and accepted the final English v08 manuscript and takes responsibility for its content. The tools are not authors, and their checks are not independent external peer review or empirical evidence. OpenAI Codex (GPT-6) assisted journal-specific presentation and preparation of these dissemination formats on 5 December 2026. The scientific body below is retained from the accepted original v08 source.",
+  "translations_included": false,
+  "translation_doi": null,
+  "supplements": [
+    {
+      "filename": "Source_Cj_s01-TR-original.md",
+      "language": "tr",
+      "role": "original founder source excerpt, not a translation",
+      "source_sha256": "2f1f62fc3589786991e2dd2af4aff165db95a05863f73a4245bf9cc38416e9ef"
+    },
+    {
+      "filename": "H05-v08-EN-research-materials.md",
+      "language": "en",
+      "role": "original English linear table descriptions",
+      "scientific_table_contents_unchanged": true
+    }
+  ],
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "presentation_revision": "preprint-s01",
+  "publication_date": "2026-12-05"
+}

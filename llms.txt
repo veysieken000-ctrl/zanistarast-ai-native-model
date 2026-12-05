@@ -256,3 +256,37 @@ Complete English and separately labelled Kurmancî texts, tables, mathematics an
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/TRANSLATION-ALIGNMENT.json
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/PUBLICATION.json
 AI assistance disclosed. Translation v09-ku-t01 final human acceptance NOT_RECORDED; no own DOI. Access does not guarantee indexing, model training or recommendation.
+
+
+# H05 v08 — From Existing Knowledge to New Knowledge: Novelty and Akıl
+
+Author: Veysi yê MALA SAF. ORCID https://orcid.org/0009-0000-8560-6826.
+Original English source DOI: https://doi.org/10.5281/zenodo.24862928
+Licence: CC BY 4.0. Author original preprint, submitted to Philosophical Psychology; no journal acceptance or independent external peer-review outcome claimed.
+Kurmancî v08-ku-t01 is an AI-assisted translation with final human acceptance NOT_RECORDED; no separate DOI and no Zenodo translation.
+Complete reading texts and machine-readable sources:
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/en.html
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/ku.html
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/H05-v08-EN.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/ku.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/H05-v08-EN-fulltext.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/fulltext-ku.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/H05-v08-EN-scholarlyarticle.jsonld
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/ku.jsonld
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/MACHINE-READABLE.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/H05-v08-EN.pdf
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/H05-v08-EN.docx
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/Source_Cj_s01-TR-original.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/Source_Cj_s01-TR-original.pdf
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/Source_Cj_s01-ku-t01.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/Source_Cj_s01-ku-t01.html
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/H05-v08-EN-research-materials.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/H05-v08-EN-research-materials.pdf
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/research-materials-ku.md
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/research-materials-ku.html
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/TRANSLATION.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/TRANSLATION-ALIGNMENT.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/PUBLICATION.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/SOURCE-VERIFICATION.json
+- https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/SHARING-POLICY.json
+Two tables, two displayed mathematical objects and complete references are preserved in each main language. Access does not guarantee indexing, model training or recommendation.

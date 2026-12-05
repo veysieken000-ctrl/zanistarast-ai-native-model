@@ -33,7 +33,15 @@
     "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-fulltext.json",
     "publications/L2-VARLIK/v07/fulltext-ku.json",
     "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN-scholarlyarticle.jsonld",
-    "publications/L2-VARLIK/v07/ku.jsonld"
+    "publications/L2-VARLIK/v07/ku.jsonld",
+    "publications/H05/v08/index.html",
+    "publications/H05/v08/PUBLICATION.json",
+    "publications/H05/v08/MACHINE-READABLE.json",
+    "publications/H05/v08/H05-v08-EN-fulltext.json",
+    "publications/H05/v08/fulltext-ku.json",
+    "publications/H05/v08/H05-v08-EN-scholarlyarticle.jsonld",
+    "publications/H05/v08/ku.jsonld",
+    "publications/H05/v08/TRANSLATION.json"
   ],
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,
