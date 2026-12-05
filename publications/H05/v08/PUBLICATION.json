@@ -43,7 +43,7 @@
       "orcid": "https://orcid.org/0009-0000-8560-6826"
     }
   },
-  "Medium_state": "TWO_FULL_DRAFTS_VERIFIED_NOT_YET_SCHEDULED",
+  "Medium_state": "TWO_FULL_STORIES_SCHEDULED_NOT_YET_PUBLISHED",
   "intended_public_files_only": true,
   "distribution": {
     "state": "GITHUB_AND_BILINGUAL_SITE_PUBLISHED",
@@ -62,11 +62,23 @@
     "planned_English": "2026-12-15T09:00:00+03:00",
     "planned_Kurmanci": "2026-12-15T09:10:00+03:00",
     "timezone": "Europe/Istanbul",
-    "scheduled": false,
+    "scheduled": true,
     "published": false,
     "listed": false,
     "paywall_selected": false,
     "AI_assistance_disclosed_in_opening_paragraph": true,
-    "source_order_and_complete_texts_verified_after_reload": true
+    "source_order_and_complete_texts_verified_after_reload": true,
+    "English": {
+      "title": "From Existing Knowledge to New Knowledge: Novelty and Akıl",
+      "url": "https://medium.com/@veysieken000/608793d57d6b",
+      "scheduled_at": "2026-12-15T09:00:00+03:00"
+    },
+    "Kurmanci": {
+      "title": "Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl",
+      "url": "https://medium.com/@veysieken000/9ef60c13c437",
+      "scheduled_at": "2026-12-15T09:10:00+03:00"
+    },
+    "scheduled_on": "2026-12-05",
+    "native_saved_schedule_verified": true
   }
 }
