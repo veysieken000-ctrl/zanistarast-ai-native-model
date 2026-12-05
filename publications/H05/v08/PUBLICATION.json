@@ -43,6 +43,30 @@
       "orcid": "https://orcid.org/0009-0000-8560-6826"
     }
   },
-  "Medium_state": "NOT_YET_SCHEDULED",
-  "intended_public_files_only": true
+  "Medium_state": "TWO_FULL_DRAFTS_VERIFIED_NOT_YET_SCHEDULED",
+  "intended_public_files_only": true,
+  "distribution": {
+    "state": "GITHUB_AND_BILINGUAL_SITE_PUBLISHED",
+    "on": "2026-12-05",
+    "public_files": 32,
+    "site": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/",
+    "English": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/en.html",
+    "Kurmanci": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/ku.html",
+    "original_files_mirrored_unchanged": 12,
+    "full_content_verified_in_both_repositories": true,
+    "live_site_verified": true,
+    "table_count_each": 2,
+    "displayed_equations_each": 2
+  },
+  "Medium": {
+    "planned_English": "2026-12-15T09:00:00+03:00",
+    "planned_Kurmanci": "2026-12-15T09:10:00+03:00",
+    "timezone": "Europe/Istanbul",
+    "scheduled": false,
+    "published": false,
+    "listed": false,
+    "paywall_selected": false,
+    "AI_assistance_disclosed_in_opening_paragraph": true,
+    "source_order_and_complete_texts_verified_after_reload": true
+  }
 }
