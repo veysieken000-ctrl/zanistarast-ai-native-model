@@ -1,0 +1,51 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "A13",
+  "version": "v05",
+  "release_version": "v05-p01",
+  "title": "Self, Feeling, Reason and Ethics in an Integrated Human Being",
+  "title_kmr": "Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "updated_on": "2026-12-06",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24886025",
+  "original_record": "https://zenodo.org/records/24886025",
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "journal_target": "Review of Philosophy and Psychology",
+  "journal_finally_submitted": true,
+  "journal_accepted": false,
+  "independent_external_peer_review_outcome_claimed": false,
+  "translation": "TRANSLATION.json",
+  "machine_readable": "MACHINE-READABLE.json",
+  "reading_page": "index.html",
+  "English": "en.html",
+  "Kurmanci": "ku.html",
+  "original_files": [
+    "A13-v05-p01-EN.fulltext.json",
+    "A13-v05-p01-EN.html",
+    "A13-v05-p01-EN.jsonld",
+    "A13-v05-p01-EN.md",
+    "A13-v05-p01-EN.pdf",
+    "A13-v05-p01-Research-Materials-EN.md",
+    "A13-v05-p01-Research-Materials-EN.pdf",
+    "A13-v05-p01-Source-Cj-v02.md",
+    "A13-v05-p01-Source-Cj-v02.pdf",
+    "FINITE_CHECK.py",
+    "FINITE_CHECK_RESULTS.json",
+    "README.txt"
+  ],
+  "private_contact_or_portal_records_included": false,
+  "new_zip_created": false,
+  "medium": {
+    "state": "NOT_STARTED",
+    "published": false,
+    "scheduled": false
+  }
+}

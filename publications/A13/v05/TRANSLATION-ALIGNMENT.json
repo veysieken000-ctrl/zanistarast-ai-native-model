@@ -1,0 +1,331 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "A13",
+  "source_version": "v05/RPP-s02",
+  "translation_version": "v05-ku-t01",
+  "source_sha256": "1f853a4ed4c394e46c1ea76d520c0a5b57e91722e6136027993ac481a8901fbe",
+  "source_doi": "10.5281/zenodo.24886025",
+  "complete_article_translation": true,
+  "heading_count": 52,
+  "same_section_and_subsection_numbers": true,
+  "same_block_count_for_each_section": true,
+  "same_six_table_shapes": true,
+  "same_four_equations_verbatim": true,
+  "same_twelve_bibliography_entries_verbatim": true,
+  "translation_method": "Full AI-assisted translation, checked by the same assistant for section/block coverage, terms, tables, formula and reference preservation. This is not independent translation review.",
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "alignment": [
+    {
+      "source_heading": "Abstract",
+      "translation_heading": "Kurte",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "1. Problem, contribution and method",
+      "translation_heading": "1. Pirsgirêk, tevkariyê û rêbaz",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "1.1. Different propositions about the same person",
+      "translation_heading": "1.1. Pêşniyazên cuda derbarê heman kesî de",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "1.2. Distinctive contribution",
+      "translation_heading": "1.2. Tevkariya taybet",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "1.3. Types of support",
+      "translation_heading": "1.3. Cûreyên piştgiriyê",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "2. The integrated person and conceptual roles",
+      "translation_heading": "2. Kesê yekgirtî û rolên têgehî",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "2.1. Self, Tek and Yek",
+      "translation_heading": "2.1. Xwe, Tek û Yek",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "2.1.1. A definition of öz and continuity through change",
+      "translation_heading": "2.1.1. Pênaseya öz û berdewamî di guherînê de",
+      "source_blocks": 6,
+      "translation_blocks": 6
+    },
+    {
+      "source_heading": "2.1.2. Self-patterns and the bearer of changing features",
+      "translation_heading": "2.1.2. Nîzamên xwe û hilgirê taybetiyên guherbar",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "2.2. Six human layers and the cosmic distinction",
+      "translation_heading": "2.2. Şeş qatên mirov û cudahiya kozmîk",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "2.3. Two triads and the common concept of ahlak",
+      "translation_heading": "2.3. Du sêyî û têgeha hevpar a ahlakê",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "2.4. Judgment, good conduct and the afterlife horizon",
+      "translation_heading": "2.4. Hukm, reftara baş û asoya axiretê",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "3. Transitions from feeling to knowledge and action",
+      "translation_heading": "3. Derbasbûnên ji hîsê ber bi zanîn û kiryarê ve",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "3.1. The source of knowledge and the work of reason",
+      "translation_heading": "3.1. Çavkaniya zanînê û xebata aqil",
+      "source_blocks": 7,
+      "translation_blocks": 7
+    },
+    {
+      "source_heading": "3.2. Feeling as protection, significance and a question for inquiry",
+      "translation_heading": "3.2. Hîs wek parastin, girîngî û pirseke lêkolînê",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "3.3. Specifying the proposition's scope",
+      "translation_heading": "3.3. Destnîşankirina qada pêşniyazê",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "3.4. Distinguishing burdens of justification",
+      "translation_heading": "3.4. Cudakirina barên gerekçekirinê",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "3.5. The epistemic value of feeling",
+      "translation_heading": "3.5. Nirxa epistemîk a hîsê",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "4. Primary comparisons and reciprocal regulation",
+      "translation_heading": "4. Berawirdên bingehîn û rêkûpêkkirina dualî",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "4.1. Decision, bodily record and knowledge report",
+      "translation_heading": "4.1. Biryar, tomara laşî û ragihandina zanînê",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "4.2. An objection concerning assessment",
+      "translation_heading": "4.2. Îtirazeke li ser nirxandinê",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "4.3. What the reply leaves disputed",
+      "translation_heading": "4.3. Tiştê ku bersiv di nakokiyê de dihêle",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "4.4. Top-down and bottom-up influence",
+      "translation_heading": "4.4. Bandora ji jor ber bi jêr û ji jêr ber bi jor",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "4.5. Constructed emotion and the limits of a constitutive vocabulary",
+      "translation_heading": "4.5. Hesta sazkirî û sînorên ferhenga sazker",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "5. One episode, countermodels and correction",
+      "translation_heading": "5. Yek bûyer, modelên dijber û sererastkirin",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "5.1. A fixed person and a changing interpretation",
+      "translation_heading": "5.1. Kesekî sabît û şîroveyeke guherbar",
+      "source_blocks": 6,
+      "translation_blocks": 6
+    },
+    {
+      "source_heading": "5.2. An explicit normative bridge",
+      "translation_heading": "5.2. Pireke normatîf a eşkere",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "5.3. Situations the same observation cannot distinguish",
+      "translation_heading": "5.3. Rewşên ku heman dîtin nikare ji hev cuda bike",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "5.4. From uncertainty to warranted assessment",
+      "translation_heading": "5.4. Ji neroniyê ber bi nirxandina bi bingeh ve",
+      "source_blocks": 6,
+      "translation_blocks": 6
+    },
+    {
+      "source_heading": "5.5. Finite verification and its scope",
+      "translation_heading": "5.5. Piştrastkirina sînordar û qada wê",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "5.6. Carrying correction to dependent claims",
+      "translation_heading": "5.6. Birina sererastkirinê bo îdiayên girêdayî",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "6. Shared existence and public ethical conduct",
+      "translation_heading": "6. Hebûna hevpar û reftara etîk a giştî",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "6.1. Respect across physical, biological and personal relations",
+      "translation_heading": "6.1. Rêzgirtin di têkiliyên fîzîkî, biyolojîkî û kesane de",
+      "source_blocks": 6,
+      "translation_blocks": 6
+    },
+    {
+      "source_heading": "6.2. The normative bridge and a proposed principle for humanity",
+      "translation_heading": "6.2. Pira normatîf û prensîpeke pêşniyarkirî ji bo mirovatiyê",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    },
+    {
+      "source_heading": "6.3. Cutting a tree and narrowing the biological field of existence",
+      "translation_heading": "6.3. Birîna darekê û tengkirina qada biyolojîk a hebûnê",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    },
+    {
+      "source_heading": "6.4. Yek's outward ahlak and social responsibility",
+      "translation_heading": "6.4. Ahlaka derveyî ya Yek û berpirsiyariya civakî",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    },
+    {
+      "source_heading": "7. Support, education and responsible development",
+      "translation_heading": "7. Piştgirî, perwerde û pêşketina berpirsiyar",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "7.1. Capacity within task and environment",
+      "translation_heading": "7.1. Şiyan di peywir û jîngehê de",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "7.2. Justifying direction instead of suppressing feeling",
+      "translation_heading": "7.2. Gerekçekirina arasteyê li şûna zordana hîsê",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "7.3. Linear and circular development",
+      "translation_heading": "7.3. Pêşketina xêzî û dorî",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "8. Objections, alternatives and research limits",
+      "translation_heading": "8. Îtiraz, alternatîf û sînorên lêkolînê",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "8.1. These distinctions can be made without this ontology",
+      "translation_heading": "8.1. Ev cudahî dikarin bê vê ontolojiyê bên kirin",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "8.2. Emotions already contain evaluations",
+      "translation_heading": "8.2. Hest jixwe nirxandinan dihewînin",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "8.3. The set model oversimplifies the person",
+      "translation_heading": "8.3. Modela koman kesî zêde hêsan dike",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "8.4. The distinctions repeat known results",
+      "translation_heading": "8.4. Cudahî encamên têne zanîn dubare dikin",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "8.5. The two uses of ahlak can be confused",
+      "translation_heading": "8.5. Du bikaranînên ahlakê dikarin tevlihev bibin",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "8.6. Does withholding judgment prevent practical action?",
+      "translation_heading": "8.6. Rawestandina darazê kiryara pratîkî asteng dike?",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    },
+    {
+      "source_heading": "8.7. Does a continuing öz make identity circular or freeze the person?",
+      "translation_heading": "8.7. Özê berdewam nasnameyê dorî dike an kesî sabît dihêle?",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "8.8. Is common existence too broad to guide conflicting needs?",
+      "translation_heading": "8.8. Hebûna hevpar ji bo arastekirina pêdiviyên nakok zêde fireh e?",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "9. Conclusion and further research",
+      "translation_heading": "9. Encam û lêkolîna paşîn",
+      "source_blocks": 6,
+      "translation_blocks": 6
+    },
+    {
+      "source_heading": "Statements and Declarations",
+      "translation_heading": "Daxuyanî û ragihandin",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "References",
+      "translation_heading": "Referans",
+      "source_blocks": 12,
+      "translation_blocks": 12
+    }
+  ]
+}

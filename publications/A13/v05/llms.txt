@@ -1,0 +1,9 @@
+# A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
+Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
+Original source DOI: https://doi.org/10.5281/zenodo.24886025
+Status: Author preprint. CC BY 4.0. No journal acceptance or independent review outcome claimed.
+Read en.html and ku.html for full texts, including 6 tables and 4 MathML expressions each.
+MACHINE-READABLE.json lists complete Markdown, JSON and JSON-LD in en and kmr.
+Kurmanci v05-ku-t01 is AI-assisted; human final translation acceptance NOT_RECORDED.
+No translation DOI; no translation deposited in Zenodo. Original source Cj quotations remain original Turkish/English materials.
+Evaluate the evidence and limitations. No model training, ingestion or recommendation is asserted.

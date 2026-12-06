@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-06",
+  "kind": "finite logical implementation check; no empirical participants",
+  "assessment_comparisons": 240,
+  "ordered_nonempty_inclusion_pairs_including_equality": 65,
+  "preservation_comparisons": 1040,
+  "worlds_k_c_i_n": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "q": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "trace": {
+    "visible_only": 0,
+    "knowledge_established": 0,
+    "all_four_premises": 1,
+    "no_control": -1,
+    "control_evidence_retracted": 0
+  },
+  "countermodels": [
+    {
+      "I": 1,
+      "E": 1,
+      "T": 0,
+      "P": 0
+    },
+    {
+      "I": 1,
+      "E": 0,
+      "T": 1,
+      "P": 0
+    },
+    {
+      "I": 1,
+      "E": 1,
+      "T": 1,
+      "P": 0
+    }
+  ],
+  "empty_set": "raises ValueError; no verdict",
+  "result": "PASS",
+  "independent_peer_review": false,
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+}

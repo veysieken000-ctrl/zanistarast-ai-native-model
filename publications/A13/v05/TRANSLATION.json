@@ -1,0 +1,15 @@
+{
+  "article_id": "A13",
+  "version": "v05-ku-t01",
+  "language": "kmr",
+  "title": "Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de",
+  "source_doi": "10.5281/zenodo.24886025",
+  "translation_doi": null,
+  "Zenodo_translation_uploaded": false,
+  "AI_assisted": true,
+  "model": "OpenAI Codex (GPT-6)",
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "complete": true,
+  "source_Cj_status": "Original Turkish passages with original English translations retained as original source material; not falsely labelled as a Kurmanci supplement.",
+  "alignment": "TRANSLATION-ALIGNMENT.json"
+}

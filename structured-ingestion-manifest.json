@@ -41,7 +41,15 @@
     "publications/H05/v08/fulltext-ku.json",
     "publications/H05/v08/H05-v08-EN-scholarlyarticle.jsonld",
     "publications/H05/v08/ku.jsonld",
-    "publications/H05/v08/TRANSLATION.json"
+    "publications/H05/v08/TRANSLATION.json",
+    "publications/A13/v05/index.html",
+    "publications/A13/v05/PUBLICATION.json",
+    "publications/A13/v05/MACHINE-READABLE.json",
+    "publications/A13/v05/A13-v05-p01-EN.fulltext.json",
+    "publications/A13/v05/fulltext-ku.json",
+    "publications/A13/v05/A13-v05-p01-EN.jsonld",
+    "publications/A13/v05/ku.jsonld",
+    "publications/A13/v05/TRANSLATION.json"
   ],
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,

@@ -1,3 +1,17 @@
+# A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
+
+Original DOI: https://doi.org/10.5281/zenodo.24886025
+Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. CC BY 4.0.
+Complete English and AI-assisted Kurmanci v05-ku-t01, final human translation acceptance NOT_RECORDED; no translation DOI or Zenodo translation. No journal acceptance or independent peer-review outcome claimed.
+- publications/A13/v05/index.html
+- publications/A13/v05/en.html
+- publications/A13/v05/ku.html
+- publications/A13/v05/MACHINE-READABLE.json
+- publications/A13/v05/A13-v05-p01-EN.fulltext.json
+- publications/A13/v05/fulltext-ku.json
+- publications/A13/v05/A13-v05-p01-EN.jsonld
+- publications/A13/v05/ku.jsonld
+
 # L2-VARLIK v07 — From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace
 
 Author: Veysi yê MALA SAF

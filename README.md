@@ -1,5 +1,9 @@
 # zanistarast-ai-native-model
 
+## A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
+
+**Self, Feeling, Reason and Ethics in an Integrated Human Being** · [Original DOI](https://doi.org/10.5281/zenodo.24886025) · [English](publications/A13/v05/en.html) · [Kurmancî](publications/A13/v05/ku.html) · [All files](publications/A13/v05/index.html) · [Complete machine-readable texts](publications/A13/v05/MACHINE-READABLE.json). CC BY 4.0. Author preprint submitted to Review of Philosophy and Psychology. Complete separately labelled Kurmancî **v05-ku-t01 — Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de**; substantive AI assistance disclosed, final human translation acceptance not recorded, no translation DOI. Six tables, four numbered expressions and all twelve references are retained. Journal acceptance and independent external peer-review outcome are not claimed.
+
 
 ## H05 v08 — From Existing Knowledge to New Knowledge: Novelty and Akıl
 

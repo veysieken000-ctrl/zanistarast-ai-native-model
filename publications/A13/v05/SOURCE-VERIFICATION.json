@@ -1,0 +1,86 @@
+{
+  "schema": "zanistarast.public-source-verification.v1",
+  "article_id": "A13",
+  "checked_on": "2026-12-06",
+  "source_doi": "10.5281/zenodo.24886025",
+  "original_archive_commit": "7d0e74d78da99c097035e8a92636eda933fe7aad",
+  "all_12_original_files_equal_Zenodo_whitelist": true,
+  "original_files": [
+    {
+      "filename": "A13-v05-p01-EN.fulltext.json",
+      "bytes": 138218,
+      "sha256": "2142837158c0bc736d99bfcc0dfa8c4f47f74d5e63d438bcbc854fab9f6dbd9e"
+    },
+    {
+      "filename": "A13-v05-p01-EN.html",
+      "bytes": 139486,
+      "sha256": "7dd41c5bd9475da3459ed10e84cb186ab10684764b9c476a5f7ed2f85d285408"
+    },
+    {
+      "filename": "A13-v05-p01-EN.jsonld",
+      "bytes": 68887,
+      "sha256": "5ff78d5c3116b5fe127d292efef5d52d66fcdce0b6f150da48b96e30515dd3db"
+    },
+    {
+      "filename": "A13-v05-p01-EN.md",
+      "bytes": 66290,
+      "sha256": "e39e46f3d1e8d8d4d260dca06a3f5c7a10f6812d5f9f785880afec1e36e45bd0"
+    },
+    {
+      "filename": "A13-v05-p01-EN.pdf",
+      "bytes": 287283,
+      "sha256": "4e74d5e959c1d257a77cc09f74abb17ee839481cb069d089665cf1f50116a747"
+    },
+    {
+      "filename": "A13-v05-p01-Research-Materials-EN.md",
+      "bytes": 10501,
+      "sha256": "fc357efb245097a51c947a3d1e659eac3aa95cb45e9f9d3fd6ac7c3d2303f013"
+    },
+    {
+      "filename": "A13-v05-p01-Research-Materials-EN.pdf",
+      "bytes": 104858,
+      "sha256": "88e320ab08d32fd478912e467478638c82454c1538f34ddbc8771e7233505b2d"
+    },
+    {
+      "filename": "A13-v05-p01-Source-Cj-v02.md",
+      "bytes": 10705,
+      "sha256": "eb0045568c5f6b00687695141f31a4f7c4e9a1f73ae035a9d31027c661abbd83"
+    },
+    {
+      "filename": "A13-v05-p01-Source-Cj-v02.pdf",
+      "bytes": 110098,
+      "sha256": "59e45bd2967116dbbf2525264a06baaa0b2cf6c9199838dca055288180edfbb8"
+    },
+    {
+      "filename": "FINITE_CHECK.py",
+      "bytes": 2584,
+      "sha256": "746ab8fd4b2f8b44775252f0cb983b5b3d4d46f5f92ceade3274d5c1d33f69e8"
+    },
+    {
+      "filename": "FINITE_CHECK_RESULTS.json",
+      "bytes": 1060,
+      "sha256": "227126f69a0e8696b3b2bad0d6508acc9b6e4bf338dd68afffbfa1ebc897d1dd"
+    },
+    {
+      "filename": "README.txt",
+      "bytes": 1442,
+      "sha256": "007d7a54b9e45490fac04c96eaa9d0f849dbabffe53a20472b027a1b89994fe7"
+    }
+  ],
+  "scientific_English_body_unchanged": true,
+  "translation_coverage": "TRANSLATION-ALIGNMENT.json",
+  "semantic_pages": {
+    "en": {
+      "tables": 6,
+      "MathML": 4,
+      "title": "Self, Feeling, Reason and Ethics in an Integrated Human Being",
+      "headings": 52
+    },
+    "ku": {
+      "tables": 6,
+      "MathML": 4,
+      "title": "Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de",
+      "headings": 52
+    }
+  }
+}
