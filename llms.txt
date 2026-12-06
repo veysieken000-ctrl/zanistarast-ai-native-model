@@ -1,3 +1,19 @@
+# A25 v03 — The Mabûn Economic Model: Needs, Contribution, and Circulation
+Original source DOI: https://doi.org/10.5281/zenodo.24898844
+Complete English and AI-assisted Kurmanci v03-ku-t01; final human translation acceptance NOT_RECORDED. No translation DOI or Zenodo translation.
+publications/A25/v03/README.md
+publications/A25/v03/index.html
+publications/A25/v03/PUBLICATION.json
+publications/A25/v03/MACHINE-READABLE.json
+publications/A25/v03/en.html
+publications/A25/v03/ku.html
+publications/A25/v03/A25-v03-p01-EN.fulltext.json
+publications/A25/v03/fulltext-ku.json
+publications/A25/v03/A25-v03-p01-EN.jsonld
+publications/A25/v03/ku.jsonld
+publications/A25/v03/research-materials-en.html
+publications/A25/v03/research-materials-ku.html
+
 # A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
 
 Original DOI: https://doi.org/10.5281/zenodo.24886025

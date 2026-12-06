@@ -1,0 +1,218 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "A25",
+  "source_doi": "10.5281/zenodo.24898844",
+  "source_sha256": "14af5d35955abd119975395298f76704758b0372722308a64ad8809b6398104f",
+  "translation_version": "v03-ku-t01",
+  "complete_article_and_supplement": true,
+  "heading_count": 27,
+  "supplement_heading_count": 6,
+  "same_section_and_block_counts": true,
+  "four_table_shapes_and_numerical_cells_equal": true,
+  "six_numbered_equations_verbatim": true,
+  "five_bibliography_entries_verbatim": true,
+  "review": "Same-assistant translation and coverage/terminology checking; not independent external review.",
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "alignment": [
+    {
+      "source_heading": "Abstract",
+      "translation_heading": "Kurte",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "1. The economic question and method of analysis",
+      "translation_heading": "1. Pirsa aborî û rêbaza analîzê",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "1.1. AI assistance and research materials",
+      "translation_heading": "1.1. Alîkariya AI û materyalên lêkolînê",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "2. Ontological foundations, knowledge, and economic responsibility",
+      "translation_heading": "2. Bingehên ontolojîk, zanîn û berpirsiyariya aborî",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "2.1. Integrity and distinct functions",
+      "translation_heading": "2.1. Yekgirtîbûn û erkên cûda",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "2.2. The current meanings of natural and volitional structures",
+      "translation_heading": "2.2. Wateyên niha yên avahiyên fitrî û îradî",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "3. A needs right and contribution according to capacity",
+      "translation_heading": "3. Mafê hewcedariyê û tevkarîya li gorî kapasîteyê",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "3.1. A guaranteed floor and opportunities to develop",
+      "translation_heading": "3.1. Asta herî kêm a garantîkirî û derfetên pêşketinê",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "3.2. Allocation, usability, and the person's choice",
+      "translation_heading": "3.2. Dabeşkirin, bikaranîna pêkan û hilbijartina kesî",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "4. Value, labour, ownership, and the costs of circulation",
+      "translation_heading": "4. Nirx, ked, xwedîtî û lêçûnên gerînê",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    },
+    {
+      "source_heading": "5. Institutions, councils, and staged financial autonomy",
+      "translation_heading": "5. Sazî, meclîs û xweseriya darayî ya gav bi gav",
+      "source_blocks": 7,
+      "translation_blocks": 7
+    },
+    {
+      "source_heading": "6. Bounded comparison with primary economic literature",
+      "translation_heading": "6. Berawirdkirina sînorkirî bi lîteratura aborî ya birincî",
+      "source_blocks": 6,
+      "translation_blocks": 6
+    },
+    {
+      "source_heading": "7. Financing accounts and the initial reserve",
+      "translation_heading": "7. Hesabên fînansê û rezerva destpêkê",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "7.1. Period accounting",
+      "translation_heading": "7.1. Hesabgiriya serdemê",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "7.2. A conditional reserve proposition",
+      "translation_heading": "7.2. Pêşniyareke bi şert a rezervê",
+      "source_blocks": 7,
+      "translation_blocks": 7
+    },
+    {
+      "source_heading": "7.3. Solidarity and the aggregate account",
+      "translation_heading": "7.3. Piştgiriya hevdu û hesabê giştî",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "8. Physical resources and timely service",
+      "translation_heading": "8. Çavkaniyên fizîkî û xizmeta di dema xwe de",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "8.1. Keeping units distinct",
+      "translation_heading": "8.1. Veqetandina yekîneyan",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "8.2. An explicit capacity test",
+      "translation_heading": "8.2. Ceribandineke eşkere ya kapasîteyê",
+      "source_blocks": 6,
+      "translation_blocks": 6
+    },
+    {
+      "source_heading": "9. Averaging and needs fulfilment are different outcomes",
+      "translation_heading": "9. Navîngirtin û pêkanîna hewcedariyan encamên cûda ne",
+      "source_blocks": 9,
+      "translation_blocks": 9
+    },
+    {
+      "source_heading": "10. Logical and measurement limits of formal criteria",
+      "translation_heading": "10. Sînorên mentiqî û pîvandinê yên pîvanên formel",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    },
+    {
+      "source_heading": "11. Testable research and conditions of failure",
+      "translation_heading": "11. Lêkolîna ceribandinbar û şertên têkçûnê",
+      "source_blocks": 0,
+      "translation_blocks": 0
+    },
+    {
+      "source_heading": "11.1. Claims, measurements, and comparisons",
+      "translation_heading": "11.1. Îdia, pîvandin û berawird",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "11.2. Preserving method and scope",
+      "translation_heading": "11.2. Parastina rêbaz û qadê",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "12. Objections and conclusion",
+      "translation_heading": "12. Îtiraz û encam",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "Declarations",
+      "translation_heading": "Daxuyanî",
+      "source_blocks": 3,
+      "translation_blocks": 3
+    },
+    {
+      "source_heading": "References",
+      "translation_heading": "Referans",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    }
+  ],
+  "supplement_alignment": [
+    {
+      "source_heading": "AI and research scope",
+      "translation_heading": "AI û qada lêkolînê",
+      "source_blocks": 2,
+      "translation_blocks": 2
+    },
+    {
+      "source_heading": "Table 1",
+      "translation_heading": "Tablo 1",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    },
+    {
+      "source_heading": "Table 2",
+      "translation_heading": "Tablo 2",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "Table 3",
+      "translation_heading": "Tablo 3",
+      "source_blocks": 4,
+      "translation_blocks": 4
+    },
+    {
+      "source_heading": "Table 4",
+      "translation_heading": "Tablo 4",
+      "source_blocks": 5,
+      "translation_blocks": 5
+    },
+    {
+      "source_heading": "Source and code trace",
+      "translation_heading": "Şopa çavkanî û kodê",
+      "source_blocks": 1,
+      "translation_blocks": 1
+    }
+  ]
+}

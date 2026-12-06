@@ -1,0 +1,43 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "A25",
+  "version": "v03",
+  "release_version": "v03-p01",
+  "title": "The Mabûn Economic Model: Needs, Contribution, and Circulation",
+  "title_kmr": "Modela Aborî ya Mabûn: Hewcedarî, Tevkarî û Gerîn",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "updated_on": "2026-12-06",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24898844",
+  "original_record": "https://zenodo.org/records/24898844",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "journal_target": "The American Journal of Economics and Sociology",
+  "journal_finally_submitted": true,
+  "journal_accepted": false,
+  "independent_external_peer_review_outcome_claimed": false,
+  "translation": "TRANSLATION.json",
+  "machine_readable": "MACHINE-READABLE.json",
+  "reading_page": "index.html",
+  "English": "en.html",
+  "Kurmanci": "ku.html",
+  "original_files": [
+    "A25-v03-p01-EN.fulltext.json",
+    "A25-v03-p01-EN.html",
+    "A25-v03-p01-EN.jsonld",
+    "A25-v03-p01-EN.md",
+    "A25-v03-p01-EN.pdf",
+    "A25-v03-p01-Research-Materials-EN.html",
+    "A25-v03-p01-Research-Materials-EN.md",
+    "A25-v03-p01-Research-Materials-EN.pdf",
+    "README.txt"
+  ],
+  "private_contact_or_portal_records_included": false,
+  "new_zip_created": false
+}

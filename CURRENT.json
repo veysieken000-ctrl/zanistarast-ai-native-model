@@ -21,7 +21,8 @@
       "Y03-GECIS-01",
       "L2-VARLIK",
       "VARLIK-TARIHI-01",
-      "A13"
+      "A13",
+      "A25"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -104,7 +105,19 @@
     "publications/A13/v05/A13-v05-p01-EN.fulltext.json",
     "publications/A13/v05/fulltext-ku.json",
     "publications/A13/v05/A13-v05-p01-EN.jsonld",
-    "publications/A13/v05/ku.jsonld"
+    "publications/A13/v05/ku.jsonld",
+    "publications/A25/v03/README.md",
+    "publications/A25/v03/index.html",
+    "publications/A25/v03/PUBLICATION.json",
+    "publications/A25/v03/MACHINE-READABLE.json",
+    "publications/A25/v03/en.html",
+    "publications/A25/v03/ku.html",
+    "publications/A25/v03/A25-v03-p01-EN.fulltext.json",
+    "publications/A25/v03/fulltext-ku.json",
+    "publications/A25/v03/A25-v03-p01-EN.jsonld",
+    "publications/A25/v03/ku.jsonld",
+    "publications/A25/v03/research-materials-en.html",
+    "publications/A25/v03/research-materials-ku.html"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -281,6 +294,24 @@
       "kurmanci_translation": "v05-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
       "machine_readable": "publications/A13/v05/MACHINE-READABLE.json",
       "journal_target": "Review of Philosophy and Psychology",
+      "journal_finally_submitted": true,
+      "journal_accepted": false
+    },
+    {
+      "article_id": "A25",
+      "version": "v03",
+      "title": "The Mabûn Economic Model: Needs, Contribution, and Circulation",
+      "doi": "10.5281/zenodo.24898844",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/A25/v03/PUBLICATION.json",
+      "reading_page": "publications/A25/v03/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v03-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/A25/v03/MACHINE-READABLE.json",
+      "journal_target": "The American Journal of Economics and Sociology",
       "journal_finally_submitted": true,
       "journal_accepted": false
     }

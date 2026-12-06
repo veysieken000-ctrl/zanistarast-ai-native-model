@@ -1,0 +1,40 @@
+{
+  "schema": "zanistarast.bilingual-full-text.v1",
+  "article_id": "A25",
+  "version": "v03",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "source_doi": "10.5281/zenodo.24898844",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": {
+    "en": {
+      "complete": true,
+      "markdown": "A25-v03-p01-EN.md",
+      "html": "en.html",
+      "json": "A25-v03-p01-EN.fulltext.json",
+      "jsonld": "A25-v03-p01-EN.jsonld",
+      "pdf": "A25-v03-p01-EN.pdf",
+      "supplement_markdown": "A25-v03-p01-Research-Materials-EN.md",
+      "supplement_html": "research-materials-en.html",
+      "supplement_json": "research-materials-en.json"
+    },
+    "kmr": {
+      "complete": true,
+      "markdown": "ku.md",
+      "html": "ku.html",
+      "json": "fulltext-ku.json",
+      "jsonld": "ku.jsonld",
+      "supplement_markdown": "research-materials-ku.md",
+      "supplement_html": "research-materials-ku.html",
+      "supplement_json": "research-materials-ku.json",
+      "AI_assisted": true,
+      "final_human_translation_acceptance": "NOT_RECORDED",
+      "separate_doi": null
+    }
+  },
+  "native_HTML_tables_per_language": 4,
+  "native_structured_MathML_per_language": 6,
+  "automatic_AI_training_or_adoption_claimed": false
+}
