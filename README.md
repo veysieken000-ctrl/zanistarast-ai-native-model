@@ -1,5 +1,9 @@
 # zanistarast-ai-native-model
 
+## A03 v13 — Centre–Periphery Relations and Inference across Domains
+
+[Original DOI](https://doi.org/10.5281/zenodo.24929940) · [English](publications/A03/v13/en.html) · [Kurmancî](publications/A03/v13/ku.html) · [All files](publications/A03/v13/index.html) · [Complete machine-readable texts](publications/A03/v13/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Journal for General Philosophy of Science as JGPS-D-26-00526. Complete AI-assisted Kurmancî v13-ku-t01; final human translation acceptance not recorded; no separate DOI or Zenodo translation. Five tables, 118 mathematical expressions, the graph and bibliography are retained.
+
 ## Y03-SEVGI-01 v02 — Love, the Orientation to Knowing, and Epistemic Warrant
 
 [Original DOI](https://doi.org/10.5281/zenodo.24915473) · [English](publications/Y03-SEVGI-01/v02/en.html) · [Kurmancî](publications/Y03-SEVGI-01/v02/ku.html) · [All files](publications/Y03-SEVGI-01/v02/index.html) · [Complete machine-readable texts](publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json). CC BY 4.0 original author preprint submitted to TheoLogica as 94759. Complete AI-assisted Kurmancî v02-ku-t01; final human translation acceptance not recorded; no translation DOI or Zenodo translation upload. All 17 numbered sections, three tables, five logical expressions and the bibliography are retained.

@@ -1,0 +1,17 @@
+# A03 v13 — Centre–Periphery Relations and Inference across Domains
+Author: Veysi yê MALA SAF
+Original source DOI: https://doi.org/10.5281/zenodo.24929940
+Licence: CC BY 4.0
+Full original English and separately labelled AI-assisted Kurmanci v13-ku-t01. No translation DOI.
+index.html
+en.html
+ku.html
+MACHINE-READABLE.json
+original/A03-v13-fulltext.json
+fulltext-ku.json
+en.jsonld
+ku.jsonld
+original/A03-v13-fulltext.md
+ku.md
+source-cj-tr.html
+source-cj-ku.html

@@ -1,3 +1,21 @@
+# A03 v13 — Centre–Periphery Relations and Inference across Domains
+Author: Veysi yê MALA SAF
+Original source DOI: https://doi.org/10.5281/zenodo.24929940
+Licence: CC BY 4.0
+Full original English and separately labelled AI-assisted Kurmanci v13-ku-t01. No translation DOI.
+publications/A03/v13/index.html
+publications/A03/v13/en.html
+publications/A03/v13/ku.html
+publications/A03/v13/MACHINE-READABLE.json
+publications/A03/v13/original/A03-v13-fulltext.json
+publications/A03/v13/fulltext-ku.json
+publications/A03/v13/en.jsonld
+publications/A03/v13/ku.jsonld
+publications/A03/v13/original/A03-v13-fulltext.md
+publications/A03/v13/ku.md
+publications/A03/v13/source-cj-tr.html
+publications/A03/v13/source-cj-ku.html
+
 # A25 v03 — The Mabûn Economic Model: Needs, Contribution, and Circulation
 Original source DOI: https://doi.org/10.5281/zenodo.24898844
 Complete English and AI-assisted Kurmanci v03-ku-t01; final human translation acceptance NOT_RECORDED. No translation DOI or Zenodo translation.

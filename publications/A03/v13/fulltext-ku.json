@@ -1,0 +1,859 @@
+{
+  "schema": "zanistarast.full-text-article.v1",
+  "article_id": "A03",
+  "scientific_version": "v13",
+  "version": "v13-ku-t01",
+  "title": "Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de",
+  "language": "kmr",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "doi": null,
+  "source_doi": "10.5281/zenodo.24929940",
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A03/v13/ku.html",
+  "license": "CC-BY-4.0",
+  "full_text_markdown": "# Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de\n\n## Kurte\n\nDi kîjan şertan de ravekirineke navend–derûdorê encamekê li ser tevahiya ku ew rave dike rewa dike? Ev pirs girîng e, ji ber ku referanseke geometrîk, fonksiyoneke hevrêzkirinê, subjekteke dizane û bingeheke avaker bersiva pirsên raveker ên cuda didin. Ev gotar nêrîna Zanistarast a li ser yekîtiya ferdî, tevahiyên têkildar û bandorên dualî yên navend–jîngehê pêş dixe, di heman demê de pêşferzên encamderxistina di navbera qadan de eşkere dike. Pîvaneke bingehîn a faktorkirinê destnîşan dike ka kengî agahiya parastî armancekê diyar dike; komeke nirxên armancê yên lihevhatî tiştê ku hîn vekirî dimîne nîşan dide. Berawirdên hatine çêkirin ravekirina navendê diparêzin, lê tevgera têkildar, rastiya raporan, nirxandina ku bi rastî hatiye kirin, qada desthilata biryardanê û domdariya kesê ku cihê navendê digire diguherînin. Grafeke şeş-lutkeyî bi awayekî cuda hestiyariya li gorî pîvana navendîtiyê nîşan dide. Mînakeke erênî ya veguhastinê, di bin protokoleke hevpar a eşkere de, gihîştinê di yek dewreyê de saz dike. Analîzeke rewşên dawî di navbera wendabûna rêxistina destpêkê, rawestandina xizmetê û girtina hemû rêyên pejirandî yên ji nû ve destpêkirina wê de cudahiyê datîne. Arastebûna kesane, qible, pêşketina rastî û vegera dordar wateyên xwe yên felsefî û dînî diparêzin. Encamên analîtîk bi modelên şertkirî ve girêdayî ne. Ew ne cêwherê avaker dipîvin ne jî nirxandineke meydanî ya rêbazê pêşkêş dikin. Tevkariya gotarê ravekirineke bi sedem û delîlan e li ser tiştê ku ravekirina navendê diyar dike, encama ku vekirî dihêle û delîl an pêşferza ku dikare encamderxistineke bihêztir piştgirî bike.\n\n**Peyvên sereke:** navend–derûdor; navend–jîngeh; analojî; kêmdiyarkirin; navendîtî; domdarî.\n\n## 1. Pirs, çarçove û tevkariya gotarê\n\nSîstemeke stêrkan, navendeke berhevkirina raporan û saziyeke hevrêzkar dikarin her yek bi navendekê werin ravekirin. Ev ravekirin balê dikişîne ser têkiliyên ku lîsteyeke pêkhateyan dikare ji ber çavan dûr bihêle. Lê her bikaranîn bersiva pirseke taybet dide. Navenda giraniyê cihê ku li gorî giraniyan hatiye pîvandin diyar dike; navendeke peyaman wan werdigire; rola biryardanê bi normekê û şertên sepandina wê ve girêdayî ye. Derbasbûna ji bersivekê ber bi ya din ve sedemeke diyarkirî ya vê derbasbûnê dixwaze.\n\nPirsa lêkolînê ew e ka kengî ravekirineke navend–derûdorê alîkariya têgihîştina rêxistina hebûnên têkildar dike û encamderxistineke diyarkirî di hundirê qadan de an di navbera wan de piştgirî dike. Yekeya analîzê argumaneke ji ravekirineke parastî ber bi pêşniyareke armancê ve ye. Pirsa ka çi tevahiyeke rêxistî ava dike û pirsa ka çavdêrek ji tomara navenda wê çi encamê dikare derxe bi hev ve girêdayî ne, lê bersivên wan bingehên cuda dixwazin.\n\nArguman du cudahiyan datîne. Ya yekem, pîvanên navendîtiyê yên cuda dikarin di heman grafê de lutkeyên cuda hilbijêrin. Ya duyem, hetta pîvaneke sabît ku navendeke yekta dide dikare rastî, desthilat, nasname an xebata pêşerojê nediyarkirî bihêle. Yek jê pirsgirêka hilbijartina ravekirineke li armancekê guncaw e; ya din pirsgirêka ka ev ravekirin bingehên encama daxwazkirî dihewîne an na ye. Veguhastineke erênî ya serkeftî jî tê vekolîn, da ku rêbaz şertên gengazker û sînoran bi hev re destnîşan bike.\n\nMijara ontolojîk ferdîtî û rêxistin e; mijara epistemolojîk pejirandina ku bi sedem û delîlan rewa bûye ye; mijara rêbazî rexne û sererastkirina bi piştgirî ye. Yekgirtina wan diyar dike ka çima îdiayeke navendê divê xwediyê wê, têkiliyek, sînorek û demekê diyar bike. Gotar ji hesabekî grafê ontolojiyeke tevahî dernaxe. Tevkariya wê ya cuda vekolîna sîstematîk a derbasbûna encamderxistinê di navbera van pirsan de ye.\n\n## 2. Hebûn, rêxistin û wateyên navendê\n\n### 2.1 Cêwher, yekîtiya ferdî û tevahiyeke têkildar\n\nHebûn, hebûna afirandî di bin hukmê avaker ê Ehad de bi cih dike. Ehad nehatî afirandin e û wek Tek û Yek tê ravekirin; yekgirtina ku Yekekî afirandî bi wê xuya dibe Ehad naafirîne. Yek di çarçoveyeke diyarkirî de navê tevahiya rêxistî ye: gerdûn, her atomek, her mirovek û tevahiya qada her qadeke kozmîk di çarçoveyên xwe de wek Yek têne dîtin. Ev tevahiyên afirandî bi afirîneriya neafirandî ya Ehad re ne yek in; Ehad komkirina hebûnên afirandî nîne. Di ravekirina avabûna hebûneke afirandî de Tek cêwher û Yek hebûna wê ya yekgirtî nav dike. Çarçove rola raveker a her têgehê diyar dike.\n\nCêwher sedema hebûna wê hebûna taybet e. Ehad cêwherê di arasteya ontolojîk a ku jê re tümdengelim tê gotin de û qatên wê di arasteya ku jê re tümevarım tê gotin de diafirîne. Cêwher ne afirînerekî duyem e ne jî endamekî din ê pîvandinbar. Têgehên arasteya ontolojîk bi avakirin, rêkûpêkkirin û pêkhatinê ve girêdayî ne; deduksiyon û induksiyona lêkolînê bi encamên pêşferzan û bi firehkirina rewa ya ji çavdêriyan ve girêdayî ne. Arguman divê diyar bike ka kîjan bikaranînê dike.\n\nKomel bi têkiliyên rêxistî yên di navbera Yekên cuda de girêdayî ye. Malbatek di wateyeke têkildar a guncaw de tevahiyek e, lê endamên wê hîn kesên cuda ne. Sed yek dikarin wek tevahiyeke yekane werin hejmartin, lê ev hejmar nasnameya her yekî, sedema hebûna wî an têkiliya wî bi yekeyên din re rave nake. Berhevokek bi têkiliyên diyarkirî, sînor û xebatê dibe tevahiyeke rêxistî. Wekheviya di navbera ferdan de wan ji aliyê nasnameya hejmarî ve nake heman ferd.\n\nDi nîşandana du-rolî de $1_1$ û $1_2$ her yek nirxê hejmarî yê yekê hildigirin, lê etîketên wan fonksiyonan ji hev cuda dikin. Koma $1_1+1_2=2$ yekeyan dihejmêre; derketina ferd, avahî an wateyeke sêyem bi rêya têkiliyekê pêvajoyeke cuda û şertên diyarkirî dixwaze. Ne hilweşandina neçarî ne jî domdariya bêdawî ya ferdên berê ji vê hejmarê derdikeve. Şêweyeke fonksiyonî ya dubare dikare berawirdê rêve bibe, lê avabûna atoman û dabeşbûna şaneyan mekanîzmayên xwe yên cuda diparêzin.\n\nSê girêdayî divê ji hev cudakirî bimînin: girêdayîbûna bi Ehad wek çavkaniya avaker, girêdayîbûna fonksiyoneke rêxistî bi şertên wê û girêdayîbûna şopekê bi dîroka çavkaniya wê. Şop dikare piştî bidawîhatina çavkaniya xwe bimîne. Ji ber vê yekê, madeya ku didome, fonksiyona ku dubare dibe û domdariya heman ferdî pîvanên cuda hene. Ev cudahî pêşîya hilbijartina her pîvaneke taybet, naveroka ontolojîk didin lêkolîna navend–jîngehê.\n\nVarlıksı navê parçeyeke ye ku di pîvana nesneya xwe de tevahiya navend–qat ava nekiriye; ew nebûna fizîkî nayê watekirin. Atomên parçeyeke wisa dikarin di pîvana xwe de Yek bin. Tenê bûna xuyabûneke girêdayî, avahiyeke jêrîn an şopek, ji bo dabeşkirina wek varlıksı têr nake. Cudakirina şopekê ji çavkaniya wê hebûna fizîkî ya ronahî, germî an parçeyekê înkar nake. Rêxistineke nenas wek tunebûyî nayê hesibandin; navkirina tiştekî wek kevir an meteor avahiya wê ya navend–qat di pîvana têkildar de napîve. Herwiha, ravekirina galaksiyekê wek komek, ji bilî dabeşkirina bi tenê peyva “navend”, pîvaneke yekîtiya ku tê pêşniyarkirin dixwaze.\n\n### 2.2 Heft bikaranîn û pirsên wan ên cuda\n\n“Derûdor” dikare cihên li gorî navendekê diyar bike, lê “jîngeh” dikare tiştê ku tevahiyekê piştgirî dike, sînordar dike an jê bandorê werdigire jî bihewîne. Tu têgeh bi serê xwe bêçalakî, nizmî an mafê fermanê nade. Heman nesne dikare gelek rolên navendê hildigire, lê her encamderxistin rola li armanca wê têkildar dixwaze.\n\n| Wateya navendê | Pirsa ku tê bersivdan | Bingeha zêde ji bo îdiayeke bihêztir |\n|---|---|---|\n| Referansa geometrîk | Li gorî kîjan şikil an çarçoveyê cih têne ravekirin? | Dînamîk û agahiya rewşê ji bo îdiayeke tevgerê |\n| Navenda giraniyê | Cihê ku li gorî giraniyan hatiye pîvandin ê sîstemeke diyarkirî li ku ye? | Zagona hêzê û rewşa têkildar ji bo îdiayeke sînordarbûnê |\n| Navendîtiya grafê | Kîjan lutke pîvaneke diyarkirî li ser qiraxên diyarkirî herî mezin dike? | Wate, araste, giranî û dema têkiliyan |\n| Fonksiyona rêxistinkirin an hevrêzkirinê | Xebateke taybet çawa tê yekgirtin? | Protokol, çavkanî, gihîştin, pêkanîn û çavdêrî |\n| Nirxandina epistemîk | Kî pêşniyarekê, li ser çi bingehan, dinirxîne? | Delîla têkildar, jêhatîbûn, rêbaz û girêdayiya xeletiyan |\n| Arastebûn an qada desthilata normatîf | Kîjan prensîp bi çalakiyekê ve girêdayî ye û kî dikare wê biryar bike? | Rewakirina normê û rastiyên ku şertên sepandina wê pêk tînin |\n| Bingeha avaker | Bi çi vê hebûna afirandî wek vê tevahiyê heye? | Argumana ontolojîk; tu pûana grafê pîvana cêwherê nîne |\n\nGirêdanên ku diçin dezgehekê dikarin rola wê ya ragihandinê diyar bikin, lê rastiya tiştê ku werdigire vekirî bihêlin. Hetta agahiya rast jî desthilata wê ya kirinê wek mijareke ku divê were sazkirin dihêle. Rêgez dikare roleke biryardanê diyar bike, lê rewakirina wê ya etîk pirseke din dimîne. Rêza dawî bi ravekirina avaker ve girêdayî ye, ne bi pîvaneke din a navendîtiya operasyonî ve. Ehad pûaneke lutkeyê nagire û wek pêkhateyek di hundirê sîstemeke afirandî de nayê nîşandan.\n\nDihewandin û rêxistin jî ji hev cuda ne. Binsîstemek dikare di tevahiyeke mezintir de cih bigire û karekî herêmî rêxistin bike. Bûna navendeke herêmî wê nake boyuteke kozmîk a bilindtir. Şeş qadên kozmîk, şeş qatên mirovî û şeş qatên hilberînê eksên cuda ne. Ravekirina rolan nikare bi tenê wekhevkirina hejmaran van eksan bi hev yek bike.\n\n### 2.3 Navenda kesane, arasteya hevpar û berpirsiyarî\n\nDi Zanabûn de kesê dizane bala xwe ber bi nesneya zanînê ve dide, encamekê formule dike û pêşniyarekê pêşkêşî nirxandina bi sedem û delîlan dike. Tomareke zanînê ya Zanabûn ji bo heman encam û heman çarçoveyê pejirandina bi sedem û delîlan a du kesên cuda yên dizanin dixwaze. Dora duyem a heman kesî an heman arîkarî kesekî duyem ê dizane nîne; du pejirandin bi serê xwe ne rastiyê saz dikin ne serbixwebûna delîlî. Têkiliya teolojîk a Ehad wek zanerê yekem û mirov wek zanerê duyem ji têkiliya rêbazî ya du nirxînerên dikarin şaş bibin cuda ye. Bandorwergirtina hebûneke afirandî bi rêya têkiliyekê jî ji pejirandina bi hiş cuda ye. Navendeke raporan, nirxînerekî mirovî û muxatabekî ontolojîk nikarin bê arguman şûna hev bigirin.\n\nNavenda kesane ya Yekê mirovî bi hîsa paqij, hiş û aqilê zelal, ruhê paqij, lênêrîna bedenê, keda rewa û têkiliya exlaqê fıtrî û exlaqê iradî ve girêdayî ye. Ev berpirsiyariyên temamker ên kesekî yekgirtî ne. Ji bo hebûna mirovî ya yekgirtî, ravekirina damezrîner a 17 Mijdara 2026 (Çavkaniya Cj, §2) exlaqê fıtrî bi fizîk–biyolojî–hişê û exlaqê iradî bi cêwher–hîs–aqilê diyar dike. Hiş–zanîn–hêz wek peyvên xebatê dimînin û şûna pêkhateya xwezayî nagirin. Hîseke xurt bi serê xwe nikare pêşniyareke rastiyê saz bike; zanîna rast jî mebesta bikaranîna wê ji aliyê kesî ve vekirî dihêle. Hukmê mirovî yê iradî û hukmê ilahî yê dawî jî subjekt û çarçoveyên xwe yên cuda diparêzin.\n\nEv arastebûn dikare li ser eksa kozmîk were bicihkirin, bêyî ku bi pîvaneke fîzyolojîk re yek were hesibandin.\n\n| Qada kozmîk | Rola wê di arastebûna kesane de |\n|---|---|\n| D1, fizîk | Amûrên maddî ku kirina bi berpirsiyarî ya kesî piştgirî dikin |\n| D2, biyolojî | Lênêrîna bedena zindî; keda rewa bingeha xwe ya normatîf diparêze |\n| D3, hiş | Fikra zelal, aqil û baldarî |\n| D4, ruh | Ruhê paqij di ontolojiya ruh û melekan de |\n| D5, exlaq | Exlaqê fıtrî û exlaqê iradî di rolên xwe yên cuda de |\n| D6, hukmê dawî | Asûya ilahî ya hesabdanê |\n\nLi ser eksa mirovî, H5 bi exlaqê fıtrî û H6 bi exlaqê iradî û hukmê kesî ve girêdayî ye. H6 ne D6 ye. Ev têkildarkirin lêkolîna felsefî rêxistin dikin; ew çavdêriyeke fizîkî nakin delîla hemû qadan.\n\nKabe wek qible mînakeke dînî ya arasteya hevpar pêşkêş dike. Qur'an 2:144 bi arasteya nimêjê ve girêdayî ye, lê 2:177 rastdarî bi bawerî, dayîn, sozdarî û reftarê ve girê dide. Qur'an 68:4 bi exlaqê Hz. Muhammed ve girêdayî ye; 3:190–191 têgihîştinê bi ramana li ser afirandî ve girê dide. Ev beş piştgiriya nivîskî ji bo arastebûna dînî û şîroveya wê peyda dikin. Berê xwe dan arasteyeke hevpar bi serê xwe rastiya îdiayên ezmûnî an kiryarên exlaqî yên hemû beşdaran erê nake. Ew encam encamderxistinek li ser şertên cuda yên araste, rastî û reftarê ye, ne pîvaneke ku ji arasteya nimêjê hatiye derxistin.\n\nBeşdariya bi dilxwazî dikare evîn û xwestekê diyar bike, bêyî ku mafê kesekî din yê keda rewa an razîbûnê ji holê rake. Qur'an 4:29 ji bo razîbûna dualî di danûstandinê de referanseke dînî dide. Ka rêxistineke taybet pêdiviyên kesekî pêk tîne, kedê bi dadwerî dinirxîne û beşdariya bi berpirsiyarî gengaz dike an na, argumaneke li ser wê rêxistinê dixwaze. Kesek, saziyek, malbateke hukumdar û xala destpêka epistemîk dikarin hemû bibin navendên arastebûnê, bêyî ku bibin heman cureyê navendê an yek kronolojiya piştrastkirî ya dîroka mirovan pêk bînin.\n\nCogito dikare wek xala destpêkê ya epistemîk were berawirdkirin: ew pirsa bingehên baweriya qetî ya subjektê radike. Rola wê ne heman rola koordînateke fizîkî, malbateke hukumdar a mîrasmayî an qada desthilata biryardanê ya saziyekê ye. Berawird bi cureyên arastebûnê ve girêdayî ye, ne bi îdiaya ku hevokek bûye sedema veguherîneke dîrokî ya gerdûnî.\n\n### 2.4 Pêşketina rastî, vegera dordar û qad\n\nNavend ji aliyê felsefî ve wek lûtkeya pêşketina rastî û bêdawîtiya pêşketina dordar tê ravekirin. Arasteya rastî bi pêkhatin, şiyan, hînbûn û derfetên nû ve girêdayî ye; arasteya dordar bi têkiliya nûkirî, parastina xebatê, rexne û vegerê ve girêdayî ye. Ev formulekirin ji bo her du arasteyan di pêşketinê de cih vedike. Ew rêjeyeke bêdawî ya mezinbûna fizîkî destnîşan nake, jiyana bêdawî ya sîstemeke maddî îspat nake û kevaneke demî ya girtî saz nake.\n\nJîngeh tevkariyê li domdariya navendê dike û dikare lêçûnên wê hilgire. Destkefta li navendê dikare bi çavkaniyên zirardîtî, kesên derxistî an zirarên derengmayî yên li derveyî sînoreke teng a hesabkirinê re were. Ji ber vê yekê îdiayên pêşketinê sînorekî bi delîl parastî û delîla bandorên her du arasteyan dixwazin. Dewreyeke dubare dikare xeletiyekê ji nû ve hilberîne û zêdebûna şiyanê dikare wê mezintir bike. Sererastkirin guhertineke bi sedem û delîlan dixwaze ku encamên wê têne vekolîn.\n\nDi mînaka meşê de kes û rê dikarin rastîn bin, meş kiryareke bi rastî pêkhatî be û derûdora xuya qadeke çavdêriyê be. Sînora ku kesê ji tiştên din cuda dike bersiva pirseke nasnameyê dide. Sînora tiştê ku kes dikare bibîne an bikar bîne bersiva pirseke gihîştinê dide. Domahiya nedîtî ya rê dikare bi nexşe an şahidiyê were zanîn. Nebûna çavdêriya niha nebûna hebûnê nade encam û xuyabûn mafê bikaranîna tiştê ku tê dîtin nade.\n\nHerwiha firehkirina qada kirinê dikare derfetên nû bide kesekî, bêyî ku her pêşniyara rewa heman çarçoveyê bistîne. Îdia dem, xwedî, şert û çendîkerên xwe diparêze. Yekê ku di nav sedî de tê hejmartin û tevahiya ku wek yek tê hejmartin karên raveker ên cuda diparêzin. Hejmartin, çavdêrîkirin û ravekirina avabûnê çalakiyên têkildar in ku encamên wan cuda ne.\n\n## 3. Rêbaz û pîvana formel\n\n### 3.1 Bingehên guncaw ji bo pêşniyarê\n\nRêbaz argumana têgehî, wêjeya sereke ya hilbijartî, şîroveya nivîsên dînî û hesabên zelal ên li ser modelên çêkirî bi hev re tîne. Mînak rolên encamderxistinê ji hev vediqetînin. Ew hilbijartineke analîtîk a bi mebest in; ne nimûneyeke rasthatî ya sîsteman in ne jî lêkolîneke sîstematîk a wêjeyê.\n\n| Îdia | Bingeha têkildar | Tiştê ku ew bingeh bi tenê saz nake |\n|---|---|---|\n| Pêşniyara avaker an teolojîk | Ontolojiya eşkere, argumana aqilî û nivîsa dînî ya têkildar | Hêz an bandora qadê ya pîvayî |\n| Gotina matematîkî | Pênase, pêşferz û îspat | Guncawiya modelê ji bo sîstemeke rastîn |\n| Pêşbîniya fizîkî | Dînamîk, rewş û pîvana li rejîmê guncaw | Desthilata siyasî an exlaqî |\n| Rastiya raporê | Delîla ku bi armanca referansê ve girêdayî ye | Destûra pêkanîna biryarekê |\n| Qada desthilata sazî | Rêgezeke diyarkirî û rastiyên guncaw ên vekaletê | Rewakirina etîk a hemû rêgezan |\n| Domdarî an girtin | Xwediyekî diyarkirî û dîrokên pejirandî | Derxistina rêyên cîgirtiyê yên nehatiye vekolîn |\n\nEv cudahî dihêle gelek bingeh tevkariyê li heman argumanê bikin, bêyî ku cihê hev bigirin. Analojiyeke bi wate dikare pêşîya zanîna mekanîzmayê hîpotezekê çêke. Ew tenê wê demê dibe pêşbîniyeke rewa ku pêşferzên pira têkildar piştgirî hebe.\n\n### 3.2 Diyarkirin bi agahiya parastî\n\nBila $K$ çîneke nevala û sînorkirî ya modelên pejirandî be. Bila $F:K\\to Y$ ravekirina parastî û $q:K\\to Z$ armancê tomar bike. Etîket, tomar û mezinahiyên hejmarî hemû dikarin derketin bin. Ji bo ravekirineke pêkhatî $y$, fîbra $F^{-1}(y)$ modelên ku heman ravekirinê hene dihewîne.\n\nRavekirin armancê di tevahiya çînê de diyar dike heke fonksiyoneke $h:F(K)\\to Z$ vê şertê pêk bîne:\n\n$$\nq=h\\circ F. \\tag{1}\n$$\n\n**Pêşniyara 1.** Fonksiyoneke wisa $h$ tam dema heye ku $q$ li ser her fîbra $F$ sabît be.\n\n**Îspat.** Heke du model nirxê heman $F$ hildigirin, sepandina $h$ li ser wî nirxî heman armancê dide. Berevajî vê, dema armanc li ser her fîbrê sabît e, nirxê wê yê hevpar ji ravekirina pêkhatî ya têkildar re veqetîne. Her ravekirina di $F(K)$ de fîbreke nevala heye û sabîtbûn vê veqetandinê ji modela hilbijartî serbixwe dike. Fonksiyona encamê $h$ ye. Ji ber vê yekê coteke $M_1,M_2\\in K$ ku vê şertê pêk tîne:\n\n$$\nF(M_1)=F(M_2),\\qquad q(M_1)\\ne q(M_2). \\tag{2}\n$$\n\ndiyarkirinê di çînê de red dike.\n\nEv rastiyeke bingehîn a faktorkirinê ye, ne îdiaya teoremeke nû keşfkirî ya encamderxistina zanistî ye. Hebûna $h$ hesabbarî, xeletiya pîvanê û guncawiya modelê hîn wek mijarên vekolînê dihêle. Cotek dikare diyarkirina gerdûnî ya pêşniyarkirî red bike, lê pêşbîniya îhtîmalî hîn bikêrhatî bimîne. Berî ku ravekirinên parastî yên endamên wê werin berawirdkirin, ew divê heman feraziyên pejirandîbûnê pêk bînin.\n\n### 3.3 Agahiya zêde çi diguherîne\n\nKoma armancên lihevhatî nediyariya mayî eşkere dike:\n\n$$\nQ_y=\\{q(M):M\\in K,\\ F(M)=y\\}. \\tag{3}\n$$\n\nJi bo $y$ ya pêkhatî, diyarkirina li wê ravekirinê tê wateya ku $Q_y$ yek nirx dihewîne. Komeke vala, li şûna vê, nelihevhatina di navbera tomarê û çîna modelên diyarkirî de nîşan dide; ew ne delîl e ji bo armanceke dilxwaz. Ji bo armanceke hejmarî, heke feraziyên bi piştgirî nirxên wê sînordar bikin, kom dikare sînoran jî peyda bike. Nediyariyeke tenê belavbûneke îhtîmalî li ser nirxan nade.\n\nBihesibîne ku çavdêriyeke zêde $G$, $F$ dike $(F,G)$ û wê hûrtir diyar dike. Her fîbra hûrkirî di fîbra xwe ya bingehîn de cih digire; ji ber vê yekê koma armanca wê binkomeke $Q_y$ ye. Heman taybetmendiya binkomê jî heye dema sînordarkirineke bi piştgiriya serbixwe şûna $K$ bi $K'\\subseteq K$ bigire. Tu ji her du xebatan nikare ji bo tomara neguherî koma lihevhatî mezintir bike, lê modeleke guherî an pîvaneke sererastkirî dikare wê ji nû ve veke. Tenê ji ber ku modeleke derxistî bi encama daxwazkirî re li hev nayê navkirina wê wek “nepejirandî” argumaneke dordar dê bibe.\n\nMînak, di mînakeke du-rewşî de çar raporên wekhev ên nirxê pêncê dikarin bi armancên pênc û sifirê re li hev bên. Destnîşankirina navbereke deviyasyonê $0\\le b\\le5$ di hevkêşeya tam $5=\\theta+b$ de tevahiya navbera armancê $0\\le\\theta\\le5$ dide, ne tenê her du xalên dawî. Sînora navberê pêşferzeke zêde ye. Bê modeleke nimûnegirtinê an nediyariyê tu asta ewlehiyê jê dernakeve.\n\n### 3.4 Analojî û veguhastin di navbera qadan de\n\nArgumaneke di navbera qadan de divê sîstemên çavkanî û armancê, rolên têkildar, têkiliyên parastî û pêşniyara armanca daxwazkirî diyar bike. Piştre divê pêşferza xebatî an wateyî ya ku vê lihevhatinê bi wê pêşniyarê ve girê dide rewa bike. Îzomorfîzma grafên tenê cîranîtiyê diparêze; ew bi serê xwe mekanîzmayeke fizîkî, rastiya peyaman, nasnameya kesekî an normeke derbasdar naparêze.\n\nRavekirina Gentner a nexşekirina avahiyê girîngiyê dide sîstemên têkiliyan û sîstematîkbûnê di analojiyê de (1983, r. 156–163). Pearl û Bareinboim veguhastina pirseke sedemî bi rêya cudahî û neguherînên diyarkirî yên di navbera nifûsan de dinirxînin (2014, §§4.1–4.2). Ev berawirdên bikêrhatî ne ku armancên wan cuda ne. Ceribandina faktorkirinê ya vê gotarê do-calculus pêk nayîne û psîkolojiya keşfkirina analojiyê jî model nake. Ew dipirse ka bingehên pêşniyarkirî îcaze didin modelên lihevhatî li ser armancê bi hev re nepejirî bin an na.\n\nDi encamderxistineke erênî de protokoleke hevpar dikare pêşferza pirê peyda bike. Di encamderxistineke têkçûyî de rastiya kêm dikare bi leza têkildar, kalîbrasyon, vekalet, domdarî an rêyeke alternatîf ve girêdayî be. Rola mînakeke dijî encamê ew e ku tiştê ku diguherîne diyar bike, di heman demê de ravekirina ku di tomarên rastîn de heye biparêze.\n\n## 4. Berawirdên analîtîk\n\n### 4.1 Navendeke giraniyê ya sabît bi tevgerên nisbî yên cuda\n\nNavenda giraniyê navenda kitleya sîstemeke diyarkirî ye (NASA/JPL, bê dîrok). Ne pêdivî ye ew bi xala navendî ya ku nesneyek tê de heye re heman cih be; mînaka Roj–Jupiter a NASA vê cudahiyê eşkere dike (NASA, 2020). Dînamîka îdeal a hêza navendî ya ku li jêr tê bikaranîn di pirtûka zanîngehê ya Dourmashkin, Beşa 25, §§25.2–25.4 (2022), de hatiye pêşxistin. Ev ravekirina geometrîk tevgera nisbî ya sîstemê vekirî dihêle. Modeleke Newtonî ya du-bedenî ya veqetandî bihesibîne, bi yekeyên bêboyut ku sabîta gravîtasyonê û her du kitle bi yekê re wekhev in. Cihên destpêkê $(-1/2,0)$ û $(1/2,0)$ ne. Dema dûrbûn yek e, bila lez $(0,-u/2)$ û $(0,u/2)$ bin. Ji bo her nirxê $u$ navenda giraniyê û momentuma giştî sifir in. Di sîstema veqetandî ya şertkirî de navenda giraniyê bêtevger dimîne.\n\nEnerjiya potansiyel a destpêkê $-1$ û enerjiya kînetîk a giştî $u^2/4$ ye. Ji ber ku momentuma giştî sifir e, enerjiya giştî bi enerjiya tevgera nisbî re wekhev e: $E=u^2/4-1$. Ji bo $u=1$ ev $-3/4$ û ji bo $u=3$ ev $5/4$ dide. Kitleya kêmkirî $\\mu=1/2$ ye û mezinahiya momentuma goşeyî ya nisbî $L=u/2$ ye. Di her du rewşan de momentuma goşeyî ne sifir e.\n\nJi bo dûrbûna $r$, potansiyela radîal a bandorker $L^2/(2\\mu r^2)-1/r$ ye. Dema $r$ nêzî sifirê dibe, têma momentuma goşeyî ber bi erênîtiya bêdawî ve diçe. Dema $r$ bê sînor zêde dibe, potansiyel nêzî sifirê dibe. Ji ber vê yekê rêça bi enerjiya neyînî di navbereke sînordar a dûrbûnan de, dûr ji lihevketinê, dimîne. Di rewşa enerjiya erênî de şerta xala zivirînê $E=L^2/(2\\mu r^2)-1/r$ tam yek reha erênî heye, ew jî li dûrbûna destpêkê ye. Bi rastî jî, pirrkirina bi $r^2$ polînomeke dereca duyem dide ku koefîsyenta têma bilindtir erênî û têma sabît neyînî ye. Ji bo dûrbûnên ji reha erênî mezintir, enerjiya kînetîk a radîal erênî ye; ji ber vê yekê xaleke zivirînê ya din tune ye. Ev li gorî zagona cazîbeya berevajî-çargoşeyî ya diyarkirî orbîta hîperbolîk a nesînordar e. Hesabê rewşa destpêkê enerjî û momentumên goşeyî piştrast dike. Dabeşkirina orbîtê ji dînamîka îdeal a Kepler derdikeve; li vir sînordarbûn wek dûrbûna nisbî ya sînordar di wê sîstemê de tê fêmkirin.\n\nLi vir $F$ kitle, cihên destpêkê, navenda giraniyê û momentuma giştî diparêze. Armanca $q$ ew e ka dûrbûna nisbî sînordar e an na. Guhertina leza nisbî mezinahiyên parastî diparêze, lê armancê diguherîne. Bi taybetî, zêdekirina leza navendê li cihê wê dê her du rewşan hîn ji hev nediyarkirî bihêle. Agahiya rewşê ya kêm bi tevgera li gorî wê navendê ve girêdayî ye. Sepandineke fizîkî dê ji bo zagona hêzê, rewşa têkildar û nêzîkkirina veqetandîbûnê piştgirî bixwaze. Îstîqrara demdirêj di bin bandorên têkder de armanceke cuda ye.\n\nXalên zivirînê dikarin bi awayekî tam werin kontrolkirin. Bi $u=1$, pirrkirina hevkêşeya xala zivirîna radîal bi $4r^2$ encama $3r^2-4r+1=0$ dide ku rehên wê $1/3$ û $1$ ne. Bi $u=3$ polînoma têkildar $5r^2+4r-9=0$ ye ku rehên wê $1$ û $-9/5$ ne. Di rewşa duyem de tenê reha yekem dûrbûneke fizîkî ye. Ev kontrolên cebrî yên heman du rêçên şertkirî ne, ne daneyên orbîtê yên pîvayî.\n\n### 4.2 Navendeke raporan a sabît bi rastiya cuda\n\nRewşeke çêkirî bihesibîne ku çar rapor hemû nirxê pêncê didin, lê armanc sifir e. Ji bo vê berawirdê grafa ragihandinê û her çar nirx sabît bihêle. Her yek ji çar raporderan nirxê pêncê dişîne heman navendê. Di modela yekem de armanc pênc û deviyasyona hevpar sifir e. Di ya duyem de armanc sifir û deviyasyona hevpar pênc e. Navînîya raporên navendê di her du rewşan de pênc e û belavbûna daneyên ku digihîjin wê sifir e. Xeletiyên mutleq ên li gorî armanca şertkirî, bi rêzê, sifir û pênc in.\n\nArmanc li vir rastiya nirxê raporkirî li gorî mezinahiya referansê ye. Graf û nirxên raporkirî diyar dikin ka kî çi ji kê re rapor dike. Ew têkiliya wan nirxan bi mezinahiya referansê re vekirî dihêlin. Kontroleke ku navînîyê ji nû ve hesab dike dikare xeletiyeke arîtmetîk bibîne. Kontroleke ku delîla girêdayî bi armancê bikar tîne dikare pirsa cuda ya kalîbrasyonê çareser bike. Wergirtina pejirandina zêde û zêdekirina kontroleke ku dikare xeletiyeke hevpar a diyarkirî eşkere bike du karên cuda ne. Berawird mînaka xeletiya hevpar ji bo pirseke li ser agahiya parastî bikar tîne. Ew tu texmîneke frekansa rastîn a xeletiyê an girêdayiya çavkaniyan nade.\n\nŞêweya girêdanan dikare sabît jî bimîne dema raporderek awayê bidestxistina agahiyê diguherîne. Di mînakeke tam a du-kanalî de du raporên ku heman hestiyariyên nesifir ên deviyasyonê hene armancê bi deviyasyonê re tevlihev dihêlin. Heke kanala duyem a ber bi navendê ve li şûna vê pîvaneke bi hestiyariyeke cuda û naskirî li hember heman deviyasyonê hilgire, navend dikare di bin modela armanca sabît de vê cudahiyê bikar bîne. Çareserî rêbaza çavdêriyê armanc dike, lê grafa ragihandinê diparêze. Heke li şûna wê pîvaneke bi deviyasyoneke azad a netêkildar peyda bike, armanc hîn çaresernekirî dimîne. Her du kar heman hejmara girêdanan hene, lê nirxê delîlî yê wan cuda ye.\n\nNavenda raporan dikare piştî du dîrokên xebatê yên cuda heman etîketa vekolînê jî werbigire. Navend, rê, çar raporên pêncê, guhertoya armancê û etîketa wergirtî ya “tu hişyarî tune” sabît bihêle. Di dîrokeke şertkirî de nirxîner berawirda diyarkirî bi referansekê re qedandiye û tu hişyarî nedîtiye. Di ya din de referans ne li ber dest bû û rapora vekolînê ji bo rewşeke nehatiye vekolîn heman etîket bikar anî. Ev dîrok di pêkanînê de cuda ne, her çend her rapor wek ku tê hêvîkirin digihîje jî. Tomareke pêkanînê ya bi guhertoya armancê ve girêdayî dikare wan ji hev cuda bike. Ji bo encamderxistina rastiyê hîn jî delîl divê ku referans guncaw bûye. Yekgirtina dîrokan qedandina bijartî ji wergir vedigire. Ew encam ji bo xeletî û rêbaza diyarkirî ye. Mînaka navendê guncawiya agahiya parastî ya wergirekî diceribîne.\n\nPêşferza pîvanê dikare wek $X_i=\\theta+a_i b$ eşkere bibe, bi armanceke sabît $\\theta$, deviyasyoneke hevpar $b$ û hestiyariyên naskirî. Xwendinên pîvanê, armanc û deviyasyon heman yekeyê bikar tînin; hestiyarî bêboyut in. Heke $a_1=a_2=1$, xwendinên $(120,120)$ hem bi $(\\theta,b)=(120,0)$ hem bi $(116,4)$ re li hev tên. Heke $(a_1,a_2)=(1,-1)$ û $(X_1,X_2)=(124,116)$, wê demê:\n\n$$\n\\theta=\\frac{a_1X_2-a_2X_1}{a_1-a_2}=120,\\qquad\nb=\\frac{X_1-X_2}{a_1-a_2}=4. \\tag{4}\n$$\n\nDu deviyasyonên azad û netêkildar dê bihêlin her armancek li hev were. Armanceke guherbar jî dê çareseriya armanca sabît nederbasdar bike. Ji ber vê yekê hestiyariyên kalîbrekirî yên cuda û berawirdbariya nesneyê zêdekirinên bingehîn in, her çend grafa ragihandinê neguherî bimîne. Diyarkirina tam a li vir hûrbûna pîvanê di bin dengê pîvanê de saz nake.\n\n### 4.3 Dezgeheke hevrêzkar a sabît bi qada desthilata cuda\n\nRêyeke ragihandinê ya hîpotetîk A–B–C bihesibîne ku B du cîranên rasterast û her lutkeya din yek cîran heye. Grafê, dezgeha hevrêzkar B û fermaneke taybet a lênêrînê li demeke diyarkirî sabît bihêle. Rêgezekê şert bike ku dezgeh ji bo wê fermanê tam dema rola biryardanê heye ku vekaleteke derbasdar hebe û şertên din ên diyarkirî jî pêk bîne. Ew şertên din di her du modelan de pêk tên. Modela yekem vekaleta têkildar dihewîne. Ya duyem wê nahewîne. Tenê di modela yekem de dezgeh rola biryardanê ya şertkirî heye.\n\nDi vê berawirdê de $F$ avahiya ragihandinê, dezgehê, karê û rêgezê diparêze. Rastiya guherî bi vê yekê ve girêdayî ye ka rêgez di wê demê de ji bo wê dezgehê tê sepandin an na. Ji ber vê yekê diyarkirina rêgezê beşeke encamderxistinê ye. Di rewşeke rastîn de sazkirina rastiya vekaletê dê beşeke cuda be. Armanca $q$ rola taybet a wê peywirê di bin rêgezê de ye. Nirxandineke firehtir a rewakirina rêgezê dê argumana xwe ya normatîf bixwaze û sepandineke rastîn dê delîla sazî ya têkildar bixwaze. Ev cudahî nîşan dide ka dezgehek çawa dikare di bin heman rêgezê de heman cihê ragihandinê bigire, lê rola wê ya biryardanê cuda be.\n\n### 4.4 Veguhastineke erênî ya sînorkirî\n\nDu torên razber ên çar-lutkeyî yên stêrikî veguhastineke sînorkirî nîşan didin. Di yekê de sê sensor tomaran dişînin navendekê. Di ya din de sê dezgehên herêmî tomaran dişînin dezgeheke hevrêzkar. Îzomorfîzmeke grafê pel û navenda modela yekem li lutkeyên têkildar ên modela duyem dinexşîne û qiraxên ku ber bi hundir ve diçin diparêze. Di her du modelan de her pel tomara xwe di dewrê sifirê de dişîne, her qirax derengmayîna yek yekeyê heye, gihandin bawerbar e û her sê şandin dikarin bê qerebalixî paralel pêş bikevin. Di bin van pêşferzan de lutkeya wergir di her du modelan de piştî yek dewreyê her sê tomaran heye.\n\nRê li vir her sê rêyên yek-qiraxî yên ji pelan ber bi navendê ve ne. Lihevhatin her rêyê diparêze. Pêşferzên xebatê dirêjahiya her rêya parastî vediguherînin dema gihîştinê û gihîştina hevdem gengaz dikin. Gotina ku tomara sêyem digihîje ji bo wergirtina tam bi qasî gihîştina her du tomarên din girîng e. Heke tomara yek pelê di tora duyem de winda bibe, rêyên nexşekirî hîn dirêjahiya yekê hene, lê heta dawiya dewreyê tenê du tomar digihîjin. Berawird feraziya ku berpirsê veguherandina şandina gengaz bo wergirtinê ye destnîşan dike. Armanca piştrastkirî sînora dema wergirtinê ya şertkirî ye. Ka tomar rast in û wergir desthilata çi kirinê heye, pirsên cuda dimînin.\n\n### 4.5 Hestiyariya pîvanê li ser grafeke sabît\n\nGrafeke sade, girêdayî, bêaraste û bêgiranî lutkeyên 0–5 û qiraxên $(0,1)$, $(0,3)$, $(0,5)$, $(1,2)$, $(1,3)$, $(1,4)$, $(2,3)$ û $(2,4)$ heye. Hesabê tam nirxên li jêr dide.\n\nTablo her sê pîvanên navendîtiyê li gorî rêzikên grafê yên diyarkirî nîşan dide.\n\n**Nirxên navendîtiyê ji bo grafa şeş-lutkeyî**\n\n| Pîvan | Nirx li gorî rêza lutkeyên 0–5 | Nirxê herî mezin ê yekta |\n|---|---|---|\n| Derece | 3, 4, 3, 3, 2, 1 | 1 |\n| Nêzîkbûn, wek 5 dabeşî koma dûrbûnan hatiye pênasekirin | 5/7, 5/6, 5/8, 5/7, 5/9, 5/11 | 1 |\n| Navberbûna nenormalîzekirî li ser cotên bê-rêz ên xalên dawî | 4, 7/2, 1/2, 1, 0, 0 | 0 |\n\n![Wêneya 1. Grafa şeş-lutkeyî ya sabît. Lutkeya şîn 1 derece û nêzîkbûnê bi tenê herî mezin dike; lutkeya zêrîn 0 li gorî rêzikên diyarkirî navberbûna nenormalîzekirî bi tenê herî mezin dike.](Figure_1.png)\n\nHesab her şeş lutke û 15 cotên bê-rêz ên xalên dawî dihewîne. Lutkeya 5 tenê lutkeya 0 wek cîran heye. Ji ber vê yekê her rêya herî kurt a ji 5 ber bi her yek ji lutkeyên 1 heta 4 ve ji 0 derbas dibe. Ev çar cot pûana navberbûna 0 ava dikin; lê lutkeya 1 hejmara cîranên rasterast a mezintir û koma dûrbûnan a biçûktir heye. Ev diyar dike ka çima graf di bin van rêzikan de du serkeftiyên cuda dide. Mînak vê grafa sabît bikar tîne; ew îdia nake ku hemû graf hatine hejmartin an şeş lutke hejmareke herî kêm e.\n\nEv mînaka şahid hilbijartina navendekê bi guhertina pîvanê li ser grafeke sabît diguherîne. Beşên 4.1–4.3 berevajî vê ravekirina navendê sabît dihêlin û armancên cuda berawird dikin. Bi taybetî nirxeke herî mezin a yekta dikare di rêya ragihandinê de B destnîşan bike, lê rola ku di beşa 4.3 de ye hîn kêmdiyarkirî bihêle. Tomara ku diyar dike kîjan pirsgirêk pêk hatiye çareseriyê rêve dibe. Di pirsgirêka yekem de lêkolîner divê pîvana guncaw ji bo armancê rewa bike. Di ya duyem de divê agahî an feraziyên bi armancê re têkildar destnîşan bike.\n\nDerece cîranên rasterast dihejmêre. Nêzîkbûn li vir $5/\\sum_{w\\ne v}d(v,w)$ ye. Navberbûn, bê normalîzekirin, $\\sigma_{st}(v)/\\sigma_{st}$ li ser cotên bê-rêz ên ku xalên dawî yên wan ji $v$ cuda ne kom dike. Ev rêzik bi taybetmendiyên avahiyî yên cuda ve girêdayî ne (Freeman, 1978/79, r. 219–226). Analîza Borgatti şîroveya pîvaneke navendîtiyê bi pêvajoya herikînê ya ferazkirî ve girê dide (2005, §§2–3). Sepandineke naverokî divê wê têkiliyê rewa bike, ne ku her lutkeyeke serkeftî wek lutkeya di hemû rewşan de baştir bihesibîne.\n\n### 4.6 Cihê navendê û domdariya kesê ku wê cihê digire\n\nDi du demên çavdêrîkirî de stêrikeke sê-cihî navenda C û pelên L û R heye. Qiraxên pîvayî di her du deman de CL û CR ne. Li gorî navendîtiya dereceyê, C di her du grafan de cihê navendê yê yekta ye. Heke dîrokeke pejirandî kesê ku cihê navendê digire biparêze û ya din di navbera çavdêriyan de kesên C û L bi hev re biguherîne, her du dîrok wê encama li ser cihan diparêzin. Lê ew li ser ka kesê destpêkê hîn li navendê dimîne an na bi hev re nahevînin. Etîketên wêneyên demekê û girêdanên nasnameyê yên di navbera deman de agahiyên cuda peyda dikin. Têkiliya girêdayî ya her wêneyê bi cihên çavdêrîkirî ve girêdayî ye û şopeke şertkirî ya kesên di navbera wan deman de nadide. Her du dîrok tenê wê demê gengaz in ku qad, di bin şertên çavdêriyê de, vê guherandinê bipejirîne.\n\nPêşferza zêde ya veguhastinê bi armancê ve girêdayî ye. Di bin pîvana diyarkirî û daneyên wêneya demê de cih hîn navendî dimîne. Heke îdia bi domdariya rola navendî ya heman yekeyê ve girêdayî be, delîl divê di tevahiya navberê de wê heman yekeyê bi hev ve girê bide; îdiayeke rola domdar jî agahiya cihê wê di navbera çavdêriyan de dixwaze. Di sepandineke rêveberiyê de domdariya dezgehekê û ya kesê ku wê digire tomarên cuda dixwazin. Desthilatdayîn û pêkanîna rastîn a wê rolê şertên cuda dimînin. Stêrik encamderxistineke li ser grafeke bi cureyên diyarkirî nîşan dide; encamên rêxistinî an fizîkî bi nexşekirineke guncaw ve girêdayî ne.\n\nHetta girêdana heman kesî di her du xalên dawî de jî dê xwedîkirina domdar a cihê navendê vekirî bihêle, heke guherandin û vegereke navberî pejirandî bin. Rêyeke piştrastkirî di tevahiya navberê de ji etîketên wekhev ên xalên dawî delîleke bihêztir e. Berevajî vê, dezgeh dikare bidome lê xwediyê wê biguhere. Xwediyê domdariyê yê hilbijartî divê berî şîrovekirina çavdêriyan were diyarkirin.\n\n### 4.7 Wendabûna navendekê, rawestan û girtin\n\nDu dîrokên xizmetê yên çêkirî bihesibîne ku dezgeha hevrêzkar a destpêkê di heman demê de tê rakirin û wergir dimînin. Di dîrokekê de cîgirekî bi desthilat karmend û nexşeya demê heye û çavdêriyek di navbera diyarkirî de xizmeta bikaranînbar piştrast dike. Di ya din de tomar saz dike ku tu cîgir di wê navberê de naxebite. Têkiliya dezgeha destpêkê–wergir di her du dîrokan de diqede; xizmet tenê di yekê de didome. Bidawîhatina têkiliya wê jîngehê bi navenda wê ya destpêkê re wendabûna xwediyên wê yên maddî nade encam.\n\nNiha nebûna xizmetê di tevahiya pencereya çavdêriyê de sabît bihêle. Dosyayek cîgirekî guncaw bi rêyeke pêşerojê ya gihîştina tayîna derbasdar û çavkaniyên bikaranînbar tomar dike. Dosyayeke din a tam, di çarçoveya rêveberî ya şertkirî de, hemû rêyên wisa derdixe. Ya yekem ji nû ve destpêkirinê gengaz dihêle; ya duyem girtinê tenê wê demê piştgirî dike ku çarçoveya wê bi rastî hemû rêyên pejirandî ji holê rake. Nebûna di pencereyekê de bi her du rewşan re li hev tê.\n\nFormulekirineke bi rewşên dawî ji bo vê cudahiyê pîvaneke eşkere dide. Bila $X$ komeke dawî ya rewşan, $E$ derbasbûnên destûrdayî û $Q\\subseteq X$ rewşên ku ji bo fonksiyona armancê guncaw in bin. Rewş her tiştê ku ji bo biryardana derbasbûnên destûrdayî tê bikaranîn tomar dikin. Bila $R$ koma ku rêyeke ber bi $Q$ ve heye be, rêyên bi dirêjahiya sifir jî tê de. Wê demê:\n\n$$\nC=X\\setminus R \\tag{5}\n$$\n\nkoma girtinê ye: di rewşeke di $C$ de fonksiyon di hemû domahiyên pejirandî de tune ye. Cîgirekî rewşeke di $C$ de divê jî di $C$ de be, ji ber ku qiraxeke ber bi $R$ ve dê rêyeke ber bi $Q$ ve çêbike. Rewşeke di $R$ de an jixwe guncaw e an domahiyeke guncaw gengaz dihêle. Hebûna rêyekê nayê wateya ku ew rê dê bi rastî were hilbijartin.\n\nRewşên xebitînê $q$, rawestandî $p$ û xelasbûyî $e$ bihesibîne, bi $Q=\\{q\\}$. Ji $q$ re dewereke li xwe veger û derbasbûneke ber bi $e$ ve bide; ji $p$ re dewereke li xwe veger û derbasbûnên ber bi $q$ û $e$ ve bide; ji $e$ re tenê dewereke li xwe veger bide. Wê demê $R=\\{q,p\\}$ û $C=\\{e\\}$. Heman nebûna çavdêrîkirî dikare bi rawestandineke dirêj an ketina $e$ re li hev were. Heke delîla rewşa niha hem $p$ hem $e$ gengaz bihêle, girtin nayê diyarkirin. Zêdekirina qiraxeke nûkirinê ya pêkanbar $e\\to q$ di modeleke firehtir de $e$ ji koma wê ya girtinê derdixe. Ne pêdivî ye modela nû nasnameya dezgeha destpêkê ji nû ve saz bike.\n\nBersiva di dema guncaw de armanceke din e. Bihesibîne ku desthilata kesekî bi navkirî $[2,8]$ dihewîne, çavkanî $[0,6]$ dihewînin û bersiva pêwîst sê yekeyên demê didome. Agahiya ku heta dema 1 li ber dest e destpêkên di $[2,3]$ de gengaz dike. Agahiya ku cara yekem di dema 4 de li ber dest dibe tu bersiva sê-yekeyî di navbera hevpar de nahêle. Ji ber vê yekê heman dezgeh, graf û tayîna fermî dikarin bi derfetên cuda yên bersiveke agahdar re bi hev re hebin. Derfet, pêkanîna rastîn û berpirsiyariya exlaqî her yek bingehên xwe dixwazin.\n\nAvakirina girtinê temenekî gerdûnî, rêzeyeke kozmolojîk an belavbûneke fizîkî îspat nake. Ew encameke şertî ji bo fonksiyonek, cihê rewşan û çarçoveya derbasbûnan a diyarkirî saz dike. Xizmeteke domdar, heman dezgeh û heman kes dikarin li ser heman dîrokê komên guncaw ên cuda bidin.\n\n## 5. Şîrove, berawird û rexne\n\n### 5.1 Tomarkirina encamderxistinekê û sererastkirina bingeha wê\n\nEncamderxistineke pêşniyarkirî dikare bi diyarkirina çavkanî û armanca wê, xwedî, têkilî û navbera demê; bi destnîşankirina wateya navendê; bi diyarkirina agahiya parastî; û bi formulekirina encama daxwazkirî were vekolîn. Piştre lêkolîner dipirse ka rewşên lihevhatî dikarin li ser wê encamê bi hev re nahevînin an na. Heke dikarin, mezinahî an şerta ku hatiye derxistin divê were navkirin û rêyeke pêkanbar a sazkirina wê were pêşniyarkirin.\n\nJi bo cota navenda giraniyê, cihê navendê yê hûrtir cotê neguherî dihêle; agahiya rewşa nisbî pêşferza kêm tîne ber çavan. Ji bo navenda raporan, piştrastkirina gihandinê wergirtinê vedikole, lê delîla referansê ya kalîbrekirî dikare rastiyê vedikole. Ji bo dezgehê, vekaleta derbasdar sepandina rêgezê vedikole. Ji bo ji nû ve destpêkirinê, tomara hemû rêyên pejirandî girtinê vedikole. Her sererastkirin bi armancê ve girêdayî ye, hetta dema heman nesne tê vekolîn jî.\n\nEv ravekirin herwiha diyar dike ka encamderxistineke erênî çawa dikare têk biçe. Tomareke windabûyî wergirtina tam di bin pêşferza şandina yek-qiraxî de nederbasdar dike; ew îzomorfîzma grafê red nake. Armanceke guherî çareseriya pîvana bi deviyasyona hevpar têk dibe, bêyî ku girêdanên ber bi hundir ve biguherîne. Dezgeheke cîgir dikare xizmetê biparêze, bêyî ku xwediyê destpêkê biparêze. Sabîthiştina armancê hem serkeftin hem têkçûnan têgihîştinbar dike.\n\n### 5.2 Berawird bi xebatên rêbazî yên sereke re\n\nBerawirdên têkildar li ser pirsên cuda ne. Hevpejirandina bi motîvasyona giştî ya rêbazekê wekheviya rêbazan an nûbûna di tevahiya qadê de saz nake.\n\n| Xebat | Pirsa li vir têkildar | Têkiliya wê bi argumana heyî re |\n|---|---|---|\n| Gentner (1983) | Di analojiyê de kîjan avahiya têkiliyan tê nexşekirin? | Lihevhatineke hevgirtî namzedekê pêş dixe; piştre pira taybet a armancê tê vekolîn |\n| Freeman (1978/79) | Kîjan taybetmendiya avahiyî navendîtiyê pênase dike? | Hilbijartina pîvanê û têrbûna ji bo armancê ji hev têne cudakirin |\n| Borgatti (2005) | Kîjan feraziyên herikînê şîroveya navendîtiyê rewa dikin? | Pêşferzeke şandinê ravekirina grafê bi encamekê ve girê dide |\n| Pearl û Bareinboim (2014) | Di bin kîjan neguherînan de pirseke sedemî dikare were veguhastin? | Taybetkirineke sedemî ya hûr; ceribandina heyî armancên nesedemî jî vedikole |\n| Ostrom (2010) | Gelek navendên biryardanê çawa dikarin rêxistinên sazûmanî ava bikin? | Alternatîfek ji encamderxistina hiyerarşiyeke yekane ya mecbûrî ji hevrêzkirinê |\n\nVekolîna Ostrom a li ser pîşesaziyên giştî yên pirnavendî yekeyên biryardanê yên bi fermî cuda û têkiliyên wan ên pratîk wek pirseke ezmûnî dibîne (2010, r. 643–644). Girîngiya wê ew e ku nîşan dide rêxistina hevrêzkirî alternatîfên hêjayî vekolînê hene. Ew her rêxistineke nenavendî rewa nake û bi hejmartina dezgehan dadê piştrast nake.\n\nHerwiha mînaka sînorkirî ya wergirtinê îdia nake ku teoriya şandina torê dide destpêkirin. Armanca wê eşkerekirina pêşferzên hevpar e ku vê encamderxistina taybet di navbera du grafên şîrovekirî de piştgirî dikin. Pîvana fireh û bingehîn rewşên erênî û neyînî bi hev re dihewîne, bêyî ku bingehên wan ên fizîkî, epistemîk û normatîf şûna hev bigirin.\n\n### 5.3 Arastebûna hevpar û navendên pirjimar\n\nArastebûneke normatîf a hevpar û gelek navendên hevrêzkar dikarin bi hev re hebin. Hejmara dezgehan û hejmara prensîpên ku ji bo nirxandina wan têne bikaranîn bersiva pirsên cuda didin. Arastebûna hevpar ravekirina tiştê ku hevpar e dixwaze; hevrêzkirin ravekirina biryarên rastîn, gihîştin, piştgirî û sererastkirinê dixwaze. Ne dezgeheke yekta ne jî gelek dezgeh encameke dadwer garantî dikin.\n\nRola dînî ya qibleyê saziyeke mirovî bêxelet nake. Rola kesane ya hîsa paqij dilpakiyê nake kalîbrasyona amûrekê. Berevajî vê, ev sînor girîngiya wan a avaker an etîk di ontolojiyê de ji holê ranakin. Ew îdiayên ku bingehek dikare piştgirî bike ji hev cuda dikin.\n\nJi ber vê yekê rêxistineke ber bi exlaqê xweş ve divê vekole ka kî sûd werdigire, kî lêçûnan hildigire, ka tevkariya kesan dikare bigihîje nirxandina têkildar, hilbijartinên bi berpirsiyarî di dema guncaw de bikaranînbar in an na û ka sererastkirin bandorê li xebata rastîn dike an na. Ev pîvanên pêşniyarkirî yên sepandina arastebûnê ne. Hebûna wan di argumanekê de delîl nîne ku tu saziya rastîn jixwe wan pêk aniye.\n\n### 5.4 Sererastkirina rastî û dordar\n\nRasterast di navbera Xwendin, Şopandin, Rexne, Nirxandin û Sererastkirinê de cudahî datîne. Di lêkolîneke navendê de xwendin îdiayê destnîşan dike, şopandin bingehên wê destnîşan dike, rexne encamderxistina wê diceribîne, nirxandin biryareke bi çarçoveyeke diyar dide û sererastkirin tiştê ku sedem û delîl pêwîst dikin diguherîne. Berpirsiyarî bi hev re têkildar in: kontroleke têkçûyî dikare argumanê vegerîne çavkaniya wê an armanca wê ya pêşniyarkirî biguherîne.\n\nSererastkirin alîyekî rastî heye dema cudahiyek, şiyanek an çavdêriyeke bi piştgirî zêde dike. Alîyekî dordar heye dema encama guherî vedigere îdiayên ku bandor li wan kiriye û encamên wê têne kontrolkirin. Dubarekirina pejirandinê bêyî ku xeletiya hevpar were çareserkirin tu pêşketinê peyda nake. Sererastkirineke pêşniyarkirî, tomareke guherî, pêkanîna rastîn û bandoreke piştrastkirî bûyerên cuda ne.\n\nBelavbûn bi cureya girêdayiyê ve girêdayî ye. Mînaka dijî pêşferzeke pêwîst encamên ku wê pêşferzê dixwazin ji nû ve vedike, sentezeke ku bi rastî bi wê ve girêdayî ye jî tê de. Ew her beşa ku heman peyv, çavkanî an mînakê hildigire bi xweberî nederbasdar nake. Berevajî vê, sererastkirina peyameke herêmî saz nake ku hemû biryarên li pey wê vê sererastkirinê bikar anîne. Xwediyê rastîn, armanc û guhertoya biryarê divê bi encama ku tê nirxandin re li hev bên.\n\n### 5.5 Îtirazên bihêz û bersiv\n\n**Pîvan tenê dibêje ku dibe agahiya zêdetir pêwîst be.** Bingeha wê ya mantiqî sade ye. Nirxê wê yê naverokî di rewşekê de ji nîşandana modelên lihevhatî, destnîşankirina guherbariya derxistî û ravekirina sererastkirineke têkildar tê. Coteke pêşniyarkirî ku rastiyeke parastî diguherîne an şertên guncawbûnê binpê dike di ceribandinê de têk diçe. Mînaka dijî jî bi xwe rexnekirinbar e.\n\n**Pênaseyeke dewlemendtir a navendê dikare jixwe encama daxwazkirî bihewîne.** Qadek dikare bi awayekî rewa protokol, domdarî an desthilatê di ravekirina xwe ya operasyonî de bihewîne. Wê demê lêkolîner divê wan şertan saz bike, bêyî ku encama ku dixwaze derxe jixwe feraz bike. Ji nû ve navkirina encameke serkeftî wek “navenda rastîn” tu rêgezeke serbixwe ya naskirinê nadide. Ravekirineke dewlemendtir a bi piştgirî dikare encamderxistineke bihêztir a şertên wê eşkere ne piştgirî bike.\n\n**Mînakeke dijî diyarkirinê analojiyên bikêrhatî red dike.** Pêşniyar û pêşbînî barên delîlî yên cuda hildigirin. Wekheviya dikare lêkolînê ber bi hîpotezeke berhemdar ve bibe, hetta dema nikare armancê mecbûrî derxe jî. Pêşbînkereke îhtîmalî dikare bikêrhatî be, lê encamên yekane di fîbrekê de biguherin. Bikêrhatîbûneke wisa belavbûn, armanca wendabûnê an performansê û nirxandina têkildar a diyarkirî dixwaze; mînaka dijî ya tam bi serê xwe wê peyda nake.\n\n**Dema mekanîzma têne diyarkirin ontolojî zêde dimîne.** Zagoneke hêzê dikare tevgera nisbî rave bike, lê pirsa bingeha avaker a hebûna afirandî hîn felsefî dimîne. Berevajî vê, pejirandina pêşferzeke avaker rastiyên leza nisbî, kalîbrasyon an tayînê yên modelê çareser nake. Pêşniyar ji bo her cureyê ravekirinê karekî diyar dike û her duyan li hember rexneya guncaw bi wî karî re vekirî dihêle.\n\n**Navend dikare belav bibe, biguhere an têk biçe bêyî ku tevahî biqede.** Ji ber vê yekê armanc divê diyar bike ka ew bi pêkhateyeke maddî, fonksiyonek, rêxistina destpêkê an ferdekî ve girêdayî ye. Fonksiyoneke belavkirî dikare piştî wendabûna girêkekê bimîne. Tevahiyeke ku bi têkiliyeke avaker a taybet hatiye pênasekirin dema têkilî diqede wek wê tevahiyê diqede, lê pêkhate dikarin bikevin rêxistineke din. Pîvana domdariyê nikare piştî encama çavdêrîkirî tenê ji bo garantîkirina mayînê were hilbijartin.\n\n## 6. Sînor û encam\n\n### 6.1 Analîz çi saz dike\n\nPêşniyara matematîkî bi têrbûna determînîstî di çîneke sînorkirî ya modelan de girêdayî ye. Berawirdên hejmarî û dawî encamên daneyên şertkirî nîşan didin. Ew tu çavdêriya ezmûnî ya nû, texmînên nifûsê, mekanîzmayeke biyolojîk, nirxandina mirovî ya serbixwe an bandorbûna pîvayî ya rêbaza pêşniyarkirî peyda nakin. Arîtmetîka tam hesabên diyar saz dike û îspat encama xwe ya şertî saz dike; sepandina li qadeke rastîn delîla şîrove û pêşferzan dixwaze.\n\nCota fizîkî îdealkirineke Newtonî ya du-bedenî ya veqetandî bikar tîne. Encama wê bi sînordarbûna nisbî ve girêdayî ye, ne bi îstîqrara li hember her bandora têkder an avabûna hemû sîstemên maddî ve. Mînakên raporkirinê mezinahiya referansê datînin, li şûna ku îspat bikin ew di qadeke rastîn de çawa dikare were pîvandin. Rewşa sazî rêgezeke eşkere bikar tîne, li şûna ku mafekî qanûnî yê rastîn îdia bike. Ceribandina dawî ya girtinê bi çarçoveyeke tam a derbasbûnên pejirandî ve girêdayî ye; rêyeke nehatiye vekolîn nikare wek derxistî were hesibandin.\n\nCudahiyên têgehî di senteza Zanistarast de bi arguman têne pêşxistin. Beşên dînî şîroveya nivîskî ya diyarkirî piştgirî dikin; mînakên matematîkî pabendiyên teolojîk îspat nakin. Nirxandineke berawirdî ya nirxê pratîk dê yekeyên encamderxistinê yên diyarkirî, çarçoveyeke guncaw a rewşan, nirxîner, tomarên çavkaniya hevpar û pîvanên lihevhatin û xeletiyê bixwaze. Îdiayeke firehtir a nûbûnê dê berawirdeke firehtir a wêjeyê bixwaze.\n\n### 6.2 Encam\n\nRavekirina navendê dikare cih, rêxistin an arastebûnê rave bike, bêyî ku her pêşniyara li ser xwediyê wê biryar bike. Ceribandina ravekirina parastî şerta têkildar diyar dike: armanc di tevahiya çîna pejirandî de tam dema derdikeve ku di hemû modelên lihevhatî yên bi wê ravekirinê de heman nirx hebe. Rewş têkçûnan destnîşan dikin, pêşferzên kêm dibînin û veguhastineke erênî ya eşkere saz dikin.\n\nRavekirina ontolojîk cêwher, ferdên afirandî yên cuda, tevahiyên têkildar û bandorên dualî yên navend–jîngehê diparêze. Ravekirina etîk arastebûna kesane û hevpar bi exlaqê xweş û berpirsiyariyê ve girê dide. Pêşketina rastî û sererastkirina dordar bi hev re ne dema destkefteke bi sedem û delîlan vedigere têkiliyên ku bandor li wan kiriye û encamên wê têne vekolîn. Bi vî awayî girîngiya navendê bi rêya rola wê ya raveker, bingeh û çarçoveya wê nirxandinbar dibe.\n\n**Arîkarî.** OpenAI ChatGPT/Codex di berawirdkirina çavkaniyan, pêşxistina argumanê, amadekirina pêşnivîsê, werger, hesabkirin û amadekirina belgeyan de arîkarî kir. Analîz modelên çêkirî bikar tîne û tu daneyên nû yên berhevkirî ji mirovan an heywanan nahewîne.\n\n## 7. Çavkanî\n\nBorgatti, S. P. (2005). Centrality and network flow. *Social Networks, 27*(1), 55–71. https://doi.org/10.1016/j.socnet.2004.11.008\n\nDourmashkin, P. (2022). *Classical Mechanics, Chapter 25: Celestial Mechanics*. MIT OpenCourseWare, 8.01SC S22 chapter file; course collection: Fall 2016. §§25.2–25.4. https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter25new.pdf\n\nFreeman, L. C. (1978/79). Centrality in social networks: Conceptual clarification. *Social Networks, 1*, 215–239. https://doi.org/10.1016/0378-8733(78)90021-7\n\nGentner, D. (1983). Structure-mapping: A theoretical framework for analogy. *Cognitive Science, 7*(2), 155–170. https://doi.org/10.1016/S0364-0213(83)80009-3\n\nNASA. (2020, June 3). *What is a barycenter?* NASA Space Place. https://spaceplace.nasa.gov/barycenter/en/\n\nNASA/JPL Solar System Dynamics. (n.d.). *Barycenter*. Glossary. https://ssd.jpl.nasa.gov/glossary/barycenter.html\n\nOstrom, E. (2010). Beyond markets and states: Polycentric governance of complex economic systems. *American Economic Review, 100*(3), 641–672. https://doi.org/10.1257/aer.100.3.641\n\nPearl, J., & Bareinboim, E. (2014). External validity: From do-calculus to transportability across populations. *Statistical Science, 29*(4), 579–595. https://doi.org/10.1214/14-STS486\n\nQur'an. 2:144, 2:177, 3:190–191, 4:29 and 68:4. Arabic text and parallel English translations, *Quranic Arabic Corpus*, University of Leeds Language Research Group. https://corpus.quran.com/translation.jsp?chapter=2&verse=144 ; https://corpus.quran.com/translation.jsp?chapter=2&verse=177 ; https://corpus.quran.com/translation.jsp?chapter=3&verse=190 ; https://corpus.quran.com/translation.jsp?chapter=3&verse=191 ; https://corpus.quran.com/translation.jsp?chapter=4&verse=29 ; https://corpus.quran.com/translation.jsp?chapter=68&verse=4\n",
+  "sections": [
+    {
+      "level": 1,
+      "heading": "Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de",
+      "markdown": ""
+    },
+    {
+      "level": 2,
+      "heading": "Kurte",
+      "markdown": "Di kîjan şertan de ravekirineke navend–derûdorê encamekê li ser tevahiya ku ew rave dike rewa dike? Ev pirs girîng e, ji ber ku referanseke geometrîk, fonksiyoneke hevrêzkirinê, subjekteke dizane û bingeheke avaker bersiva pirsên raveker ên cuda didin. Ev gotar nêrîna Zanistarast a li ser yekîtiya ferdî, tevahiyên têkildar û bandorên dualî yên navend–jîngehê pêş dixe, di heman demê de pêşferzên encamderxistina di navbera qadan de eşkere dike. Pîvaneke bingehîn a faktorkirinê destnîşan dike ka kengî agahiya parastî armancekê diyar dike; komeke nirxên armancê yên lihevhatî tiştê ku hîn vekirî dimîne nîşan dide. Berawirdên hatine çêkirin ravekirina navendê diparêzin, lê tevgera têkildar, rastiya raporan, nirxandina ku bi rastî hatiye kirin, qada desthilata biryardanê û domdariya kesê ku cihê navendê digire diguherînin. Grafeke şeş-lutkeyî bi awayekî cuda hestiyariya li gorî pîvana navendîtiyê nîşan dide. Mînakeke erênî ya veguhastinê, di bin protokoleke hevpar a eşkere de, gihîştinê di yek dewreyê de saz dike. Analîzeke rewşên dawî di navbera wendabûna rêxistina destpêkê, rawestandina xizmetê û girtina hemû rêyên pejirandî yên ji nû ve destpêkirina wê de cudahiyê datîne. Arastebûna kesane, qible, pêşketina rastî û vegera dordar wateyên xwe yên felsefî û dînî diparêzin. Encamên analîtîk bi modelên şertkirî ve girêdayî ne. Ew ne cêwherê avaker dipîvin ne jî nirxandineke meydanî ya rêbazê pêşkêş dikin. Tevkariya gotarê ravekirineke bi sedem û delîlan e li ser tiştê ku ravekirina navendê diyar dike, encama ku vekirî dihêle û delîl an pêşferza ku dikare encamderxistineke bihêztir piştgirî bike.\n\n**Peyvên sereke:** navend–derûdor; navend–jîngeh; analojî; kêmdiyarkirin; navendîtî; domdarî."
+    },
+    {
+      "level": 2,
+      "heading": "1. Pirs, çarçove û tevkariya gotarê",
+      "markdown": "Sîstemeke stêrkan, navendeke berhevkirina raporan û saziyeke hevrêzkar dikarin her yek bi navendekê werin ravekirin. Ev ravekirin balê dikişîne ser têkiliyên ku lîsteyeke pêkhateyan dikare ji ber çavan dûr bihêle. Lê her bikaranîn bersiva pirseke taybet dide. Navenda giraniyê cihê ku li gorî giraniyan hatiye pîvandin diyar dike; navendeke peyaman wan werdigire; rola biryardanê bi normekê û şertên sepandina wê ve girêdayî ye. Derbasbûna ji bersivekê ber bi ya din ve sedemeke diyarkirî ya vê derbasbûnê dixwaze.\n\nPirsa lêkolînê ew e ka kengî ravekirineke navend–derûdorê alîkariya têgihîştina rêxistina hebûnên têkildar dike û encamderxistineke diyarkirî di hundirê qadan de an di navbera wan de piştgirî dike. Yekeya analîzê argumaneke ji ravekirineke parastî ber bi pêşniyareke armancê ve ye. Pirsa ka çi tevahiyeke rêxistî ava dike û pirsa ka çavdêrek ji tomara navenda wê çi encamê dikare derxe bi hev ve girêdayî ne, lê bersivên wan bingehên cuda dixwazin.\n\nArguman du cudahiyan datîne. Ya yekem, pîvanên navendîtiyê yên cuda dikarin di heman grafê de lutkeyên cuda hilbijêrin. Ya duyem, hetta pîvaneke sabît ku navendeke yekta dide dikare rastî, desthilat, nasname an xebata pêşerojê nediyarkirî bihêle. Yek jê pirsgirêka hilbijartina ravekirineke li armancekê guncaw e; ya din pirsgirêka ka ev ravekirin bingehên encama daxwazkirî dihewîne an na ye. Veguhastineke erênî ya serkeftî jî tê vekolîn, da ku rêbaz şertên gengazker û sînoran bi hev re destnîşan bike.\n\nMijara ontolojîk ferdîtî û rêxistin e; mijara epistemolojîk pejirandina ku bi sedem û delîlan rewa bûye ye; mijara rêbazî rexne û sererastkirina bi piştgirî ye. Yekgirtina wan diyar dike ka çima îdiayeke navendê divê xwediyê wê, têkiliyek, sînorek û demekê diyar bike. Gotar ji hesabekî grafê ontolojiyeke tevahî dernaxe. Tevkariya wê ya cuda vekolîna sîstematîk a derbasbûna encamderxistinê di navbera van pirsan de ye."
+    },
+    {
+      "level": 2,
+      "heading": "2. Hebûn, rêxistin û wateyên navendê",
+      "markdown": ""
+    },
+    {
+      "level": 3,
+      "heading": "2.1 Cêwher, yekîtiya ferdî û tevahiyeke têkildar",
+      "markdown": "Hebûn, hebûna afirandî di bin hukmê avaker ê Ehad de bi cih dike. Ehad nehatî afirandin e û wek Tek û Yek tê ravekirin; yekgirtina ku Yekekî afirandî bi wê xuya dibe Ehad naafirîne. Yek di çarçoveyeke diyarkirî de navê tevahiya rêxistî ye: gerdûn, her atomek, her mirovek û tevahiya qada her qadeke kozmîk di çarçoveyên xwe de wek Yek têne dîtin. Ev tevahiyên afirandî bi afirîneriya neafirandî ya Ehad re ne yek in; Ehad komkirina hebûnên afirandî nîne. Di ravekirina avabûna hebûneke afirandî de Tek cêwher û Yek hebûna wê ya yekgirtî nav dike. Çarçove rola raveker a her têgehê diyar dike.\n\nCêwher sedema hebûna wê hebûna taybet e. Ehad cêwherê di arasteya ontolojîk a ku jê re tümdengelim tê gotin de û qatên wê di arasteya ku jê re tümevarım tê gotin de diafirîne. Cêwher ne afirînerekî duyem e ne jî endamekî din ê pîvandinbar. Têgehên arasteya ontolojîk bi avakirin, rêkûpêkkirin û pêkhatinê ve girêdayî ne; deduksiyon û induksiyona lêkolînê bi encamên pêşferzan û bi firehkirina rewa ya ji çavdêriyan ve girêdayî ne. Arguman divê diyar bike ka kîjan bikaranînê dike.\n\nKomel bi têkiliyên rêxistî yên di navbera Yekên cuda de girêdayî ye. Malbatek di wateyeke têkildar a guncaw de tevahiyek e, lê endamên wê hîn kesên cuda ne. Sed yek dikarin wek tevahiyeke yekane werin hejmartin, lê ev hejmar nasnameya her yekî, sedema hebûna wî an têkiliya wî bi yekeyên din re rave nake. Berhevokek bi têkiliyên diyarkirî, sînor û xebatê dibe tevahiyeke rêxistî. Wekheviya di navbera ferdan de wan ji aliyê nasnameya hejmarî ve nake heman ferd.\n\nDi nîşandana du-rolî de $1_1$ û $1_2$ her yek nirxê hejmarî yê yekê hildigirin, lê etîketên wan fonksiyonan ji hev cuda dikin. Koma $1_1+1_2=2$ yekeyan dihejmêre; derketina ferd, avahî an wateyeke sêyem bi rêya têkiliyekê pêvajoyeke cuda û şertên diyarkirî dixwaze. Ne hilweşandina neçarî ne jî domdariya bêdawî ya ferdên berê ji vê hejmarê derdikeve. Şêweyeke fonksiyonî ya dubare dikare berawirdê rêve bibe, lê avabûna atoman û dabeşbûna şaneyan mekanîzmayên xwe yên cuda diparêzin.\n\nSê girêdayî divê ji hev cudakirî bimînin: girêdayîbûna bi Ehad wek çavkaniya avaker, girêdayîbûna fonksiyoneke rêxistî bi şertên wê û girêdayîbûna şopekê bi dîroka çavkaniya wê. Şop dikare piştî bidawîhatina çavkaniya xwe bimîne. Ji ber vê yekê, madeya ku didome, fonksiyona ku dubare dibe û domdariya heman ferdî pîvanên cuda hene. Ev cudahî pêşîya hilbijartina her pîvaneke taybet, naveroka ontolojîk didin lêkolîna navend–jîngehê.\n\nVarlıksı navê parçeyeke ye ku di pîvana nesneya xwe de tevahiya navend–qat ava nekiriye; ew nebûna fizîkî nayê watekirin. Atomên parçeyeke wisa dikarin di pîvana xwe de Yek bin. Tenê bûna xuyabûneke girêdayî, avahiyeke jêrîn an şopek, ji bo dabeşkirina wek varlıksı têr nake. Cudakirina şopekê ji çavkaniya wê hebûna fizîkî ya ronahî, germî an parçeyekê înkar nake. Rêxistineke nenas wek tunebûyî nayê hesibandin; navkirina tiştekî wek kevir an meteor avahiya wê ya navend–qat di pîvana têkildar de napîve. Herwiha, ravekirina galaksiyekê wek komek, ji bilî dabeşkirina bi tenê peyva “navend”, pîvaneke yekîtiya ku tê pêşniyarkirin dixwaze."
+    },
+    {
+      "level": 3,
+      "heading": "2.2 Heft bikaranîn û pirsên wan ên cuda",
+      "markdown": "“Derûdor” dikare cihên li gorî navendekê diyar bike, lê “jîngeh” dikare tiştê ku tevahiyekê piştgirî dike, sînordar dike an jê bandorê werdigire jî bihewîne. Tu têgeh bi serê xwe bêçalakî, nizmî an mafê fermanê nade. Heman nesne dikare gelek rolên navendê hildigire, lê her encamderxistin rola li armanca wê têkildar dixwaze.\n\n| Wateya navendê | Pirsa ku tê bersivdan | Bingeha zêde ji bo îdiayeke bihêztir |\n|---|---|---|\n| Referansa geometrîk | Li gorî kîjan şikil an çarçoveyê cih têne ravekirin? | Dînamîk û agahiya rewşê ji bo îdiayeke tevgerê |\n| Navenda giraniyê | Cihê ku li gorî giraniyan hatiye pîvandin ê sîstemeke diyarkirî li ku ye? | Zagona hêzê û rewşa têkildar ji bo îdiayeke sînordarbûnê |\n| Navendîtiya grafê | Kîjan lutke pîvaneke diyarkirî li ser qiraxên diyarkirî herî mezin dike? | Wate, araste, giranî û dema têkiliyan |\n| Fonksiyona rêxistinkirin an hevrêzkirinê | Xebateke taybet çawa tê yekgirtin? | Protokol, çavkanî, gihîştin, pêkanîn û çavdêrî |\n| Nirxandina epistemîk | Kî pêşniyarekê, li ser çi bingehan, dinirxîne? | Delîla têkildar, jêhatîbûn, rêbaz û girêdayiya xeletiyan |\n| Arastebûn an qada desthilata normatîf | Kîjan prensîp bi çalakiyekê ve girêdayî ye û kî dikare wê biryar bike? | Rewakirina normê û rastiyên ku şertên sepandina wê pêk tînin |\n| Bingeha avaker | Bi çi vê hebûna afirandî wek vê tevahiyê heye? | Argumana ontolojîk; tu pûana grafê pîvana cêwherê nîne |\n\nGirêdanên ku diçin dezgehekê dikarin rola wê ya ragihandinê diyar bikin, lê rastiya tiştê ku werdigire vekirî bihêlin. Hetta agahiya rast jî desthilata wê ya kirinê wek mijareke ku divê were sazkirin dihêle. Rêgez dikare roleke biryardanê diyar bike, lê rewakirina wê ya etîk pirseke din dimîne. Rêza dawî bi ravekirina avaker ve girêdayî ye, ne bi pîvaneke din a navendîtiya operasyonî ve. Ehad pûaneke lutkeyê nagire û wek pêkhateyek di hundirê sîstemeke afirandî de nayê nîşandan.\n\nDihewandin û rêxistin jî ji hev cuda ne. Binsîstemek dikare di tevahiyeke mezintir de cih bigire û karekî herêmî rêxistin bike. Bûna navendeke herêmî wê nake boyuteke kozmîk a bilindtir. Şeş qadên kozmîk, şeş qatên mirovî û şeş qatên hilberînê eksên cuda ne. Ravekirina rolan nikare bi tenê wekhevkirina hejmaran van eksan bi hev yek bike."
+    },
+    {
+      "level": 3,
+      "heading": "2.3 Navenda kesane, arasteya hevpar û berpirsiyarî",
+      "markdown": "Di Zanabûn de kesê dizane bala xwe ber bi nesneya zanînê ve dide, encamekê formule dike û pêşniyarekê pêşkêşî nirxandina bi sedem û delîlan dike. Tomareke zanînê ya Zanabûn ji bo heman encam û heman çarçoveyê pejirandina bi sedem û delîlan a du kesên cuda yên dizanin dixwaze. Dora duyem a heman kesî an heman arîkarî kesekî duyem ê dizane nîne; du pejirandin bi serê xwe ne rastiyê saz dikin ne serbixwebûna delîlî. Têkiliya teolojîk a Ehad wek zanerê yekem û mirov wek zanerê duyem ji têkiliya rêbazî ya du nirxînerên dikarin şaş bibin cuda ye. Bandorwergirtina hebûneke afirandî bi rêya têkiliyekê jî ji pejirandina bi hiş cuda ye. Navendeke raporan, nirxînerekî mirovî û muxatabekî ontolojîk nikarin bê arguman şûna hev bigirin.\n\nNavenda kesane ya Yekê mirovî bi hîsa paqij, hiş û aqilê zelal, ruhê paqij, lênêrîna bedenê, keda rewa û têkiliya exlaqê fıtrî û exlaqê iradî ve girêdayî ye. Ev berpirsiyariyên temamker ên kesekî yekgirtî ne. Ji bo hebûna mirovî ya yekgirtî, ravekirina damezrîner a 17 Mijdara 2026 (Çavkaniya Cj, §2) exlaqê fıtrî bi fizîk–biyolojî–hişê û exlaqê iradî bi cêwher–hîs–aqilê diyar dike. Hiş–zanîn–hêz wek peyvên xebatê dimînin û şûna pêkhateya xwezayî nagirin. Hîseke xurt bi serê xwe nikare pêşniyareke rastiyê saz bike; zanîna rast jî mebesta bikaranîna wê ji aliyê kesî ve vekirî dihêle. Hukmê mirovî yê iradî û hukmê ilahî yê dawî jî subjekt û çarçoveyên xwe yên cuda diparêzin.\n\nEv arastebûn dikare li ser eksa kozmîk were bicihkirin, bêyî ku bi pîvaneke fîzyolojîk re yek were hesibandin.\n\n| Qada kozmîk | Rola wê di arastebûna kesane de |\n|---|---|\n| D1, fizîk | Amûrên maddî ku kirina bi berpirsiyarî ya kesî piştgirî dikin |\n| D2, biyolojî | Lênêrîna bedena zindî; keda rewa bingeha xwe ya normatîf diparêze |\n| D3, hiş | Fikra zelal, aqil û baldarî |\n| D4, ruh | Ruhê paqij di ontolojiya ruh û melekan de |\n| D5, exlaq | Exlaqê fıtrî û exlaqê iradî di rolên xwe yên cuda de |\n| D6, hukmê dawî | Asûya ilahî ya hesabdanê |\n\nLi ser eksa mirovî, H5 bi exlaqê fıtrî û H6 bi exlaqê iradî û hukmê kesî ve girêdayî ye. H6 ne D6 ye. Ev têkildarkirin lêkolîna felsefî rêxistin dikin; ew çavdêriyeke fizîkî nakin delîla hemû qadan.\n\nKabe wek qible mînakeke dînî ya arasteya hevpar pêşkêş dike. Qur'an 2:144 bi arasteya nimêjê ve girêdayî ye, lê 2:177 rastdarî bi bawerî, dayîn, sozdarî û reftarê ve girê dide. Qur'an 68:4 bi exlaqê Hz. Muhammed ve girêdayî ye; 3:190–191 têgihîştinê bi ramana li ser afirandî ve girê dide. Ev beş piştgiriya nivîskî ji bo arastebûna dînî û şîroveya wê peyda dikin. Berê xwe dan arasteyeke hevpar bi serê xwe rastiya îdiayên ezmûnî an kiryarên exlaqî yên hemû beşdaran erê nake. Ew encam encamderxistinek li ser şertên cuda yên araste, rastî û reftarê ye, ne pîvaneke ku ji arasteya nimêjê hatiye derxistin.\n\nBeşdariya bi dilxwazî dikare evîn û xwestekê diyar bike, bêyî ku mafê kesekî din yê keda rewa an razîbûnê ji holê rake. Qur'an 4:29 ji bo razîbûna dualî di danûstandinê de referanseke dînî dide. Ka rêxistineke taybet pêdiviyên kesekî pêk tîne, kedê bi dadwerî dinirxîne û beşdariya bi berpirsiyarî gengaz dike an na, argumaneke li ser wê rêxistinê dixwaze. Kesek, saziyek, malbateke hukumdar û xala destpêka epistemîk dikarin hemû bibin navendên arastebûnê, bêyî ku bibin heman cureyê navendê an yek kronolojiya piştrastkirî ya dîroka mirovan pêk bînin.\n\nCogito dikare wek xala destpêkê ya epistemîk were berawirdkirin: ew pirsa bingehên baweriya qetî ya subjektê radike. Rola wê ne heman rola koordînateke fizîkî, malbateke hukumdar a mîrasmayî an qada desthilata biryardanê ya saziyekê ye. Berawird bi cureyên arastebûnê ve girêdayî ye, ne bi îdiaya ku hevokek bûye sedema veguherîneke dîrokî ya gerdûnî."
+    },
+    {
+      "level": 3,
+      "heading": "2.4 Pêşketina rastî, vegera dordar û qad",
+      "markdown": "Navend ji aliyê felsefî ve wek lûtkeya pêşketina rastî û bêdawîtiya pêşketina dordar tê ravekirin. Arasteya rastî bi pêkhatin, şiyan, hînbûn û derfetên nû ve girêdayî ye; arasteya dordar bi têkiliya nûkirî, parastina xebatê, rexne û vegerê ve girêdayî ye. Ev formulekirin ji bo her du arasteyan di pêşketinê de cih vedike. Ew rêjeyeke bêdawî ya mezinbûna fizîkî destnîşan nake, jiyana bêdawî ya sîstemeke maddî îspat nake û kevaneke demî ya girtî saz nake.\n\nJîngeh tevkariyê li domdariya navendê dike û dikare lêçûnên wê hilgire. Destkefta li navendê dikare bi çavkaniyên zirardîtî, kesên derxistî an zirarên derengmayî yên li derveyî sînoreke teng a hesabkirinê re were. Ji ber vê yekê îdiayên pêşketinê sînorekî bi delîl parastî û delîla bandorên her du arasteyan dixwazin. Dewreyeke dubare dikare xeletiyekê ji nû ve hilberîne û zêdebûna şiyanê dikare wê mezintir bike. Sererastkirin guhertineke bi sedem û delîlan dixwaze ku encamên wê têne vekolîn.\n\nDi mînaka meşê de kes û rê dikarin rastîn bin, meş kiryareke bi rastî pêkhatî be û derûdora xuya qadeke çavdêriyê be. Sînora ku kesê ji tiştên din cuda dike bersiva pirseke nasnameyê dide. Sînora tiştê ku kes dikare bibîne an bikar bîne bersiva pirseke gihîştinê dide. Domahiya nedîtî ya rê dikare bi nexşe an şahidiyê were zanîn. Nebûna çavdêriya niha nebûna hebûnê nade encam û xuyabûn mafê bikaranîna tiştê ku tê dîtin nade.\n\nHerwiha firehkirina qada kirinê dikare derfetên nû bide kesekî, bêyî ku her pêşniyara rewa heman çarçoveyê bistîne. Îdia dem, xwedî, şert û çendîkerên xwe diparêze. Yekê ku di nav sedî de tê hejmartin û tevahiya ku wek yek tê hejmartin karên raveker ên cuda diparêzin. Hejmartin, çavdêrîkirin û ravekirina avabûnê çalakiyên têkildar in ku encamên wan cuda ne."
+    },
+    {
+      "level": 2,
+      "heading": "3. Rêbaz û pîvana formel",
+      "markdown": ""
+    },
+    {
+      "level": 3,
+      "heading": "3.1 Bingehên guncaw ji bo pêşniyarê",
+      "markdown": "Rêbaz argumana têgehî, wêjeya sereke ya hilbijartî, şîroveya nivîsên dînî û hesabên zelal ên li ser modelên çêkirî bi hev re tîne. Mînak rolên encamderxistinê ji hev vediqetînin. Ew hilbijartineke analîtîk a bi mebest in; ne nimûneyeke rasthatî ya sîsteman in ne jî lêkolîneke sîstematîk a wêjeyê.\n\n| Îdia | Bingeha têkildar | Tiştê ku ew bingeh bi tenê saz nake |\n|---|---|---|\n| Pêşniyara avaker an teolojîk | Ontolojiya eşkere, argumana aqilî û nivîsa dînî ya têkildar | Hêz an bandora qadê ya pîvayî |\n| Gotina matematîkî | Pênase, pêşferz û îspat | Guncawiya modelê ji bo sîstemeke rastîn |\n| Pêşbîniya fizîkî | Dînamîk, rewş û pîvana li rejîmê guncaw | Desthilata siyasî an exlaqî |\n| Rastiya raporê | Delîla ku bi armanca referansê ve girêdayî ye | Destûra pêkanîna biryarekê |\n| Qada desthilata sazî | Rêgezeke diyarkirî û rastiyên guncaw ên vekaletê | Rewakirina etîk a hemû rêgezan |\n| Domdarî an girtin | Xwediyekî diyarkirî û dîrokên pejirandî | Derxistina rêyên cîgirtiyê yên nehatiye vekolîn |\n\nEv cudahî dihêle gelek bingeh tevkariyê li heman argumanê bikin, bêyî ku cihê hev bigirin. Analojiyeke bi wate dikare pêşîya zanîna mekanîzmayê hîpotezekê çêke. Ew tenê wê demê dibe pêşbîniyeke rewa ku pêşferzên pira têkildar piştgirî hebe."
+    },
+    {
+      "level": 3,
+      "heading": "3.2 Diyarkirin bi agahiya parastî",
+      "markdown": "Bila $K$ çîneke nevala û sînorkirî ya modelên pejirandî be. Bila $F:K\\to Y$ ravekirina parastî û $q:K\\to Z$ armancê tomar bike. Etîket, tomar û mezinahiyên hejmarî hemû dikarin derketin bin. Ji bo ravekirineke pêkhatî $y$, fîbra $F^{-1}(y)$ modelên ku heman ravekirinê hene dihewîne.\n\nRavekirin armancê di tevahiya çînê de diyar dike heke fonksiyoneke $h:F(K)\\to Z$ vê şertê pêk bîne:\n\n$$\nq=h\\circ F. \\tag{1}\n$$\n\n**Pêşniyara 1.** Fonksiyoneke wisa $h$ tam dema heye ku $q$ li ser her fîbra $F$ sabît be.\n\n**Îspat.** Heke du model nirxê heman $F$ hildigirin, sepandina $h$ li ser wî nirxî heman armancê dide. Berevajî vê, dema armanc li ser her fîbrê sabît e, nirxê wê yê hevpar ji ravekirina pêkhatî ya têkildar re veqetîne. Her ravekirina di $F(K)$ de fîbreke nevala heye û sabîtbûn vê veqetandinê ji modela hilbijartî serbixwe dike. Fonksiyona encamê $h$ ye. Ji ber vê yekê coteke $M_1,M_2\\in K$ ku vê şertê pêk tîne:\n\n$$\nF(M_1)=F(M_2),\\qquad q(M_1)\\ne q(M_2). \\tag{2}\n$$\n\ndiyarkirinê di çînê de red dike.\n\nEv rastiyeke bingehîn a faktorkirinê ye, ne îdiaya teoremeke nû keşfkirî ya encamderxistina zanistî ye. Hebûna $h$ hesabbarî, xeletiya pîvanê û guncawiya modelê hîn wek mijarên vekolînê dihêle. Cotek dikare diyarkirina gerdûnî ya pêşniyarkirî red bike, lê pêşbîniya îhtîmalî hîn bikêrhatî bimîne. Berî ku ravekirinên parastî yên endamên wê werin berawirdkirin, ew divê heman feraziyên pejirandîbûnê pêk bînin."
+    },
+    {
+      "level": 3,
+      "heading": "3.3 Agahiya zêde çi diguherîne",
+      "markdown": "Koma armancên lihevhatî nediyariya mayî eşkere dike:\n\n$$\nQ_y=\\{q(M):M\\in K,\\ F(M)=y\\}. \\tag{3}\n$$\n\nJi bo $y$ ya pêkhatî, diyarkirina li wê ravekirinê tê wateya ku $Q_y$ yek nirx dihewîne. Komeke vala, li şûna vê, nelihevhatina di navbera tomarê û çîna modelên diyarkirî de nîşan dide; ew ne delîl e ji bo armanceke dilxwaz. Ji bo armanceke hejmarî, heke feraziyên bi piştgirî nirxên wê sînordar bikin, kom dikare sînoran jî peyda bike. Nediyariyeke tenê belavbûneke îhtîmalî li ser nirxan nade.\n\nBihesibîne ku çavdêriyeke zêde $G$, $F$ dike $(F,G)$ û wê hûrtir diyar dike. Her fîbra hûrkirî di fîbra xwe ya bingehîn de cih digire; ji ber vê yekê koma armanca wê binkomeke $Q_y$ ye. Heman taybetmendiya binkomê jî heye dema sînordarkirineke bi piştgiriya serbixwe şûna $K$ bi $K'\\subseteq K$ bigire. Tu ji her du xebatan nikare ji bo tomara neguherî koma lihevhatî mezintir bike, lê modeleke guherî an pîvaneke sererastkirî dikare wê ji nû ve veke. Tenê ji ber ku modeleke derxistî bi encama daxwazkirî re li hev nayê navkirina wê wek “nepejirandî” argumaneke dordar dê bibe.\n\nMînak, di mînakeke du-rewşî de çar raporên wekhev ên nirxê pêncê dikarin bi armancên pênc û sifirê re li hev bên. Destnîşankirina navbereke deviyasyonê $0\\le b\\le5$ di hevkêşeya tam $5=\\theta+b$ de tevahiya navbera armancê $0\\le\\theta\\le5$ dide, ne tenê her du xalên dawî. Sînora navberê pêşferzeke zêde ye. Bê modeleke nimûnegirtinê an nediyariyê tu asta ewlehiyê jê dernakeve."
+    },
+    {
+      "level": 3,
+      "heading": "3.4 Analojî û veguhastin di navbera qadan de",
+      "markdown": "Argumaneke di navbera qadan de divê sîstemên çavkanî û armancê, rolên têkildar, têkiliyên parastî û pêşniyara armanca daxwazkirî diyar bike. Piştre divê pêşferza xebatî an wateyî ya ku vê lihevhatinê bi wê pêşniyarê ve girê dide rewa bike. Îzomorfîzma grafên tenê cîranîtiyê diparêze; ew bi serê xwe mekanîzmayeke fizîkî, rastiya peyaman, nasnameya kesekî an normeke derbasdar naparêze.\n\nRavekirina Gentner a nexşekirina avahiyê girîngiyê dide sîstemên têkiliyan û sîstematîkbûnê di analojiyê de (1983, r. 156–163). Pearl û Bareinboim veguhastina pirseke sedemî bi rêya cudahî û neguherînên diyarkirî yên di navbera nifûsan de dinirxînin (2014, §§4.1–4.2). Ev berawirdên bikêrhatî ne ku armancên wan cuda ne. Ceribandina faktorkirinê ya vê gotarê do-calculus pêk nayîne û psîkolojiya keşfkirina analojiyê jî model nake. Ew dipirse ka bingehên pêşniyarkirî îcaze didin modelên lihevhatî li ser armancê bi hev re nepejirî bin an na.\n\nDi encamderxistineke erênî de protokoleke hevpar dikare pêşferza pirê peyda bike. Di encamderxistineke têkçûyî de rastiya kêm dikare bi leza têkildar, kalîbrasyon, vekalet, domdarî an rêyeke alternatîf ve girêdayî be. Rola mînakeke dijî encamê ew e ku tiştê ku diguherîne diyar bike, di heman demê de ravekirina ku di tomarên rastîn de heye biparêze."
+    },
+    {
+      "level": 2,
+      "heading": "4. Berawirdên analîtîk",
+      "markdown": ""
+    },
+    {
+      "level": 3,
+      "heading": "4.1 Navendeke giraniyê ya sabît bi tevgerên nisbî yên cuda",
+      "markdown": "Navenda giraniyê navenda kitleya sîstemeke diyarkirî ye (NASA/JPL, bê dîrok). Ne pêdivî ye ew bi xala navendî ya ku nesneyek tê de heye re heman cih be; mînaka Roj–Jupiter a NASA vê cudahiyê eşkere dike (NASA, 2020). Dînamîka îdeal a hêza navendî ya ku li jêr tê bikaranîn di pirtûka zanîngehê ya Dourmashkin, Beşa 25, §§25.2–25.4 (2022), de hatiye pêşxistin. Ev ravekirina geometrîk tevgera nisbî ya sîstemê vekirî dihêle. Modeleke Newtonî ya du-bedenî ya veqetandî bihesibîne, bi yekeyên bêboyut ku sabîta gravîtasyonê û her du kitle bi yekê re wekhev in. Cihên destpêkê $(-1/2,0)$ û $(1/2,0)$ ne. Dema dûrbûn yek e, bila lez $(0,-u/2)$ û $(0,u/2)$ bin. Ji bo her nirxê $u$ navenda giraniyê û momentuma giştî sifir in. Di sîstema veqetandî ya şertkirî de navenda giraniyê bêtevger dimîne.\n\nEnerjiya potansiyel a destpêkê $-1$ û enerjiya kînetîk a giştî $u^2/4$ ye. Ji ber ku momentuma giştî sifir e, enerjiya giştî bi enerjiya tevgera nisbî re wekhev e: $E=u^2/4-1$. Ji bo $u=1$ ev $-3/4$ û ji bo $u=3$ ev $5/4$ dide. Kitleya kêmkirî $\\mu=1/2$ ye û mezinahiya momentuma goşeyî ya nisbî $L=u/2$ ye. Di her du rewşan de momentuma goşeyî ne sifir e.\n\nJi bo dûrbûna $r$, potansiyela radîal a bandorker $L^2/(2\\mu r^2)-1/r$ ye. Dema $r$ nêzî sifirê dibe, têma momentuma goşeyî ber bi erênîtiya bêdawî ve diçe. Dema $r$ bê sînor zêde dibe, potansiyel nêzî sifirê dibe. Ji ber vê yekê rêça bi enerjiya neyînî di navbereke sînordar a dûrbûnan de, dûr ji lihevketinê, dimîne. Di rewşa enerjiya erênî de şerta xala zivirînê $E=L^2/(2\\mu r^2)-1/r$ tam yek reha erênî heye, ew jî li dûrbûna destpêkê ye. Bi rastî jî, pirrkirina bi $r^2$ polînomeke dereca duyem dide ku koefîsyenta têma bilindtir erênî û têma sabît neyînî ye. Ji bo dûrbûnên ji reha erênî mezintir, enerjiya kînetîk a radîal erênî ye; ji ber vê yekê xaleke zivirînê ya din tune ye. Ev li gorî zagona cazîbeya berevajî-çargoşeyî ya diyarkirî orbîta hîperbolîk a nesînordar e. Hesabê rewşa destpêkê enerjî û momentumên goşeyî piştrast dike. Dabeşkirina orbîtê ji dînamîka îdeal a Kepler derdikeve; li vir sînordarbûn wek dûrbûna nisbî ya sînordar di wê sîstemê de tê fêmkirin.\n\nLi vir $F$ kitle, cihên destpêkê, navenda giraniyê û momentuma giştî diparêze. Armanca $q$ ew e ka dûrbûna nisbî sînordar e an na. Guhertina leza nisbî mezinahiyên parastî diparêze, lê armancê diguherîne. Bi taybetî, zêdekirina leza navendê li cihê wê dê her du rewşan hîn ji hev nediyarkirî bihêle. Agahiya rewşê ya kêm bi tevgera li gorî wê navendê ve girêdayî ye. Sepandineke fizîkî dê ji bo zagona hêzê, rewşa têkildar û nêzîkkirina veqetandîbûnê piştgirî bixwaze. Îstîqrara demdirêj di bin bandorên têkder de armanceke cuda ye.\n\nXalên zivirînê dikarin bi awayekî tam werin kontrolkirin. Bi $u=1$, pirrkirina hevkêşeya xala zivirîna radîal bi $4r^2$ encama $3r^2-4r+1=0$ dide ku rehên wê $1/3$ û $1$ ne. Bi $u=3$ polînoma têkildar $5r^2+4r-9=0$ ye ku rehên wê $1$ û $-9/5$ ne. Di rewşa duyem de tenê reha yekem dûrbûneke fizîkî ye. Ev kontrolên cebrî yên heman du rêçên şertkirî ne, ne daneyên orbîtê yên pîvayî."
+    },
+    {
+      "level": 3,
+      "heading": "4.2 Navendeke raporan a sabît bi rastiya cuda",
+      "markdown": "Rewşeke çêkirî bihesibîne ku çar rapor hemû nirxê pêncê didin, lê armanc sifir e. Ji bo vê berawirdê grafa ragihandinê û her çar nirx sabît bihêle. Her yek ji çar raporderan nirxê pêncê dişîne heman navendê. Di modela yekem de armanc pênc û deviyasyona hevpar sifir e. Di ya duyem de armanc sifir û deviyasyona hevpar pênc e. Navînîya raporên navendê di her du rewşan de pênc e û belavbûna daneyên ku digihîjin wê sifir e. Xeletiyên mutleq ên li gorî armanca şertkirî, bi rêzê, sifir û pênc in.\n\nArmanc li vir rastiya nirxê raporkirî li gorî mezinahiya referansê ye. Graf û nirxên raporkirî diyar dikin ka kî çi ji kê re rapor dike. Ew têkiliya wan nirxan bi mezinahiya referansê re vekirî dihêlin. Kontroleke ku navînîyê ji nû ve hesab dike dikare xeletiyeke arîtmetîk bibîne. Kontroleke ku delîla girêdayî bi armancê bikar tîne dikare pirsa cuda ya kalîbrasyonê çareser bike. Wergirtina pejirandina zêde û zêdekirina kontroleke ku dikare xeletiyeke hevpar a diyarkirî eşkere bike du karên cuda ne. Berawird mînaka xeletiya hevpar ji bo pirseke li ser agahiya parastî bikar tîne. Ew tu texmîneke frekansa rastîn a xeletiyê an girêdayiya çavkaniyan nade.\n\nŞêweya girêdanan dikare sabît jî bimîne dema raporderek awayê bidestxistina agahiyê diguherîne. Di mînakeke tam a du-kanalî de du raporên ku heman hestiyariyên nesifir ên deviyasyonê hene armancê bi deviyasyonê re tevlihev dihêlin. Heke kanala duyem a ber bi navendê ve li şûna vê pîvaneke bi hestiyariyeke cuda û naskirî li hember heman deviyasyonê hilgire, navend dikare di bin modela armanca sabît de vê cudahiyê bikar bîne. Çareserî rêbaza çavdêriyê armanc dike, lê grafa ragihandinê diparêze. Heke li şûna wê pîvaneke bi deviyasyoneke azad a netêkildar peyda bike, armanc hîn çaresernekirî dimîne. Her du kar heman hejmara girêdanan hene, lê nirxê delîlî yê wan cuda ye.\n\nNavenda raporan dikare piştî du dîrokên xebatê yên cuda heman etîketa vekolînê jî werbigire. Navend, rê, çar raporên pêncê, guhertoya armancê û etîketa wergirtî ya “tu hişyarî tune” sabît bihêle. Di dîrokeke şertkirî de nirxîner berawirda diyarkirî bi referansekê re qedandiye û tu hişyarî nedîtiye. Di ya din de referans ne li ber dest bû û rapora vekolînê ji bo rewşeke nehatiye vekolîn heman etîket bikar anî. Ev dîrok di pêkanînê de cuda ne, her çend her rapor wek ku tê hêvîkirin digihîje jî. Tomareke pêkanînê ya bi guhertoya armancê ve girêdayî dikare wan ji hev cuda bike. Ji bo encamderxistina rastiyê hîn jî delîl divê ku referans guncaw bûye. Yekgirtina dîrokan qedandina bijartî ji wergir vedigire. Ew encam ji bo xeletî û rêbaza diyarkirî ye. Mînaka navendê guncawiya agahiya parastî ya wergirekî diceribîne.\n\nPêşferza pîvanê dikare wek $X_i=\\theta+a_i b$ eşkere bibe, bi armanceke sabît $\\theta$, deviyasyoneke hevpar $b$ û hestiyariyên naskirî. Xwendinên pîvanê, armanc û deviyasyon heman yekeyê bikar tînin; hestiyarî bêboyut in. Heke $a_1=a_2=1$, xwendinên $(120,120)$ hem bi $(\\theta,b)=(120,0)$ hem bi $(116,4)$ re li hev tên. Heke $(a_1,a_2)=(1,-1)$ û $(X_1,X_2)=(124,116)$, wê demê:\n\n$$\n\\theta=\\frac{a_1X_2-a_2X_1}{a_1-a_2}=120,\\qquad\nb=\\frac{X_1-X_2}{a_1-a_2}=4. \\tag{4}\n$$\n\nDu deviyasyonên azad û netêkildar dê bihêlin her armancek li hev were. Armanceke guherbar jî dê çareseriya armanca sabît nederbasdar bike. Ji ber vê yekê hestiyariyên kalîbrekirî yên cuda û berawirdbariya nesneyê zêdekirinên bingehîn in, her çend grafa ragihandinê neguherî bimîne. Diyarkirina tam a li vir hûrbûna pîvanê di bin dengê pîvanê de saz nake."
+    },
+    {
+      "level": 3,
+      "heading": "4.3 Dezgeheke hevrêzkar a sabît bi qada desthilata cuda",
+      "markdown": "Rêyeke ragihandinê ya hîpotetîk A–B–C bihesibîne ku B du cîranên rasterast û her lutkeya din yek cîran heye. Grafê, dezgeha hevrêzkar B û fermaneke taybet a lênêrînê li demeke diyarkirî sabît bihêle. Rêgezekê şert bike ku dezgeh ji bo wê fermanê tam dema rola biryardanê heye ku vekaleteke derbasdar hebe û şertên din ên diyarkirî jî pêk bîne. Ew şertên din di her du modelan de pêk tên. Modela yekem vekaleta têkildar dihewîne. Ya duyem wê nahewîne. Tenê di modela yekem de dezgeh rola biryardanê ya şertkirî heye.\n\nDi vê berawirdê de $F$ avahiya ragihandinê, dezgehê, karê û rêgezê diparêze. Rastiya guherî bi vê yekê ve girêdayî ye ka rêgez di wê demê de ji bo wê dezgehê tê sepandin an na. Ji ber vê yekê diyarkirina rêgezê beşeke encamderxistinê ye. Di rewşeke rastîn de sazkirina rastiya vekaletê dê beşeke cuda be. Armanca $q$ rola taybet a wê peywirê di bin rêgezê de ye. Nirxandineke firehtir a rewakirina rêgezê dê argumana xwe ya normatîf bixwaze û sepandineke rastîn dê delîla sazî ya têkildar bixwaze. Ev cudahî nîşan dide ka dezgehek çawa dikare di bin heman rêgezê de heman cihê ragihandinê bigire, lê rola wê ya biryardanê cuda be."
+    },
+    {
+      "level": 3,
+      "heading": "4.4 Veguhastineke erênî ya sînorkirî",
+      "markdown": "Du torên razber ên çar-lutkeyî yên stêrikî veguhastineke sînorkirî nîşan didin. Di yekê de sê sensor tomaran dişînin navendekê. Di ya din de sê dezgehên herêmî tomaran dişînin dezgeheke hevrêzkar. Îzomorfîzmeke grafê pel û navenda modela yekem li lutkeyên têkildar ên modela duyem dinexşîne û qiraxên ku ber bi hundir ve diçin diparêze. Di her du modelan de her pel tomara xwe di dewrê sifirê de dişîne, her qirax derengmayîna yek yekeyê heye, gihandin bawerbar e û her sê şandin dikarin bê qerebalixî paralel pêş bikevin. Di bin van pêşferzan de lutkeya wergir di her du modelan de piştî yek dewreyê her sê tomaran heye.\n\nRê li vir her sê rêyên yek-qiraxî yên ji pelan ber bi navendê ve ne. Lihevhatin her rêyê diparêze. Pêşferzên xebatê dirêjahiya her rêya parastî vediguherînin dema gihîştinê û gihîştina hevdem gengaz dikin. Gotina ku tomara sêyem digihîje ji bo wergirtina tam bi qasî gihîştina her du tomarên din girîng e. Heke tomara yek pelê di tora duyem de winda bibe, rêyên nexşekirî hîn dirêjahiya yekê hene, lê heta dawiya dewreyê tenê du tomar digihîjin. Berawird feraziya ku berpirsê veguherandina şandina gengaz bo wergirtinê ye destnîşan dike. Armanca piştrastkirî sînora dema wergirtinê ya şertkirî ye. Ka tomar rast in û wergir desthilata çi kirinê heye, pirsên cuda dimînin."
+    },
+    {
+      "level": 3,
+      "heading": "4.5 Hestiyariya pîvanê li ser grafeke sabît",
+      "markdown": "Grafeke sade, girêdayî, bêaraste û bêgiranî lutkeyên 0–5 û qiraxên $(0,1)$, $(0,3)$, $(0,5)$, $(1,2)$, $(1,3)$, $(1,4)$, $(2,3)$ û $(2,4)$ heye. Hesabê tam nirxên li jêr dide.\n\nTablo her sê pîvanên navendîtiyê li gorî rêzikên grafê yên diyarkirî nîşan dide.\n\n**Nirxên navendîtiyê ji bo grafa şeş-lutkeyî**\n\n| Pîvan | Nirx li gorî rêza lutkeyên 0–5 | Nirxê herî mezin ê yekta |\n|---|---|---|\n| Derece | 3, 4, 3, 3, 2, 1 | 1 |\n| Nêzîkbûn, wek 5 dabeşî koma dûrbûnan hatiye pênasekirin | 5/7, 5/6, 5/8, 5/7, 5/9, 5/11 | 1 |\n| Navberbûna nenormalîzekirî li ser cotên bê-rêz ên xalên dawî | 4, 7/2, 1/2, 1, 0, 0 | 0 |\n\n![Wêneya 1. Grafa şeş-lutkeyî ya sabît. Lutkeya şîn 1 derece û nêzîkbûnê bi tenê herî mezin dike; lutkeya zêrîn 0 li gorî rêzikên diyarkirî navberbûna nenormalîzekirî bi tenê herî mezin dike.](Figure_1.png)\n\nHesab her şeş lutke û 15 cotên bê-rêz ên xalên dawî dihewîne. Lutkeya 5 tenê lutkeya 0 wek cîran heye. Ji ber vê yekê her rêya herî kurt a ji 5 ber bi her yek ji lutkeyên 1 heta 4 ve ji 0 derbas dibe. Ev çar cot pûana navberbûna 0 ava dikin; lê lutkeya 1 hejmara cîranên rasterast a mezintir û koma dûrbûnan a biçûktir heye. Ev diyar dike ka çima graf di bin van rêzikan de du serkeftiyên cuda dide. Mînak vê grafa sabît bikar tîne; ew îdia nake ku hemû graf hatine hejmartin an şeş lutke hejmareke herî kêm e.\n\nEv mînaka şahid hilbijartina navendekê bi guhertina pîvanê li ser grafeke sabît diguherîne. Beşên 4.1–4.3 berevajî vê ravekirina navendê sabît dihêlin û armancên cuda berawird dikin. Bi taybetî nirxeke herî mezin a yekta dikare di rêya ragihandinê de B destnîşan bike, lê rola ku di beşa 4.3 de ye hîn kêmdiyarkirî bihêle. Tomara ku diyar dike kîjan pirsgirêk pêk hatiye çareseriyê rêve dibe. Di pirsgirêka yekem de lêkolîner divê pîvana guncaw ji bo armancê rewa bike. Di ya duyem de divê agahî an feraziyên bi armancê re têkildar destnîşan bike.\n\nDerece cîranên rasterast dihejmêre. Nêzîkbûn li vir $5/\\sum_{w\\ne v}d(v,w)$ ye. Navberbûn, bê normalîzekirin, $\\sigma_{st}(v)/\\sigma_{st}$ li ser cotên bê-rêz ên ku xalên dawî yên wan ji $v$ cuda ne kom dike. Ev rêzik bi taybetmendiyên avahiyî yên cuda ve girêdayî ne (Freeman, 1978/79, r. 219–226). Analîza Borgatti şîroveya pîvaneke navendîtiyê bi pêvajoya herikînê ya ferazkirî ve girê dide (2005, §§2–3). Sepandineke naverokî divê wê têkiliyê rewa bike, ne ku her lutkeyeke serkeftî wek lutkeya di hemû rewşan de baştir bihesibîne."
+    },
+    {
+      "level": 3,
+      "heading": "4.6 Cihê navendê û domdariya kesê ku wê cihê digire",
+      "markdown": "Di du demên çavdêrîkirî de stêrikeke sê-cihî navenda C û pelên L û R heye. Qiraxên pîvayî di her du deman de CL û CR ne. Li gorî navendîtiya dereceyê, C di her du grafan de cihê navendê yê yekta ye. Heke dîrokeke pejirandî kesê ku cihê navendê digire biparêze û ya din di navbera çavdêriyan de kesên C û L bi hev re biguherîne, her du dîrok wê encama li ser cihan diparêzin. Lê ew li ser ka kesê destpêkê hîn li navendê dimîne an na bi hev re nahevînin. Etîketên wêneyên demekê û girêdanên nasnameyê yên di navbera deman de agahiyên cuda peyda dikin. Têkiliya girêdayî ya her wêneyê bi cihên çavdêrîkirî ve girêdayî ye û şopeke şertkirî ya kesên di navbera wan deman de nadide. Her du dîrok tenê wê demê gengaz in ku qad, di bin şertên çavdêriyê de, vê guherandinê bipejirîne.\n\nPêşferza zêde ya veguhastinê bi armancê ve girêdayî ye. Di bin pîvana diyarkirî û daneyên wêneya demê de cih hîn navendî dimîne. Heke îdia bi domdariya rola navendî ya heman yekeyê ve girêdayî be, delîl divê di tevahiya navberê de wê heman yekeyê bi hev ve girê bide; îdiayeke rola domdar jî agahiya cihê wê di navbera çavdêriyan de dixwaze. Di sepandineke rêveberiyê de domdariya dezgehekê û ya kesê ku wê digire tomarên cuda dixwazin. Desthilatdayîn û pêkanîna rastîn a wê rolê şertên cuda dimînin. Stêrik encamderxistineke li ser grafeke bi cureyên diyarkirî nîşan dide; encamên rêxistinî an fizîkî bi nexşekirineke guncaw ve girêdayî ne.\n\nHetta girêdana heman kesî di her du xalên dawî de jî dê xwedîkirina domdar a cihê navendê vekirî bihêle, heke guherandin û vegereke navberî pejirandî bin. Rêyeke piştrastkirî di tevahiya navberê de ji etîketên wekhev ên xalên dawî delîleke bihêztir e. Berevajî vê, dezgeh dikare bidome lê xwediyê wê biguhere. Xwediyê domdariyê yê hilbijartî divê berî şîrovekirina çavdêriyan were diyarkirin."
+    },
+    {
+      "level": 3,
+      "heading": "4.7 Wendabûna navendekê, rawestan û girtin",
+      "markdown": "Du dîrokên xizmetê yên çêkirî bihesibîne ku dezgeha hevrêzkar a destpêkê di heman demê de tê rakirin û wergir dimînin. Di dîrokekê de cîgirekî bi desthilat karmend û nexşeya demê heye û çavdêriyek di navbera diyarkirî de xizmeta bikaranînbar piştrast dike. Di ya din de tomar saz dike ku tu cîgir di wê navberê de naxebite. Têkiliya dezgeha destpêkê–wergir di her du dîrokan de diqede; xizmet tenê di yekê de didome. Bidawîhatina têkiliya wê jîngehê bi navenda wê ya destpêkê re wendabûna xwediyên wê yên maddî nade encam.\n\nNiha nebûna xizmetê di tevahiya pencereya çavdêriyê de sabît bihêle. Dosyayek cîgirekî guncaw bi rêyeke pêşerojê ya gihîştina tayîna derbasdar û çavkaniyên bikaranînbar tomar dike. Dosyayeke din a tam, di çarçoveya rêveberî ya şertkirî de, hemû rêyên wisa derdixe. Ya yekem ji nû ve destpêkirinê gengaz dihêle; ya duyem girtinê tenê wê demê piştgirî dike ku çarçoveya wê bi rastî hemû rêyên pejirandî ji holê rake. Nebûna di pencereyekê de bi her du rewşan re li hev tê.\n\nFormulekirineke bi rewşên dawî ji bo vê cudahiyê pîvaneke eşkere dide. Bila $X$ komeke dawî ya rewşan, $E$ derbasbûnên destûrdayî û $Q\\subseteq X$ rewşên ku ji bo fonksiyona armancê guncaw in bin. Rewş her tiştê ku ji bo biryardana derbasbûnên destûrdayî tê bikaranîn tomar dikin. Bila $R$ koma ku rêyeke ber bi $Q$ ve heye be, rêyên bi dirêjahiya sifir jî tê de. Wê demê:\n\n$$\nC=X\\setminus R \\tag{5}\n$$\n\nkoma girtinê ye: di rewşeke di $C$ de fonksiyon di hemû domahiyên pejirandî de tune ye. Cîgirekî rewşeke di $C$ de divê jî di $C$ de be, ji ber ku qiraxeke ber bi $R$ ve dê rêyeke ber bi $Q$ ve çêbike. Rewşeke di $R$ de an jixwe guncaw e an domahiyeke guncaw gengaz dihêle. Hebûna rêyekê nayê wateya ku ew rê dê bi rastî were hilbijartin.\n\nRewşên xebitînê $q$, rawestandî $p$ û xelasbûyî $e$ bihesibîne, bi $Q=\\{q\\}$. Ji $q$ re dewereke li xwe veger û derbasbûneke ber bi $e$ ve bide; ji $p$ re dewereke li xwe veger û derbasbûnên ber bi $q$ û $e$ ve bide; ji $e$ re tenê dewereke li xwe veger bide. Wê demê $R=\\{q,p\\}$ û $C=\\{e\\}$. Heman nebûna çavdêrîkirî dikare bi rawestandineke dirêj an ketina $e$ re li hev were. Heke delîla rewşa niha hem $p$ hem $e$ gengaz bihêle, girtin nayê diyarkirin. Zêdekirina qiraxeke nûkirinê ya pêkanbar $e\\to q$ di modeleke firehtir de $e$ ji koma wê ya girtinê derdixe. Ne pêdivî ye modela nû nasnameya dezgeha destpêkê ji nû ve saz bike.\n\nBersiva di dema guncaw de armanceke din e. Bihesibîne ku desthilata kesekî bi navkirî $[2,8]$ dihewîne, çavkanî $[0,6]$ dihewînin û bersiva pêwîst sê yekeyên demê didome. Agahiya ku heta dema 1 li ber dest e destpêkên di $[2,3]$ de gengaz dike. Agahiya ku cara yekem di dema 4 de li ber dest dibe tu bersiva sê-yekeyî di navbera hevpar de nahêle. Ji ber vê yekê heman dezgeh, graf û tayîna fermî dikarin bi derfetên cuda yên bersiveke agahdar re bi hev re hebin. Derfet, pêkanîna rastîn û berpirsiyariya exlaqî her yek bingehên xwe dixwazin.\n\nAvakirina girtinê temenekî gerdûnî, rêzeyeke kozmolojîk an belavbûneke fizîkî îspat nake. Ew encameke şertî ji bo fonksiyonek, cihê rewşan û çarçoveya derbasbûnan a diyarkirî saz dike. Xizmeteke domdar, heman dezgeh û heman kes dikarin li ser heman dîrokê komên guncaw ên cuda bidin."
+    },
+    {
+      "level": 2,
+      "heading": "5. Şîrove, berawird û rexne",
+      "markdown": ""
+    },
+    {
+      "level": 3,
+      "heading": "5.1 Tomarkirina encamderxistinekê û sererastkirina bingeha wê",
+      "markdown": "Encamderxistineke pêşniyarkirî dikare bi diyarkirina çavkanî û armanca wê, xwedî, têkilî û navbera demê; bi destnîşankirina wateya navendê; bi diyarkirina agahiya parastî; û bi formulekirina encama daxwazkirî were vekolîn. Piştre lêkolîner dipirse ka rewşên lihevhatî dikarin li ser wê encamê bi hev re nahevînin an na. Heke dikarin, mezinahî an şerta ku hatiye derxistin divê were navkirin û rêyeke pêkanbar a sazkirina wê were pêşniyarkirin.\n\nJi bo cota navenda giraniyê, cihê navendê yê hûrtir cotê neguherî dihêle; agahiya rewşa nisbî pêşferza kêm tîne ber çavan. Ji bo navenda raporan, piştrastkirina gihandinê wergirtinê vedikole, lê delîla referansê ya kalîbrekirî dikare rastiyê vedikole. Ji bo dezgehê, vekaleta derbasdar sepandina rêgezê vedikole. Ji bo ji nû ve destpêkirinê, tomara hemû rêyên pejirandî girtinê vedikole. Her sererastkirin bi armancê ve girêdayî ye, hetta dema heman nesne tê vekolîn jî.\n\nEv ravekirin herwiha diyar dike ka encamderxistineke erênî çawa dikare têk biçe. Tomareke windabûyî wergirtina tam di bin pêşferza şandina yek-qiraxî de nederbasdar dike; ew îzomorfîzma grafê red nake. Armanceke guherî çareseriya pîvana bi deviyasyona hevpar têk dibe, bêyî ku girêdanên ber bi hundir ve biguherîne. Dezgeheke cîgir dikare xizmetê biparêze, bêyî ku xwediyê destpêkê biparêze. Sabîthiştina armancê hem serkeftin hem têkçûnan têgihîştinbar dike."
+    },
+    {
+      "level": 3,
+      "heading": "5.2 Berawird bi xebatên rêbazî yên sereke re",
+      "markdown": "Berawirdên têkildar li ser pirsên cuda ne. Hevpejirandina bi motîvasyona giştî ya rêbazekê wekheviya rêbazan an nûbûna di tevahiya qadê de saz nake.\n\n| Xebat | Pirsa li vir têkildar | Têkiliya wê bi argumana heyî re |\n|---|---|---|\n| Gentner (1983) | Di analojiyê de kîjan avahiya têkiliyan tê nexşekirin? | Lihevhatineke hevgirtî namzedekê pêş dixe; piştre pira taybet a armancê tê vekolîn |\n| Freeman (1978/79) | Kîjan taybetmendiya avahiyî navendîtiyê pênase dike? | Hilbijartina pîvanê û têrbûna ji bo armancê ji hev têne cudakirin |\n| Borgatti (2005) | Kîjan feraziyên herikînê şîroveya navendîtiyê rewa dikin? | Pêşferzeke şandinê ravekirina grafê bi encamekê ve girê dide |\n| Pearl û Bareinboim (2014) | Di bin kîjan neguherînan de pirseke sedemî dikare were veguhastin? | Taybetkirineke sedemî ya hûr; ceribandina heyî armancên nesedemî jî vedikole |\n| Ostrom (2010) | Gelek navendên biryardanê çawa dikarin rêxistinên sazûmanî ava bikin? | Alternatîfek ji encamderxistina hiyerarşiyeke yekane ya mecbûrî ji hevrêzkirinê |\n\nVekolîna Ostrom a li ser pîşesaziyên giştî yên pirnavendî yekeyên biryardanê yên bi fermî cuda û têkiliyên wan ên pratîk wek pirseke ezmûnî dibîne (2010, r. 643–644). Girîngiya wê ew e ku nîşan dide rêxistina hevrêzkirî alternatîfên hêjayî vekolînê hene. Ew her rêxistineke nenavendî rewa nake û bi hejmartina dezgehan dadê piştrast nake.\n\nHerwiha mînaka sînorkirî ya wergirtinê îdia nake ku teoriya şandina torê dide destpêkirin. Armanca wê eşkerekirina pêşferzên hevpar e ku vê encamderxistina taybet di navbera du grafên şîrovekirî de piştgirî dikin. Pîvana fireh û bingehîn rewşên erênî û neyînî bi hev re dihewîne, bêyî ku bingehên wan ên fizîkî, epistemîk û normatîf şûna hev bigirin."
+    },
+    {
+      "level": 3,
+      "heading": "5.3 Arastebûna hevpar û navendên pirjimar",
+      "markdown": "Arastebûneke normatîf a hevpar û gelek navendên hevrêzkar dikarin bi hev re hebin. Hejmara dezgehan û hejmara prensîpên ku ji bo nirxandina wan têne bikaranîn bersiva pirsên cuda didin. Arastebûna hevpar ravekirina tiştê ku hevpar e dixwaze; hevrêzkirin ravekirina biryarên rastîn, gihîştin, piştgirî û sererastkirinê dixwaze. Ne dezgeheke yekta ne jî gelek dezgeh encameke dadwer garantî dikin.\n\nRola dînî ya qibleyê saziyeke mirovî bêxelet nake. Rola kesane ya hîsa paqij dilpakiyê nake kalîbrasyona amûrekê. Berevajî vê, ev sînor girîngiya wan a avaker an etîk di ontolojiyê de ji holê ranakin. Ew îdiayên ku bingehek dikare piştgirî bike ji hev cuda dikin.\n\nJi ber vê yekê rêxistineke ber bi exlaqê xweş ve divê vekole ka kî sûd werdigire, kî lêçûnan hildigire, ka tevkariya kesan dikare bigihîje nirxandina têkildar, hilbijartinên bi berpirsiyarî di dema guncaw de bikaranînbar in an na û ka sererastkirin bandorê li xebata rastîn dike an na. Ev pîvanên pêşniyarkirî yên sepandina arastebûnê ne. Hebûna wan di argumanekê de delîl nîne ku tu saziya rastîn jixwe wan pêk aniye."
+    },
+    {
+      "level": 3,
+      "heading": "5.4 Sererastkirina rastî û dordar",
+      "markdown": "Rasterast di navbera Xwendin, Şopandin, Rexne, Nirxandin û Sererastkirinê de cudahî datîne. Di lêkolîneke navendê de xwendin îdiayê destnîşan dike, şopandin bingehên wê destnîşan dike, rexne encamderxistina wê diceribîne, nirxandin biryareke bi çarçoveyeke diyar dide û sererastkirin tiştê ku sedem û delîl pêwîst dikin diguherîne. Berpirsiyarî bi hev re têkildar in: kontroleke têkçûyî dikare argumanê vegerîne çavkaniya wê an armanca wê ya pêşniyarkirî biguherîne.\n\nSererastkirin alîyekî rastî heye dema cudahiyek, şiyanek an çavdêriyeke bi piştgirî zêde dike. Alîyekî dordar heye dema encama guherî vedigere îdiayên ku bandor li wan kiriye û encamên wê têne kontrolkirin. Dubarekirina pejirandinê bêyî ku xeletiya hevpar were çareserkirin tu pêşketinê peyda nake. Sererastkirineke pêşniyarkirî, tomareke guherî, pêkanîna rastîn û bandoreke piştrastkirî bûyerên cuda ne.\n\nBelavbûn bi cureya girêdayiyê ve girêdayî ye. Mînaka dijî pêşferzeke pêwîst encamên ku wê pêşferzê dixwazin ji nû ve vedike, sentezeke ku bi rastî bi wê ve girêdayî ye jî tê de. Ew her beşa ku heman peyv, çavkanî an mînakê hildigire bi xweberî nederbasdar nake. Berevajî vê, sererastkirina peyameke herêmî saz nake ku hemû biryarên li pey wê vê sererastkirinê bikar anîne. Xwediyê rastîn, armanc û guhertoya biryarê divê bi encama ku tê nirxandin re li hev bên."
+    },
+    {
+      "level": 3,
+      "heading": "5.5 Îtirazên bihêz û bersiv",
+      "markdown": "**Pîvan tenê dibêje ku dibe agahiya zêdetir pêwîst be.** Bingeha wê ya mantiqî sade ye. Nirxê wê yê naverokî di rewşekê de ji nîşandana modelên lihevhatî, destnîşankirina guherbariya derxistî û ravekirina sererastkirineke têkildar tê. Coteke pêşniyarkirî ku rastiyeke parastî diguherîne an şertên guncawbûnê binpê dike di ceribandinê de têk diçe. Mînaka dijî jî bi xwe rexnekirinbar e.\n\n**Pênaseyeke dewlemendtir a navendê dikare jixwe encama daxwazkirî bihewîne.** Qadek dikare bi awayekî rewa protokol, domdarî an desthilatê di ravekirina xwe ya operasyonî de bihewîne. Wê demê lêkolîner divê wan şertan saz bike, bêyî ku encama ku dixwaze derxe jixwe feraz bike. Ji nû ve navkirina encameke serkeftî wek “navenda rastîn” tu rêgezeke serbixwe ya naskirinê nadide. Ravekirineke dewlemendtir a bi piştgirî dikare encamderxistineke bihêztir a şertên wê eşkere ne piştgirî bike.\n\n**Mînakeke dijî diyarkirinê analojiyên bikêrhatî red dike.** Pêşniyar û pêşbînî barên delîlî yên cuda hildigirin. Wekheviya dikare lêkolînê ber bi hîpotezeke berhemdar ve bibe, hetta dema nikare armancê mecbûrî derxe jî. Pêşbînkereke îhtîmalî dikare bikêrhatî be, lê encamên yekane di fîbrekê de biguherin. Bikêrhatîbûneke wisa belavbûn, armanca wendabûnê an performansê û nirxandina têkildar a diyarkirî dixwaze; mînaka dijî ya tam bi serê xwe wê peyda nake.\n\n**Dema mekanîzma têne diyarkirin ontolojî zêde dimîne.** Zagoneke hêzê dikare tevgera nisbî rave bike, lê pirsa bingeha avaker a hebûna afirandî hîn felsefî dimîne. Berevajî vê, pejirandina pêşferzeke avaker rastiyên leza nisbî, kalîbrasyon an tayînê yên modelê çareser nake. Pêşniyar ji bo her cureyê ravekirinê karekî diyar dike û her duyan li hember rexneya guncaw bi wî karî re vekirî dihêle.\n\n**Navend dikare belav bibe, biguhere an têk biçe bêyî ku tevahî biqede.** Ji ber vê yekê armanc divê diyar bike ka ew bi pêkhateyeke maddî, fonksiyonek, rêxistina destpêkê an ferdekî ve girêdayî ye. Fonksiyoneke belavkirî dikare piştî wendabûna girêkekê bimîne. Tevahiyeke ku bi têkiliyeke avaker a taybet hatiye pênasekirin dema têkilî diqede wek wê tevahiyê diqede, lê pêkhate dikarin bikevin rêxistineke din. Pîvana domdariyê nikare piştî encama çavdêrîkirî tenê ji bo garantîkirina mayînê were hilbijartin."
+    },
+    {
+      "level": 2,
+      "heading": "6. Sînor û encam",
+      "markdown": ""
+    },
+    {
+      "level": 3,
+      "heading": "6.1 Analîz çi saz dike",
+      "markdown": "Pêşniyara matematîkî bi têrbûna determînîstî di çîneke sînorkirî ya modelan de girêdayî ye. Berawirdên hejmarî û dawî encamên daneyên şertkirî nîşan didin. Ew tu çavdêriya ezmûnî ya nû, texmînên nifûsê, mekanîzmayeke biyolojîk, nirxandina mirovî ya serbixwe an bandorbûna pîvayî ya rêbaza pêşniyarkirî peyda nakin. Arîtmetîka tam hesabên diyar saz dike û îspat encama xwe ya şertî saz dike; sepandina li qadeke rastîn delîla şîrove û pêşferzan dixwaze.\n\nCota fizîkî îdealkirineke Newtonî ya du-bedenî ya veqetandî bikar tîne. Encama wê bi sînordarbûna nisbî ve girêdayî ye, ne bi îstîqrara li hember her bandora têkder an avabûna hemû sîstemên maddî ve. Mînakên raporkirinê mezinahiya referansê datînin, li şûna ku îspat bikin ew di qadeke rastîn de çawa dikare were pîvandin. Rewşa sazî rêgezeke eşkere bikar tîne, li şûna ku mafekî qanûnî yê rastîn îdia bike. Ceribandina dawî ya girtinê bi çarçoveyeke tam a derbasbûnên pejirandî ve girêdayî ye; rêyeke nehatiye vekolîn nikare wek derxistî were hesibandin.\n\nCudahiyên têgehî di senteza Zanistarast de bi arguman têne pêşxistin. Beşên dînî şîroveya nivîskî ya diyarkirî piştgirî dikin; mînakên matematîkî pabendiyên teolojîk îspat nakin. Nirxandineke berawirdî ya nirxê pratîk dê yekeyên encamderxistinê yên diyarkirî, çarçoveyeke guncaw a rewşan, nirxîner, tomarên çavkaniya hevpar û pîvanên lihevhatin û xeletiyê bixwaze. Îdiayeke firehtir a nûbûnê dê berawirdeke firehtir a wêjeyê bixwaze."
+    },
+    {
+      "level": 3,
+      "heading": "6.2 Encam",
+      "markdown": "Ravekirina navendê dikare cih, rêxistin an arastebûnê rave bike, bêyî ku her pêşniyara li ser xwediyê wê biryar bike. Ceribandina ravekirina parastî şerta têkildar diyar dike: armanc di tevahiya çîna pejirandî de tam dema derdikeve ku di hemû modelên lihevhatî yên bi wê ravekirinê de heman nirx hebe. Rewş têkçûnan destnîşan dikin, pêşferzên kêm dibînin û veguhastineke erênî ya eşkere saz dikin.\n\nRavekirina ontolojîk cêwher, ferdên afirandî yên cuda, tevahiyên têkildar û bandorên dualî yên navend–jîngehê diparêze. Ravekirina etîk arastebûna kesane û hevpar bi exlaqê xweş û berpirsiyariyê ve girê dide. Pêşketina rastî û sererastkirina dordar bi hev re ne dema destkefteke bi sedem û delîlan vedigere têkiliyên ku bandor li wan kiriye û encamên wê têne vekolîn. Bi vî awayî girîngiya navendê bi rêya rola wê ya raveker, bingeh û çarçoveya wê nirxandinbar dibe.\n\n**Arîkarî.** OpenAI ChatGPT/Codex di berawirdkirina çavkaniyan, pêşxistina argumanê, amadekirina pêşnivîsê, werger, hesabkirin û amadekirina belgeyan de arîkarî kir. Analîz modelên çêkirî bikar tîne û tu daneyên nû yên berhevkirî ji mirovan an heywanan nahewîne."
+    },
+    {
+      "level": 2,
+      "heading": "7. Çavkanî",
+      "markdown": "Borgatti, S. P. (2005). Centrality and network flow. *Social Networks, 27*(1), 55–71. https://doi.org/10.1016/j.socnet.2004.11.008\n\nDourmashkin, P. (2022). *Classical Mechanics, Chapter 25: Celestial Mechanics*. MIT OpenCourseWare, 8.01SC S22 chapter file; course collection: Fall 2016. §§25.2–25.4. https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter25new.pdf\n\nFreeman, L. C. (1978/79). Centrality in social networks: Conceptual clarification. *Social Networks, 1*, 215–239. https://doi.org/10.1016/0378-8733(78)90021-7\n\nGentner, D. (1983). Structure-mapping: A theoretical framework for analogy. *Cognitive Science, 7*(2), 155–170. https://doi.org/10.1016/S0364-0213(83)80009-3\n\nNASA. (2020, June 3). *What is a barycenter?* NASA Space Place. https://spaceplace.nasa.gov/barycenter/en/\n\nNASA/JPL Solar System Dynamics. (n.d.). *Barycenter*. Glossary. https://ssd.jpl.nasa.gov/glossary/barycenter.html\n\nOstrom, E. (2010). Beyond markets and states: Polycentric governance of complex economic systems. *American Economic Review, 100*(3), 641–672. https://doi.org/10.1257/aer.100.3.641\n\nPearl, J., & Bareinboim, E. (2014). External validity: From do-calculus to transportability across populations. *Statistical Science, 29*(4), 579–595. https://doi.org/10.1214/14-STS486\n\nQur'an. 2:144, 2:177, 3:190–191, 4:29 and 68:4. Arabic text and parallel English translations, *Quranic Arabic Corpus*, University of Leeds Language Research Group. https://corpus.quran.com/translation.jsp?chapter=2&verse=144 ; https://corpus.quran.com/translation.jsp?chapter=2&verse=177 ; https://corpus.quran.com/translation.jsp?chapter=3&verse=190 ; https://corpus.quran.com/translation.jsp?chapter=3&verse=191 ; https://corpus.quran.com/translation.jsp?chapter=4&verse=29 ; https://corpus.quran.com/translation.jsp?chapter=68&verse=4"
+    }
+  ],
+  "tables": [
+    {
+      "header": [
+        "Wateya navendê",
+        "Pirsa ku tê bersivdan",
+        "Bingeha zêde ji bo îdiayeke bihêztir"
+      ],
+      "rows": [
+        [
+          "Referansa geometrîk",
+          "Li gorî kîjan şikil an çarçoveyê cih têne ravekirin?",
+          "Dînamîk û agahiya rewşê ji bo îdiayeke tevgerê"
+        ],
+        [
+          "Navenda giraniyê",
+          "Cihê ku li gorî giraniyan hatiye pîvandin ê sîstemeke diyarkirî li ku ye?",
+          "Zagona hêzê û rewşa têkildar ji bo îdiayeke sînordarbûnê"
+        ],
+        [
+          "Navendîtiya grafê",
+          "Kîjan lutke pîvaneke diyarkirî li ser qiraxên diyarkirî herî mezin dike?",
+          "Wate, araste, giranî û dema têkiliyan"
+        ],
+        [
+          "Fonksiyona rêxistinkirin an hevrêzkirinê",
+          "Xebateke taybet çawa tê yekgirtin?",
+          "Protokol, çavkanî, gihîştin, pêkanîn û çavdêrî"
+        ],
+        [
+          "Nirxandina epistemîk",
+          "Kî pêşniyarekê, li ser çi bingehan, dinirxîne?",
+          "Delîla têkildar, jêhatîbûn, rêbaz û girêdayiya xeletiyan"
+        ],
+        [
+          "Arastebûn an qada desthilata normatîf",
+          "Kîjan prensîp bi çalakiyekê ve girêdayî ye û kî dikare wê biryar bike?",
+          "Rewakirina normê û rastiyên ku şertên sepandina wê pêk tînin"
+        ],
+        [
+          "Bingeha avaker",
+          "Bi çi vê hebûna afirandî wek vê tevahiyê heye?",
+          "Argumana ontolojîk; tu pûana grafê pîvana cêwherê nîne"
+        ]
+      ]
+    },
+    {
+      "header": [
+        "Qada kozmîk",
+        "Rola wê di arastebûna kesane de"
+      ],
+      "rows": [
+        [
+          "D1, fizîk",
+          "Amûrên maddî ku kirina bi berpirsiyarî ya kesî piştgirî dikin"
+        ],
+        [
+          "D2, biyolojî",
+          "Lênêrîna bedena zindî; keda rewa bingeha xwe ya normatîf diparêze"
+        ],
+        [
+          "D3, hiş",
+          "Fikra zelal, aqil û baldarî"
+        ],
+        [
+          "D4, ruh",
+          "Ruhê paqij di ontolojiya ruh û melekan de"
+        ],
+        [
+          "D5, exlaq",
+          "Exlaqê fıtrî û exlaqê iradî di rolên xwe yên cuda de"
+        ],
+        [
+          "D6, hukmê dawî",
+          "Asûya ilahî ya hesabdanê"
+        ]
+      ]
+    },
+    {
+      "header": [
+        "Îdia",
+        "Bingeha têkildar",
+        "Tiştê ku ew bingeh bi tenê saz nake"
+      ],
+      "rows": [
+        [
+          "Pêşniyara avaker an teolojîk",
+          "Ontolojiya eşkere, argumana aqilî û nivîsa dînî ya têkildar",
+          "Hêz an bandora qadê ya pîvayî"
+        ],
+        [
+          "Gotina matematîkî",
+          "Pênase, pêşferz û îspat",
+          "Guncawiya modelê ji bo sîstemeke rastîn"
+        ],
+        [
+          "Pêşbîniya fizîkî",
+          "Dînamîk, rewş û pîvana li rejîmê guncaw",
+          "Desthilata siyasî an exlaqî"
+        ],
+        [
+          "Rastiya raporê",
+          "Delîla ku bi armanca referansê ve girêdayî ye",
+          "Destûra pêkanîna biryarekê"
+        ],
+        [
+          "Qada desthilata sazî",
+          "Rêgezeke diyarkirî û rastiyên guncaw ên vekaletê",
+          "Rewakirina etîk a hemû rêgezan"
+        ],
+        [
+          "Domdarî an girtin",
+          "Xwediyekî diyarkirî û dîrokên pejirandî",
+          "Derxistina rêyên cîgirtiyê yên nehatiye vekolîn"
+        ]
+      ]
+    },
+    {
+      "header": [
+        "Pîvan",
+        "Nirx li gorî rêza lutkeyên 0–5",
+        "Nirxê herî mezin ê yekta"
+      ],
+      "rows": [
+        [
+          "Derece",
+          "3, 4, 3, 3, 2, 1",
+          "1"
+        ],
+        [
+          "Nêzîkbûn, wek 5 dabeşî koma dûrbûnan hatiye pênasekirin",
+          "5/7, 5/6, 5/8, 5/7, 5/9, 5/11",
+          "1"
+        ],
+        [
+          "Navberbûna nenormalîzekirî li ser cotên bê-rêz ên xalên dawî",
+          "4, 7/2, 1/2, 1, 0, 0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "header": [
+        "Xebat",
+        "Pirsa li vir têkildar",
+        "Têkiliya wê bi argumana heyî re"
+      ],
+      "rows": [
+        [
+          "Gentner (1983)",
+          "Di analojiyê de kîjan avahiya têkiliyan tê nexşekirin?",
+          "Lihevhatineke hevgirtî namzedekê pêş dixe; piştre pira taybet a armancê tê vekolîn"
+        ],
+        [
+          "Freeman (1978/79)",
+          "Kîjan taybetmendiya avahiyî navendîtiyê pênase dike?",
+          "Hilbijartina pîvanê û têrbûna ji bo armancê ji hev têne cudakirin"
+        ],
+        [
+          "Borgatti (2005)",
+          "Kîjan feraziyên herikînê şîroveya navendîtiyê rewa dikin?",
+          "Pêşferzeke şandinê ravekirina grafê bi encamekê ve girê dide"
+        ],
+        [
+          "Pearl û Bareinboim (2014)",
+          "Di bin kîjan neguherînan de pirseke sedemî dikare were veguhastin?",
+          "Taybetkirineke sedemî ya hûr; ceribandina heyî armancên nesedemî jî vedikole"
+        ],
+        [
+          "Ostrom (2010)",
+          "Gelek navendên biryardanê çawa dikarin rêxistinên sazûmanî ava bikin?",
+          "Alternatîfek ji encamderxistina hiyerarşiyeke yekane ya mecbûrî ji hevrêzkirinê"
+        ]
+      ]
+    }
+  ],
+  "mathematics": [
+    {
+      "latex": "1_1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msub><mn>1</mn><mn>1</mn></msub><annotation encoding=\"application/x-tex\">1_1</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "1_2",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msub><mn>1</mn><mn>2</mn></msub><annotation encoding=\"application/x-tex\">1_2</annotation></semantics></math>\nher yek nirxê hejmarî yê yekê hildigirin, lê etîketên wan fonksiyonan ji\nhev cuda dikin. Koma\n"
+    },
+    {
+      "latex": "1_1+1_2=2",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mn>1</mn><mn>1</mn></msub><mo>+</mo><msub><mn>1</mn><mn>2</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">1_1+1_2=2</annotation></semantics></math>\nyekeyan dihejmêre; derketina ferd, avahî an wateyeke sêyem bi rêya\ntêkiliyekê pêvajoyeke cuda û şertên diyarkirî dixwaze. Ne hilweşandina\nneçarî ne jî domdariya bêdawî ya ferdên berê ji vê hejmarê derdikeve.\nŞêweyeke fonksiyonî ya dubare dikare berawirdê rêve bibe, lê avabûna\natoman û dabeşbûna şaneyan mekanîzmayên xwe yên cuda diparêzin."
+    },
+    {
+      "latex": "K",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>K</mi><annotation encoding=\"application/x-tex\">K</annotation></semantics></math>\nçîneke nevala û sînorkirî ya modelên pejirandî be. Bila\n"
+    },
+    {
+      "latex": "F:K\\to Y",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>:</mo><mi>K</mi><mo>→</mo><mi>Y</mi></mrow><annotation encoding=\"application/x-tex\">F:K\\to Y</annotation></semantics></math>\nravekirina parastî û\n"
+    },
+    {
+      "latex": "q:K\\to Z",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>q</mi><mo>:</mo><mi>K</mi><mo>→</mo><mi>Z</mi></mrow><annotation encoding=\"application/x-tex\">q:K\\to Z</annotation></semantics></math>\narmancê tomar bike. Etîket, tomar û mezinahiyên hejmarî hemû dikarin\nderketin bin. Ji bo ravekirineke pêkhatî\n"
+    },
+    {
+      "latex": "y",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>y</mi><annotation encoding=\"application/x-tex\">y</annotation></semantics></math>,\nfîbra\n"
+    },
+    {
+      "latex": "F^{-1}(y)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>F</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>y</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">F^{-1}(y)</annotation></semantics></math>\nmodelên ku heman ravekirinê hene dihewîne."
+    },
+    {
+      "latex": "h:F(K)\\to Z",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi><mo>:</mo><mi>F</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>K</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>→</mo><mi>Z</mi></mrow><annotation encoding=\"application/x-tex\">h:F(K)\\to Z</annotation></semantics></math>\nvê şertê pêk bîne:"
+    },
+    {
+      "latex": "q=h\\circ F. \\tag{1}",
+      "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>q</mi><mo>=</mo><mi>h</mi><mo>∘</mo><mi>F</mi><mi>.</mi></mrow><annotation encoding=\"application/x-tex\">\nq=h\\circ F. \\tag{1}\n</annotation></semantics></math>"
+    },
+    {
+      "latex": "h",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>h</mi><annotation encoding=\"application/x-tex\">h</annotation></semantics></math>\ntam dema heye ku\n"
+    },
+    {
+      "latex": "q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math>\nli ser her fîbra\n"
+    },
+    {
+      "latex": "F",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>F</mi><annotation encoding=\"application/x-tex\">F</annotation></semantics></math>\nsabît be."
+    },
+    {
+      "latex": "F",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>F</mi><annotation encoding=\"application/x-tex\">F</annotation></semantics></math>\nhildigirin, sepandina\n"
+    },
+    {
+      "latex": "h",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>h</mi><annotation encoding=\"application/x-tex\">h</annotation></semantics></math>\nli ser wî nirxî heman armancê dide. Berevajî vê, dema armanc li ser her\nfîbrê sabît e, nirxê wê yê hevpar ji ravekirina pêkhatî ya têkildar re\nveqetîne. Her ravekirina di\n"
+    },
+    {
+      "latex": "F(K)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>K</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">F(K)</annotation></semantics></math>\nde fîbreke nevala heye û sabîtbûn vê veqetandinê ji modela hilbijartî\nserbixwe dike. Fonksiyona encamê\n"
+    },
+    {
+      "latex": "h",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>h</mi><annotation encoding=\"application/x-tex\">h</annotation></semantics></math>\nye. Ji ber vê yekê coteke\n"
+    },
+    {
+      "latex": "M_1,M_2\\in K",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>M</mi><mn>1</mn></msub><mo>,</mo><msub><mi>M</mi><mn>2</mn></msub><mo>∈</mo><mi>K</mi></mrow><annotation encoding=\"application/x-tex\">M_1,M_2\\in K</annotation></semantics></math>\nku vê şertê pêk tîne:"
+    },
+    {
+      "latex": "F(M_1)=F(M_2),\\qquad q(M_1)\\ne q(M_2). \\tag{2}",
+      "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>M</mi><mn>1</mn></msub><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>=</mo><mi>F</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>M</mi><mn>2</mn></msub><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>,</mo><mspace width=\"2.0em\"/><mi>q</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>M</mi><mn>1</mn></msub><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>≠</mo><mi>q</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>M</mi><mn>2</mn></msub><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>.</mi></mrow><annotation encoding=\"application/x-tex\">\nF(M_1)=F(M_2),\\qquad q(M_1)\\ne q(M_2). \\tag{2}\n</annotation></semantics></math>"
+    },
+    {
+      "latex": "h",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>h</mi><annotation encoding=\"application/x-tex\">h</annotation></semantics></math>\nhesabbarî, xeletiya pîvanê û guncawiya modelê hîn wek mijarên vekolînê\ndihêle. Cotek dikare diyarkirina gerdûnî ya pêşniyarkirî red bike, lê\npêşbîniya îhtîmalî hîn bikêrhatî bimîne. Berî ku ravekirinên parastî yên\nendamên wê werin berawirdkirin, ew divê heman feraziyên pejirandîbûnê\npêk bînin."
+    },
+    {
+      "latex": "Q_y=\\{q(M):M\\in K,\\ F(M)=y\\}. \\tag{3}",
+      "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>Q</mi><mi>y</mi></msub><mo>=</mo><mo stretchy=\"false\" form=\"prefix\">{</mo><mi>q</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>M</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>:</mo><mi>M</mi><mo>∈</mo><mi>K</mi><mo>,</mo><mspace width=\"0.222em\"/><mi>F</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>M</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>=</mo><mi>y</mi><mo stretchy=\"false\" form=\"postfix\">}</mo><mi>.</mi></mrow><annotation encoding=\"application/x-tex\">\nQ_y=\\{q(M):M\\in K,\\ F(M)=y\\}. \\tag{3}\n</annotation></semantics></math>"
+    },
+    {
+      "latex": "y",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>y</mi><annotation encoding=\"application/x-tex\">y</annotation></semantics></math>\nya pêkhatî, diyarkirina li wê ravekirinê tê wateya ku\n"
+    },
+    {
+      "latex": "Q_y",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msub><mi>Q</mi><mi>y</mi></msub><annotation encoding=\"application/x-tex\">Q_y</annotation></semantics></math>\nyek nirx dihewîne. Komeke vala, li şûna vê, nelihevhatina di navbera\ntomarê û çîna modelên diyarkirî de nîşan dide; ew ne delîl e ji bo\narmanceke dilxwaz. Ji bo armanceke hejmarî, heke feraziyên bi piştgirî\nnirxên wê sînordar bikin, kom dikare sînoran jî peyda bike. Nediyariyeke\ntenê belavbûneke îhtîmalî li ser nirxan nade."
+    },
+    {
+      "latex": "G",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>G</mi><annotation encoding=\"application/x-tex\">G</annotation></semantics></math>,\n"
+    },
+    {
+      "latex": "F",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>F</mi><annotation encoding=\"application/x-tex\">F</annotation></semantics></math>\ndike\n"
+    },
+    {
+      "latex": "(F,G)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>F</mi><mo>,</mo><mi>G</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(F,G)</annotation></semantics></math>\nû wê hûrtir diyar dike. Her fîbra hûrkirî di fîbra xwe ya bingehîn de\ncih digire; ji ber vê yekê koma armanca wê binkomeke\n"
+    },
+    {
+      "latex": "Q_y",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msub><mi>Q</mi><mi>y</mi></msub><annotation encoding=\"application/x-tex\">Q_y</annotation></semantics></math>\nye. Heman taybetmendiya binkomê jî heye dema sînordarkirineke bi\npiştgiriya serbixwe şûna\n"
+    },
+    {
+      "latex": "K",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>K</mi><annotation encoding=\"application/x-tex\">K</annotation></semantics></math>\nbi\n"
+    },
+    {
+      "latex": "K'\\subseteq K",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>K</mi><mi>′</mi><mo>⊆</mo><mi>K</mi></mrow><annotation encoding=\"application/x-tex\">K'\\subseteq K</annotation></semantics></math>\nbigire. Tu ji her du xebatan nikare ji bo tomara neguherî koma lihevhatî\nmezintir bike, lê modeleke guherî an pîvaneke sererastkirî dikare wê ji\nnû ve veke. Tenê ji ber ku modeleke derxistî bi encama daxwazkirî re li\nhev nayê navkirina wê wek “nepejirandî” argumaneke dordar dê bibe."
+    },
+    {
+      "latex": "0\\le b\\le5",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>b</mi><mo>≤</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">0\\le b\\le5</annotation></semantics></math>\ndi hevkêşeya tam\n"
+    },
+    {
+      "latex": "5=\\theta+b",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><mo>=</mo><mi>θ</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">5=\\theta+b</annotation></semantics></math>\nde tevahiya navbera armancê\n"
+    },
+    {
+      "latex": "0\\le\\theta\\le5",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>θ</mi><mo>≤</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">0\\le\\theta\\le5</annotation></semantics></math>\ndide, ne tenê her du xalên dawî. Sînora navberê pêşferzeke zêde ye. Bê\nmodeleke nimûnegirtinê an nediyariyê tu asta ewlehiyê jê dernakeve."
+    },
+    {
+      "latex": "(-1/2,0)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>0</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(-1/2,0)</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "(1/2,0)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>0</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1/2,0)</annotation></semantics></math>\nne. Dema dûrbûn yek e, bila lez\n"
+    },
+    {
+      "latex": "(0,-u/2)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>0</mn><mo>,</mo><mi>−</mi><mi>u</mi><mi>/</mi><mn>2</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,-u/2)</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "(0,u/2)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>0</mn><mo>,</mo><mi>u</mi><mi>/</mi><mn>2</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,u/2)</annotation></semantics></math>\nbin. Ji bo her nirxê\n"
+    },
+    {
+      "latex": "u",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>u</mi><annotation encoding=\"application/x-tex\">u</annotation></semantics></math>\nnavenda giraniyê û momentuma giştî sifir in. Di sîstema veqetandî ya\nşertkirî de navenda giraniyê bêtevger dimîne."
+    },
+    {
+      "latex": "-1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math>\nû enerjiya kînetîk a giştî\n"
+    },
+    {
+      "latex": "u^2/4",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mi>/</mi><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">u^2/4</annotation></semantics></math>\nye. Ji ber ku momentuma giştî sifir e, enerjiya giştî bi enerjiya\ntevgera nisbî re wekhev e:\n"
+    },
+    {
+      "latex": "E=u^2/4-1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>u</mi><mn>2</mn></msup><mi>/</mi><mn>4</mn><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">E=u^2/4-1</annotation></semantics></math>.\nJi bo\n"
+    },
+    {
+      "latex": "u=1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">u=1</annotation></semantics></math>\nev\n"
+    },
+    {
+      "latex": "-3/4",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">-3/4</annotation></semantics></math>\nû ji bo\n"
+    },
+    {
+      "latex": "u=3",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">u=3</annotation></semantics></math>\nev\n"
+    },
+    {
+      "latex": "5/4",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">5/4</annotation></semantics></math>\ndide. Kitleya kêmkirî\n"
+    },
+    {
+      "latex": "\\mu=1/2",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mu=1/2</annotation></semantics></math>\nye û mezinahiya momentuma goşeyî ya nisbî\n"
+    },
+    {
+      "latex": "L=u/2",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mo>=</mo><mi>u</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">L=u/2</annotation></semantics></math>\nye. Di her du rewşan de momentuma goşeyî ne sifir e."
+    },
+    {
+      "latex": "r",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>r</mi><annotation encoding=\"application/x-tex\">r</annotation></semantics></math>,\npotansiyela radîal a bandorker\n"
+    },
+    {
+      "latex": "L^2/(2\\mu r^2)-1/r",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>L</mi><mn>2</mn></msup><mi>/</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>2</mn><mi>μ</mi><msup><mi>r</mi><mn>2</mn></msup><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>−</mo><mn>1</mn><mi>/</mi><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">L^2/(2\\mu r^2)-1/r</annotation></semantics></math>\nye. Dema\n"
+    },
+    {
+      "latex": "r",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>r</mi><annotation encoding=\"application/x-tex\">r</annotation></semantics></math>\nnêzî sifirê dibe, têma momentuma goşeyî ber bi erênîtiya bêdawî ve diçe.\nDema\n"
+    },
+    {
+      "latex": "r",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>r</mi><annotation encoding=\"application/x-tex\">r</annotation></semantics></math>\nbê sînor zêde dibe, potansiyel nêzî sifirê dibe. Ji ber vê yekê rêça bi\nenerjiya neyînî di navbereke sînordar a dûrbûnan de, dûr ji lihevketinê,\ndimîne. Di rewşa enerjiya erênî de şerta xala zivirînê\n"
+    },
+    {
+      "latex": "E=L^2/(2\\mu r^2)-1/r",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>L</mi><mn>2</mn></msup><mi>/</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>2</mn><mi>μ</mi><msup><mi>r</mi><mn>2</mn></msup><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>−</mo><mn>1</mn><mi>/</mi><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">E=L^2/(2\\mu r^2)-1/r</annotation></semantics></math>\ntam yek reha erênî heye, ew jî li dûrbûna destpêkê ye. Bi rastî jî,\npirrkirina bi\n"
+    },
+    {
+      "latex": "r^2",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msup><mi>r</mi><mn>2</mn></msup><annotation encoding=\"application/x-tex\">r^2</annotation></semantics></math>\npolînomeke dereca duyem dide ku koefîsyenta têma bilindtir erênî û têma\nsabît neyînî ye. Ji bo dûrbûnên ji reha erênî mezintir, enerjiya kînetîk\na radîal erênî ye; ji ber vê yekê xaleke zivirînê ya din tune ye. Ev li\ngorî zagona cazîbeya berevajî-çargoşeyî ya diyarkirî orbîta hîperbolîk a\nnesînordar e. Hesabê rewşa destpêkê enerjî û momentumên goşeyî piştrast\ndike. Dabeşkirina orbîtê ji dînamîka îdeal a Kepler derdikeve; li vir\nsînordarbûn wek dûrbûna nisbî ya sînordar di wê sîstemê de tê\nfêmkirin."
+    },
+    {
+      "latex": "F",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>F</mi><annotation encoding=\"application/x-tex\">F</annotation></semantics></math>\nkitle, cihên destpêkê, navenda giraniyê û momentuma giştî diparêze.\nArmanca\n"
+    },
+    {
+      "latex": "q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math>\new e ka dûrbûna nisbî sînordar e an na. Guhertina leza nisbî mezinahiyên\nparastî diparêze, lê armancê diguherîne. Bi taybetî, zêdekirina leza\nnavendê li cihê wê dê her du rewşan hîn ji hev nediyarkirî bihêle.\nAgahiya rewşê ya kêm bi tevgera li gorî wê navendê ve girêdayî ye.\nSepandineke fizîkî dê ji bo zagona hêzê, rewşa têkildar û nêzîkkirina\nveqetandîbûnê piştgirî bixwaze. Îstîqrara demdirêj di bin bandorên\ntêkder de armanceke cuda ye."
+    },
+    {
+      "latex": "u=1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">u=1</annotation></semantics></math>,\npirrkirina hevkêşeya xala zivirîna radîal bi\n"
+    },
+    {
+      "latex": "4r^2",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">4r^2</annotation></semantics></math>\nencama\n"
+    },
+    {
+      "latex": "3r^2-4r+1=0",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><msup><mi>r</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>r</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">3r^2-4r+1=0</annotation></semantics></math>\ndide ku rehên wê\n"
+    },
+    {
+      "latex": "1/3",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">1/3</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mn>1</mn><annotation encoding=\"application/x-tex\">1</annotation></semantics></math>\nne. Bi\n"
+    },
+    {
+      "latex": "u=3",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">u=3</annotation></semantics></math>\npolînoma têkildar\n"
+    },
+    {
+      "latex": "5r^2+4r-9=0",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>r</mi><mo>−</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">5r^2+4r-9=0</annotation></semantics></math>\nye ku rehên wê\n"
+    },
+    {
+      "latex": "1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mn>1</mn><annotation encoding=\"application/x-tex\">1</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "-9/5",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>−</mi><mn>9</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">-9/5</annotation></semantics></math>\nne. Di rewşa duyem de tenê reha yekem dûrbûneke fizîkî ye. Ev kontrolên\ncebrî yên heman du rêçên şertkirî ne, ne daneyên orbîtê yên pîvayî."
+    },
+    {
+      "latex": "X_i=\\theta+a_i b",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub><mo>=</mo><mi>θ</mi><mo>+</mo><msub><mi>a</mi><mi>i</mi></msub><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">X_i=\\theta+a_i b</annotation></semantics></math>\neşkere bibe, bi armanceke sabît\n"
+    },
+    {
+      "latex": "\\theta",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>θ</mi><annotation encoding=\"application/x-tex\">\\theta</annotation></semantics></math>,\ndeviyasyoneke hevpar\n"
+    },
+    {
+      "latex": "b",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>b</mi><annotation encoding=\"application/x-tex\">b</annotation></semantics></math>\nû hestiyariyên naskirî. Xwendinên pîvanê, armanc û deviyasyon heman\nyekeyê bikar tînin; hestiyarî bêboyut in. Heke\n"
+    },
+    {
+      "latex": "a_1=a_2=1",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">a_1=a_2=1</annotation></semantics></math>,\nxwendinên\n"
+    },
+    {
+      "latex": "(120,120)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>120</mn><mo>,</mo><mn>120</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(120,120)</annotation></semantics></math>\nhem bi\n"
+    },
+    {
+      "latex": "(\\theta,b)=(120,0)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>θ</mi><mo>,</mo><mi>b</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>=</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>120</mn><mo>,</mo><mn>0</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">(\\theta,b)=(120,0)</annotation></semantics></math>\nhem bi\n"
+    },
+    {
+      "latex": "(116,4)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>116</mn><mo>,</mo><mn>4</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(116,4)</annotation></semantics></math>\nre li hev tên. Heke\n"
+    },
+    {
+      "latex": "(a_1,a_2)=(1,-1)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>a</mi><mn>1</mn></msub><mo>,</mo><msub><mi>a</mi><mn>2</mn></msub><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>=</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">(a_1,a_2)=(1,-1)</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "(X_1,X_2)=(124,116)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo>=</mo><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>124</mn><mo>,</mo><mn>116</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">(X_1,X_2)=(124,116)</annotation></semantics></math>,\nwê demê:"
+    },
+    {
+      "latex": "\\theta=\\frac{a_1X_2-a_2X_1}{a_1-a_2}=120,\\qquad\nb=\\frac{X_1-X_2}{a_1-a_2}=4. \\tag{4}",
+      "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>θ</mi><mo>=</mo><mfrac><mrow><msub><mi>a</mi><mn>1</mn></msub><msub><mi>X</mi><mn>2</mn></msub><mo>−</mo><msub><mi>a</mi><mn>2</mn></msub><msub><mi>X</mi><mn>1</mn></msub></mrow><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>−</mo><msub><mi>a</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mn>120</mn><mo>,</mo><mspace width=\"2.0em\"/><mi>b</mi><mo>=</mo><mfrac><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>−</mo><msub><mi>X</mi><mn>2</mn></msub></mrow><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>−</mo><msub><mi>a</mi><mn>2</mn></msub></mrow></mfrac><mo>=</mo><mn>4</mn><mi>.</mi></mrow><annotation encoding=\"application/x-tex\">\n\\theta=\\frac{a_1X_2-a_2X_1}{a_1-a_2}=120,\\qquad\nb=\\frac{X_1-X_2}{a_1-a_2}=4. \\tag{4}\n</annotation></semantics></math>"
+    },
+    {
+      "latex": "F",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>F</mi><annotation encoding=\"application/x-tex\">F</annotation></semantics></math>\navahiya ragihandinê, dezgehê, karê û rêgezê diparêze. Rastiya guherî bi\nvê yekê ve girêdayî ye ka rêgez di wê demê de ji bo wê dezgehê tê\nsepandin an na. Ji ber vê yekê diyarkirina rêgezê beşeke encamderxistinê\nye. Di rewşeke rastîn de sazkirina rastiya vekaletê dê beşeke cuda be.\nArmanca\n"
+    },
+    {
+      "latex": "q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math>\nrola taybet a wê peywirê di bin rêgezê de ye. Nirxandineke firehtir a\nrewakirina rêgezê dê argumana xwe ya normatîf bixwaze û sepandineke\nrastîn dê delîla sazî ya têkildar bixwaze. Ev cudahî nîşan dide ka\ndezgehek çawa dikare di bin heman rêgezê de heman cihê ragihandinê\nbigire, lê rola wê ya biryardanê cuda be."
+    },
+    {
+      "latex": "(0,1)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,1)</annotation></semantics></math>,\n"
+    },
+    {
+      "latex": "(0,3)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,3)</annotation></semantics></math>,\n"
+    },
+    {
+      "latex": "(0,5)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>0</mn><mo>,</mo><mn>5</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(0,5)</annotation></semantics></math>,\n"
+    },
+    {
+      "latex": "(1,2)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,2)</annotation></semantics></math>,\n"
+    },
+    {
+      "latex": "(1,3)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,3)</annotation></semantics></math>,\n"
+    },
+    {
+      "latex": "(1,4)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,4)</annotation></semantics></math>,\n"
+    },
+    {
+      "latex": "(2,3)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(2,3)</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "(2,4)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(2,4)</annotation></semantics></math>\nheye. Hesabê tam nirxên li jêr dide."
+    },
+    {
+      "latex": "5/\\sum_{w\\ne v}d(v,w)",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><mi>/</mi><msub><mo>∑</mo><mrow><mi>w</mi><mo>≠</mo><mi>v</mi></mrow></msub><mi>d</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>v</mi><mo>,</mo><mi>w</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">5/\\sum_{w\\ne v}d(v,w)</annotation></semantics></math>\nye. Navberbûn, bê normalîzekirin,\n"
+    },
+    {
+      "latex": "\\sigma_{st}(v)/\\sigma_{st}",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>σ</mi><mrow><mi>s</mi><mi>t</mi></mrow></msub><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>v</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mi>/</mi><msub><mi>σ</mi><mrow><mi>s</mi><mi>t</mi></mrow></msub></mrow><annotation encoding=\"application/x-tex\">\\sigma_{st}(v)/\\sigma_{st}</annotation></semantics></math>\nli ser cotên bê-rêz ên ku xalên dawî yên wan ji\n"
+    },
+    {
+      "latex": "v",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>v</mi><annotation encoding=\"application/x-tex\">v</annotation></semantics></math>\ncuda ne kom dike. Ev rêzik bi taybetmendiyên avahiyî yên cuda ve\ngirêdayî ne (Freeman, 1978/79, r. 219–226). Analîza Borgatti şîroveya\npîvaneke navendîtiyê bi pêvajoya herikînê ya ferazkirî ve girê dide\n(2005, §§2–3). Sepandineke naverokî divê wê têkiliyê rewa bike, ne ku\nher lutkeyeke serkeftî wek lutkeya di hemû rewşan de baştir\nbihesibîne."
+    },
+    {
+      "latex": "X",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>X</mi><annotation encoding=\"application/x-tex\">X</annotation></semantics></math>\nkomeke dawî ya rewşan,\n"
+    },
+    {
+      "latex": "E",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>E</mi><annotation encoding=\"application/x-tex\">E</annotation></semantics></math>\nderbasbûnên destûrdayî û\n"
+    },
+    {
+      "latex": "Q\\subseteq X",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>Q</mi><mo>⊆</mo><mi>X</mi></mrow><annotation encoding=\"application/x-tex\">Q\\subseteq X</annotation></semantics></math>\nrewşên ku ji bo fonksiyona armancê guncaw in bin. Rewş her tiştê ku ji\nbo biryardana derbasbûnên destûrdayî tê bikaranîn tomar dikin. Bila\n"
+    },
+    {
+      "latex": "R",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>R</mi><annotation encoding=\"application/x-tex\">R</annotation></semantics></math>\nkoma ku rêyeke ber bi\n"
+    },
+    {
+      "latex": "Q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>Q</mi><annotation encoding=\"application/x-tex\">Q</annotation></semantics></math>\nve heye be, rêyên bi dirêjahiya sifir jî tê de. Wê demê:"
+    },
+    {
+      "latex": "C=X\\setminus R \\tag{5}",
+      "mathml": "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mi>X</mi><mo>\\</mo><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">\nC=X\\setminus R \\tag{5}\n</annotation></semantics></math>"
+    },
+    {
+      "latex": "C",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>C</mi><annotation encoding=\"application/x-tex\">C</annotation></semantics></math>\nde fonksiyon di hemû domahiyên pejirandî de tune ye. Cîgirekî rewşeke di\n"
+    },
+    {
+      "latex": "C",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>C</mi><annotation encoding=\"application/x-tex\">C</annotation></semantics></math>\nde divê jî di\n"
+    },
+    {
+      "latex": "C",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>C</mi><annotation encoding=\"application/x-tex\">C</annotation></semantics></math>\nde be, ji ber ku qiraxeke ber bi\n"
+    },
+    {
+      "latex": "R",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>R</mi><annotation encoding=\"application/x-tex\">R</annotation></semantics></math>\nve dê rêyeke ber bi\n"
+    },
+    {
+      "latex": "Q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>Q</mi><annotation encoding=\"application/x-tex\">Q</annotation></semantics></math>\nve çêbike. Rewşeke di\n"
+    },
+    {
+      "latex": "R",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>R</mi><annotation encoding=\"application/x-tex\">R</annotation></semantics></math>\nde an jixwe guncaw e an domahiyeke guncaw gengaz dihêle. Hebûna rêyekê\nnayê wateya ku ew rê dê bi rastî were hilbijartin."
+    },
+    {
+      "latex": "q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math>,\nrawestandî\n"
+    },
+    {
+      "latex": "p",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>p</mi><annotation encoding=\"application/x-tex\">p</annotation></semantics></math>\nû xelasbûyî\n"
+    },
+    {
+      "latex": "e",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>e</mi><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>\nbihesibîne, bi\n"
+    },
+    {
+      "latex": "Q=\\{q\\}",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>Q</mi><mo>=</mo><mo stretchy=\"false\" form=\"prefix\">{</mo><mi>q</mi><mo stretchy=\"false\" form=\"postfix\">}</mo></mrow><annotation encoding=\"application/x-tex\">Q=\\{q\\}</annotation></semantics></math>.\nJi\n"
+    },
+    {
+      "latex": "q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math>\nre dewereke li xwe veger û derbasbûneke ber bi\n"
+    },
+    {
+      "latex": "e",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>e</mi><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>\nve bide; ji\n"
+    },
+    {
+      "latex": "p",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>p</mi><annotation encoding=\"application/x-tex\">p</annotation></semantics></math>\nre dewereke li xwe veger û derbasbûnên ber bi\n"
+    },
+    {
+      "latex": "q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>q</mi><annotation encoding=\"application/x-tex\">q</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "e",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>e</mi><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>\nve bide; ji\n"
+    },
+    {
+      "latex": "e",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>e</mi><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>\nre tenê dewereke li xwe veger bide. Wê demê\n"
+    },
+    {
+      "latex": "R=\\{q,p\\}",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi><mo>=</mo><mo stretchy=\"false\" form=\"prefix\">{</mo><mi>q</mi><mo>,</mo><mi>p</mi><mo stretchy=\"false\" form=\"postfix\">}</mo></mrow><annotation encoding=\"application/x-tex\">R=\\{q,p\\}</annotation></semantics></math>\nû\n"
+    },
+    {
+      "latex": "C=\\{e\\}",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mo stretchy=\"false\" form=\"prefix\">{</mo><mi>e</mi><mo stretchy=\"false\" form=\"postfix\">}</mo></mrow><annotation encoding=\"application/x-tex\">C=\\{e\\}</annotation></semantics></math>.\nHeman nebûna çavdêrîkirî dikare bi rawestandineke dirêj an ketina\n"
+    },
+    {
+      "latex": "e",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>e</mi><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>\nre li hev were. Heke delîla rewşa niha hem\n"
+    },
+    {
+      "latex": "p",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>p</mi><annotation encoding=\"application/x-tex\">p</annotation></semantics></math>\nhem\n"
+    },
+    {
+      "latex": "e",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>e</mi><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>\ngengaz bihêle, girtin nayê diyarkirin. Zêdekirina qiraxeke nûkirinê ya\npêkanbar\n"
+    },
+    {
+      "latex": "e\\to q",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>→</mo><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">e\\to q</annotation></semantics></math>\ndi modeleke firehtir de\n"
+    },
+    {
+      "latex": "e",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>e</mi><annotation encoding=\"application/x-tex\">e</annotation></semantics></math>\nji koma wê ya girtinê derdixe. Ne pêdivî ye modela nû nasnameya dezgeha\ndestpêkê ji nû ve saz bike."
+    },
+    {
+      "latex": "[2,8]",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">[</mo><mn>2</mn><mo>,</mo><mn>8</mn><mo stretchy=\"true\" form=\"postfix\">]</mo></mrow><annotation encoding=\"application/x-tex\">[2,8]</annotation></semantics></math>\ndihewîne, çavkanî\n"
+    },
+    {
+      "latex": "[0,6]",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">[</mo><mn>0</mn><mo>,</mo><mn>6</mn><mo stretchy=\"true\" form=\"postfix\">]</mo></mrow><annotation encoding=\"application/x-tex\">[0,6]</annotation></semantics></math>\ndihewînin û bersiva pêwîst sê yekeyên demê didome. Agahiya ku heta dema\n1 li ber dest e destpêkên di\n"
+    },
+    {
+      "latex": "[2,3]",
+      "mathml": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">[</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo stretchy=\"true\" form=\"postfix\">]</mo></mrow><annotation encoding=\"application/x-tex\">[2,3]</annotation></semantics></math>\nde gengaz dike. Agahiya ku cara yekem di dema 4 de li ber dest dibe tu\nbersiva sê-yekeyî di navbera hevpar de nahêle. Ji ber vê yekê heman\ndezgeh, graf û tayîna fermî dikarin bi derfetên cuda yên bersiveke\nagahdar re bi hev re hebin. Derfet, pêkanîna rastîn û berpirsiyariya\nexlaqî her yek bingehên xwe dixwazin."
+    }
+  ],
+  "translation": {
+    "schema": "zanistarast.translation.v1",
+    "article_id": "A03",
+    "source_version": "v13",
+    "translation_version": "v13-ku-t01",
+    "title": "Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de",
+    "source_doi": "10.5281/zenodo.24929940",
+    "separate_doi": null,
+    "Zenodo_translation": false,
+    "source_language": "en",
+    "language": "kmr",
+    "AI_assisted": true,
+    "final_human_translation_acceptance": "NOT_RECORDED",
+    "complete": true,
+    "all_source_blocks": 146,
+    "five_tables_data_rows": [
+      7,
+      6,
+      6,
+      3,
+      5
+    ],
+    "exact_mathematics_preserved": 118,
+    "source_body_sha256": "183a09e8a38d30f909416368aa7f92c004df12e8ec56899dc07655f9555e07f3",
+    "translation_body_sha256": "4e8bd75cc0458f7c134e32386a2e1a7aa86d31bb066c18b9f710d1855cad8286",
+    "source_Cj_translation": {
+      "source_language": "tr",
+      "language": "kmr",
+      "complete": true,
+      "AI_assisted": true,
+      "final_human_translation_acceptance": "NOT_RECORDED",
+      "reused_identical_source_translation": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/ef7f241d24591ec621d4a42f6b245c4ba4751277/publications/H04/v14/H04-v14-Source-Cj-KU.md",
+      "identical_Turkish_source_verified": true
+    }
+  },
+  "source_Cj_Kurmanci": "# Çavkaniya Cj ji bo diwanzdeh gotarên sererastkirî\n\n## Cj Cewher aqil du pergalên ahlakê û domandin\n\n**Guherto** zelalkirina damezrîner a 17ê Mijdara 2026an. **Qada derxistinê** laşê tam ê zelalkirinê.\n\n**17ê Mijdara 2026an · Zelalkirina heyî ya damezrîner · damezrîner**\n\nEv qeyda zelalkirinên rasterast ên bikarhêner di dema ji nû ve sazkirina A12 de û ramanên têkildar ên di metna resen a Duygular de bi hev re dike. Wateya heyî ya damezrîner hildigire; ne beyana pejirandina metna tam a nû ya v04 ji aliyê mirovekî ve ye. Çavkaniyên berê û guhertoyên qetî di cihên xwe de tên parastin.\n\n### 1. Hest, cewher û qanûn\n\nHest qanûna ku cewherê diparêze ye. Ji bo ku mirov bi cewhera xwe hebûnê nîşan bide û domandina xwe dabîn bike pêwîst e. P25, P60, P73 û P97–99 di metna resen a Duygular de şopên berê yên vê ramanê hildigirin. Ev pênaseya damezrîner tenê wek pirseke nediyar a parastinê ya ku dê di pêşerojê de were pirsîn nayê hiştin.\n\nHebûna erkeke parastinê ya hestekê nayê wê wateyê ku ew hest ber bi her objeyekê ve rast diçe an her tevger bi ser dikeve. Ev cudahî dihêle ku zelalkirina damezrîner a arasteya xwezayî–çêkirî û erka lêkolînê ya aqilê bi hev re bên xwendin.\n\n### 2. Du pergal û Yek\n\nAhlaka fıtrî bi yekgirtina **fizîk–biyolojî–hiş** pêk tê. Ahlaka iradî bi yekitiya **cewher–hest–aqil** pêk tê. **Yeka ku di yekîtiya du pergalan de pêk tê, hukmê wî mirovî ye**. Tek cewher e; Yek xuyabûna yekgirtî ya cewherê bi qat û têkiliyên xwe re ye.\n\nHiş–zanîn–hêz dikarin wek têgihên ravekirina xebitînê bên bikaranîn; di vê qeydê de ew şûna sêgana ku pêkhateya ahlaka fıtrî diyar dike nagirin. Wateya yekgirtinkar a berê ya damezrîner a ruhê tê parastin; pergala ahlakê ya sêyemîn nayê zêdekirin. Qatên mirovî, boyutên kozmîk û qatên lêkolînê nabin heman eks.\n\n### 3. Aqil û xwenasîn\n\nAqil amûra ku divê were xebitandin e ji bo ku mirov **xwe hîn bibe, xwe nas bike û berpirsiyariya îmkana xwe ya muhatabê herî bilind li hember Ehad pêk bîne**. Hilberandina zanînê ji zanînê şiyana wê ye; xwenasîn û parastina rast aliyê armancê ye. Aqil ji bo dîtin, pejirandin û parastina hestên pak tê xebitandin.\n\nEhad zanayê yekem, hebûn-çêker û merciya hukmê dawî ye. Mirov wek Yekeke afirandî zanayê duyemîn û muhatabê berpirsiyar e. Objeyên di navberê de û rêz bi hînbûn, dîtin û pejirandina bingehdar a aqilê dihêlin ku mirov cihê xwe fam bike. Pejirandina mirovî rastiyê naafirîne. Îdiaya zanîna qetî ya her hûrguliya pêşerojê nayê derxistin; zanîna encamê bi bingeh, asoya demê û nediyariya xwe tê ravekirin.\n\nEncama ku di heywanan de hînbûn an hest tune ye nayê derxistin. Cudahiya heyî ya damezrîner erka muhatabûnê ye ku mirov bi xwe, ahlaka xwe ya iradî û hesabê xwe yê dawî ve mijûl dike.\n\n### 4. Cihê bilind û arasteya ahlakî\n\nDi vê pergalê de mirov îmkana ber bi muhatabiya herî bilind ve çûnê heye; pêkhatina vê bi ahlaka xweş ve girêdayî ye. Nimûneya Hz. Muhammed a damezrîner arasteya bilindbûnê; mînakên Firavun û Nemrut arasteya daketinê ya bi serdestî û înkarê rave dikin. Tenê mirovanî, xwedîbûna zanînê an hêzê bi kemalbûna ahlakî re wekhev nayê girtin. Ev mînakên şiroveya olî ya damezrîner in.\n\nMirov hukmê xwe çêdike û hebûneke ku dê were dadkirin e. Hukmê mirovî û hukmê îlahî yê dawî cuda tên parastin. Kesek ji ber ku xemgînî an hêrsê dijî bi kêmnirxiya ontolojîk an ahlakî nayê tawanbarkirin; zanîn, niyet, hilbijartin, kiryar û encam li gor sedemên xwe tên vekolîn.\n\n### 5. Dem û parastina domdar\n\nPîvana parastinê hewa û hewesên demkî nînin. Ya bingehîn **domandina bi şopandina rêya geşedana rastxêz û dorî** ye. Geşedana rastxêz famkirina nû û kemalbûnê; geşedana dorî domandina parastinê bi vegera encamê ber bi zanîn, arasteya hestê û kiryarê ve rave dike.\n\nDi wateya damezrîner de **bextewariya ebedî, domandina herdemî ya cewherê di rastî û qenciyê de ye**. Ji bo vê ahlaka iradî pêwîst e. Armanc bi aqilê paqij û hestên pak gihîştina cewhera saxlem, tevahiya Tek û Yek e. Saxlemî li vir bi wateya tevahiya damezrîner û arasteya rast e; ne teşxîsa klînîkî ye. Her serdestî an rêza şaş a demdirêj ji ber dirêjahiya xwe wek ahlaka xweş nayê girtin.\n\nBihuşt û dojeh li gor cihên xwe di baweriya axiret û hukmê dawî ya damezrîner de tên parastin; tenê li navên rewşa ruhî nayên kêmkirin. Çavdêriya bi dawî an jimartina modelê wek pîvandina ebediyet û hukmê dawî nayê girtin.\n\n### 6. Şeş hestên bingehîn\n\n| Hest | Arasteya ontolojîk | Erka epistemîk |\n|---|---|---|\n| Bextewarî | Asoya erênî ya lihevhatin û domandina herdemî | Cudakirina kêfa demkî ji qenciya rast û mayînde |\n| Xemgînî/nebextewarî | Winda û kêmbûna îmkana parastinê | Hînbûna windayê, tamîrê û pêdiviya piştgiriyê |\n| Tirs | Xwe dûrxistina ji tehdîda ber bi domandinê ve | Lêkolîna xetera rastîn û tedbîra guncaw |\n| Hêrs | Araste li hember asteng û binpêkirinê | Ceribandina binpêkirinê, dadê û pîvana bersivê |\n| Matmayîn | Dîtina arasteyeke nû li hember tiştê neçaverêkirî | Sererastkirina zanîna kêm û hêviyên şaş |\n| Bêzarî/vedijîn | Xweparastina ji tiştê qirêj, xeraker an zirardar | Lêkolîna ka objeya hestê bi rastî ziyanê hildigire an na |\n\nEv şeş çarçoveya xebatê ya vê gotarê ne; wek dabeşkirina yekane û dawî ya hemû lêkolînên hestan nayên pêşkêşkirin. Xemgîniya di şeşganê de û arasteya firehtir a nebextewariyê ya damezrîner ne heman qad in. Her hest bi beşên jêrîn ên ontolojîk û epistemolojîk tê xebitandin; evîn, dilovanî, hêvî û aramî nayên jêbirin.\n\n### 7. Çavkanî û veguhastina dualî\n\nQeyda sabît a Duygular a resen: [private source location withheld], articles/makale-05.md, commit [private source location withheld], blob [private source location withheld]. Hemû 99 rêzikên nevala hatine xwendin. Hevberkirina tam a Worda resen bi awayekî cuda vekirî dimîne.\n\nSepandina heyî: A12 TR-v04 (source link withheld for anonymous review), A12 EN-v04 (source link withheld for anonymous review), veguhastina îdia/pasajê (source link withheld for anonymous review). Qeyda bandorê ji bo têgihên têkildar ên H01, H02, H04, H05, A05 û A13 tê girtin (source link withheld for anonymous review). Ev qeyda nayê wê wateyê ku hemû metnên tam ên girêdayî ji nû ve hatine xebitandin an pejirandin.\n"
+}

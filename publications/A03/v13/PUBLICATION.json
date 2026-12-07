@@ -1,0 +1,48 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "A03",
+  "version": "v13",
+  "release_version": "v13-p01",
+  "title": "Centre–Periphery Relations and Inference across Domains",
+  "title_kmr": "Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "updated_on": "2026-12-07",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24929940",
+  "original_record": "https://zenodo.org/records/24929940",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "original_supplement_languages": [
+    "tr"
+  ],
+  "journal_target": "Journal for General Philosophy of Science",
+  "journal_submission_id": "JGPS-D-26-00526",
+  "journal_finally_submitted": true,
+  "journal_accepted": false,
+  "independent_external_peer_review_outcome_claimed": false,
+  "translation": "TRANSLATION.json",
+  "machine_readable": "MACHINE-READABLE.json",
+  "reading_page": "index.html",
+  "English": "en.html",
+  "Kurmanci": "ku.html",
+  "original_files": [
+    "original/A03-v13-fulltext.html",
+    "original/A03-v13-fulltext.json",
+    "original/A03-v13-fulltext.jsonld",
+    "original/A03-v13-fulltext.md",
+    "original/A03-v13-preprint.pdf",
+    "original/Figure_1.png",
+    "original/README.md",
+    "original/Source-Cj-original-tr.html",
+    "original/Source-Cj-original-tr.md",
+    "original/Source-Cj-original-tr.pdf"
+  ],
+  "private_contact_or_portal_records_included": false,
+  "new_zip_created": false
+}

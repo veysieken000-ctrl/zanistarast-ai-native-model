@@ -21,7 +21,8 @@
       "A22",
       "A13",
       "A25",
-      "Y03-SEVGI-01"
+      "Y03-SEVGI-01",
+      "A03"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -98,7 +99,12 @@
     "publications/Y03-SEVGI-01/v02/original/Y03-SEVGI-01-v02-p01-article.jsonld",
     "publications/Y03-SEVGI-01/v02/fulltext-ku.json",
     "publications/Y03-SEVGI-01/v02/ku.jsonld",
-    "publications/Y03-SEVGI-01/v02/TRANSLATION.json"
+    "publications/Y03-SEVGI-01/v02/TRANSLATION.json",
+    "publications/A03/v13/README.md",
+    "publications/A03/v13/PUBLICATION.json",
+    "publications/A03/v13/MACHINE-READABLE.json",
+    "publications/A03/v13/en.html",
+    "publications/A03/v13/ku.html"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -279,6 +285,24 @@
       "kurmanci_translation": "v02-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
       "machine_readable": "publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json",
       "journal_target": "TheoLogica",
+      "journal_finally_submitted": true,
+      "journal_accepted": false
+    },
+    {
+      "article_id": "A03",
+      "version": "v13",
+      "title": "Centre–Periphery Relations and Inference across Domains",
+      "doi": "10.5281/zenodo.24929940",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/A03/v13/PUBLICATION.json",
+      "reading_page": "publications/A03/v13/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v13-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/A03/v13/MACHINE-READABLE.json",
+      "journal_target": "Journal for General Philosophy of Science",
       "journal_finally_submitted": true,
       "journal_accepted": false
     }

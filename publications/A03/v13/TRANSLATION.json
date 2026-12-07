@@ -1,0 +1,35 @@
+{
+  "schema": "zanistarast.translation.v1",
+  "article_id": "A03",
+  "source_version": "v13",
+  "translation_version": "v13-ku-t01",
+  "title": "Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de",
+  "source_doi": "10.5281/zenodo.24929940",
+  "separate_doi": null,
+  "Zenodo_translation": false,
+  "source_language": "en",
+  "language": "kmr",
+  "AI_assisted": true,
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "complete": true,
+  "all_source_blocks": 146,
+  "five_tables_data_rows": [
+    7,
+    6,
+    6,
+    3,
+    5
+  ],
+  "exact_mathematics_preserved": 118,
+  "source_body_sha256": "183a09e8a38d30f909416368aa7f92c004df12e8ec56899dc07655f9555e07f3",
+  "translation_body_sha256": "4e8bd75cc0458f7c134e32386a2e1a7aa86d31bb066c18b9f710d1855cad8286",
+  "source_Cj_translation": {
+    "source_language": "tr",
+    "language": "kmr",
+    "complete": true,
+    "AI_assisted": true,
+    "final_human_translation_acceptance": "NOT_RECORDED",
+    "reused_identical_source_translation": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/ef7f241d24591ec621d4a42f6b245c4ba4751277/publications/H04/v14/H04-v14-Source-Cj-KU.md",
+    "identical_Turkish_source_verified": true
+  }
+}
