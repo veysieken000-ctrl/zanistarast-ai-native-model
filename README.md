@@ -1,5 +1,9 @@
 # zanistarast-ai-native-model
 
+## Y03-SEVGI-01 v02 — Love, the Orientation to Knowing, and Epistemic Warrant
+
+[Original DOI](https://doi.org/10.5281/zenodo.24915473) · [English](publications/Y03-SEVGI-01/v02/en.html) · [Kurmancî](publications/Y03-SEVGI-01/v02/ku.html) · [All files](publications/Y03-SEVGI-01/v02/index.html) · [Complete machine-readable texts](publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json). CC BY 4.0 original author preprint submitted to TheoLogica as 94759. Complete AI-assisted Kurmancî v02-ku-t01; final human translation acceptance not recorded; no translation DOI or Zenodo translation upload. All 17 numbered sections, three tables, five logical expressions and the bibliography are retained.
+
 ## A25 v03 — The Mabûn Economic Model: Needs, Contribution, and Circulation
 
 [Original DOI](https://doi.org/10.5281/zenodo.24898844) · [English](publications/A25/v03/en.html) · [Kurmancî](publications/A25/v03/ku.html) · [All files](publications/A25/v03/index.html) · [Full machine-readable texts](publications/A25/v03/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to The American Journal of Economics and Sociology. Complete AI-assisted Kurmancî v03-ku-t01 and accessible supplement; final human translation acceptance not recorded; no separate translation DOI. Four tables, six equations and five references retained.

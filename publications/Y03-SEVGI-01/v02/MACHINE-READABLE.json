@@ -1,0 +1,34 @@
+{
+  "schema": "zanistarast.bilingual-full-text.v1",
+  "article_id": "Y03-SEVGI-01",
+  "version": "v02",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "source_doi": "10.5281/zenodo.24915473",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": {
+    "en": {
+      "complete": true,
+      "markdown": "original/Y03-SEVGI-01-v02-p01-manuscript.md",
+      "html": "en.html",
+      "json": "original/Y03-SEVGI-01-v02-p01-fulltext.json",
+      "jsonld": "original/Y03-SEVGI-01-v02-p01-article.jsonld",
+      "pdf": "original/Y03-SEVGI-01-v02-p01-manuscript.pdf"
+    },
+    "kmr": {
+      "complete": true,
+      "markdown": "ku.md",
+      "html": "ku.html",
+      "json": "fulltext-ku.json",
+      "jsonld": "ku.jsonld",
+      "AI_assisted": true,
+      "final_human_translation_acceptance": "NOT_RECORDED",
+      "separate_doi": null
+    }
+  },
+  "native_HTML_tables_per_language": 3,
+  "native_structured_MathML_per_language": 5,
+  "automatic_AI_training_or_adoption_claimed": false
+}

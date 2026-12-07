@@ -1,0 +1,253 @@
+{
+  "schema": "zanistarast.sevgi-logical-valuations.v1",
+  "article_id": "Y03-SEVGI-01",
+  "variables": {
+    "S": "Affection toward a particular person or object; not ontological or mature love in full.",
+    "G": "Presently appropriate, fallible reasons; truth is not included by definition.",
+    "T": "The proposition is true.",
+    "A": "The use is good under an explicit norm."
+  },
+  "valuation_count": 16,
+  "valuations": [
+    {
+      "S": false,
+      "G": false,
+      "T": false,
+      "A": false
+    },
+    {
+      "S": false,
+      "G": false,
+      "T": false,
+      "A": true
+    },
+    {
+      "S": false,
+      "G": false,
+      "T": true,
+      "A": false
+    },
+    {
+      "S": false,
+      "G": false,
+      "T": true,
+      "A": true
+    },
+    {
+      "S": false,
+      "G": true,
+      "T": false,
+      "A": false
+    },
+    {
+      "S": false,
+      "G": true,
+      "T": false,
+      "A": true
+    },
+    {
+      "S": false,
+      "G": true,
+      "T": true,
+      "A": false
+    },
+    {
+      "S": false,
+      "G": true,
+      "T": true,
+      "A": true
+    },
+    {
+      "S": true,
+      "G": false,
+      "T": false,
+      "A": false
+    },
+    {
+      "S": true,
+      "G": false,
+      "T": false,
+      "A": true
+    },
+    {
+      "S": true,
+      "G": false,
+      "T": true,
+      "A": false
+    },
+    {
+      "S": true,
+      "G": false,
+      "T": true,
+      "A": true
+    },
+    {
+      "S": true,
+      "G": true,
+      "T": false,
+      "A": false
+    },
+    {
+      "S": true,
+      "G": true,
+      "T": false,
+      "A": true
+    },
+    {
+      "S": true,
+      "G": true,
+      "T": true,
+      "A": false
+    },
+    {
+      "S": true,
+      "G": true,
+      "T": true,
+      "A": true
+    }
+  ],
+  "implications": [
+    {
+      "formula": "S => G",
+      "countervaluation_count": 4,
+      "countervaluations": [
+        {
+          "S": true,
+          "G": false,
+          "T": false,
+          "A": false
+        },
+        {
+          "S": true,
+          "G": false,
+          "T": false,
+          "A": true
+        },
+        {
+          "S": true,
+          "G": false,
+          "T": true,
+          "A": false
+        },
+        {
+          "S": true,
+          "G": false,
+          "T": true,
+          "A": true
+        }
+      ]
+    },
+    {
+      "formula": "S => T",
+      "countervaluation_count": 4,
+      "countervaluations": [
+        {
+          "S": true,
+          "G": false,
+          "T": false,
+          "A": false
+        },
+        {
+          "S": true,
+          "G": false,
+          "T": false,
+          "A": true
+        },
+        {
+          "S": true,
+          "G": true,
+          "T": false,
+          "A": false
+        },
+        {
+          "S": true,
+          "G": true,
+          "T": false,
+          "A": true
+        }
+      ]
+    },
+    {
+      "formula": "(S and G) => T",
+      "countervaluation_count": 2,
+      "countervaluations": [
+        {
+          "S": true,
+          "G": true,
+          "T": false,
+          "A": false
+        },
+        {
+          "S": true,
+          "G": true,
+          "T": false,
+          "A": true
+        }
+      ]
+    },
+    {
+      "formula": "T => A",
+      "countervaluation_count": 4,
+      "countervaluations": [
+        {
+          "S": false,
+          "G": false,
+          "T": true,
+          "A": false
+        },
+        {
+          "S": false,
+          "G": true,
+          "T": true,
+          "A": false
+        },
+        {
+          "S": true,
+          "G": false,
+          "T": true,
+          "A": false
+        },
+        {
+          "S": true,
+          "G": true,
+          "T": true,
+          "A": false
+        }
+      ]
+    },
+    {
+      "formula": "G => S",
+      "countervaluation_count": 4,
+      "countervaluations": [
+        {
+          "S": false,
+          "G": true,
+          "T": false,
+          "A": false
+        },
+        {
+          "S": false,
+          "G": true,
+          "T": false,
+          "A": true
+        },
+        {
+          "S": false,
+          "G": true,
+          "T": true,
+          "A": false
+        },
+        {
+          "S": false,
+          "G": true,
+          "T": true,
+          "A": true
+        }
+      ]
+    }
+  ],
+  "interpretation": "Unrestricted entailment is absent without further premises. Counts are not empirical error rates.",
+  "ontological_love_refuted": false,
+  "psychological_or_causal_independence_asserted": false,
+  "new_empirical_data": false
+}

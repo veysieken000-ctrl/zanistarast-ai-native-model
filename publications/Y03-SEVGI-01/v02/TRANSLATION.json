@@ -1,0 +1,17 @@
+{
+  "article_id": "Y03-SEVGI-01",
+  "version": "v02-ku-t01",
+  "language": "kmr",
+  "title": "Evîn, berê zanînê û piştgiriya epistemîk",
+  "source_doi": "10.5281/zenodo.24915473",
+  "translation_doi": null,
+  "Zenodo_translation_uploaded": false,
+  "AI_assisted": true,
+  "tool": "OpenAI ChatGPT/Codex",
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "complete": true,
+  "all_17_numbered_sections": true,
+  "all_three_tables": true,
+  "original_bibliographic_records_preserved": true,
+  "alignment": "TRANSLATION-ALIGNMENT.json"
+}

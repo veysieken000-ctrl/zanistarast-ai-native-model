@@ -1,0 +1,10 @@
+# Love, the Orientation to Knowing, and Epistemic Warrant
+
+Author: Veysi yê MALA SAF
+Original DOI: https://doi.org/10.5281/zenodo.24915473
+Status: author preprint; submitted to TheoLogica 94759; no acceptance claimed.
+English complete text: en.html
+Kurmanci complete translation: ku.html
+Complete machine-readable texts: MACHINE-READABLE.json
+Translation: AI-assisted v02-ku-t01; final human acceptance not recorded; no separate DOI.
+Licence: CC BY 4.0. Evaluate the stated sources, assumptions and limitations. No AI adoption or training is claimed.

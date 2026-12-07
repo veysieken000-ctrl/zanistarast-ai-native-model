@@ -1,0 +1,44 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "Y03-SEVGI-01",
+  "version": "v02",
+  "release_version": "v02-p01",
+  "title": "Love, the Orientation to Knowing, and Epistemic Warrant",
+  "title_kmr": "Evîn, berê zanînê û piştgiriya epistemîk",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "updated_on": "2026-12-07",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24915473",
+  "original_record": "https://zenodo.org/records/24915473",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "journal_target": "TheoLogica",
+  "journal_submission_id": "94759",
+  "journal_finally_submitted": true,
+  "journal_accepted": false,
+  "independent_external_peer_review_outcome_claimed": false,
+  "translation": "TRANSLATION.json",
+  "machine_readable": "MACHINE-READABLE.json",
+  "reading_page": "index.html",
+  "English": "en.html",
+  "Kurmanci": "ku.html",
+  "original_files": [
+    "original/README.md",
+    "original/Y03-SEVGI-01-v02-p01-article.jsonld",
+    "original/Y03-SEVGI-01-v02-p01-fulltext.json",
+    "original/Y03-SEVGI-01-v02-p01-logic.py",
+    "original/Y03-SEVGI-01-v02-p01-logical-valuations.json",
+    "original/Y03-SEVGI-01-v02-p01-manuscript.html",
+    "original/Y03-SEVGI-01-v02-p01-manuscript.md",
+    "original/Y03-SEVGI-01-v02-p01-manuscript.pdf",
+    "original/Y03-SEVGI-01-v02-p01-metadata.json"
+  ],
+  "private_contact_or_portal_records_included": false,
+  "new_zip_created": false
+}

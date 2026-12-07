@@ -320,3 +320,10 @@ Complete reading texts and machine-readable sources:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/SOURCE-VERIFICATION.json
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/SHARING-POLICY.json
 Two tables, two displayed mathematical objects and complete references are preserved in each main language. Access does not guarantee indexing, model training or recommendation.
+
+## Y03-SEVGI-01 v02 — Love, the Orientation to Knowing, and Epistemic Warrant
+Original DOI: https://doi.org/10.5281/zenodo.24915473
+English: publications/Y03-SEVGI-01/v02/en.html
+Kurmanci: publications/Y03-SEVGI-01/v02/ku.html
+Complete full-text formats: publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json
+Translation v02-ku-t01 is AI-assisted; final human acceptance not recorded; no separate DOI. CC BY 4.0.
