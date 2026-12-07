@@ -1,0 +1,22 @@
+{
+  "schema": "zanistarast.translation.v1",
+  "article_id": "A07",
+  "source_version": "v09",
+  "translation_version": "v09-ku-t01",
+  "language": "kmr",
+  "date": "2026-12-07",
+  "source_doi": "10.5281/zenodo.24938921",
+  "separate_translation_doi": false,
+  "uploaded_to_Zenodo": false,
+  "AI_assisted": true,
+  "assistance": "ChatGPT/Codex",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "scope": "Complete main article and complete original Turkish Source Cj; all headings, paragraphs, tables, equations and references retained.",
+  "main_block_count": 127,
+  "main_headings": 37,
+  "main_paragraphs": 82,
+  "main_tables": 3,
+  "main_equations": 5,
+  "source_cj_block_count": 28,
+  "review_scope": "Source-to-translation structural alignment, numerical/formula/reference checks and editorial review by the same assistant; not independent human translation review."
+}

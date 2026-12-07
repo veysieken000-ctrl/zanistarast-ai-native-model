@@ -1,3 +1,20 @@
+# A07 v09 — Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation
+Author: Veysi yê MALA SAF
+Original source DOI: https://doi.org/10.5281/zenodo.24938921
+CC BY 4.0. Full English and labelled AI-assisted Kurmanci v09-ku-t01; final human translation acceptance not recorded. No translation DOI.
+publications/A07/v09/README.md
+publications/A07/v09/index.html
+publications/A07/v09/PUBLICATION.json
+publications/A07/v09/MACHINE-READABLE.json
+publications/A07/v09/en.html
+publications/A07/v09/ku.html
+publications/A07/v09/original/A07-v09-fulltext.md
+publications/A07/v09/original/A07-v09-fulltext.json
+publications/A07/v09/en.jsonld
+publications/A07/v09/ku.jsonld
+publications/A07/v09/fulltext-ku.json
+publications/A07/v09/TRANSLATION.json
+
 # A03 v13 — Centre–Periphery Relations and Inference across Domains
 Author: Veysi yê MALA SAF
 Original source DOI: https://doi.org/10.5281/zenodo.24929940

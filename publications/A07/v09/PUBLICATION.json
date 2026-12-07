@@ -1,0 +1,33 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "A07",
+  "version": "v09",
+  "release_version": "v09-p01",
+  "title": "Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation",
+  "title_kmr": "Rêza Fıtrî û Etîka Îradî: Hukum, Berdewamiya Jiyanê û Erka Bi Sedem",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "updated_on": "2026-12-07",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24938921",
+  "original_record": "https://zenodo.org/records/24938921",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "original_supplement_languages": [
+    "tr"
+  ],
+  "journal_target": "The Journal of Value Inquiry",
+  "journal_finally_submitted": true,
+  "journal_accepted": false,
+  "independent_external_peer_review_claimed": false,
+  "translation": "TRANSLATION.json",
+  "machine_readable": "MACHINE-READABLE.json",
+  "scientific_body_changed": false,
+  "original_file_count": 9,
+  "medium": "NOT_REQUESTED_BY_AUTHOR_2026-12-07"
+}

@@ -1,0 +1,19 @@
+# A07 v09 — Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation
+Author: Veysi yê MALA SAF
+Original source DOI: https://doi.org/10.5281/zenodo.24938921
+CC BY 4.0. Complete original and separately labelled AI-assisted Kurmanci translation; human final translation acceptance not recorded. No translation DOI.
+index.html
+en.html
+ku.html
+MACHINE-READABLE.json
+original/A07-v09-fulltext.md
+original/A07-v09-fulltext.json
+en.jsonld
+ku.md
+fulltext-ku.json
+ku.jsonld
+source-cj-tr.html
+source-cj-ku.html
+source-cj-ku.md
+TRANSLATION.json
+TRANSLATION-ALIGNMENT.json
