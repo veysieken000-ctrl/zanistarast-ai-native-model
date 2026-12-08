@@ -1,0 +1,34 @@
+{
+  "schema": "zanistarast.original-author-preprint.v1",
+  "article_id": "L2-K01",
+  "scientific_version": "v08",
+  "release_version": "v08-p01",
+  "title": "From a Recorded Warning to an Implemented Correction",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826",
+    "affiliation": "Independent researcher, Diyarbakır, Türkiye"
+  },
+  "language": "en",
+  "date": "2026-12-08",
+  "resource_type": "preprint",
+  "doi": "10.5281/zenodo.24974586",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "status": "Original author preprint; submitted to Philosophy of Management; journal acceptance and completed independent external peer review are not claimed",
+  "AI_assistance": "ChatGPT/Codex assisted with source comparison, bilingual drafting, formalisation, code, and internal checking. This assistance is not independent external peer review or AI authorship. The sole human author takes responsibility for the final manuscript.",
+  "new_empirical_observations": 0,
+  "source_MD_sha256": "38ac20fc6e6278e5581b46ed3b52e64e8f46c0f3974d07b4ef07244ad112b543",
+  "submitted_anonymous_DOCX_sha256": "e7cdaeac2fd1f6be0edcc26c15dbf0831faf8c157b9245abbadb1c950560a11e",
+  "scientific_body_changed": false,
+  "presentation_changes": [
+    "Public author/declarations page and preprint notice",
+    "Original English machine-readable companions"
+  ],
+  "table_count": 4,
+  "table_data_rows": 21,
+  "numbered_equation_count": 5,
+  "translation_included": false,
+  "translation_DOI_created": false,
+  "third_party_material": "Cited third-party works retain their own rights."
+}

@@ -1,0 +1,206 @@
+{
+  "schema": "zanistarast.l2k01.synthetic-checks.v1",
+  "kind": "STIPULATED_EVENTS_AND_FINITE_GRID_NOT_FIELD_DATA",
+  "new_empirical_observations": 0,
+  "inherited_A_C": [
+    {
+      "id": "A",
+      "warning": 0,
+      "confirmation": 2,
+      "verified_completion": 6,
+      "reliable_end": 10,
+      "onset": null,
+      "warning_to_confirmation": 2,
+      "horizon8_status": "POSITIVE",
+      "confirmation_to_verified": 4,
+      "warning_to_verified": 6
+    },
+    {
+      "id": "B",
+      "warning": 0,
+      "confirmation": 1,
+      "verified_completion": 9,
+      "reliable_end": 10,
+      "onset": null,
+      "warning_to_confirmation": 1,
+      "horizon8_status": "NEGATIVE",
+      "confirmation_to_verified": 8,
+      "warning_to_verified": 9
+    },
+    {
+      "id": "C",
+      "warning": 0,
+      "confirmation": 4,
+      "verified_completion": null,
+      "reliable_end": 10,
+      "onset": null,
+      "warning_to_confirmation": 4,
+      "horizon8_status": "NEGATIVE",
+      "confirmation_to_verified_lower_bound": 6,
+      "warning_to_verified_lower_bound": 10
+    }
+  ],
+  "inherited_additional_missing_followup": {
+    "warning": 0,
+    "verified_completion": null,
+    "reliable_end": 5,
+    "horizon8_status": "UNKNOWN"
+  },
+  "fixed_horizon_example": {
+    "known_outcome_proportion": "1/3",
+    "full_four_case_bounds": [
+      "1/4",
+      "1/2"
+    ],
+    "not_confidence_interval_or_forecast": true
+  },
+  "bounds_binary_completion_enumeration": {
+    "nonempty_S_F_U_triples_checked": 342,
+    "each_count_range": [
+      0,
+      6
+    ],
+    "all_endpoints_attainable_without_constraints_between_unknown_statuses": true
+  },
+  "inherited_D_J": [
+    {
+      "id": "D",
+      "effective_authority": 7,
+      "usable_means": 3,
+      "earliest_starts": [
+        7
+      ],
+      "timely_feasibility_possibilities": [
+        false
+      ],
+      "publication_time": null,
+      "verification_time": null,
+      "reliable_end": 9,
+      "publication_horizon8": "NEGATIVE",
+      "verification_horizon9": "NEGATIVE"
+    },
+    {
+      "id": "E",
+      "effective_authority": 4,
+      "usable_means": 7,
+      "earliest_starts": [
+        7
+      ],
+      "timely_feasibility_possibilities": [
+        false
+      ],
+      "publication_time": null,
+      "verification_time": null,
+      "reliable_end": 9,
+      "publication_horizon8": "NEGATIVE",
+      "verification_horizon9": "NEGATIVE"
+    },
+    {
+      "id": "F",
+      "effective_authority": 4,
+      "usable_means": 6,
+      "earliest_starts": [
+        6
+      ],
+      "timely_feasibility_possibilities": [
+        true
+      ],
+      "publication_time": null,
+      "verification_time": null,
+      "reliable_end": 9,
+      "publication_horizon8": "NEGATIVE",
+      "verification_horizon9": "NEGATIVE"
+    },
+    {
+      "id": "G",
+      "effective_authority": 4,
+      "usable_means": 6,
+      "earliest_starts": [
+        6
+      ],
+      "timely_feasibility_possibilities": [
+        true
+      ],
+      "publication_time": 8,
+      "verification_time": null,
+      "reliable_end": 9,
+      "publication_horizon8": "POSITIVE",
+      "verification_horizon9": "NEGATIVE"
+    },
+    {
+      "id": "H",
+      "effective_authority": 4,
+      "usable_means": [
+        5,
+        6,
+        7
+      ],
+      "earliest_starts": [
+        5,
+        6,
+        7
+      ],
+      "timely_feasibility_possibilities": [
+        true,
+        true,
+        false
+      ],
+      "publication_time": null,
+      "verification_time": null,
+      "reliable_end": 9,
+      "publication_horizon8": "NEGATIVE",
+      "verification_horizon9": "NEGATIVE"
+    },
+    {
+      "id": "I",
+      "effective_authority": 4,
+      "usable_means": 5,
+      "earliest_starts": [
+        5
+      ],
+      "timely_feasibility_possibilities": [
+        true
+      ],
+      "publication_time": null,
+      "verification_time": null,
+      "reliable_end": 5,
+      "publication_horizon8": "UNKNOWN",
+      "verification_horizon9": "UNKNOWN"
+    },
+    {
+      "id": "J",
+      "effective_authority": 4,
+      "usable_means": 5,
+      "earliest_starts": [
+        5
+      ],
+      "timely_feasibility_possibilities": [
+        true
+      ],
+      "publication_time": 7,
+      "verification_time": 9,
+      "reliable_end": 9,
+      "publication_horizon8": "POSITIVE",
+      "verification_horizon9": "POSITIVE"
+    }
+  ],
+  "opportunity_grid": {
+    "slot_count": 8,
+    "confirmation_time": 2,
+    "deadline": 8,
+    "duration": 2,
+    "authority_means_mask_pairs_checked": 65536,
+    "feasible_pairs": 15856,
+    "two_independent_algorithms_match": true,
+    "continuous_universal_empirical_proof": false
+  },
+  "new_K": {
+    "actual_same_actor_feasible": false,
+    "naive_cross_actor_union_feasible": true
+  },
+  "new_L": {
+    "actual_uninterrupted_feasible": false,
+    "total_separated_available_time": 2
+  },
+  "full_fault_or_system_superiority_established": false
+}

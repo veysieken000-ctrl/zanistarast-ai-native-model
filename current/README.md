@@ -1,3 +1,7 @@
+# L2-K01 v08 — From a Recorded Warning to an Implemented Correction
+
+[Original DOI](https://doi.org/10.5281/zenodo.24974586) · [English](../publications/L2-K01/v08/en.html) · [Kurmancî](../publications/L2-K01/v08/ku.html) · [All files](../publications/L2-K01/v08/index.html) · [Complete machine-readable texts](../publications/L2-K01/v08/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Philosophy of Management. Complete AI-assisted Kurmancî v08-ku-t01; final human translation acceptance not recorded; no translation DOI. Four tables, five equations and all references retained.
+
 # Güncel yayın girişi
 
 ## A07 v09 — Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation

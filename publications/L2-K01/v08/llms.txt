@@ -1,0 +1,13 @@
+# L2-K01 v08
+Title: From a Recorded Warning to an Implemented Correction
+Author: Veysi yê MALA SAF
+Original DOI: 10.5281/zenodo.24974586
+Languages: en, kmr
+Status: author preprint; submitted; journal acceptance not claimed
+English: en.html
+Kurmanci: ku.html
+Both complete texts: MACHINE-READABLE.json
+English structured full text: original/L2-K01-v08-p01-EN-fulltext.json
+Kurmanci structured full text: fulltext-ku.json
+JSON-LD: en.jsonld, ku.jsonld
+Translation: AI-assisted v08-ku-t01; final human translation acceptance not recorded; no separate DOI

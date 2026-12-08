@@ -1,0 +1,17 @@
+{
+  "schema": "zanistarast.translation.v1",
+  "article_id": "L2-K01",
+  "source_version": "v08",
+  "translation_version": "v08-ku-t01",
+  "language": "kmr",
+  "date": "2026-12-08",
+  "source_doi": "10.5281/zenodo.24974586",
+  "source_record": "https://zenodo.org/records/24974586",
+  "separate_translation_doi": false,
+  "uploaded_to_Zenodo": false,
+  "AI_assisted": true,
+  "assistance": "ChatGPT/Codex",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "scope": "Complete author preprint: all 97 blocks, 22 headings, 66 paragraphs, four tables, five equations and four bibliography entries. Original model code and results remain available as original English source material.",
+  "review_scope": "Source-to-translation structural alignment, numerical/formula/reference checks and editorial review by the same assistant; not independent human translation review."
+}

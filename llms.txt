@@ -1,3 +1,19 @@
+# L2-K01 v08 — From a Recorded Warning to an Implemented Correction
+
+Original DOI: https://doi.org/10.5281/zenodo.24974586
+CC BY 4.0 author preprint; original English and complete separately labelled AI-assisted Kurmanci v08-ku-t01; no separate translation DOI.
+publications/L2-K01/v08/index.html
+publications/L2-K01/v08/en.html
+publications/L2-K01/v08/ku.html
+publications/L2-K01/v08/MACHINE-READABLE.json
+publications/L2-K01/v08/PUBLICATION.json
+publications/L2-K01/v08/original/L2-K01-v08-p01-EN-fulltext.json
+publications/L2-K01/v08/fulltext-ku.json
+publications/L2-K01/v08/en.jsonld
+publications/L2-K01/v08/ku.jsonld
+publications/L2-K01/v08/ku.md
+publications/L2-K01/v08/TRANSLATION.json
+
 # A07 v09 — Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation
 Author: Veysi yê MALA SAF
 Original source DOI: https://doi.org/10.5281/zenodo.24938921

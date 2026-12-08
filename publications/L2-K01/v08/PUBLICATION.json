@@ -1,0 +1,32 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "L2-K01",
+  "version": "v08",
+  "release_version": "v08-p01",
+  "title": "From a Recorded Warning to an Implemented Correction",
+  "title_kmr": "Ji Hişyariyeke Tomarkirî ber bi Rastkirineke Cîbicîkirî ve",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "updated_on": "2026-12-08",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24974586",
+  "original_record": "https://zenodo.org/records/24974586",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "journal_target": "Philosophy of Management",
+  "journal_finally_submitted": true,
+  "journal_accepted": false,
+  "independent_external_peer_review_claimed": false,
+  "translation": "TRANSLATION.json",
+  "machine_readable": "MACHINE-READABLE.json",
+  "scientific_body_changed": false,
+  "original_file_count": 10,
+  "table_count": 4,
+  "numbered_equation_count": 5,
+  "medium": "PREPARED_NOT_YET_ADDED"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-08",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -399,6 +399,24 @@
       "kurmanci_translation": "v09-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
       "machine_readable": "publications/A07/v09/MACHINE-READABLE.json",
       "journal_target": "The Journal of Value Inquiry",
+      "journal_finally_submitted": true,
+      "journal_accepted": false
+    },
+    {
+      "article_id": "L2-K01",
+      "version": "v08",
+      "title": "From a Recorded Warning to an Implemented Correction",
+      "doi": "10.5281/zenodo.24974586",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/L2-K01/v08/PUBLICATION.json",
+      "reading_page": "publications/L2-K01/v08/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v08-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/L2-K01/v08/MACHINE-READABLE.json",
+      "journal_target": "Philosophy of Management",
       "journal_finally_submitted": true,
       "journal_accepted": false
     }
