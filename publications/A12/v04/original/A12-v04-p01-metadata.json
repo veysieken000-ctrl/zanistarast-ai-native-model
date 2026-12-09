@@ -1,0 +1,45 @@
+{
+  "article_id": "A12",
+  "version": "v04",
+  "release_version": "v04-p01",
+  "title": "Emotion Formation and Measurement",
+  "language": "en",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "doi": "10.5281/zenodo.24993821",
+  "record_url": "https://zenodo.org/records/24993821",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "scientific_body_changed": false,
+  "main_pdf": {
+    "source_pages": 16,
+    "public_pages": 17,
+    "all_source_page_text_and_rendered_pixels_equal": true
+  },
+  "materials_pdf": {
+    "source_pages": 3,
+    "public_pages": 4,
+    "all_source_page_text_and_rendered_pixels_equal": true
+  },
+  "table_count": 7,
+  "numbered_equation_count": 7,
+  "reference_count": 9,
+  "source_ref": "e4d0de7c851c5ea15359892ab4a72f085b316316",
+  "source_markdown": {
+    "path": "pacs-s02/A12-PACS-s02-Manuscript-Anonymized.md",
+    "bytes": 63360,
+    "git_blob": "a833f67aef3a8924a2cc31ff5cd25bf4a7f15d50",
+    "sha256": "352e16a321f33826f010bf6c760647287b239b0e9db632c27b4d108729b724e5",
+    "md5": "d52c1816302c729b124ee2b7dcbe0959"
+  },
+  "source_pdf": {
+    "path": "pacs-s02/A12-PACS-s02-Manuscript-Anonymized.pdf",
+    "bytes": 324933,
+    "git_blob": "73a89899b9338afa4054ab95b2e6bc4e9f2a6f6c",
+    "sha256": "7b54c2860fe386a45a94e63f84d497f0770686116071b3e8d18dac3e06a0dff7",
+    "md5": "544de23df99b2d20842ec14beb1701e6"
+  },
+  "no_translation_in_Zenodo": true,
+  "no_journal_portal_PDF_or_private_records_in_package": true,
+  "AI_assistance": "Original English author preprint, A12 v04-p01. Submitted to Phenomenology and the Cognitive Sciences. Journal acceptance and completed independent external peer review are not claimed. Veysi yê MALA SAF is the sole human author and takes responsibility for the final manuscript. The author is the founder of the Zanistarast framework examined here. No external funding is declared. The analysis reports no new participant, clinical or field dataset. Synthetic countermodels are not observations. The original detailed AI disclosures are preserved. OpenAI ChatGPT/Codex assisted conceptual organisation, drafting, translation, source comparison, formalisation, constructed examples, code and internal checks; these are neither AI authorship nor independent external peer review. Exact historical model builds were not consistently recorded. Public release formatting, metadata, accessible HTML/MathML and the public cover were prepared with Codex on 9 December 2026. This Zenodo package contains original-language author materials only. Separately labelled Kurmancî translations elsewhere cite the original DOI and receive no translation DOI. The author's own material is licensed under CC BY 4.0; cited third-party works retain their own rights.",
+  "no_new_participant_data": true
+}

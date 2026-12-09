@@ -1,0 +1,18 @@
+{
+  "schema": "zanistarast.machine-readable.v1",
+  "article_id": "A12",
+  "original_doi": "10.5281/zenodo.24993821",
+  "original_fulltext": "original/A12-v04-p01-fulltext.json",
+  "original_jsonld": "original/A12-v04-p01-article.jsonld",
+  "original_markdown": "original/A12-v04-p01-manuscript.md",
+  "english_reading_page": "en.html",
+  "kurmanci_reading_page": "ku.html",
+  "kurmanci_fulltext": "fulltext-ku.json",
+  "kurmanci_jsonld": "ku.jsonld",
+  "kurmanci_markdown": "A12-v04-ku-t01-manuscript.md",
+  "original_research_materials": "research-materials-en.html",
+  "kurmanci_research_materials": "research-materials-ku.html",
+  "translation_record": "TRANSLATION.json",
+  "equation_format": "native MathML with exact source LaTeX annotations",
+  "training_or_adoption_claimed": false
+}

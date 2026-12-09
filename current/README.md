@@ -1,3 +1,7 @@
+# A12 v04 — Emotion Formation and Measurement
+
+[Original DOI](https://doi.org/10.5281/zenodo.24993821) · [English](../publications/A12/v04/en.html) · [Kurmancî](../publications/A12/v04/ku.html) · [All files](../publications/A12/v04/index.html) · [Machine-readable complete texts](../publications/A12/v04/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Phenomenology and the Cognitive Sciences. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance not recorded; no translation DOI. All sections, seven tables, seven equations, nine references and both accessible supplements are available. Journal acceptance and independent external peer review are not claimed.
+
 # L2-K01 v08 — From a Recorded Warning to an Implemented Correction
 
 [Original DOI](https://doi.org/10.5281/zenodo.24974586) · [English](../publications/L2-K01/v08/en.html) · [Kurmancî](../publications/L2-K01/v08/ku.html) · [All files](../publications/L2-K01/v08/index.html) · [Complete machine-readable texts](../publications/L2-K01/v08/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Philosophy of Management. Complete AI-assisted Kurmancî v08-ku-t01; final human translation acceptance not recorded; no translation DOI. Four tables, five equations and all references retained.
@@ -59,5 +63,6 @@ Erkenntnis’e gönderildi; dergi kararı bekleniyor.
 Kurmancî çeviri AI yardımıyla üretildi; son insan kabulü kaydedilmedi.
 Diğer makaleler kendi gönderim sıralarında izlenir.
 [Tarihsel arşiv](../archive/2026-11-28/README.md) · [Güncel makine kaydı](../CURRENT.json).
+
 
 

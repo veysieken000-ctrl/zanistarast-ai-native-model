@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -25,7 +25,8 @@
       "A25",
       "Y03-SEVGI-01",
       "A03",
-      "A07"
+      "A07",
+      "A12"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -149,7 +150,20 @@
     "publications/A07/v09/en.jsonld",
     "publications/A07/v09/ku.jsonld",
     "publications/A07/v09/fulltext-ku.json",
-    "publications/A07/v09/TRANSLATION.json"
+    "publications/A07/v09/TRANSLATION.json",
+    "publications/A12/v04/README.md",
+    "publications/A12/v04/index.html",
+    "publications/A12/v04/PUBLICATION.json",
+    "publications/A12/v04/MACHINE-READABLE.json",
+    "publications/A12/v04/en.html",
+    "publications/A12/v04/ku.html",
+    "publications/A12/v04/original/A12-v04-p01-fulltext.json",
+    "publications/A12/v04/original/A12-v04-p01-article.jsonld",
+    "publications/A12/v04/fulltext-ku.json",
+    "publications/A12/v04/ku.jsonld",
+    "publications/A12/v04/TRANSLATION.json",
+    "publications/A12/v04/research-materials-en.html",
+    "publications/A12/v04/research-materials-ku.html"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -417,6 +431,24 @@
       "kurmanci_translation": "v08-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
       "machine_readable": "publications/L2-K01/v08/MACHINE-READABLE.json",
       "journal_target": "Philosophy of Management",
+      "journal_finally_submitted": true,
+      "journal_accepted": false
+    },
+    {
+      "article_id": "A12",
+      "version": "v04",
+      "title": "Emotion Formation and Measurement",
+      "doi": "10.5281/zenodo.24993821",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/A12/v04/PUBLICATION.json",
+      "reading_page": "publications/A12/v04/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v04-ku-t01; AI-assisted complete translation; final human translation acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/A12/v04/MACHINE-READABLE.json",
+      "journal_target": "Phenomenology and the Cognitive Sciences",
       "journal_finally_submitted": true,
       "journal_accepted": false
     }

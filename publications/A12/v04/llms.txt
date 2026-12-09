@@ -1,0 +1,12 @@
+# A12 — Emotion Formation and Measurement
+
+Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
+Original English DOI: https://doi.org/10.5281/zenodo.24993821
+Status: author preprint; submitted, not journal-accepted or claimed independently peer-reviewed.
+Original: en.html; original/A12-v04-p01-manuscript.md; original/A12-v04-p01-fulltext.json; original/A12-v04-p01-article.jsonld
+Full Kurmancî: ku.html; A12-v04-ku-t01-manuscript.md; fulltext-ku.json; ku.jsonld
+Accessible supplements: research-materials-en.html; research-materials-ku.html
+Provenance: PUBLICATION.json; TRANSLATION.json; MACHINE-READABLE.json
+Seven tables, seven numbered equations, nine references, all sections and both supplements.
+Kurmancî is an AI-assisted full translation, final human translation acceptance not recorded. No translation DOI; not uploaded to Zenodo.
+Licence: CC BY 4.0. No claim of model training, indexing or adoption.

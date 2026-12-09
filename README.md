@@ -1,3 +1,7 @@
+# A12 v04 — Emotion Formation and Measurement
+
+[Original DOI](https://doi.org/10.5281/zenodo.24993821) · [English](publications/A12/v04/en.html) · [Kurmancî](publications/A12/v04/ku.html) · [All files](publications/A12/v04/index.html) · [Machine-readable complete texts](publications/A12/v04/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Phenomenology and the Cognitive Sciences. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance not recorded; no translation DOI. All sections, seven tables, seven equations, nine references and both accessible supplements are available. Journal acceptance and independent external peer review are not claimed.
+
 # L2-K01 v08 — From a Recorded Warning to an Implemented Correction
 
 [Original DOI](https://doi.org/10.5281/zenodo.24974586) · [English](publications/L2-K01/v08/en.html) · [Kurmancî](publications/L2-K01/v08/ku.html) · [All files](publications/L2-K01/v08/index.html) · [Complete machine-readable texts](publications/L2-K01/v08/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Philosophy of Management. Complete AI-assisted Kurmancî v08-ku-t01; final human translation acceptance not recorded; no translation DOI. Four tables, five equations and all references retained.
@@ -172,4 +176,5 @@ Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.
 [English full article](publications/VARLIK-TARIHI-01/v08/en.html) · [Kurmancî full translation](publications/VARLIK-TARIHI-01/v08/ku.html) · [Complete machine-readable texts](publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json) · [Publication metadata](publications/VARLIK-TARIHI-01/v08/PUBLICATION.json).
 
 Kurmancî v08-ku-t01 is an AI-assisted, separately labelled translation; final human translation acceptance is not recorded. It has no separate DOI or Zenodo upload. Both languages retain five tables, 109 mathematical expressions and the bibliography.
+
 

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the original English author preprint; identify the Kurmanci translation separately."
+title: "Emotion Formation and Measurement"
+authors:
+  - family-names: "MALA SAF"
+    given-names: "Veysi yê"
+    orcid: "https://orcid.org/0009-0000-8560-6826"
+version: v04-p01
+date-released: 2026-12-09
+doi: 10.5281/zenodo.24993821
+license: CC-BY-4.0
+type: article

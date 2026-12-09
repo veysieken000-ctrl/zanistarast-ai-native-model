@@ -1,0 +1,33 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "A12",
+  "version": "v04",
+  "release_version": "v04-p01",
+  "title": "Emotion Formation and Measurement",
+  "title_kmr": "Pêkhatin û Pîvandina Hestan",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "updated_on": "2026-12-09",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.24993821",
+  "original_record": "https://zenodo.org/records/24993821",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "journal_target": "Phenomenology and the Cognitive Sciences",
+  "journal_finally_submitted": true,
+  "journal_accepted": false,
+  "independent_external_peer_review_claimed": false,
+  "translation": "TRANSLATION.json",
+  "machine_readable": "MACHINE-READABLE.json",
+  "scientific_body_changed": false,
+  "original_file_count": 10,
+  "table_count": 7,
+  "numbered_equation_count": 7,
+  "reference_count": 9,
+  "medium": "NOT_IN_THIS_TASK"
+}
