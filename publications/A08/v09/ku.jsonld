@@ -15,7 +15,13 @@
   "translationOfWork": {
     "@type": "ScholarlyArticle",
     "name": "Intention, Action, Outcome and Responsibility",
-    "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A08/v09/en.html"
+    "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A08/v09/en.html",
+    "@id": "https://doi.org/10.5281/zenodo.25026879",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.5281/zenodo.25026879"
+    }
   },
   "translationStatus": "AI-assisted; independent human translation review not recorded"
 }

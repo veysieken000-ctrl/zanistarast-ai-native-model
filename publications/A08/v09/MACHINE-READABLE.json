@@ -7,5 +7,7 @@
     "en.html",
     "ku.html"
   ],
-  "translations_have_no_separate_doi": true
+  "translations_have_no_separate_doi": true,
+  "original_doi": "10.5281/zenodo.25026879",
+  "original_record_url": "https://zenodo.org/records/25026879"
 }

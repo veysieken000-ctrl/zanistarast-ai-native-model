@@ -2,7 +2,7 @@
 
 Niyet, Kirin, Encam û Berpirsiyarî
 
-[English](publications/A08/v09/en.html) · [Kurmancî](publications/A08/v09/ku.html) · [Complete files](publications/A08/v09/index.html) · [Machine-readable full texts](publications/A08/v09/MACHINE-READABLE.json). CC BY 4.0 author preprint by Veysi yê MALA SAF. Original DOI pending. Three tables, five numbered equations and all five references are retained. The complete Kurmancî translation v09-ku-t01 is AI-assisted; independent human translation review is not recorded. No separate translation DOI.
+[English](publications/A08/v09/en.html) · [Kurmancî](publications/A08/v09/ku.html) · [Complete files](publications/A08/v09/index.html) · [Machine-readable full texts](publications/A08/v09/MACHINE-READABLE.json). CC BY 4.0 author preprint by Veysi yê MALA SAF. [Original DOI](https://doi.org/10.5281/zenodo.25026879). Three tables, five numbered equations and all five references are retained. The complete Kurmancî translation v09-ku-t01 is AI-assisted; independent human translation review is not recorded. No separate translation DOI.
 
 # A12 v04 — Emotion Formation and Measurement
 

@@ -2,7 +2,7 @@
 
 **Veysi yê MALA SAF**
 
-Wergera temam a bi alîkariya ChatGPT/Codex, v09-ku-t01. Çavkanî metna Îngilîzî ya v09 ye. Nirxandina mirovî ya serbixwe ya wergerê nehatiye tomar kirin. Werger ne lêkolîneke nû ye û DOI-yeke cuda nagire. Original DOI not yet assigned; no translation DOI. CC BY 4.0.
+Wergera temam a bi alîkariya ChatGPT/Codex, v09-ku-t01. Çavkanî metna Îngilîzî ya v09 ye. Nirxandina mirovî ya serbixwe ya wergerê nehatiye tomar kirin. Werger ne lêkolîneke nû ye û DOI-yeke cuda nagire. Original DOI: https://doi.org/10.5281/zenodo.25026879; no separate translation DOI. CC BY 4.0.
 
 ## Kurte
 

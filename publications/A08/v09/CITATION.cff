@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Cite the original author preprint; the Kurmanci text is a separately labelled translation."
 title: "Intention, Action, Outcome and Responsibility"
 version: "v09-p01"
+doi: "10.5281/zenodo.25026879"
 authors:
   - family-names: "yê MALA SAF"
     given-names: "Veysi"
@@ -15,4 +16,5 @@ preferred-citation:
       given-names: "Veysi"
       orcid: "https://orcid.org/0009-0000-8560-6826"
   year: 2026
-  url: "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A08/v09/en.html"
+  doi: "10.5281/zenodo.25026879"
+  url: "https://zenodo.org/records/25026879"

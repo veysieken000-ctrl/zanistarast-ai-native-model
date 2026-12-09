@@ -4,7 +4,7 @@
 
 Niyet, Kirin, Encam û Berpirsiyarî
 
-Original DOI not yet assigned; no translation DOI
+Original DOI: https://doi.org/10.5281/zenodo.25026879; no separate translation DOI
 
 CC BY 4.0
 

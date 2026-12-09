@@ -381,8 +381,8 @@
       "version": "v09",
       "title": "Intention, Action, Outcome and Responsibility",
       "title_ku": "Niyet, Kirin, Encam û Berpirsiyarî",
-      "doi": null,
-      "doi_state": "PENDING",
+      "doi": "10.5281/zenodo.25026879",
+      "doi_state": "PUBLISHED",
       "status": "AUTHOR_PREPRINT",
       "record": "publications/A08/v09/PUBLICATION.json",
       "reading_page": "publications/A08/v09/index.html",
@@ -394,7 +394,8 @@
       "machine_readable": "publications/A08/v09/MACHINE-READABLE.json",
       "original": "publications/A08/v09/en.html",
       "kurmanci": "publications/A08/v09/ku.html",
-      "licence": "https://creativecommons.org/licenses/by/4.0/"
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "zenodo_url": "https://zenodo.org/records/25026879"
     }
   ]
 }

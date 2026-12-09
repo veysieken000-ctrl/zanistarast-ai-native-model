@@ -7,7 +7,7 @@
   "version": "v09",
   "original_release_version": "v09-p01",
   "translation_version": "v09-ku-t01",
-  "original_doi": null,
+  "original_doi": "10.5281/zenodo.25026879",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "state": "PUBLIC_AUTHOR_PREPRINT_RELEASE",
   "languages": [
@@ -19,5 +19,7 @@
   "fulltext_en": "original/A08-v09-p01-fulltext.json",
   "fulltext_ku": "fulltext-ku.json",
   "source_body_sha256": "92f25f15b9ceb2f55e1d3242b80ddf93cc375eb480383e9260f65c50e640b4da",
-  "public_submission_destination_disclosed": false
+  "public_submission_destination_disclosed": false,
+  "original_record_url": "https://zenodo.org/records/25026879",
+  "doi_scope": "ORIGINAL_ONLY"
 }
