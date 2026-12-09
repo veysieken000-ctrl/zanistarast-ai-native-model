@@ -1,7 +1,7 @@
 # Materyalên lêkolînê
 ## Dubarekirina rewşên dabeşkirina Mabûn ên bi şert
 
-**Veysi yê MALA SAF — A25 v04-ku-t01. CC BY 4.0.**
+**Veysi yê MALA SAF — A25 v04-ku-t01. CC BY 4.0.** DOI ya metna resen (v04-p01): [10.5281/zenodo.25025838](https://doi.org/10.5281/zenodo.25025838).
 
 Hemû mînak sentetîk in. Ew têkiliyên bi şert ên hesabgirî, dabeşkirin, guncaniya fizîkî, dem û destûrê lêdikolin. Ne çavdêriyên ji nifûsekê ne û ne jî pêşbîniya serkeftina saziyê ne.
 

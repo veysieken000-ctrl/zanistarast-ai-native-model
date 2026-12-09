@@ -3,8 +3,8 @@
   "article_id": "A25",
   "source_version": "v04-p01",
   "translation_version": "v04-ku-t01",
-  "source_sha256": "a55fb3bbfc41b73c91c9d4c1828c773c8b39f89668ac3550345d4b007569e513",
-  "translation_sha256": "12f7cd511dad634caaa6de03b8ef38a95777e8c811162612e297419a7baf8645",
+  "source_sha256": "d9286531cb8be0d0b59e0f8576c377abfb8ffb331a8db1c76c8ea80d119aacc8",
+  "translation_sha256": "7f39f962840f16c1d3224314e7bc6b5d51ba7c897c5baebc319be30734cef07d",
   "complete_article_and_supplement": true,
   "heading_count": 28,
   "tables": 6,
@@ -364,5 +364,8 @@
       "kmr": "5. Sînor û bikaranîna berpirsiyar",
       "blocks": 3
     }
-  ]
+  ],
+  "source_doi": "10.5281/zenodo.25025838",
+  "translation_doi": null,
+  "doi_metadata_updated_on": "2026-12-10"
 }

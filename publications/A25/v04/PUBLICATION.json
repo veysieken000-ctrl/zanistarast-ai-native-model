@@ -9,10 +9,10 @@
     "name": "Veysi yê MALA SAF",
     "orcid": "https://orcid.org/0009-0000-8560-6826"
   },
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "status": "AUTHOR_PREPRINT",
-  "doi": null,
-  "doi_status": "NO_NEW_V04_DOI_CLAIMED",
+  "doi": "10.5281/zenodo.25025838",
+  "doi_status": "PUBLISHED_V04_ORIGINAL_PREPRINT",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "languages": [
     "en",
@@ -27,5 +27,7 @@
   "supersedes_showcase_version": "v03",
   "previous_version_archive": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/archive/2026-12-09/A25-v03/",
   "independent_external_validation_claimed": false,
-  "public_submission_destination_disclosed": false
+  "public_submission_destination_disclosed": false,
+  "doi_url": "https://doi.org/10.5281/zenodo.25025838",
+  "source_record": "https://zenodo.org/records/25025838"
 }

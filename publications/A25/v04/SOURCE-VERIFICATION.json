@@ -12,15 +12,23 @@
   "all_table_numeric_tokens_preserved": true,
   "full_sections_and_supplements_present": true,
   "independent_external_review_claimed": false,
-  "new_DOI_claimed": false,
   "submission_destination_or_private_contact_included": false,
-  "English_markdown_sha256": "a55fb3bbfc41b73c91c9d4c1828c773c8b39f89668ac3550345d4b007569e513",
-  "Kurmanci_markdown_sha256": "12f7cd511dad634caaa6de03b8ef38a95777e8c811162612e297419a7baf8645",
+  "English_markdown_sha256": "d9286531cb8be0d0b59e0f8576c377abfb8ffb331a8db1c76c8ea80d119aacc8",
+  "Kurmanci_markdown_sha256": "7f39f962840f16c1d3224314e7bc6b5d51ba7c897c5baebc319be30734cef07d",
   "code_sha256": "89b74673fafad286612ef81a92eb5dd594b1df9b3d1ff0ec8cd77ef179871782",
   "synthetic_output_sha256": {
     "synthetic-results.json": "8c04c8665c644257416957056af2780c0011def6a56461c254d2126ce457449b",
     "synthetic-ledger.csv": "d229f1d45fe410af5e3003ee642800b6ae45a9b215fe7edfb060b4b16ec65f62",
     "income-sensitivity.json": "b9b55121b7b5bbcff22917e547f68b26ae322caf60a05b837e36abb98195ddfb",
     "space-time-results.json": "a55a9bab708ba6999a9efa9bdb0dc179117acb534046ec32388ea4bcb33f11ba"
-  }
+  },
+  "source_doi": "10.5281/zenodo.25025838",
+  "source_DOI_publication_status": "PUBLISHED",
+  "new_DOI_created_in_this_update": false,
+  "metadata_updated_on": "2026-12-10",
+  "before_DOI_citation_sha256": {
+    "en.md": "a55fb3bbfc41b73c91c9d4c1828c773c8b39f89668ac3550345d4b007569e513",
+    "ku.md": "12f7cd511dad634caaa6de03b8ef38a95777e8c811162612e297419a7baf8645"
+  },
+  "change_scope": "Citation metadata only; scientific body, tables, numbered equations and numerical files unchanged."
 }

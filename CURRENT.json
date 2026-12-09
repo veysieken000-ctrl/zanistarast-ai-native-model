@@ -351,8 +351,8 @@
       "article_id": "A25",
       "version": "v04",
       "title": "The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity",
-      "doi": null,
-      "doi_status": "NO_NEW_V04_DOI_CLAIMED",
+      "doi": "10.5281/zenodo.25025838",
+      "doi_status": "PUBLISHED_V04_ORIGINAL_PREPRINT",
       "status": "AUTHOR_PREPRINT",
       "record": "publications/A25/v04/PUBLICATION.json",
       "reading_page": "publications/A25/v04/index.html",
@@ -363,7 +363,9 @@
       "kurmanci_translation": "v04-ku-t01; complete AI-assisted translation; final human translation acceptance not recorded; no separate DOI",
       "machine_readable": "publications/A25/v04/MACHINE-READABLE.json",
       "supersedes_showcase_version": "v03",
-      "release_authorization": "Author-directed replacement on 2026-12-09"
+      "release_authorization": "Author-directed replacement on 2026-12-09",
+      "doi_url": "https://doi.org/10.5281/zenodo.25025838",
+      "source_record": "https://zenodo.org/records/25025838"
     },
     {
       "article_id": "Y03-SEVGI-01",

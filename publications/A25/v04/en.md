@@ -5,7 +5,7 @@
 
 ORCID: https://orcid.org/0009-0000-8560-6826
 
-**v04-p01 — 9 December 2026. Author preprint. CC BY 4.0.**
+**v04-p01 — 9 December 2026. Author preprint. CC BY 4.0.** Original preprint DOI: [10.5281/zenodo.25025838](https://doi.org/10.5281/zenodo.25025838).
 
 
 ## Abstract

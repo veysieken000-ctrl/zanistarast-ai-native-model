@@ -1,7 +1,7 @@
 # Research materials
 ## Reproducing the conditional Mabûn allocation cases
 
-**Veysi yê MALA SAF — A25 v04-p01. CC BY 4.0.**
+**Veysi yê MALA SAF — A25 v04-p01. CC BY 4.0.** Original preprint DOI: [10.5281/zenodo.25025838](https://doi.org/10.5281/zenodo.25025838).
 
 All examples are synthetic. They examine conditional accounting, allocation, physical suitability, timing, and authorization relationships. They are not observations from a population or a prediction of institutional success.
 

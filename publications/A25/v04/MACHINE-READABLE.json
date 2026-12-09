@@ -7,7 +7,7 @@
     "orcid": "https://orcid.org/0009-0000-8560-6826"
   },
   "canonical_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/",
-  "doi": null,
+  "doi": "10.5281/zenodo.25025838",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "languages": {
     "en": {
@@ -33,7 +33,8 @@
       "supplement_json": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/research-materials-ku.json",
       "AI_assisted": true,
       "final_human_translation_acceptance": "NOT_RECORDED",
-      "separate_doi": null
+      "separate_doi": null,
+      "source_doi": "10.5281/zenodo.25025838"
     }
   },
   "HTML_tables_per_language": 6,
@@ -46,5 +47,7 @@
     "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/income-sensitivity.json",
     "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/space-time-results.json"
   ],
-  "automatic_AI_training_or_adoption_claimed": false
+  "automatic_AI_training_or_adoption_claimed": false,
+  "doi_url": "https://doi.org/10.5281/zenodo.25025838",
+  "source_record": "https://zenodo.org/records/25025838"
 }

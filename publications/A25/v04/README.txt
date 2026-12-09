@@ -8,6 +8,6 @@ This author-directed revision replaces v03 as the active showcase text. It organ
 
 Both complete texts retain six tables and ten numbered equation blocks. The English Word document contains eleven native mathematical objects. The full methods supplement, Python implementation and synthetic result files are included.
 
-The complete Kurmancî translation v04-ku-t01 is AI-assisted; final independent human translation acceptance is not recorded. It has no separate DOI and is not uploaded to Zenodo. No newly registered v04 DOI is claimed. The publication is an author preprint with conditional mathematics and synthetic calculations, without a claim of independent external validation.
+The complete Kurmancî translation v04-ku-t01 is AI-assisted; final independent human translation acceptance is not recorded. It has no separate DOI and is not uploaded to Zenodo. The original English v04-p01 preprint is published at https://doi.org/10.5281/zenodo.25025838. The translation cites this source DOI. The publication is an author preprint with conditional mathematics and synthetic calculations, without a claim of independent external validation.
 
 [Read on the website](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/) · [Research materials](research-materials-en.html) · [Materyalên lêkolînê](research-materials-ku.html).

@@ -5,7 +5,7 @@
 
 ORCID: https://orcid.org/0009-0000-8560-6826
 
-**v04-ku-t01 — 9 Kanûna Pêşîn 2026. Wergera tam a preprinta nivîskar v04-p01. CC BY 4.0.** Werger bi alîkariya ChatGPT/Codex hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehatiye tomarkirin. Werger DOI ya cûda nagire.
+**v04-ku-t01 — 9 Kanûna Pêşîn 2026. Wergera tam a preprinta nivîskar v04-p01. CC BY 4.0.** Werger bi alîkariya ChatGPT/Codex hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehatiye tomarkirin. Werger DOI ya cûda nagire. DOI ya metna resen (v04-p01): [10.5281/zenodo.25025838](https://doi.org/10.5281/zenodo.25025838).
 
 ## Kurte
 

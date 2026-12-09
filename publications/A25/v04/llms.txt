@@ -9,3 +9,6 @@ https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25
 https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.jsonld
 https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.jsonld
 https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/model.py
+
+Original English v04-p01 DOI: https://doi.org/10.5281/zenodo.25025838
+Kurmancî translation: cites the original v04 DOI; no separate DOI.
