@@ -1,0 +1,17 @@
+{
+  "article_id": "A25",
+  "version": "v04-ku-t01",
+  "language": "kmr",
+  "title": "Modela Aborî ya Mabûn: Dem, Cih, Pêşketina Sazî û Parastina Şiyana Kesane",
+  "source_version": "v04-p01",
+  "source_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.html",
+  "source_doi": null,
+  "translation_doi": null,
+  "Zenodo_translation_uploaded": false,
+  "AI_assisted": true,
+  "tool": "OpenAI ChatGPT/Codex",
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "complete": true,
+  "supplement_complete": true,
+  "alignment": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/TRANSLATION-ALIGNMENT.json"
+}

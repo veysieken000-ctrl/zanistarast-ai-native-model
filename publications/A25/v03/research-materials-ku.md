@@ -1,65 +1,51 @@
-# Materyalên lêkolînê û ravekirinên tabloyan ên gihîştinbar
+# Materyalên lêkolînê
+## Dubarekirina rewşên dabeşkirina Mabûn ên bi şert
 
-**Veysi yê MALA SAF** | Lêkolînerê serbixwe, Amed, Tirkiye | ORCID: https://orcid.org/0009-0000-8560-6826
+**Veysi yê MALA SAF — A25 v04-ku-t01. CC BY 4.0.**
 
-**Wergera pêveka preprinta nivîskar, A25 v03-ku-t01, 2026-12-06. Lîsans: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). DOI ya çavkaniya îngilîzî: https://doi.org/10.5281/zenodo.24898844.** Ev wergera tam a ravekirinên tabloyan û daxuyaniyên qada lêkolînê ye; tu çavdêriya nû an encama modelê lê zêde nake. Bi alîkariya OpenAI ChatGPT/Codex hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehatiye tomarkirin. Werger DOI ya cûda nagire û li Zenodo nayê barkirin.
+Hemû mînak sentetîk in. Ew têkiliyên bi şert ên hesabgirî, dabeşkirin, guncaniya fizîkî, dem û destûrê lêdikolin. Ne çavdêriyên ji nifûsekê ne û ne jî pêşbîniya serkeftina saziyê ne.
 
-Makale: Modela Aborî ya Mabûn: Hewcedarî, Tevkarî û Gerîn
+## 1. Çavkanî û xebitandin
 
-Kovara armanc: The American Journal of Economics and Sociology
+Model.py ya pêvekirî pêkanîna Python a xebitandinbar e. Wê di peldankeke vala ya kar de tomar bikin û python3 model.py bixebitînin. Hawîrdora tomarkirî Python 3.12.16, NumPy 2.3.5 û SciPy 1.17.0 e. Optimîzasyon scipy.optimize.linprog bi HiGHS bi kar tîne.
 
-Piştgiriya vekolîna anonîm. Tomarên li jêr heman naveroka tabloyan di rêza xwendineke xêzikî de dubare dikin; ew tu çavdêriya nû an encama modelê pêşkêş nakin.
+Çavkanî synthetic-results.json, synthetic-ledger.csv, income-sensitivity.json, space-time-results.json û parçeyên tabloyan li wê peldankê dinivîse. Her çar pelên hejmarî yên pêşkêşkirî di hawîrdora tomarkirî de bayt bi bayt dîsa hatin hilberandin.
 
-## AI û qada lêkolînê
+Prosedura dabeşkirinê çar bernameyên xêzî yên li pey hev bi kar tîne: rêjeya herî kêm a pêkanînê herî mezin bike; li wê rêjeyê pêkanîna rêjeyî ya giştî herî mezin bike; li wê astê lêçûna xizmetê herî kêm bike; û alîkariyên fona hevpar herî kêm bike. Balansên meclîsan û fona hevpar ji serdemekê bo ya din tên veguhestin. Nepêkaniya dayîna sabît senaryoyê disekinîne û wekî dabînkirina serkeftî ya bê xizmet nayê nirxandin.
 
-Nîşeya alîkariya AI. OpenAI ChatGPT/Codex (gihîştina berheman: https://chatgpt.com/ û https://openai.com/codex/) di dema amadekirin û vekolîna makaleyê heta 28 Mijdara 2026 de di rêxistina têgehan, nivîsandina pêşnivîsê, wergerandin, berawirdkirina çavkaniyan, formalîzasyon, avakirina mînakên dijber û kontrolên hundirîn ên formel û edîtorî de alîkar bûye. Nasnameyên tam ên modelên dîrokî bi rêkûpêk nehatine tomarkirin. Amûr nivîskar nînin û kontrolên wan hakemtiya derveyî ya serbixwe nînin. Hesabdayîna dawî ya mirovî berpirsiyariyeke cûda ya nivîskar dimîne.
+## 2. Ketinên bingehîn
 
-Nîşeya materyalên lêkolînê. Makale argumanên xwe yên têgehî, mînakên avakirî û berawirdên weşandî yên ku jê têne referansdan diyar dike. Ji bo vê amadekariyê daneyeke nû ya beşdaran, klînîkî, qadê an sazîyan nehatiye berhevkirin. Tomara lêkolînê ya pê re parçe çavkaniyan, têketinên avakirî, kodê heyî li ku hebe, û qada û guhertoyên kontrolên berê diparêze. Ravekirinên tabloyan ên gihîştinbar ên cûda heman naveroka tabloyan di şêweyeke metnê ya rêzkirî de pêşkêş dikin.
+**Tablo S1. Çar hesabên sentetîk ên xizmetê**
 
-## Tablo 1
+| Ketin | Perwerdehî | Tenduristî | Plansazî | Xwarin |
+|---|---:|---:|---:|---:|
+| Yekîneyên hewcedariyê | 20 | 20 | 20 | 20 |
+| Dahata dabeşkirinbar | 120 | 90 | 70 | 110 |
+| Lêçûna sabît a xizmetê | 60 | 45 | 35 | 50 |
+| Lêçûna guherbar a yekîneyê | 2 | 2 | 1.5 | 2 |
+| Rezerva destpêkê ya meclîsê | 10 | 10 | 10 | 10 |
+| Beşa fona hevpar | 10% | 10% | 10% | 10% |
 
-3 stûn; 4 rêzên daneyan. Sernavên stûnan: Sazî; Erka sereke; Têkiliya ku diyarkirina cûda dixwaze.
+Şeş serdem tên plan kirin. Rezerva destpêkê ya fona hevpar 20 ye. Dabînkirina tam di her serdemê de 340 lêçûn dike, li hember dahata bingehîn 390. Meblagên pereyî yekîneyên hesabgiriyê yên xeyalî bi hêza kirînê ya sabît in; xizmet yekîneyên dabeşkirinbar in. Ev çar hesab qadên xizmetê ne, ne çar meclîsên sereke yên zêde ne.
 
-Rêz 1: Sazî: Weqif; Erka sereke: Piştgiriya domdar û malên ji bo armancekê hatine veqetandin; Têkiliya ku diyarkirina cûda dixwaze: Sûdwergir, armanc, mal û erkên lênêrînê
+## 3. Tomarên senaryo û encaman
 
-Rêz 2: Sazî: Holdînga komê; Erka sereke: Xwedîtî, beşdariya hilberîner û pêşketina koma têkildar; Têkiliya ku diyarkirina cûda dixwaze: Nûnertî û mafên dahatê yên komê
+Heft rewşên budçeyê rewşa bingehîn; windahiya 80% a dahata perwerdehiyê di serdema 3 de; windahiyên berdewam ên 50% û 60% ên hemû dahatan; pakêta perwerdehiyê ya herêmî ya neguncan; hînkirina gerok a guncan bi lêçûna yekîneyê 3; û pakêteke guncan a bê kapasîteya mamostetiyê lêdikolin.
 
-Rêz 3: Sazî: Holdînga meclîsê; Erka sereke: Hilberandina çavkaniyan ji bo xizmet, personel, lênêrîn û binesaziyê; Têkiliya ku diyarkirina cûda dixwaze: Erkên xizmetê û hesabên xebitandinê
+Synthetic-ledger.csv di her serdema pêkan de rêzek ji bo her meclîsê û dema senaryo disekine tomareke eşkere ya têkçûnê digire nav xwe. Synthetic-results.json ketin, encamên çareserker, balans û kontrolên hundirîn diparêze. Income-sensitivity.json 17 pirkerên dahatê ji 0.4 heta 1.2, bi her du sînoran re, digire nav xwe. Space-time-results.json neh rewşên du cih/du dîrokan an destûrê digire nav xwe ku bi hejmartina cuda hatine kontrolkirin.
 
-Rêz 4: Sazî: Pargîdaniya taybet; Erka sereke: Hilberîn û destpêşxeriya serbixwe û berpirsiyar; Têkiliya ku diyarkirina cûda dixwaze: Qada biryardanê, maf û bandorên civakî
+Çar berawirdên sereke yên cihê budçeyan sînorker nakin. Ew veguhestina di heman serdemê de, rêwîtiya yek serdemî, nebûna rêya girêdanê û zêdekirina yek yekîneya herêmî di dîroka yekem de cuda dikin. Rewşên destûrê şertên dayî yên xwedîtî, Ahlak û Hukmê wekî ketinên modelê lêdikolin.
 
-## Tablo 2
+## 4. Kontrol çi diyar dikin
 
-4 stûn; 3 rêzên daneyan. Sernavên stûnan: Rêza dahatê; Rêza xerçê; B₀*; Şîrove.
+Çavkanî 1,024 rewşên biçûk ên pêkaniya pereyî ya du meclîsan, 60 rewşên rezervê di kêmasiya sabît de, hesabgirî û sînorên kapasîteyê yên senaryoyan û neh rewşên dabeşkirinê yên bi hejmartina cuda hatine vekolîn kontrol dike.
 
-Rêz 1: Rêza dahatê: (100, 70); Rêza xerçê: (90, 90); B₀*: 10; Şîrove: Zêdehiya serdema yekem bi tenê nikare kêmasiya serdema duyem dagire
+Ev kontrolên matematîkî û nermalavê yên hundirîn in. Ne hakemtiya derveyî ne û ne jî verastkirina ezmûnî ya qaîdeyên xwedîtî an meclîsan ên pêşniyarkirî ne. Hejmartina cuda ya di heman pêvajoya lêkolînê de hebûna zanayekî duyemîn ê serbixwe îspat nake.
 
-Rêz 2: Rêza dahatê: (70, 110); Rêza xerçê: (90, 90); B₀*: 20; Şîrove: Gişt wekhev in, lê dayîna yekem rezervê dixwaze
+## 5. Sînor û bikaranîna berpirsiyar
 
-Rêz 3: Rêza dahatê: (100, 100); Rêza xerçê: (90, 90); B₀*: 0; Şîrove: Ji bo dayînên texmînkirî tu kêmasî çênabe
+Dabeşkirinên karsaziyan ketinên sentetîk ên ji derveyî modelê hatine diyarkirin in. Dahata hilberîner, biha, stokên ekolojîk û tevgera mirovan nayên texmînkirin. Garantiyên sazî bi dahat, kapasîteya fizîkî, dem û rezervên azad ên berdest sînorkirî dimînin.
 
-## Tablo 3
+Kod rewşên taybet ên diyarkirî yên çarçoveya makaleyê çareser dike. Ew aboriyeke tevahî, modelekî hevsengiya giştî, pergaleke ekolojîk a dînamîk an pêşerojeke neçar çareser nake.
 
-4 stûn; 3 rêzên daneyan. Sernavên stûnan: α; Rewşa destpêkê; Yek nûkirin; Du nûkirin.
-
-Rêz 1: α: 0; Rewşa destpêkê: (0, 10, 20); Yek nûkirin: (0, 10, 20); Du nûkirin: (0, 10, 20)
-
-Rêz 2: α: 1/2; Rewşa destpêkê: (0, 10, 20); Yek nûkirin: (5, 10, 15); Du nûkirin: (7.5, 10, 12.5)
-
-Rêz 3: α: 1; Rewşa destpêkê: (0, 10, 20); Yek nûkirin: (10, 10, 10); Du nûkirin: (10, 10, 10)
-
-## Tablo 4
-
-3 stûn; 4 rêzên daneyan. Sernavên stûnan: Pirs; Tomarên cûda yên pêwîst; Encama ku îdiayê lawaz an sînorkirî dike.
-
-Rêz 1: Pirs: Ma fînanse di dema xwe de ye?; Tomarên cûda yên pêwîst: Dahat, xerç, rezervên bê sînor û dayînên bi dîrok; Encama ku îdiayê lawaz an sînorkirî dike: Kêmasiya di dema dayînê de an girtina çavkaniyên sînorkirî wek bê sînor
-
-Rêz 2: Pirs: Ma xizmet dikare bê bikaranîn?; Tomarên cûda yên pêwîst: Kes, cih, dem, têketinên temamker û gihîştin; Encama ku îdiayê lawaz an sînorkirî dike: Astengên bikaranînê her çend li ser kaxezê dabeşkirin hebe jî
-
-Rêz 3: Pirs: Ma tevkarî bi kapasîteyê re guncaw e?; Tomarên cûda yên pêwîst: Erk, piştgirî, dem, şertên kesî û îtiraz; Encama ku îdiayê lawaz an sînorkirî dike: Daxwazên tevkarîyê yên bê piştgirî an derxistina sîstematîk
-
-Rêz 4: Pirs: Ma gerîn nû dibe?; Tomarên cûda yên pêwîst: Qasiya çavkaniyê, kalîte, windahî û dema nûbûnê; Encama ku îdiayê lawaz an sînorkirî dike: Zêdebûneke demkî ya stokê li kêleka kêmasiyeke nûbûnê ya demdirêj
-
-## Şopa çavkanî û kodê
-
-Tomara taybet a edîtorê çavkaniya bingehîn, pêvekên anonîm ên hilbijartî, qada piştrastkirina berê û her kodê heyî bi nasnameyên neguherbar ên depoyê ve girê dide. Rûtînên hejmarî yên heyî ji nû ve nehatine xebitandin û wek daneyeke nû ya çavdêrî nayên pêşkêşkirin. Makaleya tam derxistin û pêşmercên xwe yên bi şert pêşkêş dike.
+Bikaranîna nû divê nîşandana nivîskar, lîsansa CC BY 4.0, guhertoya çavkaniyê, statûya daneyên sentetîk û cudahiya di navbera matematîka bi şert û performansa dîtî de biparêze. Ev weşana v04 DOI yeke nû ya tescîlkirî îdia nake. Wergera Kurmancî bi alîkariya AI hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehatiye tomarkirin û werger DOI ya cûda nagire.

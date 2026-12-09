@@ -1,24 +1,15 @@
-A25 v03-p01 — The Mabûn Economic Model: Needs, Contribution, and Circulation
-Author: Veysi yê MALA SAF
-ORCID: https://orcid.org/0009-0000-8560-6826
-Original language: English
-Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-Source DOI: https://doi.org/10.5281/zenodo.24898844
+Current version: A25 v04. This v03 URL is a compatibility alias.
 
-This original-language deposit contains the complete submitted author manuscript and
-the original accessible research supplement. Four tables, six numbered equations,
-five bibliographic references and the actual AI-assistance disclosures are retained.
-The Markdown, full-text JSON, JSON-LD and semantic HTML contain complete text.
-The HTML includes four native tables and six structured MathML equations.
-No new empirical data, journal acceptance or independent external peer review is claimed.
-The author's scientific v03 remains unchanged. Public attribution and release notes
-are separate additions. The original source pages in the PDFs are text/pixel-identical.
+ A25 v04 — The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
 
-This group excludes Kurmanci translations, private author profile/address/phone,
-editor-only title page and cover letter, portal proofs and private submission records.
-Historical source code is not newly represented as current experimental evidence.
-No ZIP is created. Translation must have no Zenodo record or separate DOI.
+Veysi yê MALA SAF · ORCID https://orcid.org/0009-0000-8560-6826 · CC BY 4.0.
 
-This is the author's submitted preprint, not a journal-accepted manuscript or the
-publisher's version. The source DOI above belongs only to this original-language
-record. Separately labelled translations cite it as a source without their own DOI.
+[English](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.html) · [Kurmancî](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.html) · [Files and citation](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/index.html) · [Machine-readable full texts](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/MACHINE-READABLE.json).
+
+This author-directed revision replaces v03 as the active showcase text. It organizes the economy through time and place and treats the ecosystem as institutional development. It preserves individual creative enterprise while proposing social-purpose control of strategic sectors.
+
+Both complete texts retain six tables and ten numbered equation blocks. The English Word document contains eleven native mathematical objects. The full methods supplement, Python implementation and synthetic result files are included.
+
+The complete Kurmancî translation v04-ku-t01 is AI-assisted; final independent human translation acceptance is not recorded. It has no separate DOI and is not uploaded to Zenodo. No newly registered v04 DOI is claimed. The publication is an author preprint with conditional mathematics and synthetic calculations, without a claim of independent external validation.
+
+[Read on the website](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/) · [Research materials](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/research-materials-en.html) · [Materyalên lêkolînê](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/research-materials-ku.html).

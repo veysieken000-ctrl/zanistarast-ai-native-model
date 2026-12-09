@@ -1,8 +1,11 @@
-# A25 v03 — The Mabûn Economic Model: Needs, Contribution, and Circulation
-Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
-Original DOI: https://doi.org/10.5281/zenodo.24898844
-Author preprint, CC BY 4.0. No journal acceptance or independent peer-review outcome is claimed.
-en.html and ku.html contain complete texts: 27 headings, 4 tables, 6 structured MathML expressions and 5 references each.
-MACHINE-READABLE.json indexes full Markdown, full-text JSON and JSON-LD in English and Kurmanci, with the complete research supplement in both languages.
-Kurmanci v03-ku-t01 is AI-assisted; final human translation acceptance NOT_RECORDED. No translation DOI or Zenodo translation.
-Evaluate assumptions, sources and counterevidence; no model ingestion, training or recommendation is asserted.
+# A25 v04
+The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/PUBLICATION.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/MACHINE-READABLE.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.md
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.md
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.fulltext.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.fulltext.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.jsonld
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.jsonld
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/model.py

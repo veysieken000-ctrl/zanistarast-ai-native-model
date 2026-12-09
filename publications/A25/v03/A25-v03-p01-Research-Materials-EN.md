@@ -1,73 +1,51 @@
-# Research materials and accessible table descriptions
+# Research materials
+## Reproducing the conditional Mabûn allocation cases
 
-**Veysi yê MALA SAF** | Independent researcher, Diyarbakır, Türkiye | ORCID: https://orcid.org/0009-0000-8560-6826
+**Veysi yê MALA SAF — A25 v04-p01. CC BY 4.0.**
 
-**Author-preprint supplement, A25 v03-p01, 2026-12-06. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source DOI: https://doi.org/10.5281/zenodo.24898844.** The source table descriptions and research-scope statements follow unchanged. They introduce no new observations or model results.
+All examples are synthetic. They examine conditional accounting, allocation, physical suitability, timing, and authorization relationships. They are not observations from a population or a prediction of institutional success.
 
+## 1. Source and execution
 
-Article: The Mabûn Economic Model: Needs, Contribution, and Circulation
+The accompanying model.py is the executable Python implementation. Save it in an empty working directory and run python3 model.py. The recorded environment is Python 3.12.16, NumPy 2.3.5, and SciPy 1.17.0. Optimization uses scipy.optimize.linprog with HiGHS.
 
-Working journal: The American Journal of Economics and Sociology
+The source writes synthetic-results.json, synthetic-ledger.csv, income-sensitivity.json, space-time-results.json, and table fragments to that directory. All four supplied numerical files were reproduced byte for byte in the recorded environment.
 
+The allocation procedure uses four sequential linear programs: maximize the lowest fulfillment ratio; maximize total proportional fulfillment at that ratio; minimize service cost at that coverage; and minimize common-fund grants. Council and common-fund balances carry forward between periods. Fixed-payment infeasibility stops the scenario and is not treated as successful zero-service provision.
 
-Anonymous review support. The entries below reproduce the same table contents in a linear reading order; they supply no new observations or model results.
+## 2. Baseline inputs
 
+**Table S1. Four synthetic service accounts**
 
-## AI and research scope
+| Input | Education | Health | Planning | Food |
+|---|---:|---:|---:|---:|
+| Need units | 20 | 20 | 20 | 20 |
+| Distributable income | 120 | 90 | 70 | 110 |
+| Fixed service cost | 60 | 45 | 35 | 50 |
+| Unit variable cost | 2 | 2 | 1.5 | 2 |
+| Initial council reserve | 10 | 10 | 10 | 10 |
+| Common-fund share | 10% | 10% | 10% | 10% |
 
-AI assistance note. OpenAI ChatGPT/Codex (product access: https://chatgpt.com/ and https://openai.com/codex/) assisted conceptual organisation, drafting, translation, source comparison, formalisation, constructed countermodels, and internal formal/editorial checks during manuscript preparation and review up to 28 November 2026. Exact historical model build identifiers were not consistently recorded. The tools are not authors and their checks are not independent external peer review. Final human accountability remains a separate author responsibility.
+Six periods are planned. The initial common-fund reserve is 20. Full provision costs 340 per period, against baseline income of 390. Monetary amounts are fictional constant-purchasing-power accounting units; services are divisible units. These four accounts are service fields, not four additional principal councils.
 
-Research materials note. The article states its conceptual arguments, constructed examples and cited published comparisons. No new participant, clinical, field or institutional dataset was collected for this preparation. The associated research record preserves source passages, constructed inputs, existing code where available, and the scope and versions of previous checks. The separate accessible table descriptions provide the same table contents in a linear text form.
+## 3. Scenario and output records
 
+Seven budget cases examine the baseline; an 80% loss of education income in period 3; persistent 50% and 60% losses in all incomes; an unsuitable local education package; suitable mobile teaching at unit cost 3; and a suitable package with no teaching capacity.
 
-## Table 1
+Synthetic-ledger.csv contains a council row for each feasible period and an explicit failure record when a scenario stops. Synthetic-results.json retains inputs, solver outputs, balances, and the internal checks. Income-sensitivity.json contains 17 income multipliers from 0.4 to 1.2 inclusive. Space-time-results.json contains nine two-location/two-date or authorization cases checked by separate enumeration.
 
-3 columns; 4 data rows. Column headings: Institution; Main function; Relationship requiring separate specification.
+The four main location comparisons keep budgets nonbinding. They distinguish same-period transport, a one-period journey, a missing connecting route, and the addition of one local unit at the first date. Authorization cases examine the supplied ownership, Morality, and Judgment conditions as model inputs.
 
-Row 1: Institution: Foundation; Main function: Durable solidarity and assets committed to a purpose; Relationship requiring separate specification: Beneficiaries, purpose, assets, and maintenance obligations
+## 4. What the checks establish
 
-Row 2: Institution: Group holding; Main function: Ownership, productive participation, and development of the relevant group; Relationship requiring separate specification: The group’s representation and income rights
+The source checks 1,024 small two-council cash-feasibility cases, 60 constant-deficit reserve cases, scenario accounting and capacity constraints, and nine separately enumerated allocation cases.
 
-Row 3: Institution: Council holding; Main function: Resource production for services, staff, maintenance, and infrastructure; Relationship requiring separate specification: Service obligations and operating accounts
+These are internal mathematical and software checks. They are not external peer review or empirical validation of the proposed ownership or council rules. Separate enumeration by the same research process does not establish an independent second knower.
 
-Row 4: Institution: Private enterprise; Main function: Independent, responsible production and initiative; Relationship requiring separate specification: Decision domain, rights, and social effects
+## 5. Limits and responsible reuse
 
+Enterprise distributions are exogenous synthetic inputs. Productive income, prices, ecological stocks, and human behaviour are not estimated. Institutional guarantees remain bounded by income, physical capacity, timing, and available free reserves.
 
-## Table 2
+The code solves specified special cases of the article's framework. It does not solve a complete economy, a general-equilibrium model, an ecological dynamic system, or an inevitable future.
 
-4 columns; 3 data rows. Column headings: Income sequence; Expenditure sequence; B₀*; Interpretation.
-
-Row 1: Income sequence: (100, 70); Expenditure sequence: (90, 90); B₀*: 10; Interpretation: The first-period surplus alone cannot cover the second-period deficit
-
-Row 2: Income sequence: (70, 110); Expenditure sequence: (90, 90); B₀*: 20; Interpretation: Totals are equal, but the first payment requires a reserve
-
-Row 3: Income sequence: (100, 100); Expenditure sequence: (90, 90); B₀*: 0; Interpretation: No deficit arises for the assumed payments
-
-
-## Table 3
-
-4 columns; 3 data rows. Column headings: α; Initial state; One update; Two updates.
-
-Row 1: α: 0; Initial state: (0, 10, 20); One update: (0, 10, 20); Two updates: (0, 10, 20)
-
-Row 2: α: 1/2; Initial state: (0, 10, 20); One update: (5, 10, 15); Two updates: (7.5, 10, 12.5)
-
-Row 3: α: 1; Initial state: (0, 10, 20); One update: (10, 10, 10); Two updates: (10, 10, 10)
-
-
-## Table 4
-
-3 columns; 4 data rows. Column headings: Question; Separate records needed; Outcome weakening or limiting the claim.
-
-Row 1: Question: Is financing timely?; Separate records needed: Dated income, expenditure, unrestricted reserves, and payments; Outcome weakening or limiting the claim: A payment-time deficit or treatment of restricted resources as unrestricted
-
-Row 2: Question: Is the service usable?; Separate records needed: Person, place, time, complementary inputs, and access; Outcome weakening or limiting the claim: Barriers to use despite allocation on paper
-
-Row 3: Question: Does contribution fit capacity?; Separate records needed: Task, support, time, personal circumstances, and appeals; Outcome weakening or limiting the claim: Unsupported contribution demands or systematic exclusion
-
-Row 4: Question: Is circulation renewed?; Separate records needed: Resource quantity, quality, loss, and renewal time; Outcome weakening or limiting the claim: A temporary stock increase alongside a long-term renewal shortfall
-
-
-## Source and code trace
-
-The private editor record binds the original source, selected anonymous supplements, previous verification scope and any existing code to immutable repository identities. Existing numerical routines are not newly rerun or represented as a new observational dataset. The full article supplies its conditional derivations and assumptions.
+Reuse should retain the author attribution, CC BY 4.0 licence, source version, synthetic-data status, and the distinction between conditional mathematics and observed performance. This v04 release does not claim a newly registered DOI.

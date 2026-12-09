@@ -6,46 +6,46 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 # A12 v04 — Emotion Formation and Measurement
 
-[Original DOI](https://doi.org/10.5281/zenodo.24993821) · [English](publications/A12/v04/en.html) · [Kurmancî](publications/A12/v04/ku.html) · [All files](publications/A12/v04/index.html) · [Machine-readable complete texts](publications/A12/v04/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Phenomenology and the Cognitive Sciences. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance not recorded; no translation DOI. All sections, seven tables, seven equations, nine references and both accessible supplements are available. Journal acceptance and independent external peer review are not claimed.
+[Original DOI](https://doi.org/10.5281/zenodo.24993821) · [English](publications/A12/v04/en.html) · [Kurmancî](publications/A12/v04/ku.html) · [All files](publications/A12/v04/index.html) · [Machine-readable complete texts](publications/A12/v04/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance not recorded; no translation DOI. All sections, seven tables, seven equations, nine references and both accessible supplements are available. Journal acceptance and independent external peer review are not claimed.
 
 # L2-K01 v08 — From a Recorded Warning to an Implemented Correction
 
-[Original DOI](https://doi.org/10.5281/zenodo.24974586) · [English](publications/L2-K01/v08/en.html) · [Kurmancî](publications/L2-K01/v08/ku.html) · [All files](publications/L2-K01/v08/index.html) · [Complete machine-readable texts](publications/L2-K01/v08/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Philosophy of Management. Complete AI-assisted Kurmancî v08-ku-t01; final human translation acceptance not recorded; no translation DOI. Four tables, five equations and all references retained.
+[Original DOI](https://doi.org/10.5281/zenodo.24974586) · [English](publications/L2-K01/v08/en.html) · [Kurmancî](publications/L2-K01/v08/ku.html) · [All files](publications/L2-K01/v08/index.html) · [Complete machine-readable texts](publications/L2-K01/v08/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v08-ku-t01; final human translation acceptance not recorded; no translation DOI. Four tables, five equations and all references retained.
 
 # zanistarast-ai-native-model
 
 ## A07 v09 — Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation
 
-[Original DOI](https://doi.org/10.5281/zenodo.24938921) · [English](publications/A07/v09/en.html) · [Kurmancî](publications/A07/v09/ku.html) · [All files](publications/A07/v09/index.html) · [Complete machine-readable texts](publications/A07/v09/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to The Journal of Value Inquiry. Complete AI-assisted Kurmancî v09-ku-t01 and Source Cj translation; final human translation acceptance not recorded; no translation DOI or Zenodo translation. Three tables, five equations and references retained. Medium distribution excluded by the author.
+[Original DOI](https://doi.org/10.5281/zenodo.24938921) · [English](publications/A07/v09/en.html) · [Kurmancî](publications/A07/v09/ku.html) · [All files](publications/A07/v09/index.html) · [Complete machine-readable texts](publications/A07/v09/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v09-ku-t01 and Source Cj translation; final human translation acceptance not recorded; no translation DOI or Zenodo translation. Three tables, five equations and references retained. Medium distribution excluded by the author.
 
 ## A03 v13 — Centre–Periphery Relations and Inference across Domains
 
-[Original DOI](https://doi.org/10.5281/zenodo.24929940) · [English](publications/A03/v13/en.html) · [Kurmancî](publications/A03/v13/ku.html) · [All files](publications/A03/v13/index.html) · [Complete machine-readable texts](publications/A03/v13/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Journal for General Philosophy of Science as JGPS-D-26-00526. Complete AI-assisted Kurmancî v13-ku-t01; final human translation acceptance not recorded; no separate DOI or Zenodo translation. Five tables, 118 mathematical expressions, the graph and bibliography are retained.
+[Original DOI](https://doi.org/10.5281/zenodo.24929940) · [English](publications/A03/v13/en.html) · [Kurmancî](publications/A03/v13/ku.html) · [All files](publications/A03/v13/index.html) · [Complete machine-readable texts](publications/A03/v13/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v13-ku-t01; final human translation acceptance not recorded; no separate DOI or Zenodo translation. Five tables, 118 mathematical expressions, the graph and bibliography are retained.
 
 ## Y03-SEVGI-01 v02 — Love, the Orientation to Knowing, and Epistemic Warrant
 
-[Original DOI](https://doi.org/10.5281/zenodo.24915473) · [English](publications/Y03-SEVGI-01/v02/en.html) · [Kurmancî](publications/Y03-SEVGI-01/v02/ku.html) · [All files](publications/Y03-SEVGI-01/v02/index.html) · [Complete machine-readable texts](publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json). CC BY 4.0 original author preprint submitted to TheoLogica as 94759. Complete AI-assisted Kurmancî v02-ku-t01; final human translation acceptance not recorded; no translation DOI or Zenodo translation upload. All 17 numbered sections, three tables, five logical expressions and the bibliography are retained.
+[Original DOI](https://doi.org/10.5281/zenodo.24915473) · [English](publications/Y03-SEVGI-01/v02/en.html) · [Kurmancî](publications/Y03-SEVGI-01/v02/ku.html) · [All files](publications/Y03-SEVGI-01/v02/index.html) · [Complete machine-readable texts](publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v02-ku-t01; final human translation acceptance not recorded; no translation DOI or Zenodo translation upload. All 17 numbered sections, three tables, five logical expressions and the bibliography are retained.
 
-## A25 v03 — The Mabûn Economic Model: Needs, Contribution, and Circulation
+## A25 v04 — The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
 
-[Original DOI](https://doi.org/10.5281/zenodo.24898844) · [English](publications/A25/v03/en.html) · [Kurmancî](publications/A25/v03/ku.html) · [All files](publications/A25/v03/index.html) · [Full machine-readable texts](publications/A25/v03/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to The American Journal of Economics and Sociology. Complete AI-assisted Kurmancî v03-ku-t01 and accessible supplement; final human translation acceptance not recorded; no separate translation DOI. Four tables, six equations and five references retained.
+[English](publications/A25/v04/en.html) · [Kurmancî](publications/A25/v04/ku.html) · [All files](publications/A25/v04/index.html) · [Machine-readable full texts](publications/A25/v04/MACHINE-READABLE.json). CC BY 4.0 author preprint by Veysi yê MALA SAF. The economy is organized through time and place; the ecosystem expresses institutional development. Strategic-sector stewardship is combined with protection of individual creative enterprise. Six tables and ten numbered equation blocks are retained, with complete bilingual research materials and executable synthetic cases. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance is not recorded. No separate translation DOI or Zenodo translation. No new v04 DOI is claimed.
 
 ## A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
 
-**Self, Feeling, Reason and Ethics in an Integrated Human Being** · [Original DOI](https://doi.org/10.5281/zenodo.24886025) · [English](publications/A13/v05/en.html) · [Kurmancî](publications/A13/v05/ku.html) · [All files](publications/A13/v05/index.html) · [Complete machine-readable texts](publications/A13/v05/MACHINE-READABLE.json). CC BY 4.0. Author preprint submitted to Review of Philosophy and Psychology. Complete separately labelled Kurmancî **v05-ku-t01 — Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de**; substantive AI assistance disclosed, final human translation acceptance not recorded, no translation DOI. Six tables, four numbered expressions and all twelve references are retained. Journal acceptance and independent external peer-review outcome are not claimed.
+**Self, Feeling, Reason and Ethics in an Integrated Human Being** · [Original DOI](https://doi.org/10.5281/zenodo.24886025) · [English](publications/A13/v05/en.html) · [Kurmancî](publications/A13/v05/ku.html) · [All files](publications/A13/v05/index.html) · [Complete machine-readable texts](publications/A13/v05/MACHINE-READABLE.json). CC BY 4.0. Author preprint. Complete separately labelled Kurmancî **v05-ku-t01 — Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de**; substantive AI assistance disclosed, final human translation acceptance not recorded, no translation DOI. Six tables, four numbered expressions and all twelve references are retained. Journal acceptance and independent external peer-review outcome are not claimed.
 
 
 ## H05 v08 — From Existing Knowledge to New Knowledge: Novelty and Akıl
 
-**From Existing Knowledge to New Knowledge: Novelty and Akıl** · [Original DOI](https://doi.org/10.5281/zenodo.24862928) · [English](publications/H05/v08/en.html) · [Kurmancî](publications/H05/v08/ku.html) · [Complete machine-readable texts](publications/H05/v08/MACHINE-READABLE.json). CC BY 4.0. Author original preprint submitted to Philosophical Psychology on 5 December 2026; journal acceptance and independent external peer-review outcome are not claimed. Complete separately labelled Kurmancî translation **v08-ku-t01 — Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl**; substantive AI assistance disclosed, final human translation acceptance not recorded, no separate DOI or Zenodo translation. All eleven main sections, two tables, two displayed mathematical objects and the bibliography are retained, with original supplements and separately labelled translations.
+**From Existing Knowledge to New Knowledge: Novelty and Akıl** · [Original DOI](https://doi.org/10.5281/zenodo.24862928) · [English](publications/H05/v08/en.html) · [Kurmancî](publications/H05/v08/ku.html) · [Complete machine-readable texts](publications/H05/v08/MACHINE-READABLE.json). CC BY 4.0. Author preprint. journal acceptance and independent external peer-review outcome are not claimed. Complete separately labelled Kurmancî translation **v08-ku-t01 — Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl**; substantive AI assistance disclosed, final human translation acceptance not recorded, no separate DOI or Zenodo translation. All eleven main sections, two tables, two displayed mathematical objects and the bibliography are retained, with original supplements and separately labelled translations.
 
 ## A22 v09 — Social Roles and Responsibility for a Specified Operation
 
-**Social Roles and Responsibility for a Specified Operation** · [DOI](https://doi.org/10.5281/zenodo.24846757) · [English](publications/A22/v09/en.html) · [Kurmancî](publications/A22/v09/ku.html) · [Machine-readable full text](publications/A22/v09/MACHINE-READABLE.json). CC BY 4.0. Submitted to Journal of Social Philosophy; editorial decision pending. Substantive AI assistance disclosed. Translation v09-ku-t01 final human acceptance not recorded; no translation DOI.
+**Social Roles and Responsibility for a Specified Operation** · [DOI](https://doi.org/10.5281/zenodo.24846757) · [English](publications/A22/v09/en.html) · [Kurmancî](publications/A22/v09/ku.html) · [Machine-readable full text](publications/A22/v09/MACHINE-READABLE.json). CC BY 4.0. Author preprint. editorial decision pending. Substantive AI assistance disclosed. Translation v09-ku-t01 final human acceptance not recorded; no translation DOI.
 
 ## L2-VARLIK v07 — original preprint and Kurmancî
 
-**From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace** · [DOI](https://doi.org/10.5281/zenodo.24814351) · [English](publications/L2-VARLIK/v07/en.html) · [Kurmancî](publications/L2-VARLIK/v07/ku.html) · [Machine-readable full text](publications/L2-VARLIK/v07/MACHINE-READABLE.json). CC BY 4.0. Intended journal: Synthese; final journal submission has not yet been completed. AI assistance disclosed; final human translation acceptance not recorded.
+**From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace** · [DOI](https://doi.org/10.5281/zenodo.24814351) · [English](publications/L2-VARLIK/v07/en.html) · [Kurmancî](publications/L2-VARLIK/v07/ku.html) · [Machine-readable full text](publications/L2-VARLIK/v07/MACHINE-READABLE.json). CC BY 4.0. Author preprint. AI assistance disclosed; final human translation acceptance not recorded.
 
 ## Y03-GECIS-01 v02 — original preprint and Kurmancî
 
@@ -60,7 +60,7 @@ Niyet, Kirin, Encam û Berpirsiyarî
 - [İngilizce tam metin](publications/L2-K03/v09/en.html) · [Kurmancî tam çeviri v09-ku-t01](publications/L2-K03/v09/ku.html)
 - [İki dilde tam metin JSON](publications/L2-K03/v09/MACHINE-READABLE.json) · [İngilizce JSON-LD](publications/L2-K03/v09/en.jsonld) · [Kurmancî JSON-LD](publications/L2-K03/v09/ku.jsonld) · [Özgün PDF](publications/L2-K03/v09/L2-K03-v09-EN.pdf)
 
-DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Journal of the Philosophy of History'ye gönderildi; dergi kararı bekleniyor. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön baskısı. dergi kararı bekleniyor. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
 
 **H04 v14 — Six-plus-Tek: From Possibility to Responsibility** [açık preprint](https://zenodo.org/records/24740320), CC BY 4.0.
 
@@ -68,32 +68,32 @@ DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Journal of t
 - [Özgün Türkçe Cj](publications/H04/v14/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/H04/v14/source-cj-ku.html)
 - [Tam metin JSON](publications/H04/v14/MACHINE-READABLE.json) · [Tam metin JSON-LD](publications/H04/v14/scholarly-article.jsonld) · [Özgün PDF](publications/H04/v14/H04-v14-EN.pdf)
 
-Sophia: Technical Check; kabul veya bağımsız dış hakemlik sonucu değildir. AI destekli çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+Author preprint: Technical Check; kabul veya bağımsız dış hakemlik sonucu değildir. AI destekli çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
 
 **Y03-MABUN-FIN-01 v02 — Multiperiod Obligations and Resilience in Tax-Free Service Financing** [açık preprint olarak yayımlandı](https://zenodo.org/records/24729959).
 
 - [İngilizce tam metin](publications/Y03-MABUN-FIN-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](publications/Y03-MABUN-FIN-01/v02/ku.html)
 - [Tam metin JSON](publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json) · [JSON-LD](publications/Y03-MABUN-FIN-01/v02/scholarly-article.jsonld) · [Özgün PDF](publications/Y03-MABUN-FIN-01/v02/Y03-MABUN-FIN-01-v02-EN.pdf)
-- DOI: https://doi.org/10.5281/zenodo.24729959 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: Systemic Practice and Action Research, son gözlenen durum Technical Check (1 Aralık 2026); karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+- DOI: https://doi.org/10.5281/zenodo.24729959 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
 
 **Y03-KOTULUK-01 v02 — Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm** [açık preprint olarak yayımlandı](https://zenodo.org/records/24725810).
 
 - [İngilizce tam metin](publications/Y03-KOTULUK-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](publications/Y03-KOTULUK-01/v02/ku.html)
 - [Tam metin JSON](publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json) · [JSON-LD](publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld) · [Özgün PDF](publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-EN.pdf)
-- DOI: https://doi.org/10.5281/zenodo.24725810 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: International Journal for Philosophy of Religion, Technical Check; karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+- DOI: https://doi.org/10.5281/zenodo.24725810 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
 **Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24716766).
 
 - [İngilizce tam metin](publications/ZAMAN-SAPMASI-NUH-01/v03/en.html) · [Kurmancî tam çeviri v03-ku-t01](publications/ZAMAN-SAPMASI-NUH-01/v03/ku.html)
 - [Tam metin JSON](publications/ZAMAN-SAPMASI-NUH-01/v03/MACHINE-READABLE.json) · [JSON-LD](publications/ZAMAN-SAPMASI-NUH-01/v03/scholarly-article.jsonld) · [Özgün PDF](publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-EN.pdf) · [Araştırma eki](publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-research-supplement.zip)
-- DOI: https://doi.org/10.5281/zenodo.24716766 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: Zygon, gönderim 34719; karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+- DOI: https://doi.org/10.5281/zenodo.24716766 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
 **A11 v08 — Representation in Rabûn and the Route to a Contestable Decision** [açık preprint olarak yayımlandı](https://zenodo.org/records/24712241).
 
 - [İngilizce tam metin](publications/A11/v08/en.html) · [Kurmancî tam çeviri v08-ku-t01](publications/A11/v08/ku.html)
 - [Tam metin JSON](publications/A11/v08/MACHINE-READABLE.json) · [JSON-LD](publications/A11/v08/scholarly-article.jsonld) · [Özgün PDF](publications/A11/v08/A11-Rabun-Representation-v08-Preprint.pdf)
-- DOI: https://doi.org/10.5281/zenodo.24712241 · CC BY 4.0 · Veysi yê MALA SAF. Dergi: Ethical Theory and Moral Practice, Technical Check; karar bekleniyor. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
+- DOI: https://doi.org/10.5281/zenodo.24712241 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
 **ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment** [açık preprint olarak yayımlandı](https://zenodo.org/records/24696847).
 
@@ -101,7 +101,7 @@ Sophia: Technical Check; kabul veya bağımsız dış hakemlik sonucu değildir.
 - [Özgün Türkçe Cj](publications/ANA-SENTEZ-01/v05/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/ANA-SENTEZ-01/v05/source-cj-ku.html)
 - [Tam metin JSON](publications/ANA-SENTEZ-01/v05/MACHINE-READABLE.json) · [JSON-LD](publications/ANA-SENTEZ-01/v05/scholarly-article.jsonld) · [Özgün PDF, 28 sayfa](publications/ANA-SENTEZ-01/v05/ANA-SENTEZ-01-v05-Preprint.pdf)
 
-CC BY 4.0. International Journal for Philosophy of Religion’a gönderildi; dergi kararı bekleniyor. Çeviri AI desteğiyle hazırlandı; son insan çeviri kabulü kayıtlı değil. DOI özgün kaynağa aittir.
+CC BY 4.0. Yazar ön baskısı. dergi kararı bekleniyor. Çeviri AI desteğiyle hazırlandı; son insan çeviri kabulü kayıtlı değil. DOI özgün kaynağa aittir.
 
 **H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).
 
@@ -110,7 +110,7 @@ CC BY 4.0. International Journal for Philosophy of Religion’a gönderildi; der
 - [Makine tarafından okunabilir tam metin JSON](publications/H03/v12/MACHINE-READABLE.json) · [JSON-LD](publications/H03/v12/scholarly-article.jsonld)
 - [Özgün PDF · 26 sayfa](publications/H03/v12/H03-Rasterast-v12-Preprint.pdf) · [Yayın ve atıf kaydı](publications/H03/v12/)
 
-CC BY 4.0. European Journal for Philosophy of Science kararı bekleniyor. Kurmancî çeviri AI desteğiyle hazırlandı; son insan çeviri kabulü kaydedilmedi. Çeviri özgün DOI’ye atıf yapar; ayrı DOI taşımaz.
+CC BY 4.0. Yazar ön baskısı. Kurmancî çeviri AI desteğiyle hazırlandı; son insan çeviri kabulü kaydedilmedi. Çeviri özgün DOI’ye atıf yapar; ayrı DOI taşımaz.
 
 
 Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları.
@@ -125,7 +125,7 @@ AI araçlarının gerçek kullanımı makale bazındaki açıklamalarda korunur.
 
 **H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
-Episteme’ye gönderildi; dergi kararı bekleniyor.
+Yazar ön baskısı. dergi kararı bekleniyor.
 
 - [Kurmancî tam çeviri t01](publications/H02/v12/ku.html) · [Cj · Kurmancî](publications/H02/v12/source-cj-ku.html)
 - [Makine tarafından okunabilir tam metin JSON](publications/H02/v12/MACHINE-READABLE.json) · [JSON-LD](publications/H02/v12/scholarly-article.jsonld)
@@ -139,7 +139,7 @@ Kurmancî çeviri AI yardımıyla hazırlandı; son insan çeviri kabulü kayded
 
 **H01 v13 — Hebûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24664707).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24664707](https://doi.org/10.5281/zenodo.24664707) · **CC BY 4.0**.
-Erkenntnis’e gönderildi; dergi kararı bekleniyor.
+Yazar ön baskısı. dergi kararı bekleniyor.
 
 - [Özgün İngilizce tam metin](publications/H01/v13/H01-Hebun-Ontology-v13.md)
 - [Kurmancî tam çeviri t01](publications/H01/v13/H01-Hebun-Ontology-v13-ku.md)
@@ -177,10 +177,11 @@ Eski lisanslar kendi özgün kapsamlarıyla arşivde korunur. Yeni makale, kod v
 
 ## VARLIK-TARIHI-01 v08 — Dependence, Chronology, and Responsibility in a History of Being
 
-Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.org/10.5281/zenodo.24833498) · CC BY 4.0. Author preprint submitted to Theoria; no journal acceptance or independent external peer-review outcome is claimed.
+Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.org/10.5281/zenodo.24833498) · CC BY 4.0. Author preprint. no journal acceptance or independent external peer-review outcome is claimed.
 
 [English full article](publications/VARLIK-TARIHI-01/v08/en.html) · [Kurmancî full translation](publications/VARLIK-TARIHI-01/v08/ku.html) · [Complete machine-readable texts](publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json) · [Publication metadata](publications/VARLIK-TARIHI-01/v08/PUBLICATION.json).
 
 Kurmancî v08-ku-t01 is an AI-assisted, separately labelled translation; final human translation acceptance is not recorded. It has no separate DOI or Zenodo upload. Both languages retain five tables, 109 mathematical expressions and the bibliography.
+
 
 

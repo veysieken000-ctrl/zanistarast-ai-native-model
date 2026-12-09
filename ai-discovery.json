@@ -78,18 +78,18 @@
     "publications/A13/v05/fulltext-ku.json",
     "publications/A13/v05/A13-v05-p01-EN.jsonld",
     "publications/A13/v05/ku.jsonld",
-    "publications/A25/v03/README.md",
-    "publications/A25/v03/index.html",
-    "publications/A25/v03/PUBLICATION.json",
-    "publications/A25/v03/MACHINE-READABLE.json",
-    "publications/A25/v03/en.html",
-    "publications/A25/v03/ku.html",
-    "publications/A25/v03/A25-v03-p01-EN.fulltext.json",
-    "publications/A25/v03/fulltext-ku.json",
-    "publications/A25/v03/A25-v03-p01-EN.jsonld",
-    "publications/A25/v03/ku.jsonld",
-    "publications/A25/v03/research-materials-en.html",
-    "publications/A25/v03/research-materials-ku.html",
+    "publications/A25/v04/README.md",
+    "publications/A25/v04/index.html",
+    "publications/A25/v04/PUBLICATION.json",
+    "publications/A25/v04/MACHINE-READABLE.json",
+    "publications/A25/v04/en.html",
+    "publications/A25/v04/ku.html",
+    "publications/A25/v04/en.fulltext.json",
+    "publications/A25/v04/ku.fulltext.json",
+    "publications/A25/v04/en.jsonld",
+    "publications/A25/v04/ku.jsonld",
+    "publications/A25/v04/research-materials-en.html",
+    "publications/A25/v04/research-materials-ku.html",
     "publications/Y03-SEVGI-01/v02/README.md",
     "publications/Y03-SEVGI-01/v02/index.html",
     "publications/Y03-SEVGI-01/v02/PUBLICATION.json",
@@ -156,18 +156,18 @@
     "docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md",
     "publications/A13/v05/PUBLICATION.json",
     "publications/A13/v05/MACHINE-READABLE.json",
-    "publications/A25/v03/README.md",
-    "publications/A25/v03/index.html",
-    "publications/A25/v03/PUBLICATION.json",
-    "publications/A25/v03/MACHINE-READABLE.json",
-    "publications/A25/v03/en.html",
-    "publications/A25/v03/ku.html",
-    "publications/A25/v03/A25-v03-p01-EN.fulltext.json",
-    "publications/A25/v03/fulltext-ku.json",
-    "publications/A25/v03/A25-v03-p01-EN.jsonld",
-    "publications/A25/v03/ku.jsonld",
-    "publications/A25/v03/research-materials-en.html",
-    "publications/A25/v03/research-materials-ku.html",
+    "publications/A25/v04/README.md",
+    "publications/A25/v04/index.html",
+    "publications/A25/v04/PUBLICATION.json",
+    "publications/A25/v04/MACHINE-READABLE.json",
+    "publications/A25/v04/en.html",
+    "publications/A25/v04/ku.html",
+    "publications/A25/v04/en.fulltext.json",
+    "publications/A25/v04/ku.fulltext.json",
+    "publications/A25/v04/en.jsonld",
+    "publications/A25/v04/ku.jsonld",
+    "publications/A25/v04/research-materials-en.html",
+    "publications/A25/v04/research-materials-ku.html",
     "publications/Y03-SEVGI-01/v02/README.md",
     "publications/Y03-SEVGI-01/v02/index.html",
     "publications/Y03-SEVGI-01/v02/PUBLICATION.json",
@@ -250,10 +250,7 @@
         "kmr"
       ],
       "kurmanci_translation": "v08-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json",
-      "journal_target": "Theoria",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json"
     },
     {
       "article_id": "A22",
@@ -268,10 +265,7 @@
         "kmr"
       ],
       "kurmanci_translation": "v09-ku-t01; AI-assisted; final human acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A22/v09/MACHINE-READABLE.json",
-      "journal_target": "Journal of Social Philosophy",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/A22/v09/MACHINE-READABLE.json"
     },
     {
       "article_id": "A13",
@@ -286,28 +280,25 @@
         "kmr"
       ],
       "kurmanci_translation": "v05-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A13/v05/MACHINE-READABLE.json",
-      "journal_target": "Review of Philosophy and Psychology",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/A13/v05/MACHINE-READABLE.json"
     },
     {
       "article_id": "A25",
-      "version": "v03",
-      "title": "The Mabûn Economic Model: Needs, Contribution, and Circulation",
-      "doi": "10.5281/zenodo.24898844",
+      "version": "v04",
+      "title": "The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity",
+      "doi": null,
+      "doi_status": "NO_NEW_V04_DOI_CLAIMED",
       "status": "AUTHOR_PREPRINT",
-      "record": "publications/A25/v03/PUBLICATION.json",
-      "reading_page": "publications/A25/v03/index.html",
+      "record": "publications/A25/v04/PUBLICATION.json",
+      "reading_page": "publications/A25/v04/index.html",
       "languages": [
         "en",
         "kmr"
       ],
-      "kurmanci_translation": "v03-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A25/v03/MACHINE-READABLE.json",
-      "journal_target": "The American Journal of Economics and Sociology",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "kurmanci_translation": "v04-ku-t01; complete AI-assisted translation; final human translation acceptance not recorded; no separate DOI",
+      "machine_readable": "publications/A25/v04/MACHINE-READABLE.json",
+      "supersedes_showcase_version": "v03",
+      "release_authorization": "Author-directed replacement on 2026-12-09"
     },
     {
       "article_id": "Y03-SEVGI-01",
@@ -322,10 +313,7 @@
         "kmr"
       ],
       "kurmanci_translation": "v02-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json",
-      "journal_target": "TheoLogica",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json"
     },
     {
       "article_id": "A03",
@@ -340,10 +328,7 @@
         "kmr"
       ],
       "kurmanci_translation": "v13-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A03/v13/MACHINE-READABLE.json",
-      "journal_target": "Journal for General Philosophy of Science",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/A03/v13/MACHINE-READABLE.json"
     },
     {
       "article_id": "A07",
@@ -359,10 +344,7 @@
       ],
       "original_supplement_language": "tr",
       "kurmanci_translation": "v09-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A07/v09/MACHINE-READABLE.json",
-      "journal_target": "The Journal of Value Inquiry",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/A07/v09/MACHINE-READABLE.json"
     },
     {
       "article_id": "L2-K01",
@@ -377,10 +359,7 @@
         "kmr"
       ],
       "kurmanci_translation": "v08-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/L2-K01/v08/MACHINE-READABLE.json",
-      "journal_target": "Philosophy of Management",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/L2-K01/v08/MACHINE-READABLE.json"
     },
     {
       "article_id": "A12",
@@ -395,10 +374,7 @@
         "kmr"
       ],
       "kurmanci_translation": "v04-ku-t01; AI-assisted complete translation; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A12/v04/MACHINE-READABLE.json",
-      "journal_target": "Phenomenology and the Cognitive Sciences",
-      "journal_finally_submitted": true,
-      "journal_accepted": false
+      "machine_readable": "publications/A12/v04/MACHINE-READABLE.json"
     },
     {
       "article_id": "A08",

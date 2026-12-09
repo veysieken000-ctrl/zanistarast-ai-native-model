@@ -1,3 +1,21 @@
+# A25 v04 — The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
+Complete English and AI-assisted Kurmancî v04-ku-t01; final human translation acceptance NOT_RECORDED. No new v04 DOI, translation DOI or Zenodo translation.
+publications/A25/v04/README.md
+publications/A25/v04/index.html
+publications/A25/v04/PUBLICATION.json
+publications/A25/v04/MACHINE-READABLE.json
+publications/A25/v04/en.html
+publications/A25/v04/ku.html
+publications/A25/v04/en.md
+publications/A25/v04/ku.md
+publications/A25/v04/en.fulltext.json
+publications/A25/v04/ku.fulltext.json
+publications/A25/v04/en.jsonld
+publications/A25/v04/ku.jsonld
+publications/A25/v04/research-materials-en.html
+publications/A25/v04/research-materials-ku.html
+publications/A25/v04/model.py
+
 # Zanistarast — current public reading entry
 
 Author: Veysi yê MALA SAF
@@ -137,7 +155,7 @@ iki bilen onayını tamamlamış veya modeli yeniden eğitmiş sayılmaz.
 Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
 Original English source DOI: https://doi.org/10.5281/zenodo.24833498
 Licence: CC BY 4.0
-Status: Author preprint submitted to Theoria, not accepted or independently peer reviewed.
+Status: Author preprint. not accepted or independently peer reviewed.
 English complete text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN.md
 English full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-fulltext.json
 English JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-scholarlyarticle.jsonld
@@ -157,7 +175,7 @@ No guaranteed indexing, AI ingestion, model adoption or empirical validation is 
 Author: Veysi yê MALA SAF. ORCID 0009-0000-8560-6826.
 Source DOI: https://doi.org/10.5281/zenodo.24846757
 Licence: CC BY 4.0.
-Author preprint submitted to Journal of Social Philosophy; no acceptance or external peer-review outcome claimed.
+Author preprint. no acceptance or external peer-review outcome claimed.
 Complete English and separately labelled Kurmancî texts, tables, mathematics and bibliography:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/en.html
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/ku.html
@@ -175,3 +193,4 @@ Complete English and separately labelled Kurmancî texts, tables, mathematics an
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/TRANSLATION-ALIGNMENT.json
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/PUBLICATION.json
 AI assistance disclosed. Translation v09-ku-t01 final human acceptance NOT_RECORDED; no own DOI. Access does not guarantee indexing, model training or recommendation.
+

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "Cite the original English preprint; the Kurmanci translation has no separate DOI."
-title: "The Mabûn Economic Model: Needs, Contribution, and Circulation"
+message: "Please cite this author preprint; no new v04 DOI is claimed."
 type: article
+title: "The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity"
 authors:
   - family-names: "yê MALA SAF"
     given-names: "Veysi"
     orcid: "https://orcid.org/0009-0000-8560-6826"
-doi: "10.5281/zenodo.24898844"
-version: "v03-p01"
-date-released: "2026-12-06"
+version: "v04-p01"
+date-released: "2026-12-09"
 license: CC-BY-4.0
+url: "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/"

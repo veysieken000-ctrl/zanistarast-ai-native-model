@@ -1,268 +1,310 @@
-# Modela Aborî ya Mabûn: Hewcedarî, Tevkarî û Gerîn
+# Modela Aborî ya Mabûn
+## Dem, cih, pêşketina sazî û parastina şiyana kesane
 
-**Veysi yê MALA SAF** | Lêkolînerê serbixwe, Amed, Tirkiye | ORCID: https://orcid.org/0009-0000-8560-6826
+**Veysi yê MALA SAF**
 
-**Wergera tam a Kurmancî — A25 v03-ku-t01, 2026-12-06.** Ev wergera preprinta nivîskar a A25 v03-p01 e. Makaleya bingehîn di 6 Kanûna Pêşîn 2026 de bi jimareya AJES-26-00625 ji The American Journal of Economics and Sociology re hatiye şandin û di wê dîrokê de di pêşlêkolînê de ye. Qebûla kovarê an encama hakemtiya derveyî ya serbixwe nayê îdiakirin. Pejirandina dawî ya mirovî ya vê wergerê nehatiye tomarkirin.
+ORCID: https://orcid.org/0009-0000-8560-6826
 
-**Lîsans:** Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. DOI ya çavkaniya îngilîzî: https://doi.org/10.5281/zenodo.24898844. Ev DOI ya metna bingehîn e; werger DOI ya cûda nagire û li Zenodo nayê barkirin.
-
-**Alîkariya AI:** OpenAI ChatGPT/Codex di rêxistina têgehan, nivîsandina pêşnivîsê, wergerandin, berawirdkirina çavkaniyan, formalîzasyon û analîza matematîkî, avakirina mînakên dijber, bernamekirina têkildar û kontrolên hundirîn ên formel û edîtorî de alîkariya bingehîn daye. Nasnameyên tam ên modelên dîrokî bi rêkûpêk nehatine tomarkirin. Daxuyaniya tam a bingehîn li jêr hatiye parastin. Ev werger û amadekariya weşanê di 2026-12-06 de bi ChatGPT/Codex hatiye kirin. Nivîskarê yekane yê mirovî berpirsiyariya dawî digire; kontrolên heman asîstanî hakemtiya derveyî ya serbixwe nînin.
-
-**Fînanse û têkilî:** Fînansa derveyî nehatiye ragihandin. Nivîskar çarçoveya Mabûn a di vê makaleyê de tê vekolîn pêş xistiye; ev têkiliya fikrî tê eşkerekirin. Berjewendiya din a lihevketî nehatiye ragihandin.
+**v04-ku-t01 — 9 Kanûna Pêşîn 2026. Wergera tam a preprinta nivîskar v04-p01. CC BY 4.0.** Werger bi alîkariya ChatGPT/Codex hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehatiye tomarkirin. Werger DOI ya cûda nagire.
 
 ## Kurte
 
-Modela Aborî ya Mabûn garantiyên hewcedariyên bingehîn bi tevkarîya li gorî kapasîteyê, xwedîtiya berpirsiyar û berdewamiya çavkaniyan re digire dest. Ev makale dipirse ka di kîjan şertan de ev arasteya normatîf dikare bibe komek pêşniyarên aborî yên ku dikarin bên nirxandin. Ew analîza têgehî, berawirdkirina bi hin çavkaniyên aborî yên birincî, derxistina cebrî û mînakên dijber ên bi eşkere hatine avakirin li hev tîne. Mafê hewcedariyên bingehîn bi puana hilberînê ve nayê girêdan; weqif, holdîngên koman, holdîngên meclîsan û pargîdaniyên taybet erkên xwe yên cûda diparêzin. Civakeke bê bac û xweseriya darayî ya sazîyan wek armancên pêşketinê tên şîrovekirin, ne wek encamên fînansê yên qediyayî. Ji bo rêzên sabît ên dahat û xerçê, rezerva destpêkê ya herî kêm a ku di dawiya her serdemê de hevsengiyên negatîf rê nade tê derxistin. Tê nîşandan ku ev şerta diravî bi xwe xizmeta fizîkî ya di dema xwe de saz nake. Parastina navînê û tengbûna dûrketinan di hevkêşeyeke navîngirtina hêsan de ji pêkanîna hewcedariyan tê veqetandin. Stokên wekhev dikarin hewcedariyên newekhev bêbersiv bihêlin. Tevkariya din çarçoveyeke hesabatê ya sînorkirî ye ku dahat, stok, ked, gihîştin û nûbûnê bi hev re vedikole, bê ku tomarên wan tevlihev bike. Makale daneyên nû yên qadê, mekanîzmayeke temam a dabeşkirinê an encameke serweriya aborî nade. Ew diyar dike ka ji bo lêkolîna hin îdiayên fînans û xizmetê kîjan çavdêrî û berawird pêwîst in.
+**Armanc:** Ev makale lêdikole ka Mabûn çawa dikare dabînkirina aborî li ser dem û cih rêxistin bike û di heman demê de şiyana kesane biparêze. Sedema wê ya damezrîner ontolojiya Hebûn û epîstemolojiya Zanabûn e; ekosîstema wê pêşketina sazî nîşan dide.
 
-**Peyvên sereke:** Mabûn; hewcedariyên bingehîn; tevkarî; gerîna çavkaniyan; fînanse; berdewamiya sazî.
+**Rêbaz:** Analîza têgehî û analojiyên ekolojîk ên erkî bi modelek dabeşkirinê ya dawî û leksîkografîk ve tên girêdan. Model cih, dem, guncanî, desthilatî, kapasîteya fizîkî, budçeyên cuda yên meclîsan û foneke hevpar a garantiyê digire nav xwe. Encamên darayî yên bi şert û senaryoyên sentetîk ên dubareber sınorên sêwiranê lêdikolin.
 
-## 1. Pirsa aborî û rêbaza analîzê
+**Encam:** Ji bo planeke xizmeta tam a ji aliyê fizîkî ve guncan, pêkaniya darayî hewce dike ku kêmasiyên meclîsan bi giştî ji çavkaniyên berdest ên fona hevpar zêdetir nebin. Veguhestinên hundirîn çavkaniyeke zêde çênakin; kêmasiyên berdewam rezervên sînorkirî diqedînin. Mînakên sentetîk parastina demkî ji têkçûna dahata hevpar cuda dikin û nîşan didin ku pere bi tena xwe nikare dem, cih an kapasîteya mamostetiyê ya neguncan derbas bike.
 
-Dema civakek dibêje ku ew ê hewcedariyên bingehîn garantî bike, sê berpirsiyariyên cûda digire ser xwe: rastdana tiştên ku garantî dihewîne, ravekirina ka çavkaniyên pêwîst dê çawa bên hilberandin, û misogerkirina gihîştina wan di dema guncaw de ji kesê têkildar re. Ka tevkarî çawa bê nirxandin jî pirseke çaremîn e. Ev pirs girêdayî hev in, lê bersivdana yekê bersiva yên din nade. Pirsa navendî ev e: di kîjan şertên eşkere de garantiyên hewcedariyan, tevkarîya guncaw bi kapasîteyê, xwedîtî û nûkirina çavkaniyan dikarin bi hev re bên rêxistin?
+**Encama dawî:** Model di warên stratejîk de kontrola ji bo armanca civakî pêşniyar dike, digel parastina teşebbusa kesane di huner, muzîk û zenaetê de. Ahlak, Hukm û Aborî bi rêzê armanc, maf û çavkaniyan eleqedar dikin. Dewlemendiya saziyan bi xizmetên bikaranînbar ên di dema xwe de û bi biryarên berpirsiyar tê nirxandin. Encam îmkanên bi şert û şertên têkçûnê diyar dikin; ne serweriya ezmûnî û ne jî pêşerojeke neçar îspat dikin.
 
-Mabûn ji jiyanê, yekgirtîbûna kes û berpirsiyariya hevdu ve nêzî vê pirsê dibe. Hesabgiriya aborî encam û sînorên berçav ên vê arasteyê xuya dike. Budçeyeke hevseng ji bo dadperweriyê şerteke têrker nîne. Bi heman awayî, hebûna hewcedariyeke bi hincet nîşan nade ku mal, pisporî an diravê pêwîst jixwe hene. Hesabgirî divê valahiya di navbera berpirsiyarî û pêkanîna wê de rave bike, ne ku mafê hewcedariyê ji holê rake.
+**Peyvên sereke:** Mabûn; dem û cih; Hebûn; Zanabûn; pêşketina sazî; şiyana kesane; fînansa bêbac.
 
-Rêbaz sê astan dihewîne. Ya yekem têgeh û pêşmercên normatîf rave dike. Ya duyem encamên modelên hesabat û gerînê yên sînorkirî derdixe. Ya sêyem bi mînakên dijber vedikole ka ev encam di derbarê gihîştina xizmetan û xebitîna sazîyan de çi saz nakin. Berhemên aborî yên birincî ji bo piştgirî an rexnekirina îdiayên taybet hatine hilbijartin; ev lêkolîneke sîstematîk a lîteraturê nîne. Hemû mînakên hejmarî yên hatine avakirin çêkirî ne.
+## 1. Pirs, rêbaz û tevkarî
 
-Tevkariya taybet ew e ku cureyên cuda yên çavkanî û berpirsiyariyê bi hev ve girê bide, bê ku wan dakêşîne puaneke yekane ya ahlaq an serkeftinê. Makale hûrguliyên desthilata sazî, dabeşkirineke berfireh a hewcedariyan an çareseriyeke hevsengiya giştî ji bo aboriyeke rastîn temam nake. Lê ew diyar dike ka kîjan pêşniyara diravî dikare bê derxistin, kîjan şerta fizîkî bi ser de pêwîst e, û kîjan îdia hîn li benda pîvandinê ye.
+Hewcedariya aborî di dem û cihekî taybet de derdikeve holê. Hilberîna li cihekî din an kapasîteya di dîrokeke din de, bê girêdaneke guncan wê hewcedariyê pêk nayîne. Mabûn vê bingehê demî û cihî temsîl dike: hilberîn li ku û kengê çêdibe, çavkanî çawa digerin, kî dikare bigihîje tiştê ku jê re hewce ye, û kapasîteya pêşerojê çawa tê parastin. Pirsa lêkolînê ew e ku ev têkilî çawa bên rêxistinkirin, bê ku şiyanên kesane bên fetisandin an şertên hevpar ên jiyanê di bin yekdestiyên teng de bimînin.
 
-### 1.1. Alîkariya AI û materyalên lêkolînê
+Destpêk, raveya damezrîner a jiyan, emanetparêzî, mafê hewcedariyên bingehîn û tevkarîya li gorî şiyanê ye. Daxuyaniyên damezrîner, analojiyên têgehî, qaîdeyên sazî yên pêşniyarkirî, encamên matematîkî û hesabên sentetîk ji aliyê rola xwe ya delîlê ve tên veqetandin. Berawird li gorî lîteratura birincî ya hilbijartî tê kirin; ev lêkolîneke sîstematîk a hemû lîteraturê nîne. Daneyên nû yên qadê nayên berhevkirin.
 
-Nîşeya alîkariya AI. OpenAI ChatGPT/Codex (gihîştina berheman: https://chatgpt.com/ û https://openai.com/codex/) di dema amadekirin û vekolîna makaleyê heta 28 Mijdara 2026 de di rêxistina têgehan, nivîsandina pêşnivîsê, wergerandin, berawirdkirina çavkaniyan, formalîzasyon, avakirina mînakên dijber û kontrolên hundirîn ên formel û edîtorî de alîkar bûye. Nasnameyên tam ên modelên dîrokî bi rêkûpêk nehatine tomarkirin. Amûr nivîskar nînin û kontrolên wan hakemtiya derveyî ya serbixwe nînin. Hesabdayîna dawî ya mirovî berpirsiyariyeke cûda ya nivîskar dimîne.
+Lêkolîn bi vekolîna têkiliyên sazî û şertên têkçûnê hewl dide ku nêrîneke sînorkirî li pêşerojên pêkan bike. Ne pêşbîniyeke bi dîroka diyarkirî ye û ne jî bernameyeke şaristaniyê ya qedandî ye. Şertên berê yên herikîna pere û rezervê bi cih, dema gihandinê, desthilatiya sazî û şiyana kesane ve tên berfirehkirin. Makaleyên têkildar piştgiriya bikaranînbar a di dema xwe de û berpirsiyariya biryarê lêdikolin. Tevkarî van pirsan di sêwirana çavkanî û dabeşkirinê de digihîne hev. Bernamekirina xêzî ya standard û nasnameyên hesabgiriyê wekî keşfên nû yên matematîkê nayên pêşkêşkirin.
 
-Nîşeya materyalên lêkolînê. Makale argumanên xwe yên têgehî, mînakên avakirî û berawirdên weşandî yên ku jê têne referansdan diyar dike. Ji bo vê amadekariyê daneyeke nû ya beşdaran, klînîkî, qadê an sazîyan nehatiye berhevkirin. Tomara lêkolînê ya pê re parçe çavkaniyan, têketinên avakirî, kodê heyî li ku hebe, û qada û guhertoyên kontrolên berê diparêze. Ravekirinên tabloyan ên gihîştinbar ên cûda heman naveroka tabloyan di şêweyeke metnê ya rêzkirî de pêşkêş dikin.
+## 2. Sedema damezrîner: Hebûn û Zanabûn
 
-## 2. Bingehên ontolojîk, zanîn û berpirsiyariya aborî
+Hebûn bi hebûnê û têkiliyên navend–derdorê re têkildar e. Zanabûn bi nirxandina bi sedem a encama arastebûna zanayekî ber bi tiştê tê zanîn ve, ji aliyê zanayekî duyemîn ve, têkildar e. Rabûn rêveberî û hiqûqê, Mabûn rêxistina aborî, û Rasterast xwendin, şopandin, rexne, nirxandin û rastkirinê eleqedar dikin. Di çarçoveya damezrîner de ahlak ji hukmê tê û vedigere hukmê. Ehad çavkaniya nehatî afirandin e; Yek yekgirtîbûna hebûna takekesî ya afirandî eleqedar dike. Daxwaza vê daxuyaniyê ya ku şiyana Tek’ê neyê fetisandin, tê wê wateyê ku sazî divê şiyanên kesê takekesî ji holê ranekin.
 
-### 2.1. Yekgirtîbûn û erkên cûda
+Ev ontolojî û epîstemolojî sedema sereke û zorber a sêwiranê dabîn dikin. Di Hebûn de fetisandina şiyanên kesekî an yekdestkirina şertên jiyana wî bi parastina têkiliyên xwezayî yên Yek’ê re nakok e. Di Zanabûn de meqam an dewlemendî nikarin îdiayekê rast bikin: gihîştina zanînê, vekolîna ji aliyê zanayekî duyemîn ve û rastkirin hewce ne. Arasteya sazî ya ku ji van pabendiyan tê derxistin, ew e ku li ser çavkaniyên hevpar serdestî neyê avakirin û pêşketina kesane bê parastin. Ka amûrên taybet vê armancê pêk tînin an na, hîn ji bo lêkolînê vekirî ye.
 
-Hebûn çarçoveya ontolojîk a hebûn û têkiliyan pêşkêş dike; Zanabûn bi rastdana zanînê re têkildar e; Rasterast xwendin, şopandin, rexne, nirxandin û sererastkirinê digire ser xwe. Rabûn rêxistina sazî ya jiyana hevpar digire dest, Mabûn jî hewcedarî, hilberîn, ked û gerîna çavkaniyan. Girêdana wan wan nake heman kiryar. Zanîna hewcedariyekê, biryardana pêşîniya wê û hilberandina xizmeta pêwîst berpirsiyariyên cûda ne.
+### 2.1. Dem û cih wekî bingeha aborî
 
-Prensîba bingehîn dibêje ku ahlaq ji hukmê derdikeve û vedigere hukmê. Çavkanî û cihê vegerê Ehad e; Ehad nehatiye afirandin, lê mirov muxatebekî afirandî û berpirsiyar e. Qur'an rola xwe ya bingehîn, hedîs rola raveker û Risale-i Nur rola şîroveker diparêzin. Rizq, emanetparêzî, dûrketina ji israfê û ahlaqa baş modelê bi awayekî normatîf araste dikin. Hesabên aborî yên vê makaleyê delîlên ezmûnî yên van pêşmercên olî nînin. Biryarên bi hincet ên kes û sazîyan bi hukmê dawî yê Xwedê re yek nînin; biryara meclîsekê dikare şaş be û bê vekolîn.
+Cih gihîştina avê, amûrên hilberînê, perwerdehiyê, civakên cîran û torên veguhestinê digire nav xwe. Dem fêrbûn, demsalên hilberînê, rêwîtî, parastin, dayîn û veguhestina nifşên pêşerojê digire nav xwe. Dayîna hesabên îroyîn bi qedandina tov an malên hilberîner ên sibehê berdewamiyê naparêze. Mabûn têkiliyên bikaranînbar ên di navbera çavkanî û hewcedariyan de li ser her du eksenan rêxistin dike.
 
-### 2.2. Wateyên niha yên avahiyên fitrî û îradî
+### 2.2. Ekosîstem wekî pêşketina sazî
 
-Ahlaqa fitrî bi fizîk, biyolojî û zihinê pêk tê. Ahlaqa îradî ji yekîtiya öz, hîs û aqil derdikeve. Ruh rola xwe ya girêdana yekgirtî ya kes diparêze. Yekgirtîbûna her du avahiyan di heman kesî de bi hebûna wek Yek û berpirsiyariya hukmê xwe yê mirovî re têkildar e. Ev pêkhatin lîsteyên endaman ên pîvandî, koefîsyentên hilberînê an hevkêşeyên dahatê nînin.
+Ekosîstema civakekê nîşan dide ku rêxistina wê ya dem û cih çiqas pêş ketiye. Çavkaniyên berdest, saziyên temamker, şiyanên kesane, gihîştina agahiya hewcedariyê bo biryaran, dabînkirina berdewam û xeletiyên ku dikarin bên rastkirin, pîvanên cuda yên pêşketinê ne. Ew bi tenê bi yek nîşana dahatê, dewlemendiyê an ahlakê nayên kurtkirin. Civakek dikare di pîvanekê de xurt û di yekî din de qels be, û cihê wê bi demê re biguhere.
 
-Ji aliyê aborî ve, laş, jiyan û îmkanên zihnî yên dane bandorê li hewcedarî û kapasîteya tevkarîyê dikin. Öz, hîs û aqil bi zanîn, niyet, hilbijartin û berpirsiyariyê biryarên çavkaniyan araste dikin. Rola hîsê di parastina özê de tê xwestin ku hewcedariya ragihandî bi ciddî bê girtin; lê ew her şîroveya rastiyê ya wê ragihandinê bi xwe rast nake. Aqil ber bi xwezanînê û veqetandina xwesteka demkî ji parastina domdar ve tê arastekirin. Saziyek divê ezmûna kesî bibihîze û di heman demê de îdiayên derbarê sûda xizmetekê de cuda bivekole.
+Daxuyaniya damezrîner ku her mirov bi cureyekî heywanan re hevta ye, daxwaz dike ku her kes li gorî hewcedarî, şiyan û şertên pêşketina xwe bê nirxandin. Yekîneya analojiyê kesê takekesî ye. Civak wekî ekosîstema têkiliyên di navbera hebûnên bi şertên jiyana cuda de tê dîtin. Ev daxuyanî wekî dabeşkirina biyolojîk a mirovan li cureyên cuda an nirxdana mirovan li gorî bikêrhatina wan a hilberînê nayê bikaranîn.
 
-Pêşketina xêzikî tevgera ber bi kapasîte û îmkanên nû yên hilberînê ve rave dike; pêşketina dorî vegera zanîn, lênêrîn, tevkarî û sererastkirinê bo jiyana hevpar rave dike. Gerîna aborî dikare xizmeta vê têkiliyê bike. Hebûna wê bi tenê guncawiya ahlaqî çênake: berhemeke bi ziyan jî dikare bi lez bigere. Şibandina bi xwezayê pirsên têketin, derketin, windahî û nûbûnê radike; ew nîşan nade ku saziyeke taybet şêweya xwezayî ya yekane ya mumkin e.
+Mînakên çolê, tropîkal, avhewaya parzemînî, çem û giravê vê fikrê ronî dikin ku hawîrdorek ji bo her hebûna zindî bi heman awayî guncan nîne. Încî kefalî, an masiyê Gola Wanê, di çerxa jiyanê de têkiliyên di navbera cihan de jî nîşan dide: jiyana li Gola Wanê hewcedariya wî ya çemên ku dikevin golê ji bo zêdebûnê ji holê ranake (Van Provincial Directorate of Agriculture and Forestry, n.d.; YYU AVESİS, 2021, kurte). Şiroveya civakî ew e ku hewcedariyên niha digel daxwazên guherbar ên di dema fêrbûn, lênêrîn û pêşketinê de bên nirxandin.
 
-## 3. Mafê hewcedariyê û tevkarîya li gorî kapasîteyê
+Her civak di şertên xwe yên dem, cih û pêşketinê de saziyan ava dike. Av, avhewa, îmkanên hilberînê, ziman, ezmûn, gihîştinbarî û tercîh dikevin nav sêwiranê. Mafekî hevpar ê hewcedariyên bingehîn dikare bi rêyên cuda yên dabînkirinê re bijî. Piştgiriya veguhestinê û hînkirina gerok li gundekî çiyayî dikarin erkên ku li bajarekî pirniştecih ji aliyê dibistanên nêzîk ve tên pêkanîn, bigirin ser xwe. Bandora wan hewcedarê lêkolînê ye.
 
-### 3.1. Asta herî kêm a garantîkirî û derfetên pêşketinê
+Guncandina herêmî civakan di nav nasnameyên sabît de nagire. Kesê ku koç dike, beşdarî gelek civakan dibe an dixwaze derdora xwe biguherîne, mafê gotina xwe diparêze. Civakek divê bandorên xwe yên li ser av, ax û debara cîranan jî hesab bike. Nêrîna ekosîstemê bang li piştgiriya hevdu û berpirsiyariya di navbera civakan de dike.
 
-Pêkanîna hewcedariyên bingehîn wek maf, tevkarîya di nav kapasîteya xwe de wek erk, û baldayîna li hewcedarî û israfê wek hevsengî tê girtin. Garantiya jiyana herî kêm sînorê jorîn ê pêşketina kesî nîne. Digel xwarin, lênêrîn, xanî û tenduristiyê, çarçove perwerde, zanist, teknolojî, huner û beşdariya civakî jî digire ber çavan. Berfirehî û pêşîniyên wan biryarên bi hincet dixwazin; nayê texmînkirin ku yek ji wan bi pileyeke bê sînor û yekcar dikare bê hilberandin.
+## 3. Elektron, proteîn û pergala rehikan wekî analojiyên erkî
 
-Nirxa mirovî bi dewlemendî, dema xebata mûçeyî an kapasîteya çêkirina dahatê ve nayê sînorkirin. Zaroktî, pîrî, nexweşî, seqetî û berpirsiyariyên lênêrînê dikarin şêweya tevkarîyê biguherînin. Mafê domdar ê hewcedariyê bi hilberandina heman derketinê ji aliyê hemû kesan ve ne girêdayî ye. Tomarkirina nakokiyeke li ser tevkarîyê bi xwe cezakirineke ku gihîştina hewcedariyên jiyanî ji kesî radike nîne.
+Hevtakirinê ya xwestî ya di sê boyutên pêşîn de erkên cuda yên fizîkî, biyolojîk û zihnî vediguhezîne pirsên sêwirana sazî. Elektron, proteîn û pergalên rehikan bi yek mekanîzmayê naxebitin; pere yekîneya fizîkî ya enerjiyê nîne. Ev hevtakirin pirsan ji bo lêkolînê rêxistin dike.
 
-Hewcedarî û tevkarî divê cuda bên tomarkirin. Tomara hewcedariyê kes, hewcedarî, cih, dem û şertên bikaranînê diyar dike; tomara tevkarîyê kapasîte, erk, dirêjahî û şertên piştgiriyê diyar dike. Erka civakî ya lênêrîn an hînkirina bê mûçe divê xuya bimîne. Ev pêşmerc nahewîne ku her çalakiyê heman nirxa diravî bê dayîn. Her berawird divê rave bike ka çi û ji bo kîjan armancê tê berawirdkirin.
+Ji aliyê pêşketinê ve ev têkilî gerîna di dema xwe de, yekgirtina yekîneyan di xizmetên karîger de, û şiyana bikaranîna agahiyê û rastkirina xeletiyan eleqedar dike. Her sê erk dikarin bi hev re hebin. Nayê pejirandin ku civak bi neçarî di merheleyên dîrokî yên bi navên elektron, proteîn û pergala rehikan de derbas dibin.
 
-### 3.2. Dabeşkirin, bikaranîna pêkan û hilbijartina kesî
+**Tablo 1. Hevtakirina erkî di sê boyutan de**
 
-Radestkirina protezekê bê guncandin, hînkirin, lênêrîn û derdoreke gihîştinbar dikare erka hêvîkirî pêk neyîne. Ji bo kesekî ku kêmasiya dîtinê heye, hebûna fizîkî ya rêyekê ji bikaranîna wê ya ewle û di dema xwe de cûda ye. Ev mînakên mentiqî yên avakirî ne, ne texmînên bandora amûreke bijîşkî ya taybet. Plansaziya çavkaniyan divê têketinên temamker û tercîhên kesî yên xwe jî bihewîne.
-
-Nirxandina hewcedariyan nûnertî û îtirazê dihewîne. Tamîreke ku ji aliyê teknîkî ve pêkan nîne divê wek temamkirî neyê girtin; ev sînor nirxa mirovî an berpirsiyariyên din ên piştgiriyê kêm nake. Bandorên li mirovan, ajalan û xwezayê divê li gorî şertên wan ên xwe bên vekolîn. Pêşketina di qadekê de ku şertên hebûna zindiyên din xirab dike divê ji ber zêdebûna dahata giştî ji ber çavan winda nebe.
-
-Garantiyên jiyanê û berpirsiyariya takekesî bi hev re tên nirxandin. Bêparî bi tenê her encama hiqûqî ya bûyereke taybet diyar nake; alternatîfên heyî, zanîn û kapasîte jî girîng in. Têkçûna sazî û kiryara kesekî pirsên cûda yên berpirsiyariyê radikin. Analîza aborî ya li vir tu cezakirin an qaîdeyeke hiqûqî ya taybet saz nake.
-
-## 4. Nirx, ked, xwedîtî û lêçûnên gerînê
-
-Biha pîvaneke di pevguhertinê de tê bikaranîn e. Sûda ji bo hewcedariyeke taybet, erka civakî ya çalakiyekê û nirxa mirovî mijarên cûda ne. Bihayekî bilind her tim sûdeke bilind nîşan nade; mûçeyeke kêm jî nîşan nade ku kes an keda wî bê nirx e. Girîngiya niyet û berpirsiyariyê destûr nade puankirineke îdarî ku îdia dike ew hundirê kesekî bi temamî dizane.
-
-Ked bi hilberîna fizîkî ve ne sînorkirî ye: lênêrîn, zanîn, huner û hînkirin jî tevkarî dikin. Tomarên dem, erk û encamê dikarin van çalakiyan xuya bikin. Tunebûna tomarekê bi tunebûna çalakiyekê re yek nîne; dibe ku delîlên din û ravekirina kesî pêwîst bin. Şertên xebatê, bêhnvedan û sînorên kapasîteyê di nirxandina daxwaza tevkarîyê de cih digirin.
-
-Girtina xwedîtiyê wek emanetparêzî hebûna milk bi berpirsiyariyên li hember kesên din û jîngehê ve girê dide. Pargîdaniya taybet qada xwe ya serbixwe ya biryardan û hilberînê diparêze. Emanetparêzî bi tenê diyar nake ka her mal a kê ye an kîjan peyman derbasdar e. Xwedîtî, bikaranîn, mafên dahatê, erkên lênêrînê û desthilata biryardanê divê cuda bên diyarkirin.
-
-Gerîna bê faîz û sînorkirina serdestiyê bi rêya deynê armancên olî û normatîf in. Ew rîsk, rêvebirina peymanê, derengmayîn, lênêrîn an lêçûna derfeta bikaranînên alternatîf ên sermayê ji holê ranakin. Qebûlkirina lêçûnekê hukmekî olî yê ku peymaneke taybet a faîzî rewa dike nîne. Rêkûpêkeke fînansê ya tê pêşniyarkirin divê li gorî qaîdeyên xwe nîşan bide ka kê lêçûn û rîsk hildigire.
-
-Her rezervek sekinîna bi ziyan a çavkaniyan nîne. Çavkaniyên ji bo lênêrîna pêşerojê, dahatên dereng an zêdebûna hewcedariyê tên veqetandin dikarin piştgirîya berdewamiya xizmetê bikin. Berevajî, behskirina armanceke pêşerojê ya ne diyar bi xwe paşxistina domdar a hewcedariyên jiyanî yên niha rewa nake. Armanc, mezinahî, şertên bikaranînê û encamên pêkhatî yên rezervê divê bi hev re bên vekolîn.
-
-## 5. Sazî, meclîs û xweseriya darayî ya gav bi gav
-
-**Tablo 1. Erkên cûda yên organên aborî**
-
-| Sazî | Erka sereke | Têkiliya ku diyarkirina cûda dixwaze |
+| Boyut û mînak | Hevtakirina di Mabûn de | Şerta ku divê bê vekolîn |
 |---|---|---|
-| Weqif | Piştgiriya domdar û malên ji bo armancekê hatine veqetandin | Sûdwergir, armanc, mal û erkên lênêrînê |
-| Holdînga komê | Xwedîtî, beşdariya hilberîner û pêşketina koma têkildar | Nûnertî û mafên dahatê yên komê |
-| Holdînga meclîsê | Hilberandina çavkaniyan ji bo xizmet, personel, lênêrîn û binesaziyê | Erkên xizmetê û hesabên xebitandinê |
-| Pargîdaniya taybet | Hilberîn û destpêşxeriya serbixwe û berpirsiyar | Qada biryardanê, maf û bandorên civakî |
+| D1, fizîk: elektron | Veguhestinên di navbera yekîneyan de; dayîn û gerîna madeyî | Hejmar, cih, dem, windahiyên veguhestinê û dubarehejmartin |
+| D2, biyolojî: proteîn | Yekgirtina ketinên cuda di avahiyên ku xizmetên taybet pêk tînin de; jêrmeclîs û desteyên pispor | Hebûna hevdem a mamoste, avahî, parastin û amûran |
+| D3, zihin: pergala rehikan | Ragihandina hewcedariyê, nirxandina pisporî, hemahengî, agahdariya vegerê û rastkirin | Wergirê berpirsiyar, biryara bi sedem, bersiva di dema xwe de û îtiraz |
 
-Weqif, holdînga komê û holdînga meclîsê bi xwe heman xwedîtî an budçeyê parve nakin. Ew dikarin hevkarî bikin, lê veguhastinên çavkaniyan û berpirsiyariyên ku derdikevin divê bên diyarkirin. Veguherandina bêdeng a xwedîtiya komê bo xwedîtiya veberhênerên derveyî an meclîsê têkiliya nûnertiyê diguherîne. Hebûna pargîdaniya taybet nahewîne ku organa aborî ya meclîsê nepêwîst e.
+Meclîsa Aboriyê van erkan digihîne hev: gerînê dişopîne, avahiyên hilberîn û xizmetê hemaheng dike, û agahiya hewcedariyê bi biryarên çavkaniyan ve girê dide. Hejmara organên pispor bi sê sînorkirî nîne. Avakirin û plansazî, çandinî, xwedîkirina heywanan, av, enerjî, veguhestin, hilberîn û dabeşkirin dikarin jêrmeclîs û desteyên pispor ên zêdetir hebin. Tablo sê meclîsên sereke yên din ava nake.
 
-Rabûn sê meclîsên sereke dihewîne: Ahlak, Hukm û Aborî. Ahlak arasteya herî jor û yekgirtina sazî digire ser xwe, Hukm hiqûq, rêzik û pêkanînê digire ser xwe, Aborî jî çavkanî û hilberînê di nav Mabûn de hemaheng dike. Navê Meclîsa Ahlak Yek meclîseke sereke ya çaremîn lê zêde nake. Organên bin ên pispor, di nav de yên tenduristî, perwerde, parastin, ewlehî û seqetiyê, bi sêyan ve ne sînorkirî ne.
+Di plansaziyê de ax, av û materyal pirsên fizîkî ne; xaniyên ewle û bikaranînbar pirseke erkî ne; û ragihandinên bikarhêneran, nirxandina pispor û rastkirin pirsên agahiyê ne. Çandinî û xwedîkirina heywanan jî salnameyên hilberînê, xwarina heywanan, av, şertên jiyana heywanan, nûbûna axê û gihandina hewcedariyê digihînin hev. Zêdebûna hilberîna tenê yek desteyê bi tena xwe feydeyeke di tevahiya ekosîstemê de îspat nake.
 
-Perwerde û tenduristî di serî de bi Ahlakê ve girêdayî ne; têkiliya wan a budçeyî bi Aboriyê re wê girêdanê ji holê ranake. Pisporî, berpirsiyariya hiqûqî û fînanse dikarin di nexweşxaneyekê de bi hev re hebin, lê fermandariya hevpar a bê sînor li ser heman biryarê nayê texmînkirin. Organa berpirsiyar, fînanseker, organa ku şêwir jê tê girtin û vekoler divê bên diyarkirin. Rasterast bi şopdarî û sererastkirina vekolînê re têkildar e; ew li şûna desthilateke serbixwe ya dabeşkirinê an dadgehê nayê danîn.
+## 4. Fêrbûn, bandorên hawîrdorê û ahlaka îradî
 
-Armanca pêşketî ew e ku meclîs û sazî bi weqif û holdîngên xwe kapasîteya darayî ya domandina xizmetên xwe bi dest bixin. Ku her organ ji roja xwe ya yekem hemû xwe fînanse bike şerta destpêkê ya pêwîst nîne. Piştgiriya hevpar a destpêkê û piştgiriya hevdu pêkan in. Xweseriya darayî divê nebe sedema sekinandina xizmetên pêwîst ên tenduristî an perwerdeyê ku hîn dahatê çênakin.
+Mirov piştî jidayikbûnê fêr dibin. Di raveya damezrîner de bandorên hawîrdorê dikarin îmkanên fitrî pêş bixin an zirarê bidin wan; ahlaka îradî zanîn, niyet, hilbijartin û berpirsiyariya bersivdana van şertan eleqedar dike. Ev yek ji derdora kesekî ve teşxîsa ahlakî ya teqez a wî destûr nade. Derencama sazî berpirsiyariya dabînkirina fêrbûn û lênêrînê ye, ji alîkariya carinan pê ve.
 
-Civakeke bê bac jî her wekî din armanceke pêşketinê ye. Dahata xebitandinê saz nake ku di her serdemê de hemû xerç tên dayîn. Li cihê ku heqên mecbûrî, cudahiyên bihayê an erkên bi mal û xizmetê hene, divê bê ravekirin ka kê barê wan ê rastîn hildigire; guhertina navekî lêçûna civakî ji holê ranake. Ev şertek e ji bo vekolîna naveroka aborî ya armancê, ne dabeşkirineke hiqûqî ya bacê di welatekî taybet de.
+Pergala weqfê mal û dahatê bi berjewendiyên civak û mirovahiyê ve, di şertên hevpar ên jiyanê de ku berdewamî dixwazin û dikarin bibin yekdestî, girê dide. Armanca wê ew e ku kes, malbat û derdorên teng bi çavkaniyên komkirî şertên jiyana yên din kontrol nekin. Ev sedem veguherandina her çalakiyê bo weqfê destûr nade. Sazîbûna ku şiyana kesane difetisîne bi arasteya damezrîner a ber bi pergala xwezayî ya Yek’ê ya Ehad ve nakok e.
 
-## 6. Berawirdkirina sînorkirî bi lîteratura aborî ya birincî
+Mafê hewcedariyên bingehîn bi puana hilberînê ve nayê girêdan. Xwendekar, zarok, kal û pîr, kesên xwedî astengî û kesên ku lênêrînê dikin, bê ku dahata bazarê çêkin jî mafê piştgiriyê diparêzin. Tevkarî li gorî şiyan û piştgiriya berdest tê nirxandin. Perwerdehî an dabînkirina tenduristiyê ya kesekî divê nebe cezayeke ku bi pejirandina ahlakî ya rêveberekî ve girêdayî ye. Xwendekar, karker û kesên ku hîn belgeyên pisporiyê negirtine, gihîştina pisporiyê û mafê gotina bi sedem diparêzin.
 
-Sen (1995, §§1-2) dibêje ku şertên aborî divê ji dahatê wêdetir bi tiştên ku mirov dikarin bikin û bibin bên nirxandin. Ev piştgirîya veqetandina çavkaniyên hatine dabeşkirin ji derfetên bi rastî bên bikaranîn dike. Ew ne pêşmercên olî yên Mabûn û ne lîsteyeke taybet a hewcedariyan rast dike. Derxistina li vir ev e ku hesabgiriya xizmetê, li kêleka têketinên diravî, agahiyên cûda yên encamê dixwaze.
+## 5. Meclîs û organên wan ên aborî
 
-Samuelson (1954, §§1-3) malên xerckirina kolektîf ji malên taybet veqetîne, şertên karîgeriyê ji normên dabeşkirinê cuda dike û ragihandina stratejîk a tercîhan diyar dike. Ji bo Mabûn, ev pirsên taybetmendiyên xizmetekê û ka agahiyên hewcedariyan çawa tên bidestxistin radike. Her têketina tenduristî an perwerdeyê bi xwe nikare wek maleke giştî ya saf bê dabeşkirin.
+Rabûn sê meclîsên sereke digire nav xwe: Ahlak, Hukm û Aborî. Ahlak arastekirin û yekgirtina sazî dabîn dike; Hukm hiqûq û pêkanînê eleqedar dike; Aborî hilberîn û çavkaniyan hemaheng dike. Dema fînansa perwerdehî û tenduristiyê bi Aboriyê ve tê girêdan, têkiliya wan a sereke bi Ahlakê re tê parastin. Garantiyeke budçeyê li ser bernameya perwerdehiyê an hukmê pîşeyî desthilatiyeke bê sînor nade.
 
-Ostrom (2009, §§2-4) taybetmendiyên çavkaniyan ji rejîmên xwedîtiyê veqetîne û girîngiya şertên herêmî, beşdarî, şopandin û çareserkirina nakokiyan destnîşan dike. Ev tîne bîra me ku pirbûna organan bi tenê serkeftinê saz nake. Sê meclîsên sereke yên Rabûn ne ji encamên Ostrom hatine derxistin û ne bi wan hatine ceribandin.
+### 5.1. Çavkaniyên hevpar û şiyana kesane
 
-Holmström (1982, §2) di şertên keda takekesî ya ku nayê dîtin û derketineke hevpar de dijwariyeke di navbera parvekirina budçeya girtî û teşwîqên karîger de diyar dike. Li vir, rîska ahlaqî (moral hazard) têgeheke teknîkî ya agahî û teşwîqan e, ne teşxîseke li ser hemû ahlaqa kesekî. Sepandina wê li Mabûn diyarkirina cûda ya şertên rastîn ên tevkarî û agahiyê dixwaze.
+Di sêwirana niha ya damezrîner de xwedîtî û biryara dawî di warên enerjî, çandinî, fezayê, pîşesazî û çekan de nayên hiştin bo teşebbusa taybet. Ew bi meclîs, deste, malên ji bo armanca diyarkirî û karsaziyên ku ji civak û mirovahiyê re xizmet dikin tên rêxistinkirin. Armancên wan, bandorên ekolojîk, berpirsiyariyên di navbera nifşan de û komkirina desthilatiyê digel fînansê mijarên hevpar in. Ev prensîbeke sêwirana Mabûn e; ne îdiayeke di derbarê qedexeyên di hiqûqa welatên heyî de ye.
 
-Kurteya weşanger a Gneezy û Rustichini (2000) ragihîniye ku di hemû şertan de mûçe û performansa ezmûnî bi awayekî monoton zêde nebûne. Li vir tenê kurte hatiye vekolîn. Ev encama sînorkirî ne rakirina hemû mûçeyan û ne serweriya gerdûnî ya tevkarîya dilxwazî saz dike; ew ber bi lêkolîna rêkûpêkên tevkarîyê ya li gorî çarçoveya taybet ve nîşan dide.
+Huner, muzîk û zenaet rasterast şiyana kesane derdibirin. Berhema wênesaz, besteya muzîkjen û hilberîna orîjînal a zenaetkar wekî weqf nayên rêxistinkirin; hukmê afirîner, kar û teşebbus li cem afirînerên wan dimînin. Civak dikare fêrbûn, amûr û gihîştina cihê kar piştgirî bike. Piştgirî veguhestina jêhatîbûn an biryarên afirîner bo saziyekê hewce nake. Şiyana Tek’ê divê tu carî neyê fetisandin.
 
-Ev berawird armanca ahlaqî, bidestxistina agahiyê, teşwîq û sînorên çavkaniyan di heman hesabê de xuya dikin. Berhem wek piştrastkirinên ezmûnî yên Mabûn nayên bikaranîn. Alternatîfên bazarî, giştî û komî jî divê bi xizmet, lêçûn, maf û şertên biryardanê yên berçav bên berawirdkirin, ne bi etîketan.
+Teşebbusa taybet di vê qadê de bi karê kesane, hilberîna orîjînal û peymanên dualî berdewam dike. Pêşxistina şiyanekê û girtina kontrola şertên bingehîn ên jiyana kesên din têkiliyên desthilatiyê yên cuda digirin nav xwe. Li sînorên wekî pîşesazî û zenaetê, navekî bi tena xwe têr nake. Cewhera çalakiyê, kontrola wê ya li ser şertên hevpar ên jiyanê û bandora wê ya li ser şiyana kesane hewcedarê biryarên bi sedem û îtirazbar in. Sînor divê nebe hinceta girtina her çalakiya biçûk a afirîner ji aliyê saziyan ve.
 
-## 7. Hesabên fînansê û rezerva destpêkê
+### 5.2. Rolên temamker ên sê meclîsan
 
-### 7.1. Hesabgiriya serdemê
+**Tablo 2. Berpirsiyariyên temamker ên Ahlak, Hukm û Aboriyê**
 
-Ji bo yekîneke hesabatê ya sabît û jimareyeke dawî ya T ≥ 1 serdeman, bila Bₜ balansa dawiya serdemê ya ku bi azadî dikare bê bikaranîn, Gₜ dahat, Hₜ xerç û τₜ veguhastina saf a derveyî be. Balansa destpêkê B₀ ye. Tê texmînkirin ku dahat û veguhastin berî dayînên serdemê tên bikaranîn. Xerç hemû dayînên diravî yên ku di wê serdemê de ji bo xizmet, personel, lênêrîn û nûkirinê divê bên kirin dihewîne:
-
-**(1)** Bₜ = Bₜ₋₁ + Gₜ + τₜ − Hₜ.
-
-Deynkirin, diyariyên bi şert û malên ji bo armanceke taybet hatine veqetandin nikarin wek dahata bê sînor bên veşartin. Heke demkirina dayînan di nav serdemê de girîng be, divê serdem kurt bê kirin an salnameyeke cûda ya diravê berdest bê bikaranîn. Hevkêşe hesabeke hêsankirî ya kapasîteya dayînê ye, ne bilançoyeke hiqûqî ya hemû mal û deynên sazî.
-
-### 7.2. Pêşniyareke bi şert a rezervê
-
-**Pêşniyar 1.** Ji bo rêzên sabît ên xerç û dahatên berdest, bê deynkirin û bi şerta Bₖ ≥ 0 di dawiya her serdemê de, rezerva destpêkê ya nenegatîf a herî biçûk ev e:
-
-**(2)** B₀* = max{0, max₁≤ₖ≤T Σₜ₌₁ᵏ(Hₜ − Gₜ − τₜ)}.
-
-**Hincet.** Bi berhevkirina li pey hev a (1), Bₖ = B₀ − Σₜ₌₁ᵏ(Hₜ − Gₜ − τₜ) tê bidestxistin. Ji bo her k, nenegatîfbûn dixwaze ku B₀ her kêmasiya komkirî dagire. Hilbijartina herî mezin a van kêmasiyan û sifirê hemû newekheviyan pêk tîne. Heke herî mezin erênî be, her rezerveke nenegatîf a jê biçûktir di serdemeke ku digihîje wê herî mezinê de têk diçe. Ji ber vê yekê pêwîstî û têrkerî di heman hesabê dawîdar de tên sazkirin.
-
-Ev ne îdiaya nûbûneke aborî ye û ne optimumeke gerdûnî. Ev di şertên demkirina diravê berdest ên diyar de şerteke hesabatê ye. Kredî, firotina malan, dahata ne diyar, guhertina bihayan an xerça girêdayî biryarê pirsgirêkê diguherînin. Hesabkirina rezerva pêwîst jî rave nake ka ew rezerv dê ji ku were.
-
-**Tablo 2. Mînakên fînansê yên avakirî yên du serdeman; veguhastin sifir in**
-
-| Rêza dahatê | Rêza xerçê | B₀* | Şîrove |
-|---|---|---:|---|
-| (100, 70) | (90, 90) | 10 | Zêdehiya serdema yekem bi tenê nikare kêmasiya serdema duyem dagire |
-| (70, 110) | (90, 90) | 20 | Gişt wekhev in, lê dayîna yekem rezervê dixwaze |
-| (100, 100) | (90, 90) | 0 | Ji bo dayînên texmînkirî tu kêmasî çênabe |
-
-Di mînaka yekem de, B₀ = 0 balansên 10 û −10 dide. Bi rezerva destpêkê ya 10, balans dibin 20 û 0. Di ya duyem de, wekheviya dahat û xerça giştî kêmasiya destpêkê ya 20 ji holê ranake. Ev hejmar ne çavdêriyên sazî ne û ne pêşbîniyên dahatê.
-
-### 7.3. Piştgiriya hevdu û hesabê giştî
-
-Dema hemû sazî bi hev re tên hesibandin, veguhastinên di navbera wan de hevdu betal dikin. Zêdehiya saziyekê dikare kêmasiya ya din dagire, lê veguhastin çavkaniyeke nû ya giştî çênakin. Piştgiriya hemû sazîyan di şokeke hevpar a nebaş a dahatê de çavkaniyên giştî yên berdest dixwaze. Ji ber vê yekê xweseriya darayî û piştgiriya hevdu tomarên cûda dixwazin.
-
-Bikaranîna dahata pêşerojê ya hêvîkirî di (2) de hemû encamên mumkin garantî nake. Heke heman plana xerçê ya sabît divê di çend senaryoyên bi eşkere hatine diyarkirin de bê parastin, rezerva pêwîst herî mezin a nirxên B₀* yên wan e. Ev tenê senaryoyên ku tê de hene diparêze. Ne îhtîmalên senaryoyan û ne jî dagirtina hemû xeteran tên texmînkirin.
-
-## 8. Çavkaniyên fizîkî û xizmeta di dema xwe de
-
-### 8.1. Veqetandina yekîneyan
-
-Dirav, kîlogramên xwarinê, saetên pisporan û kapasîteya wesayîtan yek giştê bê yekîne pêk nayînin. Xizmetek dikare ji aliyê diravî ve bê dayîn, lê pisporê têkildar li herêmê berdest nebe. Kirîn, radestkirina ewle û kapasîteya kesî ya bikaranîna xizmetê jî gavên cûda ne. Pêkanîna diravî ji bo van gavan têrker nîne.
-
-Ji bo stokeke fizîkî ya yekane, bila Qₜ qasiya dawiya serdemê, Pₜ hilberîn, Iₜ têketina derveyî, Oₜ derketina derveyî, Cₜ bikaranîn û Lₜ windahî be. Di yekîneke lihevhatî de:
-
-**(3)** Qₜ = Qₜ₋₁ + Pₜ + Iₜ − Oₜ − Cₜ − Lₜ.
-
-Veguhastinên hundirîn di hesabê giştî yê torê de hevdu betal dikin. Guhertina stoka giştî bi hilberîn, pevguhertina derveyî, bikaranîn û windahiyê ve girêdayî ye. Heke nûbûn hebe, divê têketin, dirêjahî û kalîteya wê bên diyarkirin. Şibandina çerxa organîk bi xwe endamên hilberîn an windahiyê nake sifir.
-
-### 8.2. Ceribandineke eşkere ya kapasîteyê
-
-Bila qasiyên xizmetê yên dⱼ yên ku dikarin bên dabeşkirin ji bo serdem û cihekî taybet ji berê ve hatibin diyarkirin. Aᵣⱼ qasiya çavkaniya r ya ji bo yekîneyeke xizmeta j pêwîst e, qᵣ jî kapasîteya çavkaniyê ya berdest e. Koefîsyent nenegatîf in. Teknolojiya sabît, tunebûna şûngirtinê an hilberîna hevpar, daxilkirina hemû şertên temamker û berdestbûna têketinan berî xizmetê tên texmînkirin.
-
-**Pêşniyar 2.** Di van şertan de, plana d ya temam ji aliyê çavkaniyên fizîkî yên nûnertiya wan hatiye kirin ve pêkan e, heke û tenê heke ji bo her r:
-
-**(4)** Σⱼ Aᵣⱼ dⱼ ≤ qᵣ.
-
-Pêwîstî ji bikaranîna her çavkaniyê bi qasiya pêwîst derdikeve. Têrkerî tenê di hilberîna sabît û dabeşbar a texmînkirî de ye, ku hemû têketin bi hev re berdest in û sînorên din tune ne. Heke nobetên pisporan, alavên ku nayên dabeşkirin, dema rêwîtiyê, kalîte an razîbûna kesî nehatibin daxilkirin, (4) delîla şertên têrker ji bo xizmeta rastîn nîne. Rastdana hewcedariyan jî ji vê newekheviyê nayê derxistin.
-
-Bila her yek ji du kesan her roj li heman cihî du yekîneyên xwarinê bixwaze. Roja yekem sê yekîne hene, roja paşê jî pênc yekîne tên daxilkirin. Daxwaza giştî ya du rojan heşt e û bi dabînkirina giştî re wekhev e. Dîsa jî roja yekem bi kêmî yek yekîne kêmasî heye: xwarina sibê nikare hewcedariya duh di dema wê de pêk bîne. Berî ku giştên komkirî têrker bin, divê depokirin, ji pêş de deynkirin an şûngirtin cuda bê diyarkirin.
-
-Dema ceribandina kapasîteyê têk diçe, puaneke navîn a serkeftinê ya bilind valahiyê dagir nake. Çavkanî, cih an dema têkildar divê bi eşkere bên ragihandin. Model di şertên kêmbûnê de rêzkirineke pêşîniyan a yekane ya rast diyar nake; pêşînî hincetên derbarê maf, ziyan, alternatîf û pêvajoyê dixwazin. Sererastkirin divê şerta kêm xuya bike, ne ku planeke nepêkan wek pêkhatî pêşkêş bike.
-
-## 9. Navîngirtin û pêkanîna hewcedariyan encamên cûda ne
-
-Bila μ(t) navîna çavkaniyan di modelek gerîna hêsan de nîşan bide, bi N yekîneyên sabît, cureyek çavkaniyê û bê têketin an derketina derveyî:
-
-**(5)** Rᵢ(t+1) = (1−α)Rᵢ(t) + αμ(t), 0 ≤ α ≤ 1.
-
-Berhevkirin μ(t+1) = μ(t) dide. Ji bo dûrketinan:
-
-**(6)** Rᵢ(t+1) − μ = (1−α)[Rᵢ(t) − μ].
-
-Ji ber vê yekê α = 0 dabeşkirina destpêkê dicemidîne, α = 1 jî her yekîneyê di gavekê de digihîne navînê û li wir dihêle. Dûrketin ji bo 0 < α < 1 bi awayekî geometrîk teng dibin. Model tu endamê ku bê gerîn hilweşînê an di wekhevkirina temam de bêîstîqrariyê çêbike dihewîne. Hilberîn, xerckirin, windahî, teşwîq, nûbûn û hewcedarî nehatine daxilkirin.
-
-**Tablo 3. Encamên sînorkirî yên heman nûkirina stokê**
-
-| α | Rewşa destpêkê | Yek nûkirin | Du nûkirin |
-|---:|---|---|---|
-| 0 | (0, 10, 20) | (0, 10, 20) | (0, 10, 20) |
-| 1/2 | (0, 10, 20) | (5, 10, 15) | (7.5, 10, 12.5) |
-| 1 | (0, 10, 20) | (10, 10, 10) | (10, 10, 10) |
-
-Li cihê ku hewcedarî cûda ne, gihîştina navînê pirsgirêkeke cûda radike. Bila du kes astên hewcedariyê yên (2, 8) hebin û çavkaniya giştî deh be. Dabeşkirina wekhev a (5, 5) kesê duyem sê yekîne kêm dihêle. Dabeşkirina (2, 8) di vê mînaka avakirî de her du astan pêk tîne. Ev hukmekî giştî li dijî her cureyê wekheviyê nîne; ew nîşan dide ku stokên wekhev û pêkanîna astên hewcedariyê armancên cûda ne.
-
-Ji ber vê yekê derbasdariya cebrî ya (5) ne garantiya hewcedariyan û ne sûda her siyaseta wekhevkirinê ya rastîn saz dike. α ya herî baş armancek û sînorên têkildarî lêçûn, xwedîtî, dem û mafan dixwaze. Hebûna rezerveke guncaw jî nîşan nade ku gerîn nepêwîst e. Encamê sererastkirî yê vê modelê bi tevgera dabeşkirinê di nav giştekî parastî de sînorkirî ye.
-
-## 10. Sînorên mentiqî û pîvandinê yên pîvanên formel
-
-Heke kiryareke Mabûn wek coteke rewş-nirxandinê M(z) = (z′, q) bê nûnertîkirin, berawirdkirina bi astê li q tê sepandin. Cot bi xwe bi asteke skalar re nikare bê berawirdkirin. Heta heke q di [0,1] de be jî, avakirina wê û qada wê ya şertên mafan ên mecbûrî ravekirinê dixwazin. Puaneke giştî ya bilind bi xwe hewcedariya bingehîn a yek kesî ya pêknehatî telafî nake.
-
-Di bin pênaseya S = J·D·M de, M = 0 bi awayekî cebrî S = 0 dihewîne. Ev ravekirineke hilweşîna aborî ya rastîn a ku serbixwe hatiye çavdêrîkirin nîne. Heke ji bo heman guherbarê hevkêşeyeke dînamîkî jî bê diyarkirin, divê lihevhatina pênaseyan bê nîşandan. Têkiliya bilind a navbera nîşanderekê û têketinên ku ji bo avakirina wê tên bikaranîn delîla serbixwe ya serkeftinê nîne.
-
-Pênasekirina guherbarekê li ser [0,1] nahêle ku çareserî bi xwe li wir bimînin. Mînak, di Ė = (−a₆g+b₆uₘ)(1−E) de, E = 0 û a₆g > b₆uₘ derivateke negatîf dihewînin. Ji bo Ċ = a₄g(1−E)−b₄u_C·C, şertên C = 1, E = 0 û a₄g > b₄u_C derivateke erênî dihewînin. Ev mînakên dijber ên li ser sînorê ne ji bo îdiaya parastina navberê ya bê şert, ne analîzeke temam a îstîqrarê.
-
-Bi heman awayî, nîşandera bawerî an beşdariyê hemû ahlaqê napîve, para dahatê hemû dadê napîve û hejmara yekane ya cihêrengiya biyolojîk hemû şertên ekolojîk napîve. Tevlihevkirina îndeksên ku bi yekîneyên cûda tên vegotin normalîzasyon û rastdanê dixwaze. Navkirina fîltreke ahlaqî ne hevsengiya Nash, ne baştirkirina Pareto û ne jî hevkariya dilxwazî ya herkesî saz dike. Lîstikvan, stratejî, agahî û qazanc divê bên diyarkirin.
-
-Ev sînor modela taybet û derxistinên girêdayî wê sererast dikin. Rastdana normatîf a mafê hewcedariyê bi şaşiyeke cebrî ve nayê sînorkirin. Berevajî, armanceke bi hincet derxistineke şaş rast nake. Sererastkirina hukmê mirovî beşeke berpirsiyariya sazî ye.
-
-## 11. Lêkolîna ceribandinbar û şertên têkçûnê
-
-### 11.1. Îdia, pîvandin û berawird
-
-Îdiayeke lêkolînê divê sazî, xizmet, kom û navbereke demê diyar bike. Li şûna gotina ku Mabûn bi ser dikeve, mirov dikare bipirse ka rêkûpêkeke ragihandî ya rezerv û dahatê kîjan rawestanên xizmetê kêm dike û bi kîjan lêçûnê. Heke îdia tenê bi nasnameyeke hesabatê re têkildar be, lihevhatina tomarên çavkanî tê vekolîn; heke bi gihîştin an bandoran re têkildar be, çavdêriya cûda pêwîst e.
-
-**Tablo 4. Pirsên lêkolînê yên pêşniyarkirî û encamên nebaş**
-
-| Pirs | Tomarên cûda yên pêwîst | Encama ku îdiayê lawaz an sînorkirî dike |
+| Meclîs | Rola di sêwiranê de | Sedemên hewce di biryarê de |
 |---|---|---|
-| Ma fînanse di dema xwe de ye? | Dahat, xerç, rezervên bê sînor û dayînên bi dîrok | Kêmasiya di dema dayînê de an girtina çavkaniyên sînorkirî wek bê sînor |
-| Ma xizmet dikare bê bikaranîn? | Kes, cih, dem, têketinên temamker û gihîştin | Astengên bikaranînê her çend li ser kaxezê dabeşkirin hebe jî |
-| Ma tevkarî bi kapasîteyê re guncaw e? | Erk, piştgirî, dem, şertên kesî û îtiraz | Daxwazên tevkarîyê yên bê piştgirî an derxistina sîstematîk |
-| Ma gerîn nû dibe? | Qasiya çavkaniyê, kalîte, windahî û dema nûbûnê | Zêdebûneke demkî ya stokê li kêleka kêmasiyeke nûbûnê ya demdirêj |
+| Ahlak | Arasteya herî bilind û yekgirtin; berjewendiyên civak û mirovahiyê, parastina Yek’ê û pêşxistina şiyanê | Armanc, bandorên li ser jiyana yên din û sînorên ahlakî |
+| Hukm | Maf, desthilatî, qaîdeyên girêdar, têkiliyên xwedîtî û bikaranînê, îtiraz û pêkanîn | Desthilatiya berpirsiyar, qaîdeya eşkere, sedem û rêya îtirazê |
+| Aborî | Rêxistina dem û cih a Mabûn; hilberîn, karsazî, budçe, dabeşkirin û garantî | Çavkanî li ku, kengê, bi kîjan kapasîteyê û ji bo kê tên berdestkirin |
 
-Tablo lêkolîneke pêkhatî ragihîne nake. Lêkolîneke pêşerojê divê qaîdeyên nimûnegirtin, pîvandin, berawird, daneyên kêm û sererastkirina tomaran ji berê ve diyar bike. Saziyên ku bi xwe beşdariya bernameyekê hilbijêrin dikarin cudahiyên hilbijartinê çêbikin. Zêdebûna dahatê dikare ji şertên aborî yên giştî, zêdebûna xizmetê jî ji veberhênaneke din derkeve. Cudahiyeke erênî ya berî û piştî bi xwe van ravekirinan ji hev veqetîne nake.
+Qezenca ku ji aliyê Aboriyê ve tê nirxandin ji bo destûrê bi tena xwe têr nake; Ahlak û Hukm jî parçeyên biryarê ne. Bi heman awayî armanceke hêja û desthilatiyeke derbasdar hebûna çavkaniyên di dema xwe de îspat nakin. Rasterast sedem, pêkanîn û rastkirinê di her sê qadan de dişopîne. Prosedurên hûr ên nakokî û îtirazê ji modela pêşniyarkirî wêdetir hewcedarê diyarkirina zêdetir in.
 
-### 11.2. Parastina rêbaz û qadê
+### 5.3. Rêxistina darayî ya meclîsan
 
-Li ku guncaw be, sazîyên berawirdbar an sêwirana pêkanîna gav bi gav dikarin bên vekolîn; ji bo her pirsê dabeşkirina tesadufî mecbûr nîne. Berawirdên çavdêrî divê şertên tevlihevker, guhertinên di heman demê de û cudahiyên pîvandinê diyar bikin. Lêkolîna nû ya li ser mirovan şertên xwe yên ahlaqî û sazî hene. Li vir tu beşdar nehatiye girtin û tu destwerdan nehatiye pêkanîn.
+Her meclîsa xizmetê pergala aborî ya xwe heye. Malên ji bo armanca diyarkirî, karsaziyên dahatçêker, budçeya xizmetê û rezerv hesabên cuda hildigirin. Weqf bi berdewamiya armancê re têkildar e; holdînga meclîsê rêxistina karsaziya hilberîner eleqedar dike. Tu yek ji van peyvan bi xwe kesayetiya hiqûqî an muafiyeta bacê di sîstemeke heyî de ava nake. Holdîngên koman li gorî mafên temsîla wan tên nirxandin; hebûna wan rêyekê nade ku warên stratejîk bibin xwedîtiya kesane an malbatî.
 
-Encamên nebaş bingehîn in. Heke rêkûpêka dahatê dayînan pêk neyîne, îdiaya têrkeriya wê ji nû ve tê vekirin. Heke xizmet dereng be, divê derxistina ji zêdehiya diravî ber bi gihîştinê ve bê berdan. Heke pêşmerca bandorlêbûyî ji bo encamên din pêwîst be, divê ew encam jî bên vekolîn. Îdiayên normatîf an ontolojîk ên negirêdayî bi xwe nayên pejirandin an redkirin.
+**Tablo 3. Rêxistina aborî ya mînakî ya meclîsên xizmetê**
 
-Şibandina bi xwezayê ji bo balkişandina li, mînak, windahî û nûbûnê bi sûd e. Hebûna çerxeke xwezayî nîşan nade ku hemû kêmbûn tenê ji têkçûna dabeşkirinê derdikeve, ku her qeyran heman sedema ahlaqî heye an ku hemû rêkûpêka aborî hatiye piştrastkirin. Her ku îdia berfireh dibe, qada mekanîzma û delîlên pêwîst jî bi wê re berfireh dibe.
+| Qada xizmetê | Çavkanî û malên cuda | Lêçûn û berpirsiyarî |
+|---|---|---|
+| Perwerdehî | Weqfa perwerdehiyê û pişkên wê yên di karsaziyan de | Hînkirin, meaş, amûr, veguhestin, parastin, burs û gihîştinbarî |
+| Tenduristî û lênêrîn | Weqfa tenduristiyê, dahata karsaziyan û rezerv | Personel, kapasîteya tedawiyê, derman û lênêrîn; serxwebûna pîşeyî |
+| Plansazî û xanî | Malên xanî û binesaziyê; peymanên eşkere yên hilberîn û bikaranînê | Avakirina ewle, gihîştinbarî, parastin û sînorên ekolojîk ên herêmî |
+| Çandinî û xwedîkirina heywanan | Hevkarîyên hilberînê, karsaziyên pêvajokirin û dabeşkirinê | Berdewamiya xwarinê, xwarina heywanan û av, ked, jiyana heywanan û nûbûna axê |
 
-## 12. Îtiraz û encam
+Dabînkirina perwerdehiya bingehîn bê heqê bikarhêner hewce nake ku Meclîsa Perwerdehiyê hemû hilberên karsaziyên xwe bifiroşe xwendekaran. Portfolyoya wê dikare ji karsaziyên stratejîk ên bi armanca civakî dahatê bi dest bixe; kesên ku ji dibistanê sûd digirin û xerîdarên karsaziyan dikarin cuda bin. Beşeke mecbûrî ji dahata taybet a hunermend û zenaetkaran nayê standin. Lêçûnên personelê karsaziyê di hesabên karsaziyê de ne; meaşên mamosteyan di hesabên xizmetê de ne. Ne heman meaş û ne jî heman firotin du caran tê hejmartin.
 
-Îtirazeke yekem a bihêz ev e ku çarçove armancên hêja rave dike, lê aboriyeke dixebite ava nake. Makale vê cudahiyê qebûl dike. Tevkariya wê ew e ku şertên zêde yên sazî, demî û çavkaniyan nîşan bide, ne ku armancan têxe puaneke yekane. Pêşniyara rezervê hesabekî taybet çareser dike; ew ne astên hilberînê, ne peymanan û ne jî hemû dabeşkirina civakî diyar dike.
+Beşeke ji pêş ve diyarkirî ji dahata weqfên meclîsan dikeve fona hevpar a garantiyê ya ku bi Meclîsa Aboriyê ve tê birêvebirin. Di vê modelê de ew beş parçeyek ji armanc û têkiliyên xwedîtiyê yên saziyên beşdar e. Ew wekî baca mecbûrî ya malbatê an heqeke veşartî ya xwendekarê nayê avakirin. Bexşên derveyî yên dilxwazî cuda tên tomarkirin. Malên destpêkê hewcedarê çavkaniyeke diyarkirî ne: wekî bexş, beşdariya dilxwazî ya kooperatîfê an dabeşkirina giştî ya qanûnî û bi destûr. Pejirandina ku dewlemendiya hewce ji berê heye, pirsgirêka fînansê çareser nake.
 
-Îtirazeke duyem ev e ku garantiya hewcedariyan dikare tevkarîyê lawaz bike. Ka ev diqewime pirsê lêkolînê ye yê derbarê erk, agahî, piştgirî û teşwîqan de. Ne xwefedakirina gerdûnî û ne jî motîvasyona tenê diravî wek encameke sabît tê texmînkirin. Parastina mafê hewcedariyên bingehîn serbixwe ji tevkarîyê ji redkirina vekolîna rêkûpêkên tevkarîyê cûda ye.
+Temsîla sûdwergir, karker û pisporan; eşkerekirina nakokiyên berjewendiyan; veqetandina rolên karsazî û kontrolê; û tomarên bi sedem ên lêçûn û îtirazê prosedurên pêşniyarkirî ne. Hûrgiliyên wan wekî qaîdeyeke tevahî pejirandî ya hilbijartin an vetoyê ji daxuyaniya niha ya damezrîner re nayên nivîsandin. Dewlemendiya sazî berpirsiyariya hesabdayînê zêde dike.
 
-Îtirazeke sêyem ev e ku holdîng dikarin her çend xizmeta armanceke giştî bikin jî hêzê kom bikin. Xwedîtî û budçeyên cûda, nûnertî, lihevketinên berjewendiyan, îtiraz û veguhastinên çavkaniyan ên vekolînbar vê pirsê digirin dest. Navkirina sê meclîsên sereke nakokiyên desthilatê çareser nake. Xweseriya darayî ne muafiyeta ji maf û vekolînê ye.
+## 6. Sermayeya ku wekî baran, berf û tava rojê vedigere civakê
 
-Mabûn çarçoveyeke aborî ye ku garantiyên hewcedariyan, tevkarîya guncaw bi kapasîteyê, emanetparêzî û nûbûnê bi berpirsiyariya jiyana hevpar ve girê dide. Di modela diyar a dawîdar a diravê berdest de şerteke rezervê dikare bê derxistin; şertên fizîkî û demî yên xizmetê bi ser de pêwîst in. Nêzîkbûna stokan ber bi navîneke hevpar ve nayê wê wateyê ku hewcedariyên cûda tên pêkanîn. Ev cudahî arasteya normatîf diparêzin û îdiayên pîvandinbar sînorkirî dikin. Mekanîzmayeke temam a fînansê, rêkûpêkeke pêkhatî ya dabeşkirinê û bandorên rastîn qadên lêkolînê dimînin ku çavkanî û çavdêriyên xwe dixwazin.
+Analojîya damezrîner a baran, berf û tava rojê komkirina ku wekî şertên jiyanê vedigere eleqedar dike. Baran dikare xizmetên ku hewcedariyên niha pêk tînin ronî bike; berf rezervên ku paşê dikarin bên berdan; tava rojê jî kapasîteya hilberîn, fêrbûn û nûbûnê. Ev ravekirina sêparî şiroveya ku li vir tê pêşniyarkirin e. Hebûna diyardeyên xwezayî çavkanî an mezinahiya sermayeya aborî îspat nake.
+
+Mekanîzma ew e ku piştî lêçûnên rastîn ên karsaziyê û nûkirinê, dahata dabeşkirinbar vegere xizmet, rezerv û veberhênana hilberîner. Bilançoyeke sazî ku mezin dibe digel dibistaneke ku tê girtin, vê vegerê pêk nayîne. Armanc ji zêdebûna dewlemendiya taybet a kesekî wêdetir digihîje kapasîteya hevpar a sazî û desteyan ku feydeyên di dema xwe de dabîn bikin. Ev armanc xwedîtiya kesane, meaş an teşebbusê ji holê ranake.
+
+Dabînkirina bêbac nayê wê wateyê ku lêçûna civakî tune ye. Hilberîn ked, materyal, dem û kapasîteya ekolojîk bi kar tîne. Heke dahat li ser bihayên yekdestî, meaşên fetisandî an kirînên mecbûrî ava bibe, barê wê divê bê pîvandin. Guhertina navê bacê bo heqeke mecbûrî an zêdekirineke bihayî ya veşartî armancê pêk nayîne. Tercîha fînansa bêfaîz jî xeter, rêveberî an lêçûnên nûkirinê ji holê ranake.
+
+## 7. Modela formel: hewcedarî, xizmet û budçeyên meclîsan
+
+### 7.1. Qad, ketin û rêza biryaran
+
+Komên dawî yên cih û serdeman binirxînin. Tomareke hewcedariyê i kesekî an komeke diyarkirî, xizmet, cih û navbereke demê diyar dike. Pakêteke p ketineke di cih û dîrokeke taybet de berdest, rêya wê ya veguhestinê an veguherîna xizmetê û operatorê berpirsiyar diyar dike. j meclîsên xizmetê, l jî çavkaniya ku bi cih, dîrok û cure tê diyarkirin, nîşan dide. Teknolojî, hewcedarî, biha û kapasîte ketin in; hevsengiya giştî ya di navbera bazaran de nayê çareserkirin.
+
+Bila s[p] cihê çavkaniyê, t[p] dîroka berdestbûnê, r[i] cihê daxwazê, [a[i],b[i]] navbera demê ya pejirandî û τ[s,r] dema rêwîtiyê bin. Guncaniya dem–cih hewce dike ku rêyek hebe û gihîştina t[p]+τ[s[p],r[i]] di nav pencereya demê ya daxwazê de be. Nebûna rêyê an gihîştina dereng dabeşkirinê asteng dike, tevî ku heman çavkaniya giştî li cihekî din hebe. Ji bo malên tomarkirinbar, hesabkirina eşkere ya depokirin û windahiyê hewce ye.
+
+$$e[i,p] = e_physical[i,p] × e_space-time[i,p] × e_A[p] × e_H[p] × e_ownership[p].   (0a)$$
+
+Ev tomarên duqîmetî pêkanîna hevdem a şertên verastkirî derdibirin. e_A nirxandina armanc û sînoran di Ahlakê de tomar dike; e_H desthilatî û mafan di Hukmê de tomar dike. e_ownership ji bo çalakiya stratejîk saziya bi armanca civakî, û ji bo huner, muzîk û zenaetê qada biryara afirîner an hevkarîya afirîner dixwaze. Ev ketin in, ne pîvandinên algorîtmîk ên ahlaka kesane an pabendiyên metafîzîkî ne. Sînorkirin divê bi sedem û rêyên îtirazê re bên.
+
+n[i] mezinahiya erênî ya hewcedariyê ye; e[i,p] guncaniya duqîmetî ye; c[i,p] lêçûna pereyî ya yekîneyeke zêde ya xizmetê ye; a[l,i,p] daxwaza wê ya çavkaniyê ye; q[l] kapasîteya berdest e. x[i,p] xizmeta guncan a ku divê bê dabînkirin e. Meaşên personelê û parastina sabît a ku bi peymanê hatine girêdan, dikevin F[j]. Lêçûnên bi hejmarê ve girêdayî, wekî ders, materyal an veguhestina zêde, dikevin c. Heman ketin du caran nayê lêçûnkirin.
+
+Hewcedarî û guncanî pêşî bi sedeman re tên tomarkirin. Dû re dahata rastîn a dabeşkirinbar a karsaziyan tê verastkirin. Meclîs û fona hevpar bi hev re dabeşkirinê dihesibînin. Organên berpirsiyar biryar û îtirazan dinirxînin; dabînkirin û bikaranîna rastîn cuda tên şopandin. Çareserker cihê ezmûna jiyandî an desthilatiya sazî nagire.
+
+### 7.2. Sînorên fizîkî yên xizmetê
+
+$$0 ≤ x[i,p] ≤ e[i,p]n[i],   Σₚ x[i,p] ≤ n[i].   (1)$$
+
+$$u[i] = n[i] − Σₚ x[i,p],   Σᵢ,ₚ a[l,i,p]x[i,p] ≤ q[l].   (2)$$
+
+u[i] hewcedariya nepêkhatî ye. Guncanî veguhestin, dem, gihîştinbarî û ketinên temamker ên hewce digire nav xwe. Guncaniya nenas wekî qîmeteke teqez nayê çêkirin; ketinên alternatîf hewcedarê analîza hestiyariyê ne. Xizmeta ku dereng tê gihandin wekî pêkanîna di dema xwe de nayê tomarkirin. Xizmet dabeşkirinbar in; kes an amûrên nedabeşkirinbar hewcedarê modelekî hejmarên tam in.
+
+Stokeke ekolojîk herwiha S[l,t+1] = S[l,t] + R[l,t] − Q[l,t] − L[l,t] û S[l,t+1] ≥ Smin[l] hewce dike. R nûbûnê, Q bikaranînê û L windahiyê nîşan dide. Kapasîteya q divê van sînorên stok û demê nîşan bide. Zêdebûna darayî sînorekî fizîkî an ekolojîk sist nake. Mînakên hejmarî dînamîkên ekolojîk texmîn nakin; ew berfirehkirin hewcedarê daneyên cuda ye.
+
+Ji bo stok û şandina di navbera cihan de, bila f[s,r,t] şandina ji s ber bi r ve di t de, Q[r,t] bikaranîna herêmî û Y[r,t] hilberîna herêmî bin. Di bin demên rêwîtiyê yên sabît bi hejmarên tam ên serdeman û rêzeke lihevhatî ya bûyeran de, hesabê stoka herêmî wiha ye:
+
+$$S[r,t+1] = S[r,t] + Y[r,t] + Σₛf[s,r,t−τ[s,r]] − Σₛf[r,s,t] − Q[r,t] − L[r,t].   (0b)$$
+
+Şandin divê stoka neneyînî û kapasîteyên rêyan biparêze; malên ku di destpêkê de di rê de ne divê bên diyarkirin. Yekgirtina hesaban divê malên di rê de jî bigire nav xwe; dîrokên gihîştinê û kêmasiyên herêmî cuda dimînin. Koda pêvekirî rewşeke taybet a dabeşkirina xizmet–demê ya vê tora berfireh lêdikole, ne pergala hilberîn û lojîstîkê ya tevahî çareserkirî.
+
+### 7.3. Veqetandina hesabên karsazî û xizmetê
+
+Bila P pereyê amade yê karsaziyekê, V dahata firotinê ya hatî berhevkirin, O lêçûnên xebitandinê, I veberhênana cîgirtin û berfirehkirinê, D jî dabeşkirin bin. Sermayeya hilberîner K bi rêjeya kêmbûna nirxê δ tê şopandin:
+
+$$P[t+1] = P[t] + V[t] − O[t] − I[t] − D[t];   K[t+1] = (1−δ)K[t] + I[t].   (3)$$
+
+Ev hesabê sermayeyê yê sade yekîneyeke sermayeyê bi bihayekî sabît dipejirîne. Dabeşkirinên asayî D ≥ 0, P[t+1] ≥ Pmin û K[t+1] ≥ Kmin hewce dikin. Ziyan bi kêmbûna pereyê amade an sermayeyê xuya dibe; birîna qîmeteke dahatê ya neyînî li sifirê ziyanê ji holê ranake. Dabeşkirinên verastkirî yên karsaziyan D[j,t] ji bo meclîsa wan pêk tînin. Ne şert e ku ew di her serdemê de erênî bin. Di senaryoyên hejmarî de D ketineke sentetîk e ku tê pejirandin ji vê asta karsaziyê tê. Qezenca karsaziyê nayê pêşbînîkirin.
+
+### 7.4. Budçeyên meclîsan û garantiya hevpar
+
+h[j] beşa sabît a D ye ku ji bo fona hevpar tê veqetandin; d[j,t] bexşa derveyî ye ku bikaranîna wê bi armanceke taybet nehatiye sînorkirin; B[j,t−1] jî rezerva azad a meclîsê ji serdema berê ye. Çavkaniyên wê berî standina garantiyê, A, û lêçûnên xizmeta wê, H, wiha ne:
+
+$$A[j,t] = B[j,t−1] + (1−h[j])D[j,t] + d[j,t].   (4)$$
+
+$$H[j,t] = F[j,t] + Σᵢ,ₚ:j(p)=j c[i,p,t]x[i,p,t].   (5)$$
+
+Fonê C_av[t] = C[t−1] + Σⱼh[j]D[j,t] + dC[t] berdest e. g[j,t] alîkariya piştgiriya hevdu ya nevegerandinbar nîşan dide:
+
+$$B[j,t] = A[j,t] + g[j,t] − H[j,t] ≥ 0;   g[j,t] ≥ 0.   (6)$$
+
+$$C[t] = C_av[t] − Σⱼg[j,t] ≥ 0.   (7)$$
+
+Ev sînor wateyeke somut didin garantiya Meclîsa Aboriyê. Ew dikare ji dahata berdest û rezervên azad bide; çavkaniyên bê sînor an pereyê nû çênake. Bexşên bi şert dahata azad nînin. Heke di hundirê serdemekê de peywirên dayînê berî hatina pereyan bên, serdem divê bê kurtkirin an salnameyeke cuda ya dayînê bê zêdekirin. Li vir dahat berî dayînên têkildar berdest e.
+
+### 7.5. Qaîdeya dabeşkirinê ya bi tevahî diyarkirî
+
+Ji bo hewcedariyên ku di heman koma pêşîtiyê de hatine ragihandin, pêşî λ bi şertên 0 ≤ λ ≤ 1 û Σₚx[i,p] ≥ λn[i] herî mezin bikin. Ev rêjeya herî kêm a pêkanînê diparêze. Wê astê sabît bikin û pêkanîna rêjeyî ya giştî, ΣᵢΣₚx[i,p]/n[i], herî mezin bikin. Dû re lêçûna xizmetê li wê asta pêkanînê herî kêm bikin; di dawiyê de alîkariyên fona hevpar herî kêm bikin. Her merhele şertên (1)–(7) diparêze. Dibe ku gelek encamên dawî yên herî baş bimînin; kod çareseriyeke di hawîrdora hesabkirinê ya tomarkirî de hatî bidestxistin ragihîne.
+
+Ev rêzbendiya leksîkografîk hilbijartineke eşkere ya sêwirana xebitandinê ye. Hewcedariyên lezgîn û yên paşxistinbar ne mecbûr in heman pêşîtî bigirin; komên din hewcedarê biryareke bi destûr û îtirazbar in. Hesabê sentetîk yek koma pêşîtiyê bi kar tîne. Tomareke ku pakêteke guncan nîne dikare λ bike sifir. Merheleya duyemîn hîn rê dide ku hewcedariyên din bên pêkanîn, bê veşartina tomara neguncan.
+
+Heke meaşên girêdayî û parastin bê xizmeta zêde jî neyên dayîn, pirsgirêka darayî nepêkan e. Ev wekî peywireke dayîna sabît a nayê dayîn tê ragihandin, ne wekî dabeşkirineke serkeftî ya bê xizmet. Dema dayînên sabît dikarin bên fînanskirin, x = 0 dabeşkirineke destpêkê ya pêkan dabîn dike. Ketinên dawî, alîkariyên sînorkirî û sînorên xêzî yên girtî komeke biryarê ya sînorkirî didin; ji ber vê yekê di her merheleya leksîkografîk de encameke herî baş heye. Ev encama hebûnê tenê ji bo pirsgirêka diyarkirî derbasdar e.
+
+## 8. Encamên analîtîk û sînorên berxwedanê
+
+**Pêşniyara 1 — Pêkaniya darayî ya bi şert a dabînkirina tam.** Planeke diyarkirî ya xizmeta tam ku sînorên fizîkî û guncaniyê diparêze binirxînin. Alîkariya wê ya hewce wekî Δ[j] = max{0,H[j]−A[j]} diyar bikin. Heke tu sînor an lêçûna din a veguhestinê tune be, plan dikare şertên (6)–(7) pêk bîne heke û tenê heke ΣⱼΔ[j] ≤ C_av be.
+
+Pêdivîtî ji wê tê ku her alîkarî divê herî kêm Δ[j] be û giştê alîkariyan nikare ji fonê zêdetir be. Ji bo têrbûnê, g[j] = Δ[j] deynin. Hingê her balansa meclîsê û fona mayî neneyînî ne. Ev îspat ava nake ku hewcedarî rast hatine nirxandin, dahat dê bê hilberandin an mirov dê xizmetan bi kar bînin. Ew pejirandin an pirsên cuda ne.
+
+**Pêşniyara 2 — Veguhestinên hundirîn çavkanî çênakin.** Bi komkirina (6) di hemû meclîsan de û zêdekirina (7), beşên sazî h û alîkariyên g ji hesabê tên derxistin:
+
+$$Rfree[t] = Rfree[t−1] + Σⱼ(D[j,t]+d[j,t]−H[j,t]) + dC[t].   (8)$$
+
+Li vir Rfree[t] = ΣⱼB[j,t] + C[t] giştê rezervên azad e. Ev hesabên xizmetê digihîne hev. Heke karsazî jî bên hesibandin, dayînên wan ên D jî wekî veguhestinên hundirîn ji hesabê tên derxistin. Çavkaniyên dawî ji hilberîna net a karsaziyan û ketinên derveyî tên. Firotin, dabeşkirin û lêçûna xizmetê nikarin wekî sê zêdebûnên serbixwe yên hilberînê bên komkirin.
+
+**Derencam — Sînora rezervê di kêmasiyên berdewam de.** Heke pergala yekgirtî di her serdemê de kêmasiyeke net a sabît a > 0 û rezervên destpêkê yên azad R₀ hebin, dayîna tam dikare herî zêde ⌊R₀/a⌋ serdeman berdewam bike. Sînorên veguhestinê dikarin bûyerê berê têk bixin. Dema komkirin di dema xwe de û bê sînorkirina veguhestinê pêk tê, sînor teqez e. Piştgiriya demkî kêmasiyeke avahî ji holê ranake.
+
+Heke malên hilberîner ên rastîn ên sabît E, piştî parastin û nûkirinê, rêjeya dabeşkirina domdar r > 0 bidin, dahata din a dubarebar a net W û lêçûna xizmeta tam H be, şertê dahata rewşa sabît rE + W ≥ H e. Di vê rewşa sade de E ≥ max{0,(H−W)/r} hewce ye. Rêje nayê sozdan: dikare bikeve an erênî nemîne. Xizmetên ku bi xwarina sermayeyê tên fînanskirin divê wê xwarinê tomar bikin. Sînor bi tena xwe bidestxistina malên destpêkê çareser nake.
+
+## 9. Lêkolîna sentetîk a dubareber
+
+Koda pêvekirî çar hesabên xizmetê di şeş serdeman de dinirxîne: perwerdehî, tenduristî, plansazî û xwarin. Ew ne çar meclîsên sereke yên zêde yên Rabûn in. Her tomara hewcedariyê 20 yekîneyên xizmeta dabeşkirinbar digire nav xwe; parçeyên mirovan nayên modelkirin. Dabeşkirinên serdema bingehîn D = (120,90,70,110), lêçûnên sabît F = (60,45,35,50) û lêçûnên yekîneya zêde c = (2,2,1.5,2) ne. Beşa hevpar 10%, rezervên herêmî yên destpêkê her yek 10 û rezerva hevpar 20 ye. Dabînkirina tam 340 lêçûn dike, li hember dabeşkirinên bingehîn 390. Meblag yekîneyên hesabgiriyê yên xeyalî bi hêza kirînê ya sabît in.
+
+Her serdem qaîdeya çarmerheleyî ya §7.5 bi kar tîne û rezervên mayî vediguhezîne serdema paşîn. Kod hewcedariyên nirxandî kêm nake da ku pêkanîneke serkeftî çêbike. Xebitandin li nepêkaniya dayîna sabît disekine û vê encamê eşkere tomar dike. Tablo 4 ji hesabên pêvekirî tê hilberandin.
+
+**Tablo 4. Berawirdkirina sentetîk a şeş serdeman**
+
+| Senaryo | Serdem | Pêkanîna herî kêm | Rezerva azad a dawî | Têkçûna dayîna sabît |
+|---|---:|---:|---:|---|
+| Rewşa bingehîn | 6 | 100.0% | 360.0 | Tune |
+| Windahiya 80% a dahata perwerdehiyê di serdema 3 de | 6 | 100.0% | 264.0 | Tune |
+| Windahiya berdewam a 50% a hemû dahatan | 6 | 3.3% | 0.0 | Tune |
+| Windahiya berdewam a 60% a hemû dahatan | 1 | 17.3% | 0.0 | Serdema 2; serdemên paşîn nehatine modelkirin |
+| Pakêta perwerdehiyê ya herêmî ya neguncan | 6 | 0.0% | 600.0 | Tune |
+| Hînkirina gerok a guncan; lêçûna yekîneyê 3 | 6 | 100.0% | 240.0 | Tune |
+| Pakêta guncan; kapasîteya mamostetiyê tune | 6 | 0.0% | 600.0 | Tune |
+
+Pêkanîn rêjeya herî kêm a dabînkirina her tomara hewcedariyê di serdemên nirxandî de ye. Komkirina rezervan gihîştina xizmetê îspat nake. Di senaryoya windahiya 60% de xizmeta piştî serdema yekem nayê modelkirin.
+
+Rewşa bingehîn pêkanînê tenê di bin ketinên darayî û fizîkî yên hilbijartî de nîşan dide. Fon û rezervên komkirî dikarin di dema windahiya demkî ya dahata yek meclîsê de xizmetan biparêzin. Dema hemû dahat bi hev re kêm dibin, garantiyên ku li ser heman çavkaniyan radiwestin qels dibin. Hesabên cuda serxwebûna statîstîkî ya çavkaniyên dahata wan îspat nakin.
+
+Di berawirdkirina guncandina herêmî de rezervên pir nikarin pakêteke perwerdehiyê ya asayî û neguncan bikin ku hewcedariyê pêk bîne. Vekirina pakêteke gerok a guncan dikare heman hewcedariyê pêk bîne, tevî lêçûna yekîneyê ya bilindtir. Heke pakêta guncan kapasîteya mamostetiyê nemîne, pere dîsa têr nake. Ev mînak rola mentiqî ya sêwirana herêmî nîşan didin; ew bandorên li herêmeke dîtî texmîn nakin.
+
+### 9.1. Berawirdên dem–cih û destûrê
+
+Di mînaka zêde ya du cih û du dîrokan de A di her dîrokê de yek yekîneya çavkaniyê heye û B di her dîrokê de yek yekîneya hewcedariyê heye. Rêya di heman serdemê de û rêya ku yek serdem digire, bi heman çavkaniyên giştî pêkanîna di dema xwe de ya cuda didin. Di vê rewşa taybet de budçe sînorker nînin; guncaniya dem û cih encamê diyar dike. Kontrolên tesnîfê yên cuda di modelê de karûbarê taybet a çalakiyên stratejîk û kontrola weqfê ya li ser çalakiyên afirîner asteng dikin. Nebûna şertê Ahlak an Hukmê dabeşkirinê disekinîne.
+
+**Tablo 5. Berdestbûna di navbera cih û dîrokan de**
+
+| Rewş | Dabînkirina di dema xwe de / hewcedarî | Pêkanîna herî kêm |
+|---|---:|---:|
+| Rêya di heman serdemê de | 2 / 2 | 100% |
+| Rêya ku yek serdem digire | 1 / 2 | 0% |
+| Rêya girêdanê tune | 0 / 2 | 0% |
+| Yek yekîneya herêmî di dîroka yekem de | 2 / 2 | 100% |
+
+Sê rewşên pêşîn heman du yekîneyên çavkaniyê û du yekîneyên hewcedariyê hene. Rewşa dawî di dîroka yekem de yek yekîneya çavkaniya herêmî zêde dike. Encam sentetîk in.
+
+## 10. Agahî, tevger û agahdariya vegerê
+
+Dibe ku hewcedarî ne bi tevahî an bi stratejî bên ragihandin; karsazî dahatê ji rastiyê zêdetir nîşan bidin; û garantiyên têne bendewar kirin dîsîplîna darayî qels bikin. Ahlaka îradî van pirsan ji lêkolînê dernakeve. Analîza hilberîna tîmê ya Holmström (1982) zehmetiyên teşwîqê yên bi hilberîna hevpar û hewla kesane ya nedîtî re têkildar diyar dike. Encama wê ahlaka kesekî teşxîs nake.
+
+Ostrom (2009, §§7–8) girîngiyê dide têkiliyên saziyan bi hawîrdorên civakî û ekolojîk ên herêmî, fêrbûn, bawerî û rêxistinên cûrbicûr. Ev berawird piştgirî dide pirsên guncandinê û berpirsiyariyên gelekalî; sê meclîsên Mabûn an armanca wê ya bêbac verast nake. Baldariya Sen (1995, §§1–2) ya li ser encamên jiyanê ji dahatê wêdetir jî piştgirî dide şopandina cuda ya dabeşkirinê û feydeya bikaranînbar.
+
+Çerxa Rasterast raporên hewcedariyê dixwîne, çavkanî û gihandinê dişopîne, cudahiyên di navbera budçe û gihîştinê de rexne dike, raveyan dinirxîne û biryaran rast dike. Zanayekî duyemîn hewcedarê gihîştina çavkanî û sedeman e. Tenê pejirandina dîsa ya heman tabloyê delîleke serbixwe nade. Dubarekirina heman hesabê ji aliyê AI ve hakemtiya derveyî ya serbixwe nîne.
+
+Gihîştina fona hevpar dikare hesabên eşkere û delîlên ku lêçûn di çarçoveya peywira xizmetê de ne hewce bike. Planên rastkirinê, kontrola nakokiyan û berpirsiyariya rêveberiyê biryarderan eleqedar dikin. Ew divê nebin ceza li dijî mafê bingehîn ê kesê ku sûd digire. Bandora prosedureke taybet a kontrol an pêkanînê hewcedarê nirxandina cuda ye.
+
+## 11. Îdiayên ceribandinbar, dabeşkirin û îtiraz
+
+Dewlemendiya sazî ya ku vedigere mirovan nikare tenê bi nirxa malên holdîngekê bê pîvandin. Pêkanîna hewcedariyê, dabînkirina bikaranînbar a di dema xwe de, dayîna personelê, cudahiyên gihîştinê, barên lênêrînê, barê bihayan, têrbûna rezervê û stokên ekolojîk hewcedarê tomarên cuda ne. Lêçûna xizmetekê dikare pîvana piştgiriyê ya hesabkirî be; ew bi xwe dahata pereyî ya sûdwergirê an refaha wî ya subjektîf nîne. Bê daneyên dabeşkirina malbatan, kêmbûna newekheviya dahatê nayê îspatkirin.
+
+**Tablo 6. Îdiayên lêkolînê û çavdêriyên ku dikarin wan sînor bikin**
+
+| Îdia | Tomar û berawirda hewce | Çavdêriya ku îdiayê sînor dike |
+|---|---|---|
+| Guncaniya herêmî gihîştinê baştir dike | Pakêtên guncan, gihîştin û bikaranîn ji bo hewcedariyên berawirdbar û sînorên lêçûnê | Astengiyên veguhestin an piştgiriya temamker ên berdewam |
+| Dahata sazî dabînkirinê didomîne | Firotin, lêçûn, nûkirin, dabeşkirin, dayînên sabît û xizmet | Xwarina sermayeyê an meaşên derengkirî ku kêmasiyan diveşêrin |
+| Fona hevpar qutbûnan kêm dike | Dayîn û gihandina bi fon û bê fon di bin şokên berawirdbar de | Fînansa netêr di şokên hevpar de an veguhestina qutbûnan bo cihekî din |
+| Rêxistina bêbac baran kêm dike | Biha, meaş, heqên mecbûrî, ked û ekolojî digel bacan | Cîgirtina baca xuyayî bi zêdekirina veşartî ya yekdestiyê |
+| Dewlemendiya sazî vedigere mirovan | Dengê sûdwergir, xizmetên rastîn, gihîştina newekhev û nakokî | Mezinbûna malan digel derxistinê an komkirina desthilatiya rêveberiyê |
+
+Îtirazeke xurt a yekem çavkaniya dewlemendiya destpêkê eleqedar dike. Model çavkaniyeke diyarkirî hewce dike û asteke netêr wekî netêr dipejirîne. Ew ji roja yekem ve xwetêrbûnê pejirî nake. Damezrandin hewcedarê piştgiriya demkî ya eşkere û veberhênana gav bi gav ye. Bê daneyên bidestxistina malan û hilberînê, têrbûna bêbac ji bo civakeke rastîn nayê derxistin.
+
+Îtiraza duyemîn ew e ku cîgirtina komkirina taybet bi dewlemendiya sazî dikare olîgarşiyeke sazî çêbike. Mafên sûdwergiran li ser malên ji bo armanca diyarkirî, budçeyên eşkere, veqetandina rolan, temsîl û îtiraz şertên pêkanînê ne. Navkirina wan bi tena xwe komkirina desthilatiyê çareser nake. Îtiraza sêyemîn ew e ku guncandina herêmî dikare dengê cuda di nav civakekê de bêdeng bike. Tomarên hewcedariyê divê tercîh û raveyên takekesî bigirin nav xwe; tercîha piraniyê nikare hemû hewcedariyên her kesî bi dawî bike.
+
+Lêkolîneke ezmûnî divê şertên destpêkê, berawirdkareke guncan, guherînên bihayan, cudahiyên hilbijartinê, veberhênanên hevdem û tomarên winda diyar bike. Başbûna berî–piştî bi tena xwe sedemîtiyê diyar nake. Makale ne serweriya sazî, ne hevsengiya aborî ya tevahî, ne hevkariya xweber û ne jî çavkaniyên bê sînor îspat dike.
+
+## 12. Encama dawî
+
+Mabûn rêxistina aborî li ser dem û cih ava dike; ekosîstema wê pêşketina sazî ya wê rêxistinê derdibire. Sedema sereke parastina hebûnên takekesî û têkiliyên wan ên xwezayî di Hebûn de, û daxwaza zanîna bi sedem û rastkirinê di Zanabûn de ye. Elektron wekî gerîn, proteîn wekî yekgirtina erkî û pergala rehikan wekî agahdariya vegerê erkên cuda yên pêşketinê nîşan didin.
+
+Weqf û karsaziyên meclîsan hewl didin ku şertên stratejîk ên jiyana hevpar di yekdestiyên kesane, malbatî an komên teng de kom nebin. Şiyan û teşebbusa kesane di huner, muzîk û zenaetê de tên parastin; şiyanên Tek’ê divê neyên fetisandin. Ahlak armanc û sînoran, Hukm maf û desthilatiyê, Aborî jî çavkaniyên di dem û cih de eleqedar dike. Vegera sermayeyê bo mirovan bi xizmetên bikaranînbar ên berdewam di bin van şertan de tê nirxandin. Kapasîteya fonê ji armancên hêvîdar cuda tê hesibandin. Makale pêşerojeke pêkan lêdikole; şêweya neçar a pêşerojê diyar nake.
 
 ## Daxuyanî
 
-Ev lêkolîn tu ezmûna nû ya mirov an ajalan dihewîne nake. Mînakên avakirî ne pêşbîniyên aborî, şîreta veberhênanê an daneyên çavdêrî ne. Daxuyaniyên tomarkirî yên nivîskar ji bo fînanse û lihevketinên berjewendiyan tune ne; ew serbixwe nehatine kontrolkirin. ChatGPT/Codex di dîtina çavkaniyan, nivîsandina duzimanî, analîza matematîkî, bernamekirin û kontrolên hundirîn de alîkar bûye. Ev alîkarî ne hakemtiya derveyî ya serbixwe ye û ne nivîskariya AI ye.
+**Etîka lêkolînê:** Ev makale analîza têgehî, encamên matematîkî yên bi şert û hesabên sentetîk digire nav xwe. Ceribandina nû ya mirovan an heywanan û daneyên kesane rapor nake.
 
-Nîşeya alîkariya AI. OpenAI ChatGPT/Codex (gihîştina berheman: https://chatgpt.com/ û https://openai.com/codex/) di dema amadekirin û vekolîna makaleyê heta 28 Mijdara 2026 de di rêxistina têgehan, nivîsandina pêşnivîsê, wergerandin, berawirdkirina çavkaniyan, formalîzasyon, avakirina mînakên dijber û kontrolên hundirîn ên formel û edîtorî de alîkar bûye. Nasnameyên tam ên modelên dîrokî bi rêkûpêk nehatine tomarkirin. Amûr nivîskar nînin û kontrolên wan hakemtiya derveyî ya serbixwe nînin. Hesabdayîna dawî ya mirovî berpirsiyariyeke cûda ya nivîskar dimîne.
+**Fînans:** Ji bo vê xebatê fînans an piştgiriya derveyî nehatiye ragihandin.
 
-Nîşeya materyalên lêkolînê. Makale argumanên xwe yên têgehî, mînakên avakirî û berawirdên weşandî yên ku jê têne referansdan diyar dike. Ji bo vê amadekariyê daneyeke nû ya beşdaran, klînîkî, qadê an sazîyan nehatiye berhevkirin. Tomara lêkolînê ya pê re parçe çavkaniyan, têketinên avakirî, kodê heyî li ku hebe, û qada û guhertoyên kontrolên berê diparêze. Ravekirinên tabloyan ên gihîştinbar ên cûda heman naveroka tabloyan di şêweyeke metnê ya rêzkirî de pêşkêş dikin.
+**Nakokiyên berjewendiyan:** Nivîskar damezrînerê çarçoveya Mabûn e û têkiliya wî ya fikrî û damezrînerî bi pêşketina wê re heye. Tu encama hakemtiya derveyî ya serbixwe an pêkanîna sazî nayê îdiakirin.
 
-## Referans
+**Dane û kod:** Ketinên sentetîk, pêkanîna Python, tomarên her serdemê, encamên hestiyariyê û rewşên dem/cih digel vê preprinta nivîskar têne pêşkêşkirin.
 
+**Alîkariya AI û berpirsiyariya nivîskar:** ChatGPT/Codex di vekolîna çavkaniyan, pêşxistina arguman û modelê, nivîsandina pêşnivîsên tirkî û îngilîzî, kodkirin û kontrolên hesabkirinê yên hundirîn de alîkarî kiriye. Ev alîkariyeke bingehîn bû û bi rastkirina zimanê tenê sînorkirî nebû. Amûrên AI nivîskar nînin. Nivîskar berpirsiyariya makale, kontrolên çavkaniyan, analîzan û guhertoya dawî ya hatî pêşkêşkirin digire ser xwe. Ev wergera Kurmancî jî bi alîkariya AI hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehatiye tomarkirin.
 
-Gneezy, U., and Rustichini, A. (2000). Pay Enough or Don't Pay at All. The Quarterly Journal of Economics, 115(3), 791-810. https://doi.org/10.1162/003355300554917. Material used: publisher abstract.
+## Çavkanî
 
-Holmström, B. (1982). Moral Hazard in Teams. The Bell Journal of Economics, 13(2), 324-340. https://doi.org/10.2307/3003457. Material used: §2, especially pp. 326-327. Access: https://people.duke.edu/~qc2/BA532/1982%20Rand%20Holmstrom%20team.pdf.
+Holmström, B. (1982). Moral Hazard in Teams. *The Bell Journal of Economics*, 13(2), 324–340. https://doi.org/10.2307/3003457. Comparison: §2. Accessible author text: https://people.duke.edu/~qc2/BA532/1982%20Rand%20Holmstrom%20team.pdf.
 
-Ostrom, E. (2009). Beyond Markets and States: Polycentric Governance of Complex Economic Systems. Nobel Prize Lecture, 8 December. Material used: §§2-4. https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf.
+Ostrom, E. (2009). *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. Nobel Prize Lecture, 8 December. Comparison: §§7–8. https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf.
 
-Samuelson, P. A. (1954). The Pure Theory of Public Expenditure. The Review of Economics and Statistics, 36(4), 387-389. https://doi.org/10.2307/1925895. Material used: §§1-3. Access: https://publics22.classes.ryansafner.com/readings/Samuelson-1954.pdf.
+Sen, A. (1995). *Mortality as an Indicator of Economic Success and Failure*. Innocenti Lectures, UNICEF International Child Development Centre. Lecture version, §§1–2. https://economie.ens.psl.eu/IMG/pdf/sen_1998.pdf.
 
-Sen, A. (1995). Mortality as an Indicator of Economic Success and Failure. Innocenti Lectures, UNICEF International Child Development Centre, Florence. Material used: §§1-2. https://economie.ens.psl.eu/IMG/pdf/sen_1998.pdf. The date follows the PDF cover and copyright page.
+Van Provincial Directorate of Agriculture and Forestry. (n.d.). *İnci Kefali*. Selected passage on habitat and reproductive migration. https://van.tarimorman.gov.tr/Sayfalar/Detay.aspx?SayfaId=22. Accessed 9 December 2026.
+
+Van Yüzüncü Yıl University AVESİS. (2021). *Van Lake Fishery Management and Pearl Mullet Conservation Studies*. Abstract in the institutional publication record; full paper not reviewed. https://avesis.yyu.edu.tr/yayin/2272f9ad-1e6a-45ed-9b2b-89ba9add22e0/van-golu-balikcilik-yonetimi-ve-inci-kefali-alburnus-tarichi-guldenstaedtii-1814-koruma-calismalari.
+
+Veysi yê MALA SAF. (2026). *The Mabûn Economic Model: Needs, Contribution, and Circulation*, earlier version; *From Allocation to Timely Usable Support: Needs and Continuity in Mabûn*; *The Mabûn Economy Council: Expertise, Participation, and Responsibility*. Earlier research manuscripts.
+
+Veysi yê MALA SAF. (2026, 9 December). Founder statement supplied for this revision concerning Mabûn’s ecological basis, three-domain analogies, council endowments, and capital returning to society. Unpublished source communication.

@@ -2,7 +2,10 @@ schema: zanistarast-ai-sitemap-v2
 entrypoint: CURRENT.json
 author: AUTHORSHIP.json
 active:
+  - publications/A25/v04/index.html
+  - publications/A25/v04/MACHINE-READABLE.json
   - graph/evrenin-sistemi.json
   - docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md
 archive: archive/2026-11-28/snapshot
 archive_is_current: false
+

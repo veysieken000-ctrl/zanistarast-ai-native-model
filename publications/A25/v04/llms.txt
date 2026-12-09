@@ -1,0 +1,11 @@
+# A25 v04
+The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/PUBLICATION.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/MACHINE-READABLE.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.md
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.md
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.fulltext.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.fulltext.json
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/en.jsonld
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/ku.jsonld
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v04/model.py

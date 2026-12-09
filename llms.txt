@@ -64,21 +64,23 @@ publications/A03/v13/ku.md
 publications/A03/v13/source-cj-tr.html
 publications/A03/v13/source-cj-ku.html
 
-# A25 v03 — The Mabûn Economic Model: Needs, Contribution, and Circulation
-Original source DOI: https://doi.org/10.5281/zenodo.24898844
-Complete English and AI-assisted Kurmanci v03-ku-t01; final human translation acceptance NOT_RECORDED. No translation DOI or Zenodo translation.
-publications/A25/v03/README.md
-publications/A25/v03/index.html
-publications/A25/v03/PUBLICATION.json
-publications/A25/v03/MACHINE-READABLE.json
-publications/A25/v03/en.html
-publications/A25/v03/ku.html
-publications/A25/v03/A25-v03-p01-EN.fulltext.json
-publications/A25/v03/fulltext-ku.json
-publications/A25/v03/A25-v03-p01-EN.jsonld
-publications/A25/v03/ku.jsonld
-publications/A25/v03/research-materials-en.html
-publications/A25/v03/research-materials-ku.html
+# A25 v04 — The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
+Complete English and AI-assisted Kurmancî v04-ku-t01; final human translation acceptance NOT_RECORDED. No new v04 DOI, translation DOI or Zenodo translation.
+publications/A25/v04/README.md
+publications/A25/v04/index.html
+publications/A25/v04/PUBLICATION.json
+publications/A25/v04/MACHINE-READABLE.json
+publications/A25/v04/en.html
+publications/A25/v04/ku.html
+publications/A25/v04/en.md
+publications/A25/v04/ku.md
+publications/A25/v04/en.fulltext.json
+publications/A25/v04/ku.fulltext.json
+publications/A25/v04/en.jsonld
+publications/A25/v04/ku.jsonld
+publications/A25/v04/research-materials-en.html
+publications/A25/v04/research-materials-ku.html
+publications/A25/v04/model.py
 
 # A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
 
@@ -100,7 +102,7 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Original English source DOI: https://doi.org/10.5281/zenodo.24814351
 Licence: CC BY 4.0
-Status: author preprint; intended journal Synthese; final journal submission not completed. No acceptance or independent peer review is claimed.
+Status: author preprint; Author preprint. No acceptance or independent peer review is claimed.
 Kurmancî v07-ku-t01: AI-assisted translation; final human acceptance not recorded; no translation DOI; not on Zenodo.
 English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/en.html
 Kurmancî: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v07/ku.html
@@ -117,7 +119,7 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Original English source DOI: https://doi.org/10.5281/zenodo.24759830
 Licence: CC BY 4.0
-Status: author preprint; submitted to Journal of the Philosophy of History; editorial decision pending. Journal acceptance and independent external peer review are not claimed. Substantive AI assistance is disclosed.
+Status: author preprint; Author preprint. editorial decision pending. Journal acceptance and independent external peer review are not claimed. Substantive AI assistance is disclosed.
 Kurmancî translation v09-ku-t01: AI-assisted; final human translation acceptance not recorded; no separate DOI; not uploaded to Zenodo.
 Complete English HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/en.html
 Complete Kurmancî HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/ku.html
@@ -135,9 +137,9 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Licence: CC BY 4.0
 
-H04 v14 · Original English author preprint. Submitted to Sophia on 2 December 2026; last verified status: Technical Check. AI assistance with editing, translation and formal checks is disclosed; the sole human author retains responsibility. Journal acceptance or completed independent external peer review is not claimed.
+H04 v14 · Original English author preprint. Author preprint. last verified status: Technical Check. AI assistance with editing, translation and formal checks is disclosed; the sole human author retains responsibility. Journal acceptance or completed independent external peer review is not claimed.
 
-H04 v14-ku-t01 · Wergera tam a Kurmancî ji pêşçapa resen a îngilîzî v14. Bi alîkariya AI hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehat qeyd kirin. Gotar di 2ê Kanûna Pêşîn a 2026an de ji Sophia re hatiye şandin; rewşa herî dawî ya piştrastkirî Technical Check e. Ev ne pejirandina kovarê an nirxandina serbixwe ya hakemên derveyî ye. Werger DOI ya cuda nagire.
+H04 v14-ku-t01 · Wergera tam a Kurmancî ji pêşçapa resen a îngilîzî v14. Bi alîkariya AI hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehat qeyd kirin. Gotar di 2ê Kanûna Pêşîn a 2026an de ji Author preprint re hatiye şandin; rewşa herî dawî ya piştrastkirî Technical Check e. Ev ne pejirandina kovarê an nirxandina serbixwe ya hakemên derveyî ye. Werger DOI ya cuda nagire.
 
 en: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/en.html
 kmr: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/ku.html
@@ -151,7 +153,7 @@ Full-text JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-mod
 
 ## Current publication: Y03-KOTULUK-01 v02 — original English preprint and full Kurmanci translation
 
-Original English author preprint v02. International Journal for Philosophy of Religion: Technical Check; editorial decision pending. AI assisted drafting, translation, source-location checking and calculation. This assistance is not independent external peer review. The sole human author retains responsibility.
+Original English author preprint v02. Yazar ön baskısı. AI assisted drafting, translation, source-location checking and calculation. This assistance is not independent external peer review. The sole human author retains responsibility.
 
 Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
@@ -169,7 +171,7 @@ AI-assisted translation v02-ku-t01; final human translation acceptance is not re
 
 ## Current publication: Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis
 
-Original English author preprint, v03. Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. CC BY 4.0. Original source DOI https://doi.org/10.5281/zenodo.24716766. Submitted to Zygon: Journal of Religion and Science as Article 34719; editorial decision pending. AI assistance is disclosed; no completed external peer review is claimed.
+Original English author preprint, v03. Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. CC BY 4.0. Original source DOI https://doi.org/10.5281/zenodo.24716766. Author preprint. editorial decision pending. AI assistance is disclosed; no completed external peer review is claimed.
 
 Publication: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/
 English full text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/en.html
@@ -185,7 +187,7 @@ The Kurmancî translation is AI-assisted; final human acceptance is not recorded
 
 ## Current publication: A11 v08 — Representation in Rabûn and the Route to a Contestable Decision
 
-Original English author preprint, A11 v08. ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification; this distribution was prepared with AI assistance. This is not independent external peer review. Submitted to Ethical Theory and Moral Practice; technical checks in progress, editorial decision pending.
+Original English author preprint, A11 v08. ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification; this distribution was prepared with AI assistance. This is not independent external peer review. Author preprint. technical checks in progress, editorial decision pending.
 
 Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. Licence CC BY 4.0. Source DOI 10.5281/zenodo.24712241.
 
@@ -200,7 +202,7 @@ Translation is AI-assisted; final human translation acceptance is not recorded. 
 ## Current publication: ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment
 Original source DOI: https://doi.org/10.5281/zenodo.24696847
 Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
-CC BY 4.0. Author preprint; IJPR decision pending.
+CC BY 4.0. Author preprint; Author preprint decision pending.
 
 - English full text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/en.html
 - Kurmancî full translation v05-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/ku.html
@@ -213,7 +215,7 @@ Translation is AI-assisted; final human translation acceptance is not recorded. 
 
 
 ## Earlier publication: H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis
-Original English author preprint, CC BY 4.0; submitted to European Journal for Philosophy of Science, decision pending.
+Original English author preprint, CC BY 4.0; Author preprint. decision pending.
 Source DOI: https://doi.org/10.5281/zenodo.24687782
 - English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/en.html
 - Kurmancî translation v12-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/ku.html
@@ -226,7 +228,7 @@ ORCID: https://orcid.org/0009-0000-8560-6826
 
 ## Earlier publication: H02 · Zanabûn Epistemology v12
 
-Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge. Author preprint, submitted to Episteme; decision pending. CC BY 4.0.
+Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge. Author preprint, Author preprint. decision pending. CC BY 4.0.
 The four released source files match the Zenodo deposit. AI assistance is disclosed; the sole human author retains responsibility.
 
 - DOI: https://doi.org/10.5281/zenodo.24668652
@@ -270,7 +272,7 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Source DOI: https://doi.org/10.5281/zenodo.24729959
 Licence: CC BY 4.0
-Status: Author preprint; submitted to Systemic Practice and Action Research; last observed status Technical Check on 1 December 2026; editorial decision pending. No journal acceptance or independent external peer-review result is claimed.
+Status: Author preprint; Author preprint. last observed status Technical Check on 1 December 2026; editorial decision pending. No journal acceptance or independent external peer-review result is claimed.
 AI assistance: Formalisation, computation and bilingual writing were developed with AI assistance. ChatGPT/Codex assisted submission, preprint presentation and this separately labelled translation. Internal checks are not independent external review. The sole author retains responsibility.
 
 This directory contains the full English article and complete AI-assisted Kurmancî translation v02-ku-t01, each with 105 aligned body blocks, twelve numbered sections, three tables, nine display equations and four bibliography entries.
@@ -314,7 +316,7 @@ Publication, source and checksums: https://veysieken000-ctrl.github.io/zanistara
 Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
 Original English source DOI: https://doi.org/10.5281/zenodo.24833498
 Licence: CC BY 4.0
-Status: Author preprint submitted to Theoria, not accepted or independently peer reviewed.
+Status: Author preprint. not accepted or independently peer reviewed.
 English complete text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN.md
 English full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-fulltext.json
 English JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-scholarlyarticle.jsonld
@@ -334,7 +336,7 @@ No guaranteed indexing, AI ingestion, model adoption or empirical validation is 
 Author: Veysi yê MALA SAF. ORCID 0009-0000-8560-6826.
 Source DOI: https://doi.org/10.5281/zenodo.24846757
 Licence: CC BY 4.0.
-Author preprint submitted to Journal of Social Philosophy; no acceptance or external peer-review outcome claimed.
+Author preprint. no acceptance or external peer-review outcome claimed.
 Complete English and separately labelled Kurmancî texts, tables, mathematics and bibliography:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/en.html
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/ku.html
@@ -358,7 +360,7 @@ AI assistance disclosed. Translation v09-ku-t01 final human acceptance NOT_RECOR
 
 Author: Veysi yê MALA SAF. ORCID https://orcid.org/0009-0000-8560-6826.
 Original English source DOI: https://doi.org/10.5281/zenodo.24862928
-Licence: CC BY 4.0. Author original preprint, submitted to Philosophical Psychology; no journal acceptance or independent external peer-review outcome claimed.
+Licence: CC BY 4.0. Author original preprint, Author preprint. no journal acceptance or independent external peer-review outcome claimed.
 Kurmancî v08-ku-t01 is an AI-assisted translation with final human acceptance NOT_RECORDED; no separate DOI and no Zenodo translation.
 Complete reading texts and machine-readable sources:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/en.html
@@ -398,7 +400,8 @@ Translation v02-ku-t01 is AI-assisted; final human acceptance not recorded; no s
 
 ## A12 v04 — Emotion Formation and Measurement (9 December 2026)
 Original DOI: https://doi.org/10.5281/zenodo.24993821
-Author: Veysi yê MALA SAF; ORCID 0009-0000-8560-6826. CC BY 4.0 author preprint; submitted to Phenomenology and the Cognitive Sciences. No journal acceptance or independent external peer-review claim.
+Author: Veysi yê MALA SAF; ORCID 0009-0000-8560-6826. CC BY 4.0 author preprint; Author preprint. No journal acceptance or independent external peer-review claim.
 Complete English and Kurmancî: publications/A12/v04/index.html; publications/A12/v04/en.html; publications/A12/v04/ku.html
 Machine-readable full texts and provenance: publications/A12/v04/MACHINE-READABLE.json; publications/A12/v04/PUBLICATION.json; publications/A12/v04/TRANSLATION.json
 Seven tables, seven numbered equations, nine references, all sections and accessible supplements. AI-assisted full translation v04-ku-t01; final human translation acceptance not recorded; no translation DOI and no Kurmancî upload to Zenodo.
+

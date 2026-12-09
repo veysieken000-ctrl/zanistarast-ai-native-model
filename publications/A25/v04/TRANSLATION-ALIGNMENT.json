@@ -1,0 +1,368 @@
+{
+  "schema": "zanistarast.translation-alignment.v2",
+  "article_id": "A25",
+  "source_version": "v04-p01",
+  "translation_version": "v04-ku-t01",
+  "source_sha256": "a55fb3bbfc41b73c91c9d4c1828c773c8b39f89668ac3550345d4b007569e513",
+  "translation_sha256": "12f7cd511dad634caaa6de03b8ef38a95777e8c811162612e297419a7baf8645",
+  "complete_article_and_supplement": true,
+  "heading_count": 28,
+  "tables": 6,
+  "table_shapes_and_numeric_tokens_equal": true,
+  "numbered_equation_blocks_verbatim": 10,
+  "bibliography_verbatim": true,
+  "review": "Same-assistant translation, structural, numerical, terminology and scope checks; not independent external review.",
+  "final_human_translation_acceptance": "NOT_RECORDED",
+  "alignment": [
+    {
+      "id": "s00",
+      "en": "The Mabûn Economic Model",
+      "kmr": "Modela Aborî ya Mabûn",
+      "block_types": []
+    },
+    {
+      "id": "s01",
+      "en": "Time, place, institutional development, and the protection of individual capacity",
+      "kmr": "Dem, cih, pêşketina sazî û parastina şiyana kesane",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s02",
+      "en": "Abstract",
+      "kmr": "Kurte",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s03",
+      "en": "1. Question, method, and contribution",
+      "kmr": "1. Pirs, rêbaz û tevkarî",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s04",
+      "en": "2. The founding rationale: Hebûn and Zanabûn",
+      "kmr": "2. Sedema damezrîner: Hebûn û Zanabûn",
+      "block_types": [
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s05",
+      "en": "2.1. Time and place as the economic foundation",
+      "kmr": "2.1. Dem û cih wekî bingeha aborî",
+      "block_types": [
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s06",
+      "en": "2.2. Ecosystem as institutional development",
+      "kmr": "2.2. Ekosîstem wekî pêşketina sazî",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s07",
+      "en": "3. Electrons, proteins, and nervous systems as functional analogies",
+      "kmr": "3. Elektron, proteîn û pergala rehikan wekî analojiyên erkî",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "table",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s08",
+      "en": "4. Learning, environmental influences, and volitional morality",
+      "kmr": "4. Fêrbûn, bandorên hawîrdorê û ahlaka îradî",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s09",
+      "en": "5. Councils and their economic organs",
+      "kmr": "5. Meclîs û organên wan ên aborî",
+      "block_types": [
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s10",
+      "en": "5.1. Shared resources and individual capacity",
+      "kmr": "5.1. Çavkaniyên hevpar û şiyana kesane",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s11",
+      "en": "5.2. The three councils’ complementary roles",
+      "kmr": "5.2. Rolên temamker ên sê meclîsan",
+      "block_types": [
+        "paragraph",
+        "table",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s12",
+      "en": "5.3. Financial organization of councils",
+      "kmr": "5.3. Rêxistina darayî ya meclîsan",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "table",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s13",
+      "en": "6. Capital returning to society as rain, snow, and sunlight",
+      "kmr": "6. Sermayeya ku wekî baran, berf û tava rojê vedigere civakê",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s14",
+      "en": "7. Formal model: needs, services, and council budgets",
+      "kmr": "7. Modela formel: hewcedarî, xizmet û budçeyên meclîsan",
+      "block_types": []
+    },
+    {
+      "id": "s15",
+      "en": "7.1. Scope, inputs, and sequence of decisions",
+      "kmr": "7.1. Qad, ketin û rêza biryaran",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "equation",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s16",
+      "en": "7.2. Physical service constraints",
+      "kmr": "7.2. Sînorên fizîkî yên xizmetê",
+      "block_types": [
+        "equation",
+        "equation",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "equation",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s17",
+      "en": "7.3. Separating enterprise and service accounts",
+      "kmr": "7.3. Veqetandina hesabên karsazî û xizmetê",
+      "block_types": [
+        "paragraph",
+        "equation",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s18",
+      "en": "7.4. Council budgets and the common guarantee",
+      "kmr": "7.4. Budçeyên meclîsan û garantiya hevpar",
+      "block_types": [
+        "paragraph",
+        "equation",
+        "equation",
+        "paragraph",
+        "equation",
+        "equation",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s19",
+      "en": "7.5. A fully specified allocation rule",
+      "kmr": "7.5. Qaîdeya dabeşkirinê ya bi tevahî diyarkirî",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s20",
+      "en": "8. Analytical results and resilience limits",
+      "kmr": "8. Encamên analîtîk û sînorên berxwedanê",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "equation",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s21",
+      "en": "9. Reproducible synthetic investigation",
+      "kmr": "9. Lêkolîna sentetîk a dubareber",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "table",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s22",
+      "en": "9.1. Space–time and authorization comparisons",
+      "kmr": "9.1. Berawirdên dem–cih û destûrê",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "table",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s23",
+      "en": "10. Information, behaviour, and feedback",
+      "kmr": "10. Agahî, tevger û agahdariya vegerê",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s24",
+      "en": "11. Testable claims, distribution, and objections",
+      "kmr": "11. Îdiayên ceribandinbar, dabeşkirin û îtiraz",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "table",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s25",
+      "en": "12. Conclusion",
+      "kmr": "12. Encama dawî",
+      "block_types": [
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s26",
+      "en": "Declarations",
+      "kmr": "Daxuyanî",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "id": "s27",
+      "en": "References",
+      "kmr": "Çavkanî",
+      "block_types": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    }
+  ],
+  "supplement_alignment": [
+    {
+      "id": "s00",
+      "en": "Research materials",
+      "kmr": "Materyalên lêkolînê",
+      "blocks": 0
+    },
+    {
+      "id": "s01",
+      "en": "Reproducing the conditional Mabûn allocation cases",
+      "kmr": "Dubarekirina rewşên dabeşkirina Mabûn ên bi şert",
+      "blocks": 2
+    },
+    {
+      "id": "s02",
+      "en": "1. Source and execution",
+      "kmr": "1. Çavkanî û xebitandin",
+      "blocks": 3
+    },
+    {
+      "id": "s03",
+      "en": "2. Baseline inputs",
+      "kmr": "2. Ketinên bingehîn",
+      "blocks": 3
+    },
+    {
+      "id": "s04",
+      "en": "3. Scenario and output records",
+      "kmr": "3. Tomarên senaryo û encaman",
+      "blocks": 3
+    },
+    {
+      "id": "s05",
+      "en": "4. What the checks establish",
+      "kmr": "4. Kontrol çi diyar dikin",
+      "blocks": 2
+    },
+    {
+      "id": "s06",
+      "en": "5. Limits and responsible reuse",
+      "kmr": "5. Sînor û bikaranîna berpirsiyar",
+      "blocks": 3
+    }
+  ]
+}
