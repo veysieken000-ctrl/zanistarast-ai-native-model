@@ -1,3 +1,18 @@
+# A08 v09 - Intention, Action, Outcome and Responsibility
+
+Author: Veysi yê MALA SAF
+Original DOI: pending
+CC BY 4.0 author preprint. Complete English and separately labelled AI-assisted Kurmanci translation. No translation DOI.
+publications/A08/v09/index.html
+publications/A08/v09/en.html
+publications/A08/v09/ku.html
+publications/A08/v09/original/A08-v09-p01-fulltext.json
+publications/A08/v09/fulltext-ku.json
+publications/A08/v09/original/A08-v09-p01-article.jsonld
+publications/A08/v09/ku.jsonld
+publications/A08/v09/MACHINE-READABLE.json
+publications/A08/v09/TRANSLATION.json
+
 # L2-K01 v08 — From a Recorded Warning to an Implemented Correction
 
 Original DOI: https://doi.org/10.5281/zenodo.24974586

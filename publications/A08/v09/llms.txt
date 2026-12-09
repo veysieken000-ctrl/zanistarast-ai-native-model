@@ -1,0 +1,12 @@
+# Intention, Action, Outcome and Responsibility
+
+Author: Veysi yê MALA SAF
+Original DOI: not yet assigned
+
+- English: en.html
+- English full text: original/A08-v09-p01-fulltext.json
+- Kurmanci: ku.html
+- Kurmanci full text: fulltext-ku.json
+- Translation provenance: TRANSLATION.json
+
+Constructed conditional analyses. AI assistance disclosed. No separate translation DOI.

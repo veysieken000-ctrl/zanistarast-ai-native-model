@@ -1,0 +1,11 @@
+{
+  "full_text_english": "original/A08-v09-p01-fulltext.json",
+  "full_text_kurmanci": "fulltext-ku.json",
+  "scholarly_article_english": "original/A08-v09-p01-article.jsonld",
+  "scholarly_article_kurmanci": "ku.jsonld",
+  "semantic_mathematics": [
+    "en.html",
+    "ku.html"
+  ],
+  "translations_have_no_separate_doi": true
+}

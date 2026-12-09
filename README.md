@@ -1,3 +1,9 @@
+# A08 v09 - Intention, Action, Outcome and Responsibility
+
+Niyet, Kirin, Encam û Berpirsiyarî
+
+[English](publications/A08/v09/en.html) · [Kurmancî](publications/A08/v09/ku.html) · [Complete files](publications/A08/v09/index.html) · [Machine-readable full texts](publications/A08/v09/MACHINE-READABLE.json). CC BY 4.0 author preprint by Veysi yê MALA SAF. Original DOI pending. Three tables, five numbered equations and all five references are retained. The complete Kurmancî translation v09-ku-t01 is AI-assisted; independent human translation review is not recorded. No separate translation DOI.
+
 # A12 v04 — Emotion Formation and Measurement
 
 [Original DOI](https://doi.org/10.5281/zenodo.24993821) · [English](publications/A12/v04/en.html) · [Kurmancî](publications/A12/v04/ku.html) · [All files](publications/A12/v04/index.html) · [Machine-readable complete texts](publications/A12/v04/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Phenomenology and the Cognitive Sciences. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance not recorded; no translation DOI. All sections, seven tables, seven equations, nine references and both accessible supplements are available. Journal acceptance and independent external peer review are not claimed.

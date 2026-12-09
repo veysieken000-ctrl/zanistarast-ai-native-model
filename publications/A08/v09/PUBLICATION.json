@@ -1,0 +1,23 @@
+{
+  "article_id": "A08",
+  "title": "Intention, Action, Outcome and Responsibility",
+  "title_ku": "Niyet, Kirin, Encam û Berpirsiyarî",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "version": "v09",
+  "original_release_version": "v09-p01",
+  "translation_version": "v09-ku-t01",
+  "original_doi": null,
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "state": "PUBLIC_AUTHOR_PREPRINT_RELEASE",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "original": "en.html",
+  "kurmanci": "ku.html",
+  "fulltext_en": "original/A08-v09-p01-fulltext.json",
+  "fulltext_ku": "fulltext-ku.json",
+  "source_body_sha256": "92f25f15b9ceb2f55e1d3242b80ddf93cc375eb480383e9260f65c50e640b4da",
+  "public_submission_destination_disclosed": false
+}

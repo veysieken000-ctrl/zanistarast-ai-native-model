@@ -399,6 +399,26 @@
       "journal_target": "Phenomenology and the Cognitive Sciences",
       "journal_finally_submitted": true,
       "journal_accepted": false
+    },
+    {
+      "article_id": "A08",
+      "version": "v09",
+      "title": "Intention, Action, Outcome and Responsibility",
+      "title_ku": "Niyet, Kirin, Encam û Berpirsiyarî",
+      "doi": null,
+      "doi_state": "PENDING",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/A08/v09/PUBLICATION.json",
+      "reading_page": "publications/A08/v09/index.html",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "kurmanci_translation": "v09-ku-t01; complete AI-assisted translation; independent human translation review not recorded; no separate DOI",
+      "machine_readable": "publications/A08/v09/MACHINE-READABLE.json",
+      "original": "publications/A08/v09/en.html",
+      "kurmanci": "publications/A08/v09/ku.html",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "schema": "zanistarast.translation.v1",
+  "article_id": "A08",
+  "source_language": "en",
+  "target_language": "kmr",
+  "source_version": "v09",
+  "translation_version": "v09-ku-t01",
+  "scope": "Complete article, all three tables, all five numbered equations, all five references, and the complete selected conceptual-note excerpt.",
+  "original_doi": null,
+  "translation_doi": null,
+  "zenodo_translation_upload_allowed": false,
+  "source_scientific_body_sha256": "92f25f15b9ceb2f55e1d3242b80ddf93cc375eb480383e9260f65c50e640b4da",
+  "ai_assistance": "ChatGPT/Codex",
+  "independent_human_translation_review_recorded": false,
+  "same_assistant_checks_are_not_independent_review": true,
+  "mathematical_tokens_equal": true,
+  "table_dimensions_equal": true,
+  "references_equal": true
+}
