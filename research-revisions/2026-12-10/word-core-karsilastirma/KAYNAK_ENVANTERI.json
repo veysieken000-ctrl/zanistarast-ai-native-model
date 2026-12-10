@@ -1,0 +1,1242 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "research/revision-2026-10",
+  "baseline_commit": "89db052b077bdc93a985a41337e2a432fbcc8a2d",
+  "baseline_tree": "6f6fe3a99613522c71a7b73df4ce23fa9864cf61",
+  "main_before": "0e99cdc0e7f5c02a8180e743c5f9169b342ac434",
+  "sources": [
+    {
+      "key": "W01",
+      "metadata": {
+        "id": "gmail:19b52956fd54360c:1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+        "title": "1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+        "source_kind": "gmail_attachment",
+        "message_id": "19b52956fd54360c",
+        "source_date": "2025-12-24T22:57:55+00:00",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "49572",
+        "computed_sha256": "bce2fb8618f951bf920bb7dbacb9576e5d29aa82afee360a42e44778b9072f18",
+        "checksum_basis": "matches_drive_provider_sha256"
+      },
+      "sha256": "bce2fb8618f951bf920bb7dbacb9576e5d29aa82afee360a42e44778b9072f18",
+      "md5": "b1394581503f0fd7379a0e52979e407d",
+      "bytes": 49572,
+      "word_paragraphs": 261,
+      "nonempty_paragraphs": 195,
+      "blank_paragraphs": 66,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 261,
+          "nonempty": 195
+        },
+        "word/footnotes.xml": {
+          "paragraphs": 3,
+          "nonempty": 1
+        },
+        "word/endnotes.xml": {
+          "paragraphs": 2,
+          "nonempty": 0
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-01.html",
+      "core_blob": "d5aa5208e7d1af687676af3d04b53fd74de61f18",
+      "verified_drive_copies": [
+        {
+          "id": "16XoPY42VdK8aBeu6gfsCgbmjW0L2F_fL",
+          "title": "1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx adlı dosyanın kopyası adlı dosyanın kopyası",
+          "sha256": "bce2fb8618f951bf920bb7dbacb9576e5d29aa82afee360a42e44778b9072f18"
+        },
+        {
+          "id": "146xZMs-oGpwGPDzrjBbMqKf66fk5B13t",
+          "title": "1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx adlı dosyanın kopyası",
+          "sha256": "bce2fb8618f951bf920bb7dbacb9576e5d29aa82afee360a42e44778b9072f18"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W02",
+      "metadata": {
+        "id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+        "title": "2-Akıl ve bilginin varlığı.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "86272",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:02.029Z",
+        "modified_time": "2026-10-11T08:38:02.029Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "70c48bd15c66803889d325e406028001",
+        "sha256_checksum": "723593bf4f662e654ede01a8c4f04b0fe20a886f35f7bea368071d5f5d58aadd"
+      },
+      "sha256": "723593bf4f662e654ede01a8c4f04b0fe20a886f35f7bea368071d5f5d58aadd",
+      "md5": "70c48bd15c66803889d325e406028001",
+      "bytes": 86272,
+      "word_paragraphs": 312,
+      "nonempty_paragraphs": 177,
+      "blank_paragraphs": 135,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 312,
+          "nonempty": 177
+        },
+        "word/footnotes.xml": {
+          "paragraphs": 2,
+          "nonempty": 0
+        },
+        "word/endnotes.xml": {
+          "paragraphs": 2,
+          "nonempty": 0
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 1,
+        "altChunk": 0
+      },
+      "core_path": "core-03.html",
+      "core_blob": "6895cf5e3c1ff5bc23d6c57767e9b180c5022d2b",
+      "verified_drive_copies": [
+        {
+          "id": "14s7JGwNVY9SUXyjdcVod68m-X4aDiCsn",
+          "title": "2-Akıl ve bilginin varlığı.docx adlı dosyanın kopyası",
+          "sha256": "723593bf4f662e654ede01a8c4f04b0fe20a886f35f7bea368071d5f5d58aadd"
+        },
+        {
+          "id": "1MOKZhk0VslI4aWwOtcDDsLb4WKSPdeyM",
+          "title": "2-Akıl ve bilginin varlığı.docx",
+          "sha256": "723593bf4f662e654ede01a8c4f04b0fe20a886f35f7bea368071d5f5d58aadd"
+        },
+        {
+          "id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+          "title": "2-Akıl ve bilginin varlığı.docx",
+          "sha256": "723593bf4f662e654ede01a8c4f04b0fe20a886f35f7bea368071d5f5d58aadd"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W03",
+      "metadata": {
+        "id": "1PKmRfIcFYaPv8SaDTAItdOTGIoxRirkY",
+        "title": "3-Etik ve ahlak.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "41559",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:14.208Z",
+        "modified_time": "2026-10-11T08:38:14.208Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "773c612e10cc0d97752554830e616237",
+        "sha256_checksum": "22ef6e6e80ca9fc1ad9bc7b2a2e8a85231c2a3b60f758519f0e36b46890a18ec"
+      },
+      "sha256": "22ef6e6e80ca9fc1ad9bc7b2a2e8a85231c2a3b60f758519f0e36b46890a18ec",
+      "md5": "773c612e10cc0d97752554830e616237",
+      "bytes": 41559,
+      "word_paragraphs": 142,
+      "nonempty_paragraphs": 112,
+      "blank_paragraphs": 30,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 142,
+          "nonempty": 112
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-04.html",
+      "core_blob": "d20794b598d7fee789d998924d026d8b1379bb48",
+      "verified_drive_copies": [
+        {
+          "id": "1x_cAEgpsBHpWoc5kfYT0vl-m7-V-NylE",
+          "title": "3-Etik ve ahlak.docx adlı dosyanın kopyası",
+          "sha256": "22ef6e6e80ca9fc1ad9bc7b2a2e8a85231c2a3b60f758519f0e36b46890a18ec"
+        },
+        {
+          "id": "1Ax80dXdedswcfGYKEYMaXIBF1-M_2R27",
+          "title": "3-Etik ve ahlak.docx",
+          "sha256": "22ef6e6e80ca9fc1ad9bc7b2a2e8a85231c2a3b60f758519f0e36b46890a18ec"
+        },
+        {
+          "id": "1PKmRfIcFYaPv8SaDTAItdOTGIoxRirkY",
+          "title": "3-Etik ve ahlak.docx",
+          "sha256": "22ef6e6e80ca9fc1ad9bc7b2a2e8a85231c2a3b60f758519f0e36b46890a18ec"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W04",
+      "metadata": {
+        "id": "1oyVV1_LEqVAkAgkoFAFPiZ-HHQj7cXRq",
+        "title": "4-varlık yönetim düzeni.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "56694",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:20.356Z",
+        "modified_time": "2026-10-11T08:38:20.356Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "970341152604784828cd9ff4da2411c1",
+        "sha256_checksum": "bc20c889196403ceea2a1d2da44066e4b8ad4675bbdf6e057d2cc8fd1d14b6b3"
+      },
+      "sha256": "bc20c889196403ceea2a1d2da44066e4b8ad4675bbdf6e057d2cc8fd1d14b6b3",
+      "md5": "970341152604784828cd9ff4da2411c1",
+      "bytes": 56694,
+      "word_paragraphs": 281,
+      "nonempty_paragraphs": 144,
+      "blank_paragraphs": 137,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 281,
+          "nonempty": 144
+        },
+        "word/footnotes.xml": {
+          "paragraphs": 2,
+          "nonempty": 0
+        },
+        "word/endnotes.xml": {
+          "paragraphs": 2,
+          "nonempty": 0
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-02.html",
+      "core_blob": "e02a8301f5259face7c146684cf7698289237b20",
+      "verified_drive_copies": [
+        {
+          "id": "1ScEryMy2JLlrRxz85ukTbsJre2r0bbAd",
+          "title": "4-varlık yönetim düzeni.docx adlı dosyanın kopyası",
+          "sha256": "bc20c889196403ceea2a1d2da44066e4b8ad4675bbdf6e057d2cc8fd1d14b6b3"
+        },
+        {
+          "id": "1fbperm-E2JAsgAd7twpNLez_B9znN709",
+          "title": "4-varlık yönetim düzeni.docx",
+          "sha256": "bc20c889196403ceea2a1d2da44066e4b8ad4675bbdf6e057d2cc8fd1d14b6b3"
+        },
+        {
+          "id": "1oyVV1_LEqVAkAgkoFAFPiZ-HHQj7cXRq",
+          "title": "4-varlık yönetim düzeni.docx",
+          "sha256": "bc20c889196403ceea2a1d2da44066e4b8ad4675bbdf6e057d2cc8fd1d14b6b3"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W05",
+      "metadata": {
+        "id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+        "title": "5-duygu.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "44900",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:24.129Z",
+        "modified_time": "2026-10-11T08:38:24.129Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "8e9ba383b6f1f0e5a95613d8b352daa7",
+        "sha256_checksum": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb"
+      },
+      "sha256": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb",
+      "md5": "8e9ba383b6f1f0e5a95613d8b352daa7",
+      "bytes": 44900,
+      "word_paragraphs": 130,
+      "nonempty_paragraphs": 99,
+      "blank_paragraphs": 31,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 130,
+          "nonempty": 99
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-05.html",
+      "core_blob": "d3180d0fe0c1b370a7122f835e35b3a8483fd775",
+      "verified_drive_copies": [
+        {
+          "id": "19hpP3hcLijPXww5HL4d5_kD8PbxLXtOQ",
+          "title": "5-duygu.docx adlı dosyanın kopyası",
+          "sha256": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb"
+        },
+        {
+          "id": "14ivksRGSJgJvyuPSZDohvs-vqZtAjenB",
+          "title": "5-duygu.docx",
+          "sha256": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb"
+        },
+        {
+          "id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+          "title": "5-duygu.docx",
+          "sha256": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W06",
+      "metadata": {
+        "id": "1_-8GOvgRtsAMLDt6QVqnJCf_IDClE6vs",
+        "title": "6-Estetil, sanat ve güzellik.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "31316",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:27.919Z",
+        "modified_time": "2026-10-11T08:38:27.919Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "c687c85e9fcef793356ad27e0d652339",
+        "sha256_checksum": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168"
+      },
+      "sha256": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168",
+      "md5": "c687c85e9fcef793356ad27e0d652339",
+      "bytes": 31316,
+      "word_paragraphs": 131,
+      "nonempty_paragraphs": 70,
+      "blank_paragraphs": 61,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 131,
+          "nonempty": 70
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-10-estetik-sanat-guzellik.html",
+      "core_blob": "9447bfbc3c2e8ca27108bafe761021c5c6dcdc96",
+      "verified_drive_copies": [
+        {
+          "id": "1JUHqhG2nMSOheCUvBV5hVLgibVZSIitQ",
+          "title": "6-Estetil, sanat ve güzellik.docx adlı dosyanın kopyası",
+          "sha256": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168"
+        },
+        {
+          "id": "12E-vBQQ1ZskRxSiB39olfKP-wVckzVJ9",
+          "title": "6-Estetil, sanat ve güzellik.docx",
+          "sha256": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168"
+        },
+        {
+          "id": "1_-8GOvgRtsAMLDt6QVqnJCf_IDClE6vs",
+          "title": "6-Estetil, sanat ve güzellik.docx",
+          "sha256": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W07",
+      "metadata": {
+        "id": "1aD6r9kkBJVAfUfhJw7xMsKplm91ZCkzM",
+        "title": "7-Bilim.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "32515",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:31.211Z",
+        "modified_time": "2026-10-11T08:38:31.211Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "748b005df5a73154d4a2cce7c288b63c",
+        "sha256_checksum": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a"
+      },
+      "sha256": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a",
+      "md5": "748b005df5a73154d4a2cce7c288b63c",
+      "bytes": 32515,
+      "word_paragraphs": 140,
+      "nonempty_paragraphs": 62,
+      "blank_paragraphs": 78,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 140,
+          "nonempty": 62
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-06-bilim.html",
+      "core_blob": "b85f3e137c2a907a4ea7ceca33d6e664d3ab5ee6",
+      "verified_drive_copies": [
+        {
+          "id": "1iDA1z0wNJBiGBRimHqSkUJWJ50jam4ma",
+          "title": "7-Bilim.docx adlı dosyanın kopyası",
+          "sha256": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a"
+        },
+        {
+          "id": "14oSElIHPtjTjMRna0zZXTS9n7xt3ACFM",
+          "title": "7-Bilim.docx",
+          "sha256": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a"
+        },
+        {
+          "id": "1aD6r9kkBJVAfUfhJw7xMsKplm91ZCkzM",
+          "title": "7-Bilim.docx",
+          "sha256": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W08",
+      "metadata": {
+        "id": "1LQwQ3d4XV2rkppi6hYe16qnG4uzVPSFv",
+        "title": "8-hukuk felsefesi.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "58421",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:34.968Z",
+        "modified_time": "2026-10-11T08:38:34.968Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "f741d1773ee4ffc2f8152309ccb875e3",
+        "sha256_checksum": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024"
+      },
+      "sha256": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024",
+      "md5": "f741d1773ee4ffc2f8152309ccb875e3",
+      "bytes": 58421,
+      "word_paragraphs": 208,
+      "nonempty_paragraphs": 149,
+      "blank_paragraphs": 59,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 208,
+          "nonempty": 149
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-07-hukuk.html",
+      "core_blob": "8c11ab88ecb05e6e13b6ae119526d0b6feeff68e",
+      "verified_drive_copies": [
+        {
+          "id": "1dwMd34HrGij7P-bQDm18GhXvzCwru8ss",
+          "title": "8-hukuk felsefesi.docx adlı dosyanın kopyası",
+          "sha256": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024"
+        },
+        {
+          "id": "1a5eLsDatuBRBVm3OSt3DEh_MOGhjRkxn",
+          "title": "8-hukuk felsefesi.docx",
+          "sha256": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024"
+        },
+        {
+          "id": "1LQwQ3d4XV2rkppi6hYe16qnG4uzVPSFv",
+          "title": "8-hukuk felsefesi.docx",
+          "sha256": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W09",
+      "metadata": {
+        "id": "1PhX9K34BV_u1s5vEORqSmBEl-5qr-VlX",
+        "title": "9-insan ve toplum.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "42011",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:38.546Z",
+        "modified_time": "2026-10-11T08:38:38.546Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "f1189c918ddf7f424300d79ba7ad4a7b",
+        "sha256_checksum": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a"
+      },
+      "sha256": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a",
+      "md5": "f1189c918ddf7f424300d79ba7ad4a7b",
+      "bytes": 42011,
+      "word_paragraphs": 182,
+      "nonempty_paragraphs": 141,
+      "blank_paragraphs": 41,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 182,
+          "nonempty": 141
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-08-insan-ve-toplum.html",
+      "core_blob": "e07a540777cb4196ef2288554df3c2cbfecae775",
+      "verified_drive_copies": [
+        {
+          "id": "1bVLekV4Z1PlcwTgajjoMi3snRK0R5zgn",
+          "title": "9-insan ve toplum.docx adlı dosyanın kopyası",
+          "sha256": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a"
+        },
+        {
+          "id": "16eUmDEjccKDHi5eTFMHxqpskjd_2O5nr",
+          "title": "9-insan ve toplum.docx",
+          "sha256": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a"
+        },
+        {
+          "id": "1PhX9K34BV_u1s5vEORqSmBEl-5qr-VlX",
+          "title": "9-insan ve toplum.docx",
+          "sha256": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W10",
+      "metadata": {
+        "id": "gmail:19b52956fd54360c:10-Kürdistan'ın toplumsal iletişim yöntemi.docx",
+        "title": "10-Kürdistan'ın toplumsal iletişim yöntemi.docx",
+        "source_kind": "gmail_attachment",
+        "message_id": "19b52956fd54360c",
+        "source_date": "2025-12-24T22:57:55+00:00",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "68606",
+        "computed_sha256": "5d030d0f81ead5b505fbeb0cc59c22b6673da7aad772b909d2ed553b844fdba4",
+        "checksum_basis": "computed_from_original_attachment_bytes"
+      },
+      "sha256": "5d030d0f81ead5b505fbeb0cc59c22b6673da7aad772b909d2ed553b844fdba4",
+      "md5": "5f6dc23bbcfbf78bd7c236942822c3b5",
+      "bytes": 68606,
+      "word_paragraphs": 364,
+      "nonempty_paragraphs": 255,
+      "blank_paragraphs": 109,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 364,
+          "nonempty": 255
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-09-kurdistan-ortadogu-varlik-tarihi.html",
+      "core_blob": "235ab92f28dd1daf42d0c2883fd5816109c71ceb",
+      "verified_drive_copies": [],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W11",
+      "metadata": {
+        "id": "1wmppORgxILj36X9tP5jAmWMHyx1T5dKh",
+        "title": "11- EĞİTİM VE ÖĞRETİM.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "41376",
+        "file_or_folder": "file",
+        "created_time": "2026-10-11T08:38:45.349Z",
+        "modified_time": "2026-10-11T08:38:45.349Z",
+        "parent_ids": [
+          "1eB8-GRGmj9AC1hOtz8PjJ5qyyv3wFVbx"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "ab1bcff6260d62586a6c96620b33a78a",
+        "sha256_checksum": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0"
+      },
+      "sha256": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0",
+      "md5": "ab1bcff6260d62586a6c96620b33a78a",
+      "bytes": 41376,
+      "word_paragraphs": 149,
+      "nonempty_paragraphs": 101,
+      "blank_paragraphs": 48,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 149,
+          "nonempty": 101
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-11-zanistarast-egitim-sistemi.html",
+      "core_blob": "f581c0310e0b7e7cc1d104ed53d1e76484a80e8e",
+      "verified_drive_copies": [
+        {
+          "id": "1glZcWaZqlAab70vYFGbxeusVhsHhFCfP",
+          "title": "11- EĞİTİM VE ÖĞRETİM.docx adlı dosyanın kopyası",
+          "sha256": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0"
+        },
+        {
+          "id": "1OPU6TTqknMwOMbjJn4yaaROEtsm34oDe",
+          "title": "11- EĞİTİM VE ÖĞRETİM.docx",
+          "sha256": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0"
+        },
+        {
+          "id": "1wmppORgxILj36X9tP5jAmWMHyx1T5dKh",
+          "title": "11- EĞİTİM VE ÖĞRETİM.docx",
+          "sha256": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0"
+        }
+      ],
+      "zip_crc_ok": true
+    },
+    {
+      "key": "W12",
+      "metadata": {
+        "id": "1aC_xiNop4ivLH4EzqPRPS3xmT51IW2Bi",
+        "title": "12-EKONOMİ.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": "39380",
+        "file_or_folder": "file",
+        "created_time": "2025-12-25T19:24:11.000Z",
+        "modified_time": "2025-12-25T19:24:11.000Z",
+        "parent_ids": [
+          "14vx1cYMt6PQkXtk7uED7pGL7KNueNHo5"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "57c940497560ca2e9301c2889a451533",
+        "sha256_checksum": "879dbca606343831d5e431b9d237d5844ca9fc70b7be51ebfeb813ff77769745"
+      },
+      "sha256": "879dbca606343831d5e431b9d237d5844ca9fc70b7be51ebfeb813ff77769745",
+      "md5": "57c940497560ca2e9301c2889a451533",
+      "bytes": 39380,
+      "word_paragraphs": 131,
+      "nonempty_paragraphs": 73,
+      "blank_paragraphs": 58,
+      "parts": {
+        "word/document.xml": {
+          "paragraphs": 131,
+          "nonempty": 73
+        }
+      },
+      "markup_counts": {
+        "ins": 0,
+        "del": 0,
+        "moveFrom": 0,
+        "moveTo": 0,
+        "drawing": 0,
+        "pict": 0,
+        "altChunk": 0
+      },
+      "core_path": "core-12-yasam-temelli-ekonomi.html",
+      "core_blob": "35211b737a12e4e97fc3efb769bf0d81bd8a7cd6",
+      "verified_drive_copies": [
+        {
+          "id": "1hohzwUfkCP1tQiBBisTg4xwYK7OxjuXa",
+          "title": "12-EKONOMİ.docx adlı dosyanın kopyası",
+          "sha256": "879dbca606343831d5e431b9d237d5844ca9fc70b7be51ebfeb813ff77769745"
+        },
+        {
+          "id": "1aC_xiNop4ivLH4EzqPRPS3xmT51IW2Bi",
+          "title": "12-EKONOMİ.docx",
+          "sha256": "879dbca606343831d5e431b9d237d5844ca9fc70b7be51ebfeb813ff77769745"
+        }
+      ],
+      "zip_crc_ok": true
+    }
+  ],
+  "tables": {
+    "W01": {
+      "path": "W01_PARAGRAF.tsv",
+      "sha256": "941649887ce800526212202a7d961e35f2540f69228b2f895d2b9726f47aaf3b",
+      "rows": 715,
+      "summary": {
+        "word": {
+          "changed_candidate": 103,
+          "no_reliable_match": 85,
+          "blank": 66,
+          "normalized_equal": 3,
+          "literal_equal": 5
+        },
+        "core": {
+          "no_reliable_match": 360,
+          "changed_candidate": 76,
+          "normalized_equal": 3,
+          "literal_equal": 6,
+          "exact_substring_or_split": 8
+        }
+      }
+    },
+    "W02": {
+      "path": "W02_PARAGRAF.tsv",
+      "sha256": "34cb6509d7215a9527c3555fe390c4ee8fde93da94bbe471be249803b4c730f1",
+      "rows": 605,
+      "summary": {
+        "word": {
+          "blank": 135,
+          "changed_candidate": 28,
+          "normalized_equal": 8,
+          "no_reliable_match": 136,
+          "literal_equal": 5
+        },
+        "core": {
+          "no_reliable_match": 254,
+          "changed_candidate": 21,
+          "normalized_equal": 11,
+          "literal_equal": 7
+        }
+      }
+    },
+    "W03": {
+      "path": "W03_PARAGRAF.tsv",
+      "sha256": "478f34da1aa96138d80e004dc7b00f17d118712b497b048c32345316bf27da15",
+      "rows": 255,
+      "summary": {
+        "word": {
+          "blank": 30,
+          "no_reliable_match": 70,
+          "normalized_equal": 4,
+          "changed_candidate": 37,
+          "exact_substring_or_split": 1
+        },
+        "core": {
+          "no_reliable_match": 77,
+          "normalized_equal": 4,
+          "changed_candidate": 31,
+          "exact_substring_or_split": 1
+        }
+      }
+    },
+    "W04": {
+      "path": "W04_PARAGRAF.tsv",
+      "sha256": "0951a02b16383b91eb1e9566136abbcb3db3e6d579670ca4264589fc24def925",
+      "rows": 487,
+      "summary": {
+        "word": {
+          "blank": 137,
+          "changed_candidate": 51,
+          "no_reliable_match": 79,
+          "normalized_equal": 7,
+          "literal_equal": 7
+        },
+        "core": {
+          "no_reliable_match": 152,
+          "normalized_equal": 7,
+          "changed_candidate": 40,
+          "literal_equal": 7
+        }
+      }
+    },
+    "W05": {
+      "path": "W05_PARAGRAF.tsv",
+      "sha256": "fcbf2c09409027bd4a3f0953933d19abd0b639935d88e7171800131903ee7943",
+      "rows": 302,
+      "summary": {
+        "word": {
+          "normalized_equal": 14,
+          "blank": 31,
+          "no_reliable_match": 26,
+          "changed_candidate": 45,
+          "exact_substring_or_split": 1,
+          "literal_equal": 13
+        },
+        "core": {
+          "no_reliable_match": 98,
+          "normalized_equal": 14,
+          "changed_candidate": 34,
+          "exact_substring_or_split": 13,
+          "literal_equal": 13
+        }
+      }
+    },
+    "W06": {
+      "path": "W06_PARAGRAF.tsv",
+      "sha256": "b0b641715815058a9c643a1937e04624a50e41167cf73c5ed3d24a179a62703e",
+      "rows": 488,
+      "summary": {
+        "word": {
+          "normalized_equal": 1,
+          "blank": 61,
+          "no_reliable_match": 68,
+          "changed_candidate": 1
+        },
+        "core": {
+          "no_reliable_match": 352,
+          "normalized_equal": 1,
+          "changed_candidate": 4
+        }
+      }
+    },
+    "W07": {
+      "path": "W07_PARAGRAF.tsv",
+      "sha256": "d95543cdac85e9227fc0870986c23cb0feb06d014f93596d3117a0b82f5084e9",
+      "rows": 391,
+      "summary": {
+        "word": {
+          "no_reliable_match": 62,
+          "blank": 78
+        },
+        "core": {
+          "no_reliable_match": 251
+        }
+      }
+    },
+    "W08": {
+      "path": "W08_PARAGRAF.tsv",
+      "sha256": "94399073ffb43e3c94a75894ea2d4db82e8a0436260344e3a695648c76363105",
+      "rows": 537,
+      "summary": {
+        "word": {
+          "changed_candidate": 8,
+          "normalized_equal": 3,
+          "blank": 59,
+          "no_reliable_match": 138
+        },
+        "core": {
+          "no_reliable_match": 319,
+          "normalized_equal": 2,
+          "changed_candidate": 8
+        }
+      }
+    },
+    "W09": {
+      "path": "W09_PARAGRAF.tsv",
+      "sha256": "9e9b777974b7c86d2836d84d11fbffa0d11e63eee381389eff823f9b39e8a8db",
+      "rows": 1015,
+      "summary": {
+        "word": {
+          "changed_candidate": 1,
+          "normalized_equal": 1,
+          "blank": 41,
+          "no_reliable_match": 139
+        },
+        "core": {
+          "no_reliable_match": 815,
+          "normalized_equal": 1,
+          "changed_candidate": 17
+        }
+      }
+    },
+    "W10": {
+      "path": "W10_PARAGRAF.tsv",
+      "sha256": "485e9fcc703220f42bdc8c33dc832cf98221216d768ba9d17ec33997c356cb1e",
+      "rows": 767,
+      "summary": {
+        "word": {
+          "blank": 109,
+          "no_reliable_match": 252,
+          "changed_candidate": 3
+        },
+        "core": {
+          "no_reliable_match": 398,
+          "changed_candidate": 5
+        }
+      }
+    },
+    "W11": {
+      "path": "W11_PARAGRAF.tsv",
+      "sha256": "ec827d302e4fd58ebb2dde74219eb67be67cd008ec6e79cea08d93fa7906960e",
+      "rows": 672,
+      "summary": {
+        "word": {
+          "no_reliable_match": 101,
+          "blank": 48
+        },
+        "core": {
+          "no_reliable_match": 515,
+          "changed_candidate": 8
+        }
+      }
+    },
+    "W12": {
+      "path": "W12_PARAGRAF.tsv",
+      "sha256": "6c37feba06f6ee4597c21a3685351ee78c817b691a349ce4f4d400e9c3afc4b7",
+      "rows": 218,
+      "summary": {
+        "word": {
+          "no_reliable_match": 73,
+          "blank": 58
+        },
+        "core": {
+          "no_reliable_match": 85,
+          "changed_candidate": 2
+        }
+      }
+    }
+  },
+  "article_count": {
+    "before_missing_source_recovery": 11,
+    "after_recovery": 12,
+    "recovered_source": "W10",
+    "basis": "12 named raw manuscripts; near-duplicate wrongly titled Kurdish file excluded; no copies counted separately",
+    "filename_numbering_is_not_core_numbering": true,
+    "prior_user_numbering_preserved_as_historical_reference": true
+  },
+  "excluded_mislabeled_source": {
+    "akil_long_paragraphs": 144,
+    "mislabeled_long_paragraphs": 144,
+    "same_long_paragraphs": 141,
+    "threshold_characters": 50,
+    "same_fraction": 0.9791666666666666,
+    "rejected_drive_id": "11FqxbBkTrglY5Z2X3xZ85_jmnaGlX68W",
+    "rejected_sha256": "3202ee146f043eadcf196cde8022688735ad6dadded76ecb47a5947169571144",
+    "actual_kurdish_sha256": "5d030d0f81ead5b505fbeb0cc59c22b6673da7aad772b909d2ed553b844fdba4"
+  },
+  "coverage": {
+    "body_paragraphs": 2431,
+    "nonempty_body_paragraphs": 1578,
+    "nonempty_notes": 1,
+    "core_text_blocks": 4020,
+    "bidirectional_rows": 6452
+  },
+  "limitations": [
+    "Text comparison only: embedded figures not visually analyzed.",
+    "Changed candidates and no-match statuses are not semantic origin proofs.",
+    "No scientific experiments, publication, DOI, or submission.",
+    "Gmail recovered source W10 has computed SHA256, not an independent provider checksum.",
+    "No original Word or Core file edited."
+  ],
+  "searches": {
+    "drive_word_files": 36,
+    "drive_project_metadata_files": 34,
+    "drive_identical_binary_groups_before_gmail_recovery": 12,
+    "gmail_query": "has:attachment {filename:docx filename:doc filename:zip} {\"Zanistarast\" \"Kürdistan\" \"toplumsal iletişim\"}",
+    "gmail_matched_messages": 11,
+    "gmail_selected_message_id": "19b52956fd54360c",
+    "gmail_selected_message_date": "2025-12-24T22:57:55+00:00",
+    "gmail_read_attachments": [
+      "1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+      "9-Kürdistan'ın toplumsal iletişim yöntemi.docx",
+      "10-Kürdistan'ın toplumsal iletişim yöntemi.docx"
+    ],
+    "extra_book_read_scope": "Connector-readable text keyword search only; raw download HTTP 403, no raw ZIP validation of these two books."
+  },
+  "read_files": [
+    {
+      "path": ".github/workflows/zanistarast-autonomous_pulse.yml",
+      "blob": "35171c055e7448932d9fdcd0cd5429ecf92430fc",
+      "scope": "repository_protection_or_workflow_read"
+    },
+    {
+      "path": ".github/workflows/zanistarast_autonomous_pulse.yml",
+      "blob": "35171c055e7448932d9fdcd0cd5429ecf92430fc",
+      "scope": "repository_protection_or_workflow_read"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "blob": "c9fcb4d213d9323b043ce9c9e7ebd1572b7bac67",
+      "scope": "repository_protection_or_workflow_read"
+    },
+    {
+      "path": "PROJECT_LOCK.md",
+      "blob": "c3154f34cee4df8de0777a61997af615d81ce709",
+      "scope": "repository_protection_or_workflow_read"
+    },
+    {
+      "path": "core-01.html",
+      "blob": "d5aa5208e7d1af687676af3d04b53fd74de61f18",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-02.html",
+      "blob": "e02a8301f5259face7c146684cf7698289237b20",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-03.html",
+      "blob": "6895cf5e3c1ff5bc23d6c57767e9b180c5022d2b",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-04.html",
+      "blob": "d20794b598d7fee789d998924d026d8b1379bb48",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-05.html",
+      "blob": "d3180d0fe0c1b370a7122f835e35b3a8483fd775",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-06-bilim.html",
+      "blob": "b85f3e137c2a907a4ea7ceca33d6e664d3ab5ee6",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-07-hukuk.html",
+      "blob": "8c11ab88ecb05e6e13b6ae119526d0b6feeff68e",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-08-insan-ve-toplum.html",
+      "blob": "e07a540777cb4196ef2288554df3c2cbfecae775",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-09-kurdistan-ortadogu-varlik-tarihi.html",
+      "blob": "235ab92f28dd1daf42d0c2883fd5816109c71ceb",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-10-estetik-sanat-guzellik.html",
+      "blob": "9447bfbc3c2e8ca27108bafe761021c5c6dcdc96",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-11-zanistarast-egitim-sistemi.html",
+      "blob": "f581c0310e0b7e7cc1d104ed53d1e76484a80e8e",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "core-12-yasam-temelli-ekonomi.html",
+      "blob": "35211b737a12e4e97fc3efb769bf0d81bd8a7cd6",
+      "scope": "complete_extracted_main_text"
+    },
+    {
+      "path": "research-revisions/2026-10-11/ONCELIKLI_DORT_MAKALE_ILK_REVIZYON.md",
+      "blob": "424b7a59038fe33a41f7edc6c445282577f8e301",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/bagimsiz-ek-denetim/ATOM_IZOTOP_VE_KANIT_SINIRI.md",
+      "blob": "41b6271ec5455c13303ec313de7e4fa73d336dfd",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/01_VARLIK_SISTEMLERI.md",
+      "blob": "d6ba776e24b16c3c3cc5cf66537421e5e4dcab84",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/03_AKIL_VE_BILGI.md",
+      "blob": "48485bc639b54073d41af0c2c378bb09fcb37f69",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/05_DUYGU.md",
+      "blob": "8cad5a6d148f0f09deb9b8914709564a35bfb32d",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/12_EKONOMI.md",
+      "blob": "6e9a560ed642b8783e36e4634e241620bf52ba8e",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/KANIT_KAYDI.json",
+      "blob": "2644139bea380458f0d52e43d365204cc81393d1",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/RAPOR.md",
+      "blob": "a78e07f69d7b9d53f3afb1ea7456d33551c429ba",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-01/HEBUN_ZANABUN_DIZIN_VE_KANIT_DUZENI.md",
+      "blob": "417a13fdf183233a8c6c65669338328ae01bf2a9",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-01/KANIT_KAYDI_EK.json",
+      "blob": "7f2cf8ef392447a01619eadfba42f362c09fa9b6",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-01/VARLIK_HUCRE_KOZMOLOJI_EK_REVIZYON.md",
+      "blob": "1a37f096648e529412acde72c819da681c4f6398",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-02/AKIL_KESINLIK_EK_DENETIM.md",
+      "blob": "1650156e24cf9b160f1b869310bddbe3b9eee8bd",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-02/DUYGU_EPIGENETIK_EK_DENETIM.md",
+      "blob": "eafe0da3769820bf62c4ba2ded82803c0ff37c19",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/uc-saatlik-ek-inceleme-01/EKONOMI_FIZIKSEL_KAPASITE_VE_CESITLILIK.md",
+      "blob": "6384cfd80b55ba8338f635c465a1abdff56600b9",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/uc-saatlik-ek-inceleme-02/VARLIK_KARA_MADDE_VE_BIYOLOJIK_ANALOJI.md",
+      "blob": "3364b7aaf8422dd6b1789cb43d24882e27870f1d",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-11/uc-saatlik-ek-inceleme-03/AKIL_ARACLI_OLCUM_VE_NORMATIF_YARGI.md",
+      "blob": "5896043dafb44b25b91d210029cac1ba311b7564",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/AKIL_BILGI_KANIT_BAGIMLILIGI_A5.md",
+      "blob": "3e6c51dc256bc0d1fd82704722c38fffbca698c8",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/AKIL_BILGI_VERI_YETERSIZLIGI_A4.md",
+      "blob": "a5ee37efedf909b9e189723da94894859e1bd0bb",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/DUYGU_FIZYOLOJI_VE_ONGORULEBILIRLIK_D3_D4.md",
+      "blob": "63cc1466b00fb13eb7fff3bd31b14e941707a08e",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/EKONOMI_GIDA_GUVENLIGI_VE_ITIRAZ_DENETIMI_E5_E6.md",
+      "blob": "c32d42f8832164c8067ae878fccd5ed5258d7ba4",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/ORJINAL_10_INSAN_TOPLUM_KAYNAK_ESLESTIRME_T10_1_T10_3.md",
+      "blob": "9781925a903be518971b0bdb4e0768d31a9a0ea6",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_GIRIS_DOGRULAMA_V13.md",
+      "blob": "463cbbcb69a5532e8e3c55ecbb0d685b4688691d",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_OLCUM_BELIRSIZLIGI_V15.md",
+      "blob": "13bc10dd4231285c02279819b900fab74911d4f8",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_OLCUM_V12_SENTETIK_PROTOKOL.md",
+      "blob": "7f4e2181c8f06c6ce337eeb547ff2296ef49d358",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_ZAMANSAL_SIRALAMA_V14.md",
+      "blob": "9e95efe0e52027f8d2a2943a4e7ad22789c81774",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_ZAMAN_ESIK_RESET_V9_V11.md",
+      "blob": "5bac2a071c36454ea894fb23cf0c97267cb3d776",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/tests/zanistarast_kt_interval_v15.py",
+      "blob": "459af4b1e47f9f7fc114e789a8edbaec876b5514",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/tests/zanistarast_kt_synthetic_test.py",
+      "blob": "68bfff13b6b7beb956917b1783e07ef33a0e0d19",
+      "scope": "revision_reference_and_quote_scan"
+    },
+    {
+      "path": "research-revisions/2026-10-12/tests/zanistarast_kt_synthetic_test_v2.py",
+      "blob": "c79d01d4f3bf2ab6a0bfb3a4b2d1a39b40c21a06",
+      "scope": "revision_reference_and_quote_scan"
+    }
+  ]
+}

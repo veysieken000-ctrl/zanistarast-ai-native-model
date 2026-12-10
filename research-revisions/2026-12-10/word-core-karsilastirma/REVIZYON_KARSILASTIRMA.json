@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-10",
+  "baseline_commit": "89db052b077bdc93a985a41337e2a432fbcc8a2d",
+  "scope": "All 24 prior Markdown revision records scanned; mentions are links, not evidence that a revision was applied.",
+  "records": [
+    {
+      "path": "research-revisions/2026-10-11/ONCELIKLI_DORT_MAKALE_ILK_REVIZYON.md",
+      "blob": "424b7a59038fe33a41f7edc6c445282577f8e301",
+      "title": "Zanistarast — İzole bilimsel revizyon kaydı",
+      "core_mentions": [],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/bagimsiz-ek-denetim/ATOM_IZOTOP_VE_KANIT_SINIRI.md",
+      "blob": "41b6271ec5455c13303ec313de7e4fa73d336dfd",
+      "title": "Atom, izotop ve ontolojik kanıt sınırı — ek denetim",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            8,
+            27
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/01_VARLIK_SISTEMLERI.md",
+      "blob": "d6ba776e24b16c3c3cc5cf66537421e5e4dcab84",
+      "title": "Varlık Sistemleri ve Boyutları — gerekçeli düzeltmeler",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            9
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/03_AKIL_VE_BILGI.md",
+      "blob": "48485bc639b54073d41af0c2c378bb09fcb37f69",
+      "title": "Akıl ve Bilgi — kanıt ölçütlerinin düzeltilmesi",
+      "core_mentions": [
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            9
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/05_DUYGU.md",
+      "blob": "8cad5a6d148f0f09deb9b8914709564a35bfb32d",
+      "title": "Duygu — türler arası genellemenin düzeltilmesi",
+      "core_mentions": [
+        {
+          "word_key": "W05",
+          "core_path": "core-05.html",
+          "mention_lines": [
+            9
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/12_EKONOMI.md",
+      "blob": "6e9a560ed642b8783e36e4634e241620bf52ba8e",
+      "title": "Ekonomi — hak ilkesi ve uygulanabilirlik sınaması",
+      "core_mentions": [
+        {
+          "word_key": "W12",
+          "core_path": "core-12-yasam-temelli-ekonomi.html",
+          "mention_lines": [
+            9
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/kaynakli-inceleme/RAPOR.md",
+      "blob": "a78e07f69d7b9d53f3afb1ea7456d33551c429ba",
+      "title": "Zanistarast — kaynaklı öncelik revizyonu raporu",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            23
+          ]
+        },
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            25
+          ]
+        },
+        {
+          "word_key": "W03",
+          "core_path": "core-04.html",
+          "mention_lines": [
+            26
+          ]
+        },
+        {
+          "word_key": "W04",
+          "core_path": "core-02.html",
+          "mention_lines": [
+            24
+          ]
+        },
+        {
+          "word_key": "W05",
+          "core_path": "core-05.html",
+          "mention_lines": [
+            27
+          ]
+        },
+        {
+          "word_key": "W12",
+          "core_path": "core-12-yasam-temelli-ekonomi.html",
+          "mention_lines": [
+            28
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-01/HEBUN_ZANABUN_DIZIN_VE_KANIT_DUZENI.md",
+      "blob": "417a13fdf183233a8c6c65669338328ae01bf2a9",
+      "title": "Hebûn–Zanabûn dizinleri: kavramsal zincir ile okuma sırası ayrımı",
+      "core_mentions": [],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-01/VARLIK_HUCRE_KOZMOLOJI_EK_REVIZYON.md",
+      "blob": "1a37f096648e529412acde72c819da681c4f6398",
+      "title": "Varlık Sistemleri — hücre, fiziksel yasa ve kozmoloji için ek bilimsel inceleme",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            10,
+            18,
+            26
+          ]
+        },
+        {
+          "word_key": "W04",
+          "core_path": "core-02.html",
+          "mention_lines": [
+            34
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-02/AKIL_KESINLIK_EK_DENETIM.md",
+      "blob": "1650156e24cf9b160f1b869310bddbe3b9eee8bd",
+      "title": "Akıl ve Bilgi: kesinlik ve ahlak (2026-10-11)",
+      "core_mentions": [
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            5
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/saatlik-ek-inceleme-02/DUYGU_EPIGENETIK_EK_DENETIM.md",
+      "blob": "eafe0da3769820bf62c4ba2ded82803c0ff37c19",
+      "title": "Duygu: genetik ve epigenetik ayrımı (2026-10-11)",
+      "core_mentions": [
+        {
+          "word_key": "W05",
+          "core_path": "core-05.html",
+          "mention_lines": [
+            6
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/uc-saatlik-ek-inceleme-01/EKONOMI_FIZIKSEL_KAPASITE_VE_CESITLILIK.md",
+      "blob": "6384cfd80b55ba8338f635c465a1abdff56600b9",
+      "title": "Yaşam Temelli Ekonomi — fiziksel kapasite ve kültürel etki denetimi",
+      "core_mentions": [
+        {
+          "word_key": "W12",
+          "core_path": "core-12-yasam-temelli-ekonomi.html",
+          "mention_lines": [
+            7,
+            14,
+            26
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/uc-saatlik-ek-inceleme-02/VARLIK_KARA_MADDE_VE_BIYOLOJIK_ANALOJI.md",
+      "blob": "3364b7aaf8422dd6b1789cb43d24882e27870f1d",
+      "title": "Varlık Sistemleri ve Boyutları — kara madde ve biyolojik analoji denetimi (V5–V6)",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            7,
+            14,
+            26
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-11/uc-saatlik-ek-inceleme-03/AKIL_ARACLI_OLCUM_VE_NORMATIF_YARGI.md",
+      "blob": "5896043dafb44b25b91d210029cac1ba311b7564",
+      "title": "Akıl ve Bilgi — araçlı gözlem ve normatif yargı ayrımı (A4–A5)",
+      "core_mentions": [
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            7,
+            13,
+            25
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/AKIL_BILGI_KANIT_BAGIMLILIGI_A5.md",
+      "blob": "3e6c51dc256bc0d1fd82704722c38fffbca698c8",
+      "title": "Akıl ve Bilgi — A5: Bağımsız kanıt ile aynı kaynağın tekrarını ayırma",
+      "core_mentions": [
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            7
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/AKIL_BILGI_VERI_YETERSIZLIGI_A4.md",
+      "blob": "a5ee37efedf909b9e189723da94894859e1bd0bb",
+      "title": "Akıl ve Bilgi — A4: Sonlu gözlemden kesin bilgiye geçişin sınırı",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            8
+          ]
+        },
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            7
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/DUYGU_FIZYOLOJI_VE_ONGORULEBILIRLIK_D3_D4.md",
+      "blob": "63cc1466b00fb13eb7fff3bd31b14e941707a08e",
+      "title": "Duygu — fizyolojik tepki ile duygunun ayrılması ve düzen/öngörülebilirlik denetimi (D3–D4)",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            9
+          ]
+        },
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            8,
+            16
+          ]
+        },
+        {
+          "word_key": "W05",
+          "core_path": "core-05.html",
+          "mention_lines": [
+            7,
+            16,
+            28
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/EKONOMI_GIDA_GUVENLIGI_VE_ITIRAZ_DENETIMI_E5_E6.md",
+      "blob": "c32d42f8832164c8067ae878fccd5ed5258d7ba4",
+      "title": "Ekonomi E5-E6: Gıda güvencesi ve denetim mekanizması",
+      "core_mentions": [
+        {
+          "word_key": "W12",
+          "core_path": "core-12-yasam-temelli-ekonomi.html",
+          "mention_lines": [
+            5
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/ORJINAL_10_INSAN_TOPLUM_KAYNAK_ESLESTIRME_T10_1_T10_3.md",
+      "blob": "9781925a903be518971b0bdb4e0768d31a9a0ea6",
+      "title": "Özgün ana makale 10 — İnsan ve Toplum: kaynak eşleştirme ve fizik/ahlak ayrımı (T10-1–T10-3)",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            9,
+            17,
+            79
+          ]
+        },
+        {
+          "word_key": "W09",
+          "core_path": "core-08-insan-ve-toplum.html",
+          "mention_lines": [
+            8,
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "explicit_original_quotes": [
+        {
+          "revision_line": 25,
+          "excerpt": "Helyum tek proton ve hidrojen 2 protondan oluşur.",
+          "source_hits": [
+            {
+              "word_key": "W09",
+              "paragraphs": [
+                28
+              ]
+            },
+            {
+              "word_key": "W10",
+              "paragraphs": [
+                72
+              ]
+            }
+          ],
+          "status": "literal_source_found"
+        },
+        {
+          "revision_line": 37,
+          "excerpt": "Dünyada her şeyin zamanla yıpranması (entropi kanunu) hareketin (ahlakın) kötülüğünü gösterirken doğumlarla yenilenmesi iyiliği gösterir.",
+          "source_hits": [
+            {
+              "word_key": "W09",
+              "paragraphs": [
+                55
+              ]
+            },
+            {
+              "word_key": "W10",
+              "paragraphs": [
+                113
+              ]
+            }
+          ],
+          "status": "literal_source_found"
+        },
+        {
+          "revision_line": 49,
+          "excerpt": "Yetişkinlik: Ergenlikten sonra reşitlikle başlar. Biyolojik olarak 40 yaşından sonra olgunluğa erişir.",
+          "source_hits": [
+            {
+              "word_key": "W09",
+              "paragraphs": [
+                90
+              ]
+            },
+            {
+              "word_key": "W10",
+              "paragraphs": [
+                148
+              ]
+            }
+          ],
+          "status": "literal_source_found"
+        }
+      ],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_GIRIS_DOGRULAMA_V13.md",
+      "blob": "463cbbcb69a5532e8e3c55ecbb0d685b4688691d",
+      "title": "Zanistarast — V13: K/T modelinde sonlu değer denetimi ve anlık eşik yorumunun sınırı",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            11
+          ]
+        },
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            12
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_OLCUM_BELIRSIZLIGI_V15.md",
+      "blob": "13bc10dd4231285c02279819b900fab74911d4f8",
+      "title": "Zanistarast Varlık — V15: K/T eşiğinde ölçüm belirsizliği ve karar verilemezlik",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            9
+          ]
+        },
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            10
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_OLCUM_V12_SENTETIK_PROTOKOL.md",
+      "blob": "7f4e2181c8f06c6ce337eeb547ff2296ef49d358",
+      "title": "Zanistarast — V12: K/T kapasite eşiği için sınanabilir operasyonel örnek",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            10
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_KT_ZAMANSAL_SIRALAMA_V14.md",
+      "blob": "9e95efe0e52027f8d2a2943a4e7ad22789c81774",
+      "title": "Varlık V14 — K/T oranında zaman sırası ve son durumun ayırt edilememesi",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            7
+          ]
+        },
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            8
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    },
+    {
+      "path": "research-revisions/2026-10-12/VARLIK_ZAMAN_ESIK_RESET_V9_V11.md",
+      "blob": "5bac2a071c36454ea894fb23cf0c97267cb3d776",
+      "title": "Zanistarast — Varlık V9–V11: zaman, kapasite eşiği ve reset",
+      "core_mentions": [
+        {
+          "word_key": "W01",
+          "core_path": "core-01.html",
+          "mention_lines": [
+            10,
+            18
+          ]
+        },
+        {
+          "word_key": "W02",
+          "core_path": "core-03.html",
+          "mention_lines": [
+            11
+          ]
+        }
+      ],
+      "explicit_original_quotes": [],
+      "not_applied_to_original_or_core": true
+    }
+  ],
+  "manual_source_checks": [
+    {
+      "key": "R01",
+      "word": "W01",
+      "p": 36,
+      "needle": "Üç bileşen; atomda proton, nötron ve elektron;",
+      "core": "core-01.html",
+      "relation": "aynı_iddia_yeniden_yazılmış",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/01_VARLIK_SISTEMLERI.md",
+      "note": "V1 artık özgün Word paragrafına da bağlanıyor; yalnız HTML iddiası değildir.",
+      "source_id": "gmail:19b52956fd54360c:1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+      "word_paragraph": "P0036",
+      "word_excerpt": "Fizikle başlayan kâinattaki varlıkların oluşum sistemi üç temel bileşen ile bir araya gelmekte ve üç temel bileşeni sarmalayan kanunla varlığını devam ettirmektedir. Bu sisteme göre var olan varlıklar: gözlemle",
+      "core_line": 156,
+      "core_excerpt": "Üç bileşen; atomda proton, nötron ve elektron;"
+    },
+    {
+      "key": "R02",
+      "word": "W01",
+      "p": 38,
+      "needle": "üç çekim kuvvetinin birleşmesiyle ortaya çıkan ilk sistemdir.",
+      "core": "core-01.html",
+      "relation": "aynı_kategori_hatası",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/01_VARLIK_SISTEMLERI.md",
+      "note": "V2 için parçacık/kuvvet karışıklığı iki sürümde de yer alır; önerilen düzeltme iki dosyaya da uygulanmış değildir.",
+      "source_id": "gmail:19b52956fd54360c:1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+      "word_paragraph": "P0038",
+      "word_excerpt": "Evrende düzen, bir kanun kapsamında bilgiden (iki varlıktan) oluşan harekettir. Varlık, düzenli diye tanımlanırsa; Atom ilk düzenli varlık olarak karşımıza çıkmaktadır. Atom; elektron, proton ve nötrondan oluşa",
+      "core_line": 246,
+      "core_excerpt": "üç çekim kuvvetinin birleşmesiyle ortaya çıkan ilk sistemdir."
+    },
+    {
+      "key": "R03",
+      "word": "W02",
+      "p": 16,
+      "needle": "Bu ilişkinin bir ikinci özne tarafından onaylanması",
+      "core": "core-03.html",
+      "relation": "aynı_onay_ölçütü_yeniden_yazılmış",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/03_AKIL_VE_BILGI.md",
+      "note": "A1'in ikinci özne onayı dayanağı özgün metinde de bulunur.",
+      "source_id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+      "word_paragraph": "P0016",
+      "word_excerpt": "Bilen öznenin bilinen nesneye yöneliminden çıkan sonucu ikinci bir özne tarafından onayı ile bilgi varlık gösterir. Varlık gösterme işlemi nesnel bir sonuca ulaşabiliyorsa mutlak bilgi olarak kabul edilebilir. ",
+      "core_line": 450,
+      "core_excerpt": "Varlık, bilen özne ile bilinen nesne arasındaki ilişkinin ortaya çıkmasıyla görünür hale gelir. Bu ilişkinin bir ikinci özne tarafından onaylanması, bilginin oluşmasını sağlar."
+    },
+    {
+      "key": "R04",
+      "word": "W02",
+      "p": 12,
+      "needle": "ancak nesne ile aynı doğrusal düzlemde bulunmasıyla mümkündür.",
+      "core": "core-03.html",
+      "relation": "aynı_zorunluluk_iddiası",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/03_AKIL_VE_BILGI.md",
+      "note": "A3 ortak düzlem koşulunun kaynak paragrafı.",
+      "source_id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+      "word_paragraph": "P0012",
+      "word_excerpt": "Bilen öznenin bilinen nesneye bilinçli yönelimi ile çıkan ürüne bilgi denir. Bilen öznenin nesneyi bilmesi ancak nesne ile aynı doğrusal düzlemde olması ile mümkündür. Düzlem: Tüm bitkilerin atomlardan oluşması",
+      "core_line": 77,
+      "core_excerpt": "Bilen öznenin nesneyi bilmesi, ancak nesne ile aynı doğrusal düzlemde bulunmasıyla mümkündür."
+    },
+    {
+      "key": "R05",
+      "word": "W02",
+      "p": 292,
+      "needle": "Bir bilgi, doğal düzene uygun ise geçerlidir.",
+      "core": "core-03.html",
+      "relation": "kavramsal_benzerlik_birebir_alıntı_değil",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/03_AKIL_VE_BILGI.md",
+      "note": "Özgün metin doğal düzene uygun yaşamayı bilgi kaynağıyla bağlar; HTML bunu farklı bir geçerlilik cümlesiyle ifade eder. A2'nin HTML cümlesi Word'den birebir alıntı sayılamaz.",
+      "source_id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+      "word_paragraph": "P0292",
+      "word_excerpt": "Bilginin kaynağı varlığın kanunudur. Kanun sürekli var eden bilgidir. Bilgi, kendini gerçekleştirme var etmedir. Var etmenin kaynağı, doğruluktur. Bir şeyin doğru olmasının yolu iyiliktir. İyiliğin yolu, yaratı",
+      "core_line": 478,
+      "core_excerpt": "Bir bilgi, doğal düzene uygun ise geçerlidir. Doğal düzene aykırı olan düşünce ise bilgi olarak kabul edilemez."
+    },
+    {
+      "key": "R06",
+      "word": "W05",
+      "p": 7,
+      "needle": "Duygu yalnızca insanlarda gözlemlenen bir his olduğundan",
+      "core": "core-05.html",
+      "relation": "cümle_düzeyinde_korunmuş",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/05_DUYGU.md",
+      "note": "D1 insanla sınırlama cümlesi her iki metinde de var.",
+      "source_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0007",
+      "word_excerpt": "Canlılara can veren ruh tüm canlılarda fıtratına uygun yaşam sürmesi ve yaşamını maksimum devam ettirmesini sağlayan hayat kaynağıdır. Tüm varlıklara devamlılık veren ise doğa kanunlarıdır. Duygu yalnızca insan",
+      "core_line": 105,
+      "core_excerpt": "Duygu yalnızca insanlarda gözlemlenen bir his olduğundan"
+    },
+    {
+      "key": "R07",
+      "word": "W05",
+      "p": 66,
+      "needle": "Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer.",
+      "core": "core-05.html",
+      "relation": "cümle_düzeyinde_korunmuş",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/05_DUYGU.md",
+      "note": "D2 içgüdü/akıl ayrımı için özgün dayanak bulundu.",
+      "source_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0066",
+      "word_excerpt": "Öz duygu ve akıl katmanıyla; ruh zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinen",
+      "core_line": 456,
+      "core_excerpt": "Öz, duygu ve akıl katmanıyla; ruh, zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinenden çıkarım yaparken akıl bilineni üretir."
+    },
+    {
+      "key": "R08",
+      "word": "W12",
+      "p": 114,
+      "needle": "Temel yaşam hizmetleri insanın doğuştan hakkıdır",
+      "core": "core-12-yasam-temelli-ekonomi.html",
+      "relation": "aynı_erişim_hedefi_farklı_ifade",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/12_EKONOMI.md",
+      "note": "Word kamu hizmetlerinin ücretsizliğini savunur, Core doğuştan hak ve garanti dili kullanır. Birebir metin aktarımı değildir; E1'in normatif/mali ayrımı iki sürüm için ayrı gerekçelendirilmelidir.",
+      "source_id": "1aC_xiNop4ivLH4EzqPRPS3xmT51IW2Bi",
+      "word_paragraph": "P0114",
+      "word_excerpt": "Tarihin ilk zamanlarından beri insanlar; dünyaya dağılmış ve her yere yerleşmiştir. Milyonlarca tür yok oldu ve milyonlarcası tehlikede; teknoloji sayesinde insanlar artık milyonlarca insanı aynı şehirde barınd",
+      "core_line": 121,
+      "core_excerpt": "<p>Temel yaşam hizmetleri insanın doğuştan hakkıdır; erişim garanti altındadır.</p>"
+    },
+    {
+      "key": "R09",
+      "word": "W12",
+      "p": 93,
+      "needle": "Kişi kendi için değil, başkası için üretir; toplum da onun ihtiyacını karşılar.",
+      "core": "core-12-yasam-temelli-ekonomi.html",
+      "relation": "HTML_formülü_için_birebir_Word_pasajı_yok",
+      "revision": "research-revisions/2026-10-11/kaynakli-inceleme/12_EKONOMI.md",
+      "note": "Word yerel/genel meclislerin ekonomisini ve yardımlaşmayı tartışır; bu HTML formülü doğrudan Word alıntısı olarak gösterilmez.",
+      "source_id": "1aC_xiNop4ivLH4EzqPRPS3xmT51IW2Bi",
+      "word_paragraph": "P0093",
+      "word_excerpt": "Yeterlilik durumuna göre her bölge veya bölümde tüm sağlık kurumlarını idare eden yerel sağlık meclisleri, her şeyin bir kıblesi vardır, kuralı gereği ülkede genel sağlık meclisine itaat ederken; kendi ahlaki g",
+      "core_line": 78,
+      "core_excerpt": "<p>Kişi kendi için değil, başkası için üretir; toplum da onun ihtiyacını karşılar.</p>"
+    }
+  ]
+}

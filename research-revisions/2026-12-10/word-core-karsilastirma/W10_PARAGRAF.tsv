@@ -1,0 +1,768 @@
+direction	source_id	target_ids	status	score	ambiguous	characters	text_sha256	html_line_start	html_line_end	section_id
+word_to_core	P0001		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0002		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0003		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0004		no_reliable_match	0.5	0	37	2627ffa8287f5b5ea9e192022b78b20f2d333c1c17a351ebb02549aeb4bf9cda			
+word_to_core	P0005		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0006		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0007		no_reliable_match		0	4	4dc4c654bbed1f400cc4202971e872de79de3c2999c6477632db125e02c0a550			
+word_to_core	P0008		no_reliable_match		0	481	aec8baae7ff8b5682bc6dff5826931c31e6bc0d4a57d341633b573ad710c0a4b			
+word_to_core	P0009		no_reliable_match		0	900	b3ec8ae5dc9af32cf334b52e989f009618ca58f47ff77683d848000d790a4f0a			
+word_to_core	P0010		no_reliable_match		0	590	c221891d0b4c7c8e52ae8cdba1920510652c35978d88f5a3237dbd8f28a825a5			
+word_to_core	P0011		no_reliable_match		0	700	f739ab35c77e918366bab0a9cd4d2ae6b53b1eab6be3656a36cdcc5445193e5b			
+word_to_core	P0012		no_reliable_match		0	621	9e654dff080b08e4ccd76cabfedfa4021d47141e4e0896c1535c0b1b41f694d0			
+word_to_core	P0013		no_reliable_match		0	348	4a10b59ec1b36b7b150f34b8f2df664f96a462788692c3c6dafc744f563a79a7			
+word_to_core	P0014		no_reliable_match		0	667	cf6263531c4ce1fd030e4493ecf3be0a5f5ff545f281fc571e555aa4a3752647			
+word_to_core	P0015		no_reliable_match		0	240	d46b98a8ff1369373f49cb3e24567056700fb2bfd0556b467117e206d275cf8d			
+word_to_core	P0016		no_reliable_match		0	1705	a59bb0e699b11dd2372445c53f079192c7e6b97594a51c97a98386657f48f937			
+word_to_core	P0017		no_reliable_match		0	344	7eec4b7206782816c323ee9822a6559fda5abcf884e216cf72d15e4e8b7a06a7			
+word_to_core	P0018		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0019		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0020		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0021		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0022		no_reliable_match		0	5	b760dca5d48aa652302611c0aed7d1c5de4c94fb2412aa7a6665cbba033f85b5			
+word_to_core	P0023		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0024		no_reliable_match		0	206	c900a8607962ed91bb6c0f2f57b02abefb04108ab8c33019abde9049946223d6			
+word_to_core	P0025		no_reliable_match	0.3239	0	271	52efb26ab41d9a0bd15edc8bf6192355d5238fbece1cb75a84b473da3ef55eb0			
+word_to_core	P0026		no_reliable_match		0	324	188ddc36e6bc1abede6d948c4b64d8c6bb948c654bcc8d287e8f19723140bf50			
+word_to_core	P0027		no_reliable_match		0	92	cf98e7a9756c89e3bd3dd4cf060126004a1d62868323d7f12147a93a34fa9ca6			
+word_to_core	P0028		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0029		no_reliable_match	0.52	0	32	4c846141c08d5e68518177bed0cca7a9102121658e20fd69f6a548f63aaae3cd			
+word_to_core	P0030		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0031		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0032		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0033		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0034		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0035		no_reliable_match		0	15	ac92ade718c6bf77ade526ea8d74fae297560ff04376c51f82e145a2de251fbb			
+word_to_core	P0036		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0037		no_reliable_match		0	155	236cefef8047e8c2f8c334cbdf90dd3779b521a7b0701e4e65cd83b1137cbddd			
+word_to_core	P0038		no_reliable_match		0	567	87da3f77874197a444b60a55c1a162c1d67d938ed52e0b263920f06fc62763c6			
+word_to_core	P0039		no_reliable_match		0	598	0cdc984e8ea683ba90fb80f3c56901f9471151cc1d6715e525ca3c840ab52047			
+word_to_core	P0040		no_reliable_match		0	510	9c7ff5bf7aeaa9c8d55d9deb22911f5cb9398141b153277e79fe9add97147353			
+word_to_core	P0041		no_reliable_match		0	584	4f5c786c5b7a9177f2f7361ad57bbfda60f6521f5e7188552fffe0d3bb17b579			
+word_to_core	P0042		no_reliable_match		0	1043	6347d7f97a1ed42c4d78cba1ea3e89282c8858bcf6e3961df016ba34db496a45			
+word_to_core	P0043		no_reliable_match		0	1224	7b8c24b54d7175a655308a7fa0462d0dfc69080de1f55a0728bc34a0cbaef810			
+word_to_core	P0044		no_reliable_match	0.3034	0	268	adcdf31da662f08f14ba2656569af7ab4d652fdd827c27227d03abb653aa794f			
+word_to_core	P0045		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0046		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0047		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0048		no_reliable_match		0	786	6d63ee7ffb4af776ac5085ce11f9e04a02f1f51185e44c3829a66388307fdf34			
+word_to_core	P0049		no_reliable_match		0	260	77c028f058fd2e264bef2ea42d6108d14c465625a9f2d9e9f9393b6a52bb4f01			
+word_to_core	P0050		no_reliable_match		0	487	dddb2255767d43f393c31920fd6f0cdceed32c7343098d1878aa1edbcb23c869			
+word_to_core	P0051		no_reliable_match		0	474	1870cac9084a442ffe68f94a592d115637b692b32b962e1107e5a30d5a8fce79			
+word_to_core	P0052		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0053		no_reliable_match	0.3471	0	85	fa7294f3f9a65ea3c5f5ae20a8caa6a9cd48f647bc080c70485df843fa92fd98			
+word_to_core	P0054		no_reliable_match		0	271	82552e36889a65a19b3b7ccd6444e8a6a24191ef975ff448cbe499a4e39ddc7a			
+word_to_core	P0055		no_reliable_match	0.3061	0	185	2368c5f68877ac144eed76ce627a8d5511b725a00af9cadb9b9a363aeb304d73			
+word_to_core	P0056		no_reliable_match	0.2897	0	578	a95e9768c40a7468b82c6dab36708297540506f5c0a718704a9f70e2b3cee9ff			
+word_to_core	P0057		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0058		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0059		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0060		no_reliable_match		0	714	2d5c31e3eeb5691d4a61f638d6a131514e877a06bc4c5fd28be3265a1ff82ffe			
+word_to_core	P0061		no_reliable_match		0	119	de84c5ec099d62abed22c55e284f6a06cd36d4fe663ead34a5da93c82506e366			
+word_to_core	P0062		no_reliable_match		0	68	f51fd3051706dd5e08d2284cebb90dfc23126ec32fed2976d86c5057da9e0a9d			
+word_to_core	P0063		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0064		no_reliable_match	0.4	0	43	cf52ee7c84ae9539fc82bb8f3dab1be48e821aded10c290ef702cca9e16b3905			
+word_to_core	P0065		no_reliable_match		0	187	41dd80fb70f7811bd2d4ec11ed8fa6f3b4c5eef600dc369383b45bbd87b693b6			
+word_to_core	P0066		no_reliable_match		0	16	342ec4035e52ab4b96d01caa214e3274601850eb0f1b75a14ac4b9c30227d6e2			
+word_to_core	P0067		no_reliable_match	0.3592	0	77	480ca3908f9e00e0d4c7e0243b2936dcf7c5582847784cd8cbf18d4fc2326a39			
+word_to_core	P0068		no_reliable_match		0	18	1062eb7687a9946740999605df5eab059bbd72cf1f5d0e2250dd0befad593137			
+word_to_core	P0069		no_reliable_match	0.4343	0	130	598e3f21de0d7edc85d41e358b803e5479c77fcda43651e1649c9b7dd2ab0fe1			
+word_to_core	P0070		no_reliable_match	0.4384	0	38	6a49371567021e0afdd73ee57912092f8d4178abfbed6286b930cd921a7007f4			
+word_to_core	P0071		no_reliable_match		0	165	423a35428c95d9a36c15dca4ecdc6c7ed6513ce0fc01cb14cfb3bb44a3a44cb0			
+word_to_core	P0072		no_reliable_match		0	196	98f4456785042e6d14059706ebd61c30c2e2989ad051b9c2d4be9d5b2e052f44			
+word_to_core	P0073		no_reliable_match		0	347	b089da6cab414e8bb5401c905b699776ef992932d665f3152cf61a6062f2d9ea			
+word_to_core	P0074		no_reliable_match		0	515	7e1e98f2c58907314feaadad55ff732fe2b0467d521475c6c522071fa3d95165			
+word_to_core	P0075		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0076		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0077		no_reliable_match	0.3385	0	49	47a334ab4abd21b80c45ac5c8b42f7f75604b6aec29ea57c0b6d762340b3cbc9			
+word_to_core	P0078		no_reliable_match		0	433	f3a56d832512045a7ba357f5c1ac8553c6a49344fa8b35ec61b4723a807ea32f			
+word_to_core	P0079		no_reliable_match		0	265	df9a6b04962dd5af3ff700c448e775868646fa921152beef59eaee02c42bf395			
+word_to_core	P0080		no_reliable_match		0	133	629db67d8457e6f29032a544ae4dca316ce4248b3be6f2ab0381be1cf0531e4d			
+word_to_core	P0081		no_reliable_match		0	449	f96fe7b0c1238e8f6587f62ec0d45f4e34861dbc68b3d187b272fd04c0d52217			
+word_to_core	P0082		no_reliable_match	0.4444	0	38	2d5692bc5e16cc87516c1651100a6dfb659cf132b94b0b6a5ab6adf38f88119a			
+word_to_core	P0083		no_reliable_match		0	162	1c801dd9e83dd1bf5fc1c194aac682f0bc57dd4e5a04700340970fd8a6c0a07a			
+word_to_core	P0084		no_reliable_match		0	503	ac80492a28da5059f25c6fbd603ad312482cba795a4d98017c7167d9fd054086			
+word_to_core	P0085		no_reliable_match		0	509	c77ad6b2d9ef93b802c8e511cf8fff016896fb1391cc9fe67b107282eba42f07			
+word_to_core	P0086		no_reliable_match		0	496	aa9d4f4520dd4144e5e0ca7420019a41d9916a1e503543c75b888676de43720c			
+word_to_core	P0087		no_reliable_match	0.4333	0	54	3d238b3892f169aad8dda2cf1e30be5f280d3f99af061c658dd8e2742c9b9768			
+word_to_core	P0088		no_reliable_match		0	384	52acd1aa18b897cd7a6225399cffbb58222821519b903e0d7f803514fa7f5002			
+word_to_core	P0089		no_reliable_match		0	511	b4f1b2bbef32db950f2521939ae66ff4b21c22f2bff36747a1537b886b0d42c4			
+word_to_core	P0090		no_reliable_match		0	511	4e3a1262496c29b1a8f7fa6d7468874631f17734764970b931ef7a23b7682ce6			
+word_to_core	P0091		no_reliable_match		0	212	80b8cfdc9fcaa903bfc96bc0ad65f1addba0e29f1e6ae9f43c19ec4fb4601a5e			
+word_to_core	P0092		no_reliable_match		0	371	4ca2043203c8a8f05334d60b26ffd8c5ff1ac40c412df9c7bcd1d58b11615ff7			
+word_to_core	P0093		no_reliable_match		0	126	bddb9eeb421983c339853e2435d70b292a3651e56f034a3597483691f7981df9			
+word_to_core	P0094		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0095		no_reliable_match		0	241	73ca20be419ed22a17469077008649b005a00836f474264a9766b6d1222e46e0			
+word_to_core	P0096		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0097		no_reliable_match		0	1138	c1d782f6354612ff5d85768f32b492d68c2e62337dc48be9f9b6b792283e2239			
+word_to_core	P0098		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0099		no_reliable_match		0	542	b9ec089c18eaf90a4111814ef333e544ea0a7abc28d057e2ed8368ad2b037603			
+word_to_core	P0100		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0101		no_reliable_match		0	400	6a6c57149bbf3e6e2bed274721adb1918a7b3c7cca5cfe4285c0708905c9ac78			
+word_to_core	P0102		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0103		no_reliable_match		0	246	316a156fd32dd41746558d8ab36028cf6d3f7285ccebfedc9ee3f8ecc4618504			
+word_to_core	P0104		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0105		no_reliable_match	0.3846	0	60	bf3b424b4e73e460285df99993a779e33b00b4562c71bfdc41c14626332fa05d			
+word_to_core	P0106		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0107		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0108		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0109		no_reliable_match		0	18	daa64a206035b4e5658a8a31cc05a16f52ac506613cdc727bdd9b34cbb4c1a2b			
+word_to_core	P0110		no_reliable_match		0	441	3bdb04e0cc58bf16fbb175924b88e295be1bddde8a70affe028f3064a733eeb8			
+word_to_core	P0111		no_reliable_match	0.4202	0	54	a98512b34b03e68b6c185d6ffaef7d4385e8d6a0c847898ac49916856bd46d59			
+word_to_core	P0112		no_reliable_match	0.3493	0	239	b3997edfc0b7c039711a6342b7c720a1f3df4fe1416e31eac4eae319ab9742b3			
+word_to_core	P0113		no_reliable_match		0	374	33cf29b22cfb26ecfad6ca9880e90ac193250db67821f782b65de0a4edd21726			
+word_to_core	P0114		no_reliable_match		0	322	7bd8a5e33573467fc436cd38bab22b2ed533898058e7f09f4abdb8c716791754			
+word_to_core	P0115		no_reliable_match	0.3495	0	161	b8709c5a34d4a6db77dc637d1c72c71947ace1ae623c39665e2f1f1ac3caee95			
+word_to_core	P0116		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0117		no_reliable_match		0	475	471f251dc1b829334b0547384e1c9479e2db92b0c22d226047139a84ce9fbc3b			
+word_to_core	P0118		no_reliable_match	0.2661	0	340	326126f1e7a8541b6a2890c40b960e51f4f1346f49fc546c63b0b2292f688ab3			
+word_to_core	P0119		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0120		no_reliable_match		0	41	c217433eb8b118eb4a015a3c6e7e2055009e064bcce5519b7401629be7b8f3f3			
+word_to_core	P0121		no_reliable_match		0	467	87032370645c3e3d33664735c79dd37939cae293032d23a223838fd33eeee4a6			
+word_to_core	P0122		no_reliable_match		0	253	adb194bc9a76689b4c00e5b777535a05c69d580d7bcd6a0c90ebca59e0b1c090			
+word_to_core	P0123		no_reliable_match		0	181	53d58b6f245564ad2df0bd66f5a82596503ebaa944b2fe20c92dd63da0750360			
+word_to_core	P0124		no_reliable_match		0	519	3e0bae073c18263d53d23edd73f78d781730862ca6091b6839eaebac147d4c49			
+word_to_core	P0125		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0126		no_reliable_match	0.2703	0	44	cb5009e986cc912f22b67bcbcef586f9b0e6f680f3f990819b2b045914b90697			
+word_to_core	P0127		no_reliable_match		0	301	5fc479581c30fe95ae6830cf8c96e8a3e6544c5c2ab0e306c56275c2ae0cadb2			
+word_to_core	P0128		no_reliable_match		0	374	7f90f917a440c3df30bae1852084087f3a4debb669379171a929087f874aa22a			
+word_to_core	P0129		no_reliable_match	0.3602	0	329	6eeb30342907d0b001e7465eb065ebf0929e3ab0730b08f480d4170e05f41796			
+word_to_core	P0130		no_reliable_match		0	244	854220a1c4e1a0d9ae46e88c8725a86628f585a306e6a755d5c1e96e28c14be8			
+word_to_core	P0131		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0132		no_reliable_match		0	16	79f20e039dab0e48cca66c3710676c66e24de5b11d6383d693cae1c59a08b265			
+word_to_core	P0133		no_reliable_match		0	160	bcc50768df405d5cc368b1bd774c2e526972ace639d4679857e3953fb8f41f25			
+word_to_core	P0134		no_reliable_match		0	14	67340e8782516a4c42d584a05364ab3505a172657d6aff20c5adec45af98ea6f			
+word_to_core	P0135		no_reliable_match	0.3512	0	81	ecec9844faddf93ac2366369b3c94ac7025e4cf671869c321547198270e16a79			
+word_to_core	P0136		no_reliable_match	0.2778	0	88	cdccdbe65cc2f27042271c6df7404dac568b19d28ecf0cb10d15ba83b6b42d3f			
+word_to_core	P0137		no_reliable_match	0.2752	0	81	5d9aae1e8647f63a4f9890f78b01d4f189c5aaf8352254678195e2f8c2c9407d			
+word_to_core	P0138		no_reliable_match	0.3562	0	86	7644b1ca3b297f2b2b6d029de871ab76865393bfc8279ae5f27a60d241d48168			
+word_to_core	P0139		no_reliable_match		0	15	ddafd772f99de8bebaa2f2e9d4eae5dad852a67f893d1292f8ec49acbbe7ed28			
+word_to_core	P0140		no_reliable_match	0.237	0	159	ae155e20b52b6bc255b63c26539b726afa267034a27ba9d2a923a5462deada40			
+word_to_core	P0141		no_reliable_match	0.3548	0	87	eec5c5a90751e84eae5cd97cf836bdb46f7fab4a60188468435567277189f926			
+word_to_core	P0142		no_reliable_match	0.4174	0	61	bbf7aeb8c4884d8f2d60d09e2ffc3755175ecc95e11883fc37a294f36f961df6			
+word_to_core	P0143		no_reliable_match	0.434	0	60	a23197625fc78883937623b1886f05e26b19209cd896ef92c2ecba1ea3bdbd52			
+word_to_core	P0144		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0145		no_reliable_match		0	18	a4ad4aa9f300f1e4e729be2d10dc319985ddac727468243bd15ac3b81edcc652			
+word_to_core	P0146		no_reliable_match		0	12	90114ff8d0362152ab15622eb3deed08f6e9a849e25fe4a8720b264abaaa0d94			
+word_to_core	P0147		no_reliable_match	0.3802	0	84	ae4676ba8592b9058d4776c64a2552a853caee09868143a3882fe4251ee454e0			
+word_to_core	P0148		no_reliable_match		0	102	c581cf3c8d2fe34a9b353926d01e891f777cb4705fa8f62a5a5d36ded281ed6a			
+word_to_core	P0149		no_reliable_match	0.4889	0	53	4e629b2605752e226b9662523decaccab67bf3d583c9a16ded17a5693955cb48			
+word_to_core	P0150		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0151		no_reliable_match		0	18	fc3c4113fbc4e81cb748d56cab082913324562380f4423f6dd96332a4c0eba36			
+word_to_core	P0152		no_reliable_match		0	13	8a2adbc0c8cbc9ab0d7fbb4fc42b0ade9e8d3c092c82bccc051475e4dc5c60b5			
+word_to_core	P0153		no_reliable_match	0.4565	0	55	569721b75a79657469c764255388bcf6f999d60e9f2598c9a49344ee160c1fe6			
+word_to_core	P0154		no_reliable_match		0	99	074db2ace1a28f57a753661e549b17f344798b1cb825a0bafc06035bfe1c19be			
+word_to_core	P0155		no_reliable_match		0	74	c2d9c5c1d287a4e0785518c7c766f8387b65ba43535af630f8a31888ba523b45			
+word_to_core	P0156		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0157		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0158		no_reliable_match		0	17	43deb61a508ae3f52e5de1171fa7f5d3b2f337f0eacfb260ba185df88cedf89f			
+word_to_core	P0159		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0160		no_reliable_match		0	186	1ca9f12813058ff41bbcf0e65f4f3691e5427542e6c4d5c360bed44cd963383c			
+word_to_core	P0161		no_reliable_match		0	664	824d2da1d6bf9cde86b42f37957134bcc9e761846b0e442d5bea685833d90acd			
+word_to_core	P0162		no_reliable_match		0	89	d019db5bfa54f2aadb6f8a28f81921c53f1166efc654c5892f519af04766aa7f			
+word_to_core	P0163		no_reliable_match		0	124	51e118d0fa56aa26a5eaeec08d8fe89c8648595249dda96db3c40320679d0adc			
+word_to_core	P0164		no_reliable_match		0	342	5c9841d690b495407760f40b3b6c3c8e74f21007b8031aa7b2e09fd83ff61e91			
+word_to_core	P0165		no_reliable_match		0	759	d7e31e29adb2db5caefa761b2d5d23dfae6607fa1908d00dc01a1e836bf43796			
+word_to_core	P0166		no_reliable_match		0	497	f5ce27eaab4e804e702df31987f4467271ab16c516f5a6888408f576317b358b			
+word_to_core	P0167		no_reliable_match		0	326	98de3524a74ca7c0b7db483fc4eff726d09675e28fb0d6fa4c271b13a2bfcdd4			
+word_to_core	P0168		no_reliable_match		0	1014	94f9343c6e9022db8726883a82a798a308a7f2b6b862ba94b4b50542f7ddb13b			
+word_to_core	P0169		no_reliable_match		0	573	b69d52b5f4c35b9110a9d6caa0aac4211cb493ed8ff6386a0ea04bd9db5d94d8			
+word_to_core	P0170		no_reliable_match		0	228	7998100868e909d12106e70f1e466693b5d8a8233d122f198d594ef9d320e210			
+word_to_core	P0171		no_reliable_match		0	118	3fd8f530967913671b4b566d882ba3b9a45f7911a35015e89d252f1cc1ceefdf			
+word_to_core	P0172		no_reliable_match		0	172	277de80d2b052c3522e25352f92bbb9b2e4eff27eb17e171f046e52eeb81685c			
+word_to_core	P0173		no_reliable_match		0	1034	b4efa7561bdd3b747d1af28c2beccc96c7c3548d041111ac32b75f9307d5a7f2			
+word_to_core	P0174		no_reliable_match		0	604	90f65838ef5a9df0307b99e64f59e8864cbf490c6ac5bf3c72db69baf07504c1			
+word_to_core	P0175		no_reliable_match		0	166	ffa8d1aa5e86d96f1059aeb2a3b1060542e569a208f9a5249ff896932b5f32ba			
+word_to_core	P0176		no_reliable_match	0.2345	0	92	aaad3f2e9d30f26d9063ef9011d72e3e8f5a550f1d5ba7b3e32ae746403affc0			
+word_to_core	P0177		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0178		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0179		no_reliable_match		0	44	f449d3187b117338be5f36a1fb37320b4d05462ef1382d463a16889c194c97c3			
+word_to_core	P0180		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0181		no_reliable_match		0	311	6a2b168db7daacadb4d87766e34b0719427f315a8991de278e04f7ed6be589e9			
+word_to_core	P0182		no_reliable_match		0	279	8cbab587407f7d0b4556ba3c24b7674fa6eeca3f206affa6c9687236635188e3			
+word_to_core	P0183		no_reliable_match		0	412	15324beb368ed544bf1666ab1c1877ed925977de35025df7cb9b7b05fd16de7c			
+word_to_core	P0184		no_reliable_match		0	761	684fec5129d83d5ced3ab2b8a6e5a4d19fb719c3ca6564ae418095063d9c1f10			
+word_to_core	P0185		no_reliable_match		0	1957	42809573c61c9d11597a548323fe2fa61cb14245fb468ba0df53cb37e0d0eb2d			
+word_to_core	P0186		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0187		no_reliable_match		0	12	f235851d2bf9f1e61250d1ea4a506017eb6a35eec1f95d3713305af6c00bf0bd			
+word_to_core	P0188		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0189		no_reliable_match		0	441	d61fcc8783fa18b39ddd9fb7eec4e21071c17b91beeff27f07b36624d8c80aec			
+word_to_core	P0190		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0191		no_reliable_match		0	12	48609d1ad3cd3f6bde2a8a027ea30e2445787a19dbe924460fb7baf7bd89b5bc			
+word_to_core	P0192		no_reliable_match		0	258	9c3cd03cbf45403cde86b891d37963ef2863a8b297ac5d2131d810266ddcb998			
+word_to_core	P0193		no_reliable_match		0	851	3419221ce724255a4f3b80735ed105a27543d1e036a646e87e73ddcc16cc6d36			
+word_to_core	P0194		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0195		no_reliable_match		0	12	71faf43e58a7b895c1ebd59964aeec450a944b9657a93ae4fe284ff283fb9185			
+word_to_core	P0196		no_reliable_match		0	442	b0699299492122eaa86625c985b8de2ff6e471667c3367089452e221fd80d55b			
+word_to_core	P0197		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0198		no_reliable_match		0	11	9cee000f11e332d9a9b881c3aeb29c45b3cc8a7c94ed6cdf9f2a2b4aac08488a			
+word_to_core	P0199		no_reliable_match		0	290	43d30a2cf3229fb09b9c9f506eab8694a9d860494fb665c042ed554fed1d1c19			
+word_to_core	P0200		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0201		no_reliable_match		0	12	3fa216afd19cedf8dc3347b67462548a9570eeb9fb7f7bea4bbc775c121a2c0d			
+word_to_core	P0202		no_reliable_match		0	240	5ae4022af6da8ee8be39c2e5d9f3c032bd387298677012fcc81d688465110b7c			
+word_to_core	P0203		no_reliable_match		0	529	e62077fc4ee8715b2b9a5164637d21fb2ec82053369012b30338a251b65249dc			
+word_to_core	P0204		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0205		no_reliable_match		0	12	fcf94229671cb784cbb78f672b58cd3878f29dc2ebb79d6b21a357f6e30c695f			
+word_to_core	P0206		no_reliable_match	0.327	0	272	dfc6c36ca8e27fe0b8f25e54beaa93c62ebd47a0324b1db317799596a4b160a3			
+word_to_core	P0207		no_reliable_match		0	465	7996e7173250d2b4d7cf9941eed46a6f7793fc2c6a0efeb2d75bf86f4e6b5dc5			
+word_to_core	P0208		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0209		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0210	C0338	changed_candidate	0.5882	1	29	97b6bc9c3f93192975423fff406456503a5e3e74b4b06d1015ee729e069cb5ff			
+word_to_core	P0211		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0212		no_reliable_match	0.2688	0	323	3e6ad93fd366b5e443bc93a02c6d1ad25f1ff2777543f06d0600758bee9e7a1d			
+word_to_core	P0213		no_reliable_match		0	1275	18fa04c76b33d9dd7fdf377c56add16f8e90ba6197ac9bf543f86d221cb07616			
+word_to_core	P0214		no_reliable_match		0	422	addbf6d66bc115dfd3482a0fa42052be72ef3905c9a6674e37a41d11a91dabed			
+word_to_core	P0215		no_reliable_match		0	1135	72b11b14b59fad3558d5bb61fda894f0e7402c10dc93001b4ccaeb8353291e8b			
+word_to_core	P0216		no_reliable_match	0.2644	0	368	101f0a139ec4166e6ed068c164a07e6a92a7c7b2a4f73e1decc0b4aa432ef1fb			
+word_to_core	P0217		no_reliable_match	0.2977	0	182	8e8819d96d52f430ec3543295d18f19b01e8759119feb847ff48ffa0ece68acd			
+word_to_core	P0218		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0219		no_reliable_match		0	48	24a7cb3eed50ac54cdcfb93a2f51e713bee55406caf7fddb8b2133ba097113a0			
+word_to_core	P0220		no_reliable_match	0.4194	0	27	87a8904404e61c966b40b773d6e057b3dd4796bd0dfa2cead56cf3978a452e90			
+word_to_core	P0221		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0222		no_reliable_match		0	23	70ef6822a4574dba49f18c9fdfa610944ad7801540f8b1ce3b5012f05d781501			
+word_to_core	P0223		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0224		no_reliable_match	0.3429	0	448	ce33b4ce92c16cb0e817feb7c4f86ff5bb37e6c8084d35c73538fcd3ace60170			
+word_to_core	P0225		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0226		no_reliable_match		0	583	b6084b6a741cec21d9a0f2782eaf9b7c35619bdb592e65a419789c9a48121536			
+word_to_core	P0227		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0228		no_reliable_match	0.4444	0	77	d02e0c8f53f3b60e2cd1002714d1cbeda0a88af2a7f618e715e0b8fbe717a555			
+word_to_core	P0229		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0230		no_reliable_match		0	343	20c9ba1cb778eb54fec906657ed4424e70b52f04d9b5be255ae9c162e278834c			
+word_to_core	P0231		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0232		no_reliable_match	0.2871	0	288	f18e887c29686c47f84acbde24969343158a3b1c6d25e2c92306d4137df1846f			
+word_to_core	P0233		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0234		no_reliable_match	0.4468	0	63	acace57bdf67b68ba9965d55eea20ac8d725dcd525aa4c7f1761e2897dd85d18			
+word_to_core	P0235		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0236		no_reliable_match		0	312	734b4aa578edce7054a6aab309eeb06907c220929c7d6ece07c9e5454f246c80			
+word_to_core	P0237		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0238	C0358	changed_candidate	0.5591	1	50	d456d508fc0978c58a2dc2cf9b0b9247c7dab4d9f6de49ef1ef2caccc0a2ff98			
+word_to_core	P0239		no_reliable_match		0	103	69f8fcac5f812525e1345291ee7209dd72948c070de6d1bf7abae825dde97128			
+word_to_core	P0240		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0241		no_reliable_match		0	140	59cd84a5c375f29d63b9b9f28d1a389bc4d7601bb96850b87babcc57bea81831			
+word_to_core	P0242		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0243		no_reliable_match		0	579	918298d488b116850148646f372dfe41f42a20ecd27c7a1e40ad4a85aeaca9d0			
+word_to_core	P0244		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0245		no_reliable_match		0	405	dbaef83d7fe4aeec3a775b5e900ee26682bf5574597da0248e7de89b1f08264c			
+word_to_core	P0246		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0247		no_reliable_match		0	40	56732b380556468a8bad3fe1ea9aa7611d4bbb2cdfa4333b88442b622915126c			
+word_to_core	P0248		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0249		no_reliable_match		0	217	b9a9dcdc5f904e10d0e67c802a2ffb853509771796bbbc8f01e24f2307ec407e			
+word_to_core	P0250		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0251		no_reliable_match		0	567	f2a0612a26aeac916558410ccb425c1511038a92f149081a2e60b09d00ad75ff			
+word_to_core	P0252		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0253		no_reliable_match		0	732	8a1f2dcf271c38a28a371f553b8ef883faa4b00bb904e6a7c4103b9a9b0077cc			
+word_to_core	P0254		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0255		no_reliable_match	0.4229	0	184	15258829752935d4f13035e0e961b634761bf0b814224f8cd14211dd41345fdf			
+word_to_core	P0256		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0257		no_reliable_match	0.3934	0	79	11486a944f3584575deb9986ff1ef7c47c45bc064f3f4e6f0424e58383bf9057			
+word_to_core	P0258		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0259		no_reliable_match		0	134	d659a15d5bdcd64dc14cc689e7fa582a72b201b79caebfd796716e16bd3dd61e			
+word_to_core	P0260		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0261		no_reliable_match		0	77	87701a6cda3afab5af1a957c66e26dc9581ca5c4de85b026b55c7d56be043d59			
+word_to_core	P0262		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0263		no_reliable_match		0	852	613c06a2413358aaab19d02dc39686d24ef63997fa9730ce58cd87a13a47d489			
+word_to_core	P0264		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0265		no_reliable_match	0.3279	0	52	ce9ab3695b819a24ad108a67ef7c0176cab88ebb571bb4cb24374f8fbed7abde			
+word_to_core	P0266		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0267		no_reliable_match		0	91	488c4e23b8eb775af314062306f87bd272272e8fe1915a08e6f42da4a566bf81			
+word_to_core	P0268		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0269		no_reliable_match		0	1174	f6641ec27cf359b55ddb86ca7092e68f2b2c54ed3f2cf268dffd8fdee0541e85			
+word_to_core	P0270		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0271		no_reliable_match		0	388	62b0bdccd5bb48f3ad3a2f28660c971176d54675a8af7715f140b3857a9e2b42			
+word_to_core	P0272		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0273		no_reliable_match		0	453	a49657c907d83a49d8803de3bc261f5decba4d388f0338ca6cd800f72ee2a4bb			
+word_to_core	P0274		no_reliable_match	0.3383	0	152	6cf859799a7cf78a12940dd8aec348e2f012f06403b2d95e6ff03088168fcae7			
+word_to_core	P0275		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0276		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0277		no_reliable_match		0	24	d81b6bcc0d350105dcbecd63e7be7032b9c5aebec2d905f7c3114957cebe766c			
+word_to_core	P0278		no_reliable_match		0	668	888935abc1fee229f116073e7849019b50d46e4e772bb8dcab88cbdd748d7309			
+word_to_core	P0279		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0280		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0281		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0282		no_reliable_match		0	14	7b9b0398e69b039bbf0cf9d01033c3f1821340889bb77d3f323d4699fd7bd48e			
+word_to_core	P0283		no_reliable_match		0	285	caeec00155a72f6bfb6150a8ba799a1d71ae79e475d7d727e10eed6e94946ddd			
+word_to_core	P0284		no_reliable_match		0	1175	7a4c36922f2c8c8a13168258baf6b2af976ad7452108f0833bd466cc38113991			
+word_to_core	P0285		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0286		no_reliable_match		0	1073	faf6f75601538d873312b8ac779eac73feae0312453f34f9adb7c7b7258ed9a1			
+word_to_core	P0287		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0288		no_reliable_match		0	545	d88a10d7668bda0d50a3925a61bc1e4d69be57cfeee4ffb39a33a5746e5df8d7			
+word_to_core	P0289		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0290		no_reliable_match		0	191	01a5828783d5d0b89542657faaf8d90f4dbf308009c72401b3261587a834b53b			
+word_to_core	P0291		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0292		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0293		no_reliable_match	0.4272	0	34	fa188e313f77268e3b6e33882a518306a5fcf419ffe777771ccff3c94be5ba91			
+word_to_core	P0294		no_reliable_match		0	500	113e710dbdf595659984e7d0a835290b29226e6c5c2978fc1fa4736e9802c630			
+word_to_core	P0295		no_reliable_match		0	106	7efbdeb9158ef8d0cf407cc48fd70e5d2980d53705bff4de35acf228919cc4b2			
+word_to_core	P0296		no_reliable_match		0	310	07c359cc7e9498be5659ccbebe6d25f2e4449721c98ae86e23226d1688d6ad19			
+word_to_core	P0297		no_reliable_match		0	320	40043ee1c372ab50fd0e39817171d197492a483c2d669ab748d4b28aed91ee5f			
+word_to_core	P0298		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0299		no_reliable_match		0	17	77fc0083a548c9bfb66a64dee0787c3269f9934e28cf02dd5b17d664b1987812			
+word_to_core	P0300		no_reliable_match		0	138	871cf01c584d6840d05ab17282b963d0626babba7581b13989d3ceb110975477			
+word_to_core	P0301		no_reliable_match		0	7	26649044965e1a27a47dd92b243d3385c474cc8145e89645989c9214fb00d4c6			
+word_to_core	P0302		no_reliable_match		0	374	e7af26589984522a2d372b5fec8137f7156b9764ef30761ff6deb0baf3fcc133			
+word_to_core	P0303		no_reliable_match		0	8	b17a9339de327d6697e4c59509492ad7b66c4e0757179b1fc40ff0dece62508a			
+word_to_core	P0304		no_reliable_match		0	592	54cffa71d2f59854909d6f7670263016380a50444b06663d8c68b1dbf8632863			
+word_to_core	P0305		no_reliable_match		0	440	3b114020d3ee0b20036a9ee00efbdec7b5e928d664de33bf9da92ef9e9235732			
+word_to_core	P0306		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0307		no_reliable_match	0.3947	0	43	cd8afa6a173593c7fe6e9f1094d2ab22c1fedde6b10aa6e1e5c218493101ada0			
+word_to_core	P0308		no_reliable_match		0	245	7d46b8cc9bd435b4f79c1d6cf2d3e41820062bd10035c13b6f3a1a149447a6ba			
+word_to_core	P0309		no_reliable_match		0	245	aae5e45528f1eadd2deed027708432e3d5f5045d1a5571ebb605a4476708dedc			
+word_to_core	P0310		no_reliable_match		0	7	e999423b99963b2a5fc9d2157271dbbc92077d97d2ea77e81670c41496b9b37e			
+word_to_core	P0311		no_reliable_match		0	226	59e6acff4afc5f89eb70cf70173d5945fd80afd5a6295982dbbf232433ffb5cb			
+word_to_core	P0312		no_reliable_match		0	169	f2b549a70504df52ee35aea2f35c037ab37ac3658121338fcf8115900c7f5cf1			
+word_to_core	P0313		no_reliable_match		0	7	f9983b3882a4b0eb07447380e4494125be53b1b0e340307f5354e4dc4758941a			
+word_to_core	P0314		no_reliable_match		0	241	c53b61eb156200378f94db0167d6ff4b06c97cd2236f5e6e8adf8b3e01e9f005			
+word_to_core	P0315		no_reliable_match		0	337	c2edfc2d4914bc98e1081c52ed0d2392aeb17d592703fefc56c2f8dd7897f584			
+word_to_core	P0316		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0317		no_reliable_match	0.382	0	48	ab0093aeb567f7480fdefdfae9789edc138212983b0b1bc5c57cc07b154e0bb1			
+word_to_core	P0318		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0319		no_reliable_match		0	311	2614686e8680af20a2c8cb11df05467ca2ca5c7276f8b4cec5b21dfefc5afbbf			
+word_to_core	P0320		no_reliable_match		0	7	e999423b99963b2a5fc9d2157271dbbc92077d97d2ea77e81670c41496b9b37e			
+word_to_core	P0321		no_reliable_match		0	428	af6dcf500617a44b55fcbe65a7f378e4f93a6b6e58e4f805ca5336583a04561c			
+word_to_core	P0322		no_reliable_match		0	8	b17a9339de327d6697e4c59509492ad7b66c4e0757179b1fc40ff0dece62508a			
+word_to_core	P0323		no_reliable_match		0	386	c9f2e257a179a3157dba47b8879d0ccaaac488c7d617b9dd0caa744c9b1a870b			
+word_to_core	P0324		no_reliable_match		0	102	d6bf2b77bb65c5fd36ac01c30277667f7fd71d6ab14b9e96b7a197a455f69deb			
+word_to_core	P0325		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0326	C0216	changed_candidate	0.6087	1	26	6cabd3c4379b0c4de0dc7e4920ad79997b85b7a0676fb2ed8b49838fd6bdd852			
+word_to_core	P0327		no_reliable_match		0	332	2edd12bbbdc6b58af8e60a9ad832548cb6ea7f8ca71f435d7ce6605548f68d25			
+word_to_core	P0328		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0329		no_reliable_match		0	16	259e88b2ba9c920eb5e3399a4cea68f452700d49fbe0fc73e4cdd60e437d0b45			
+word_to_core	P0330		no_reliable_match		0	297	a40a8f0d6ccd5d2a57b095859c3ef043eb9e03a7088434dd272c24056fc5d5fb			
+word_to_core	P0331		no_reliable_match		0	309	69f230a03d901efdf6d8acecf21bc466ba2bc31f244bb46e6fa6950ddfcc9432			
+word_to_core	P0332		no_reliable_match	0.3037	0	71	3bff6f8e966061274587017d1ce6f6633447ecaeecf843700a19f232fe1b86d2			
+word_to_core	P0333		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0334		no_reliable_match		0	32	9239f6f0550629419a1c2b77aef7c8316f3a57416db18c1001e6581ddac4448d			
+word_to_core	P0335		no_reliable_match	0.4138	0	146	8a39a6c02e51292b71578ff3964b6db184cb9469d4c76202c655b6feb4adfbbe			
+word_to_core	P0336		no_reliable_match	0.3708	0	165	00a8bb0bb5b33ce174054b7c26de603b666a41e4c77a03037c23ca37fef47587			
+word_to_core	P0337		no_reliable_match		0	789	d4abf7ddeba8549cdb65b8d2e83da5ba721ea397eec2fa2fa3bfc481624d5adf			
+word_to_core	P0338		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0339		no_reliable_match		0	43	378b0e8e47bbf9ec9b0ce5ad3234827bd73c23d634af1f5d5062342795597eb1			
+word_to_core	P0340		no_reliable_match	0.3454	0	157	665fdbce9f59e936a16d4d95a306f3ea83d7b017b11e14e14a164582ab523735			
+word_to_core	P0341		no_reliable_match		0	343	f394e05238ea7dbde1072f9a29d2cd645de4c220c41cf0f8ef07846e1e70a6fc			
+word_to_core	P0342		no_reliable_match		0	243	598abcf6f9e7d8218f30b108cac1fb5c3f28feb4107f8472956a5a861cbd3102			
+word_to_core	P0343		no_reliable_match		0	313	ceec15f088a70fa74e2d827d825f1989d8cc138b84542148ac0b3ad34e19ec7f			
+word_to_core	P0344		no_reliable_match		0	228	fa4cc2576742f6e4fcb68e35c269dd12dfb3fbae60afbb671af10d5bc86be50d			
+word_to_core	P0345		no_reliable_match		0	445	aeb4499949407f7c92c65af1b5409e3173654d8c066e397c0fd1a58987d4093a			
+word_to_core	P0346		no_reliable_match		0	861	31f3aef23f110372d0588f83003f76ab968343bc69cde384f95eb56e86c6d0aa			
+word_to_core	P0347		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0348		no_reliable_match	0.2795	0	454	65543b851cbd4d986c382b8a7a182d4695461a0c989e4bdc3fea94fade0f4a50			
+word_to_core	P0349		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0350		no_reliable_match		0	19	014584b28c3b3d9275daa5a74ae902445967263e339fbe4fff4edfcadfe44880			
+word_to_core	P0351		blank		0	1	2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9			
+word_to_core	P0352		no_reliable_match		0	221	245632f8aad693e8693b5715bcebf75fba3319b2abc47de06abb65499e6db587			
+word_to_core	P0353		no_reliable_match		0	456	429001e56918a50f41c662853ad8f5ca88c19b2174c0f96b877bc95a92a018ef			
+word_to_core	P0354		no_reliable_match		0	566	e9905cd5d3acf5ed464d478ac09c302f84d8a73c5ac9faada967c9e12dbeaf28			
+word_to_core	P0355		no_reliable_match		0	183	b4ccff3b7b493e473046778f1bffb031cb4d732b9d0036a305ec81ad6c6da8a8			
+word_to_core	P0356		no_reliable_match		0	413	f1c0218c2eda5e14f77defff8b6f51a65b3a3f4c08e68fe8e2d9e824af013257			
+word_to_core	P0357		no_reliable_match		0	219	37f9da5a211d7a8781d31fc2cbac83199f948de20a1f19e6c92629bb53722e81			
+word_to_core	P0358		no_reliable_match		0	504	6e8452f3adc2dbebaa7d206f86aca881eedcc21e4e1ae6942dfab5ebe43b2a41			
+word_to_core	P0359		no_reliable_match		0	751	f3d0be09397557566867a900a5b590686d21d40f8ad500850fc8535d6ad46683			
+word_to_core	P0360		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0361		no_reliable_match		0	505	c93431056cef27a0d14a2cbb536b20de6fccea532f9e92ae3210de0603a928ba			
+word_to_core	P0362		no_reliable_match		0	261	d2ab8181dda020c51a8c09fb8ee21ccaaeb7b3e8a0a1e66f909f418abca1a10a			
+word_to_core	P0363		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+word_to_core	P0364		blank		0	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855			
+core_to_word	C0001		no_reliable_match		0	26	1e86678e5879af8588d270ae50224f087b4569a10fdaa4093d4847c15d65bb33	53	53	
+core_to_word	C0002		no_reliable_match		0	52	7ad597fe6e4757b41f573a25ed93e951f5d20e5e63ba3f9990275883e1bb7d24	54	54	
+core_to_word	C0003		no_reliable_match		0	47	4b98d74bc7d2dbfb3ca8039f4e865959b72e7e876b85b6458c35ed78646fcc53	55	55	
+core_to_word	C0004		no_reliable_match		0	19	bafd8bd9df7b5fdd6c6f46347a6b58676ed9b59408d53a417b6a84cefcaefaed	56	56	
+core_to_word	C0005		no_reliable_match		0	15	3f51d6184f307f4fa1506a558571c5c17a28f7aef971002336d67359f4e1a1fc	56	64	
+core_to_word	C0006		no_reliable_match	0.4643	0	36	d1328850f0283d1b55cc7cca5b4acff671eb1e4716e201f1f975818dc492fc9e	64	64	
+core_to_word	C0007		no_reliable_match		0	161	810e9d09e15df957671087d0b409e039dc77dff390fecef31d2967998e45962b	65	69	
+core_to_word	C0008		no_reliable_match	0.5294	0	48	6ea0e306837cf50982cc59776bf7b6a394f3cb17eaffb325e11fa92240eac7f2	75	75	core09-01
+core_to_word	C0009		no_reliable_match		0	245	23341addbeeedc674197c2bc6660c844f7a8c4e302adad20dec8e6b3928c47d9	77	82	core09-01
+core_to_word	C0010		no_reliable_match		0	186	dd10ec9e15259442cb5febbd690d40bd0ea1d92d02b274a33649c926020c31e1	84	88	core09-01
+core_to_word	C0011		no_reliable_match		0	266	20b6f1f74e3a8ba0ab3aaec41d3518c95909bbca7589a02251d34bf6f665800a	90	95	core09-01
+core_to_word	C0012		no_reliable_match	0.3008	0	128	5eda032389aca117c7a18cdb77d242b9da53b1491b03767b40ae39b360e067cd	97	100	core09-01
+core_to_word	C0013		no_reliable_match		0	177	539768f44aa2a0389a49563b0186a4710a63aaf99459b3b0326c39f3deb8a5d0	102	106	core09-01
+core_to_word	C0014		no_reliable_match	0.4194	0	35	c0fb95cbabc869ea4197a62bdc99593589fb927c8b55b633f92465b08d17205c	108	108	core09-01
+core_to_word	C0015		no_reliable_match		0	279	247bc67027023cc461f704b6ef569801b0ab91d0fd6a4f266cc6b4dbfc2617b6	110	115	core09-01
+core_to_word	C0016		no_reliable_match		0	190	3dedf3b778aea324a874a001c4b26c3d33008f0daf007b6d25575eefc88e5fd6	117	121	core09-01
+core_to_word	C0017		no_reliable_match		0	94	c4206ae771d569b9718bc9eb63e1d1a43241d411f0b36399128111d5de373ed2	123	126	core09-01
+core_to_word	C0018		no_reliable_match		0	24	df8d6a520b46b83e7cd026e4e4401f536d493efea82a5506b90b7adbc74093e1	128	128	core09-01
+core_to_word	C0019		no_reliable_match	0.3282	0	187	9b058aa6bf5d08b62d545d8f66f4c80f60704b10e9b620b2bdff5661396a95a2	130	134	core09-01
+core_to_word	C0020		no_reliable_match		0	247	e871e4f92b71fb659a8aa5dda4e0509a9a8f0d2906612617938c08f2685bd0b1	136	141	core09-01
+core_to_word	C0021		no_reliable_match		0	66	6044ad7cbcf6d65ad95a5f6f872e996048775d71b321861dea3408498d71908b	143	145	core09-01
+core_to_word	C0022		no_reliable_match	0.459	0	40	25b5f4dfab2c754d99eddb81910c6524492883a274050308793ec2fd60006447	147	147	core09-01
+core_to_word	C0023		no_reliable_match		0	226	9f87a243cb49b272d414f3934e688dcdff5e1457d280a5122c588fa878662f84	149	154	core09-01
+core_to_word	C0024		no_reliable_match		0	184	ef98ce9fe1ad0a9a92d1aa5ddab01ec67261a96dec9a9b004664dae3d10d2c2b	156	160	core09-01
+core_to_word	C0025		no_reliable_match	0.3556	0	64	06039bb40eed1e7cf34165110e2845f899b07c84d92c9b0573e616d2c2720281	163	163	core09-01
+core_to_word	C0026		no_reliable_match	0.3333	0	72	23a6b9ba464b0b27a557c7ce4f359eb40eb6df5a1754b01f42d013194da9cad7	164	164	core09-01
+core_to_word	C0027		no_reliable_match	0.3951	0	43	2a4bf4ea616e2ed7eaaa30105e325c660f331e171aaf28dc67250b8da04341c2	165	165	core09-01
+core_to_word	C0028		no_reliable_match		0	62	fd1683de4fc1ee57ea77d4b693290b0e23e7d73f4324fefc38e5ab030b0a0344	166	166	core09-01
+core_to_word	C0029		no_reliable_match		0	48	cf77d911a61e284bb31d2af998d1d61b55ad8ef8186e69b0b4c1b671d79e2112	167	167	core09-01
+core_to_word	C0030		no_reliable_match		0	64	bfb16a82793dc5c080f7400989254d399c4a95786ad0ad95b7aa4075868c7a62	168	168	core09-01
+core_to_word	C0031		no_reliable_match		0	145	756ec5304aa5d66afebb53f6eca6fdc3ea1f82b7692bd0e302721f8c14aa89a6	171	175	core09-01
+core_to_word	C0032		no_reliable_match	0.2843	0	45	8c9f4448d5a04c9f02619a99946c6dd624e008339868a090ada28301b0a03b05	177	177	core09-01
+core_to_word	C0033		no_reliable_match	0.3536	0	256	179c127dd1787a288173961e12aa2d7a82699491519c5f27a8bc2cfc22d804d8	179	184	core09-01
+core_to_word	C0034		no_reliable_match		0	225	0b0f85c3d256f5afffbc07831a359153cef8d28a74913a33198eeea56e97e829	186	191	core09-01
+core_to_word	C0035		no_reliable_match		0	238	fa0fc54d3c60c4f384ccacd374c508a8f10545e988e20bd76bfda05fc26d8241	193	198	core09-01
+core_to_word	C0036		no_reliable_match	0.4045	0	69	80f0f5ef60c575608f0771ec09d758954855b9fcae51274cf79f4afe1e21a5e8	200	202	core09-01
+core_to_word	C0037	P0349,P0350	changed_candidate	0.6	1	30	4879cc3d5f3b87553069fb5f4cc14346fff3f2176848b3a3869c0da9c4c1d3ea	204	204	core09-01
+core_to_word	C0038		no_reliable_match		0	191	35bac35a636601fbc675bac0d285220130792533b0d93f7696a2953e103edea6	206	210	core09-01
+core_to_word	C0039		no_reliable_match		0	246	8bf00380696f4d24cd91a2879b13d64fed0efe7672367fb36d8f54ade3c59ef3	212	217	core09-01
+core_to_word	C0040		no_reliable_match		0	179	34012cb1806c16f84dd5596c49621d72970fc6d8c91c534a755efd36c72898fe	219	223	core09-01
+core_to_word	C0041		no_reliable_match		0	30	af41a6ff9018ba35266762d0d8bc00ed5a9afe85b01821f66cc56f0825a19df3	225	225	core09-01
+core_to_word	C0042		no_reliable_match		0	187	78bb6d6caf5f58cdc82dfe4f4e71ce70e080bbe0486204a7b15b411bcd94afb1	227	231	core09-01
+core_to_word	C0043		no_reliable_match		0	23	bbedc35f36072fe9ed5df49ed4c827c4456d21d0cb4c1d975afd8b4c57eefbe2	234	234	core09-01
+core_to_word	C0044		no_reliable_match	0.4444	0	32	b7c9a60dda9ac1bf16a25225d1001dfd14f6948ec121509b51f25ecd1e01b9c7	235	235	core09-01
+core_to_word	C0045		no_reliable_match		0	37	1fca646b1fe4616628bffb3c9b093e766eaaf9d62621dce17ca9ae85ca29470f	236	236	core09-01
+core_to_word	C0046		no_reliable_match		0	44	b1f93dd2c0994e757bcf58b2fad94e5b2be829bc81c3b3b34c16c57849ecc3ec	237	237	core09-01
+core_to_word	C0047		no_reliable_match		0	36	833de03f8ce6313d83f60bb77f35b169d4c97b80d7da1bb64a96e81ea6eb78f6	238	238	core09-01
+core_to_word	C0048		no_reliable_match		0	28	1e3726c03116e18aeb9a47620ad90e7789e3a4bcb455a2650a85bdec601e8eca	239	239	core09-01
+core_to_word	C0049		no_reliable_match	0.3951	0	164	4fe5b6812f61ecbc0cad4454668ad16a36fc8a1e730bf536df5c46ee3819dbb8	242	246	core09-01
+core_to_word	C0050		no_reliable_match		0	15	394a6132d50932373d2406882a12656e499c28df0a96a3f0160abf7ea378a6e7	248	248	core09-01
+core_to_word	C0051		no_reliable_match		0	329	93219467debe0bb43e8ca929bef271aa11705944cca01bc35b24af4bc9705997	250	256	core09-01
+core_to_word	C0052		no_reliable_match		0	42	5ec495dfb98845e856a8a2595ac8f9e69f0101b05e011aa34705500cdc952c53	262	262	core09-02
+core_to_word	C0053		no_reliable_match	0.2688	0	234	cc504f34e74957d5c7f918291b5be6dc8c5370c3e1e1fea4ccbde543a3442d32	264	269	core09-02
+core_to_word	C0054		no_reliable_match		0	103	36adc1941b2bad601c3f7bc8656cfbe61a483b8aff98b54d69dd3587e21e0bbb	271	274	core09-02
+core_to_word	C0055		no_reliable_match		0	16	67955f0d661c515c29e155c2fc97d52ce330c80fcb0d109dcb2fd21d3eff19bf	276	276	core09-02
+core_to_word	C0056		no_reliable_match		0	69	bf9420a1faf0313bbb6386cfba42e960fec78167d44c9649d037ff70405b7e83	278	280	core09-02
+core_to_word	C0057		no_reliable_match	0.3743	0	42	a56006d409e01f1120a109849b86696c3352171485360743f7a5def81123ccf0	282	288	core09-02
+core_to_word	C0058		no_reliable_match		0	128	ea72dbc764cadbe8787c60cfdd8c30bbaa2ced477b6f2841d3981dde5ba1ab19	290	293	core09-02
+core_to_word	C0059		no_reliable_match		0	27	0a381a6f2e1a266a261d51ffc07780295685c524297ea619e5bfa559e839cd16	295	295	core09-02
+core_to_word	C0060		no_reliable_match	0.2667	0	129	1eb3462054bdfccd697dd9c3dbb66dbe0e38e3d29e7b4b0f75c45265404958e7	297	300	core09-02
+core_to_word	C0061		no_reliable_match		0	167	cb8967fc36c25f70b35048900774ef8687f6e91d6459195bde12aadcdaa8f32c	302	306	core09-02
+core_to_word	C0062		no_reliable_match		0	71	d09e9cb0303167544558fb971b2e94f741cc577b6034057d9ddf615e8feefacb	308	311	core09-02
+core_to_word	C0063		no_reliable_match		0	17	41f30eade8c7fd33ae9b1a3f17120e8ada1115419f182b56faf5be32afe25f4e	313	313	core09-02
+core_to_word	C0064		no_reliable_match	0.3836	0	35	5d60fee8818ad52fa632ccbf9364bf26dc5e68ceee317a146004d24126ae1ad7	316	316	core09-02
+core_to_word	C0065		no_reliable_match		0	42	a62684b28464f60d0ccfd305740ee2d5d15765bcf6c3e553674173d2aebacdb6	317	317	core09-02
+core_to_word	C0066		no_reliable_match		0	46	366c8e0584e077a0ce86ea2b62cdd813f561db07831d05836c6cddc7a7094cba	318	318	core09-02
+core_to_word	C0067		no_reliable_match	0.2132	0	87	cb5b317f2a2d7aeadea613408f3e28fe9a0215c30e427cb5bcfdae20a74790f5	321	324	core09-02
+core_to_word	C0068		no_reliable_match		0	17	30f791867ef971c3035375f932c20e0a3f4eddbda9e9f8a7e710df35eb1e25e0	326	326	core09-02
+core_to_word	C0069		no_reliable_match	0.3077	0	49	a205d51ba541d0688625960cb1b6f9c1c6a477737c9da9aeadb8aa3adebf1645	329	329	core09-02
+core_to_word	C0070		no_reliable_match	0.2912	0	62	85a33025cdbe3f22279ba2b4d692db11572582ff9b1505f4c35e1bc8d6dd803c	330	330	core09-02
+core_to_word	C0071		no_reliable_match	0.4	0	54	641abee995662c945ad8800ec9b1303ff9cfc9fb04326f82ba1f0ad42b9a1e8a	331	331	core09-02
+core_to_word	C0072		no_reliable_match		0	105	c5adfa28509486d1457142f240034aaa98529730ab64d6cc7debd4b73d3b502e	334	337	core09-02
+core_to_word	C0073		no_reliable_match		0	14	b3a2194d4b88a5cf12ae08368e5298c4e50b334c246cdc48100c24b8d03ce432	339	339	core09-02
+core_to_word	C0074		no_reliable_match	0.3587	0	132	9c2123daeff3a8a5c56d82da13d09f473b52946f139d85e9ad4871111981787b	341	344	core09-02
+core_to_word	C0075		no_reliable_match	0.2899	0	119	dd5d19878d7d8e7264a907863b7b69914e6419f1c23f2d1a1dffd470ec2568d6	346	349	core09-02
+core_to_word	C0076		no_reliable_match	0.434	0	46	4d00c521012fe2d816b440e6eb21a39554768172ad67f4e1c4213a98392dfa7c	351	353	core09-02
+core_to_word	C0077		no_reliable_match		0	26	dc9f39f7de0210c47dc564ed7a26b7829a2f0e84d9523a6946c0bccc9ede671d	355	355	core09-02
+core_to_word	C0078		no_reliable_match		0	52	5dcf9326ffb3d9628f77cd6b08ffd7ad6e5e19d31fa89e78bfebbba7b88d4310	357	359	core09-02
+core_to_word	C0079		no_reliable_match		0	31	e17f7a87344b00f737533da54efdd06aa0107305b280c6b2410ad853c78def26	362	362	core09-02
+core_to_word	C0080		no_reliable_match	0.3774	0	37	fb92385a352f208252b28a07b7773b797f6c9de6c88fe64845ee1f2cac12aa08	363	363	core09-02
+core_to_word	C0081		no_reliable_match	0.3448	0	26	7c25d88e028fa87ad03a6521409e295cffe601a0b04ac9fc31cff5f39f832be5	364	364	core09-02
+core_to_word	C0082		no_reliable_match		0	32	d1b1b1ede4dec87bf32cafe2dda64b9117f07aaebc3059d228bff9dcc8e59653	365	365	core09-02
+core_to_word	C0083		no_reliable_match		0	128	1048df3b5ae22497122d7bd4b0dd25d188a5501e07008f1c638dfd6dac695f4e	368	371	core09-02
+core_to_word	C0084		no_reliable_match	0.2933	0	27	5029f65214c66a47cbae534e7d4b9912ee08dd3f78bbd63d1e3d4bfca6a390ce	373	373	core09-02
+core_to_word	C0085		no_reliable_match		0	113	3a27e1ffe0e9e917a978b763fd33688483d669e82cd70f0f1caf3b45a06751f9	375	378	core09-02
+core_to_word	C0086		no_reliable_match		0	183	afad4e6471c7279dd0053914647b7ed2f19318f5e6ff7e6430597d4c5e6d7796	380	384	core09-02
+core_to_word	C0087		no_reliable_match		0	57	b3297536d416252310a0cd84db095fcd9f39b93dbe0d5afddf02d3d8356b8d60	386	388	core09-02
+core_to_word	C0088		no_reliable_match		0	15	72830077e40622f5a7e577084044b9c67ddfb46187bd929312864b5c5e78d525	390	390	core09-02
+core_to_word	C0089		no_reliable_match	0.2591	0	148	ab6dc11a80bad61f10da9ebc3f55f8a04e6f62b59265ff92eac4f9102e352576	392	399	core09-02
+core_to_word	C0090		no_reliable_match	0.4231	0	25	79518dab94348837aca5023b9fd07354dd6d0b178810b1f0447119f23da9c95d	405	405	core09-03
+core_to_word	C0091		no_reliable_match	0.2478	0	252	b6ca34ca7fac902b7f6108a6ab434f777eea60b78cfc7089b29e83423df50e5b	407	412	core09-03
+core_to_word	C0092		no_reliable_match		0	166	03c41315d3b36036a919bf4ff0f4b1b0e7678447eecd23c03d491a0f8b69b7c0	414	418	core09-03
+core_to_word	C0093		no_reliable_match		0	22	f3909a4f90a80e177314420dfde2c4c6e423f874a472f1faa2c1de9c523cc413	420	420	core09-03
+core_to_word	C0094		no_reliable_match		0	172	3aafa7a4654a677511f8428b21083442702b1a2d5616ab4fb556d876a66a0e5a	422	426	core09-03
+core_to_word	C0095		no_reliable_match	0.3636	0	135	a6b43dc992aea0b0b210b8bb50619a8f6a5452c53b2ebd930735617cdfde457a	428	431	core09-03
+core_to_word	C0096		no_reliable_match		0	71	92b3dec66f45cd2ee004e0fb532d5f42b8756f9751cc81c12c92ef6cbbf9379b	433	435	core09-03
+core_to_word	C0097		no_reliable_match		0	27	726a794cd3ed143d0dac6fd0df4ca5e551e5b2ea3ead4cbdc4e3568d37ce8f6c	437	437	core09-03
+core_to_word	C0098		no_reliable_match	0.2781	0	161	28cdfdb93938d0416a95aa17085d47174a31aca213c382e0e3c6432bf790dcc4	439	443	core09-03
+core_to_word	C0099		no_reliable_match	0.2841	0	168	05e8e8a8382c3d83e2ac3293109f697b49ff15687e4eef7d6ded2305fdb8903c	445	449	core09-03
+core_to_word	C0100		no_reliable_match	0.4667	0	34	8af6c0c26178feaedcfbd53652f94676c83089ee7e4c0cb1984159264183cf0f	451	451	core09-03
+core_to_word	C0101		no_reliable_match		0	145	aac7e70fa84258a7fd2e7a12406368ea9ee0bcd4d50762aef0fc55de4a47eb04	453	457	core09-03
+core_to_word	C0102		no_reliable_match		0	40	23e7b4302d49c3082d4c6be9366610227c94b879ec2124515320404fbd1a8b01	459	461	core09-03
+core_to_word	C0103		no_reliable_match		0	89	20e9189cb9ae38383ad86631aaab7fcfe9e35e844d3cf037442d50f5769c92df	463	467	core09-03
+core_to_word	C0104		no_reliable_match		0	143	f1f0ea924b1e7d01a6fbc89b1d1ca9ac7293881bed822a12f3f2ea1564983ea0	469	472	core09-03
+core_to_word	C0105		no_reliable_match	0.4051	0	41	7253645c84a64a79d6bfde63f87b5ae7a659eb9ee1c9a451cf9b3b1506a4fd86	474	474	core09-03
+core_to_word	C0106		no_reliable_match		0	136	6e98d5737b5a25baab241ebbdf5b64db6d5d7b1eb68dfc0edaacf2a6359bad71	476	479	core09-03
+core_to_word	C0107		no_reliable_match	0.2667	0	67	8cba5b49ecce80eda1150ccbddcdcf75723109ad9f676e422965a9d8e27ecc1a	482	482	core09-03
+core_to_word	C0108		no_reliable_match		0	71	410b16a6d899947a1884d1adf3df6e9e9481273e92d93d212e9eab2088523a66	483	483	core09-03
+core_to_word	C0109		no_reliable_match		0	60	28169513d82d9b69f80c24936e4972f399bd7888e36a2ff7d5cd876b5bc32096	484	484	core09-03
+core_to_word	C0110		no_reliable_match		0	91	5e57228315f3508a04f48b81d9684d644fb749b53e583b3bb448bd22d0e0f91d	487	490	core09-03
+core_to_word	C0111		no_reliable_match	0.4	0	34	ef521019fad82a84136abb5339656fe7eb6a3ddf96ff2097eae869a7784c2c1d	492	492	core09-03
+core_to_word	C0112		no_reliable_match		0	230	ff44b44f3f9a11b7481814a88a593de90e136dc468e3c13acc0bcd998c88712c	494	499	core09-03
+core_to_word	C0113		no_reliable_match		0	144	b1db10e08f2521b6735f5f6a2933e17a81ddd8a73d70f487424b207a122771e6	501	505	core09-03
+core_to_word	C0114		no_reliable_match	0.2052	0	100	c1da9098fe1cc7f096f1d1630b5e2224b8cd4bac86996f8a4c1beede253055bc	507	510	core09-03
+core_to_word	C0115		no_reliable_match	0.4051	0	41	7a081d67b1e1747413b28295a7246c6a35f04fb7041ba9a3705f29f5dec78698	512	512	core09-03
+core_to_word	C0116		no_reliable_match	0.2491	0	189	aeabb189ea7187b69c2dd78ff8145e967808a81d0d4c14b8733d231e2a4c4052	514	518	core09-03
+core_to_word	C0117		no_reliable_match	0.3231	0	61	a0f046be889d72f16ccd1574dd57ebc94d26ae017ccb4a0b82a043076d773b7b	521	521	core09-03
+core_to_word	C0118		no_reliable_match	0.3279	0	74	42afecc4fa7e126b07c07a2589235b16e3c82c1b660033169144dba1ffcdd09a	522	522	core09-03
+core_to_word	C0119		no_reliable_match	0.3051	0	80	5e52f94605b0b5bf0610bb9445b714227d23cfe09b307357095a5b0fe9d223c2	523	523	core09-03
+core_to_word	C0120		no_reliable_match		0	88	b596326b774b5bc317e561297d971e1ea41485634bbcf08bd551be6d5e7d7b27	526	529	core09-03
+core_to_word	C0121		no_reliable_match	0.3934	0	35	2076fbcfc802d8665cb657250652b56799c968598052d1a43817012c9a4a8f15	531	531	core09-03
+core_to_word	C0122		no_reliable_match		0	214	95e1338f867485b4b4712e046cf1c3ea269b277fd477dd06df206a136efb2885	533	537	core09-03
+core_to_word	C0123		no_reliable_match		0	70	e974c86cc29741a750e78dfe493364df650b3771112392a3448ddcbb69862223	540	540	core09-03
+core_to_word	C0124		no_reliable_match		0	71	f630cb6f5357bfc319165a1fbdce05f58776ff5b6340eaa604302771e5a13bd0	541	541	core09-03
+core_to_word	C0125		no_reliable_match		0	87	d3b02212466155e930785d9b81d89f540bd32985ec8c49e6dbe27a5b5251714c	542	542	core09-03
+core_to_word	C0126		no_reliable_match		0	119	cf00e9f671daece6de2cd78342b806c650cc3d804d631a48344a0ffdecf2fbce	545	548	core09-03
+core_to_word	C0127		no_reliable_match	0.5098	0	33	378ae8624820c3a507fa1fe074931338b7f6c8e02d635b44aeb0a5a65ed778b4	550	550	core09-03
+core_to_word	C0128		no_reliable_match		0	190	0d2dd5f2cde77c28e56f161012469c1a63c6613122f91e07db4f5df6d1ce0617	552	556	core09-03
+core_to_word	C0129		no_reliable_match	0.2583	0	119	d7278bd6f4cf7808218f26c8dc6f4ed9b54d5b4a8cda1880122b7c4392f56e0f	558	561	core09-03
+core_to_word	C0130		no_reliable_match		0	75	aef4a473a76d7dd491680f256509d02b6d67715a9bd31803cea8288e9a4e7a37	563	565	core09-03
+core_to_word	C0131		no_reliable_match		0	31	75c9ff514e90045922143b640f91c2b6c9db69ffa4537b5fce7f2f22a55050c9	567	567	core09-03
+core_to_word	C0132		no_reliable_match	0.32	0	121	1939eb6a4126587f77b84b0bf076c2cd5421cdee3b9f60df2ddcd8d1b4e81f49	569	572	core09-03
+core_to_word	C0133		no_reliable_match		0	264	e19ac3bec1a6333d8e08315e4674b193acfefa49f6af3d2497b1fdc1f60a2004	574	579	core09-03
+core_to_word	C0134		no_reliable_match		0	195	2eb324c30c1897ba9437bc8e8580da954c3c3920d69f9c38cf5ea4370a4c7104	581	585	core09-03
+core_to_word	C0135		no_reliable_match		0	20	54997b18f69201d84d5f3fabdd91e5c8f7e4d0f82a6bc0def3da29272428ac7e	587	587	core09-03
+core_to_word	C0136		no_reliable_match		0	79	b519715983189bbfb01c0af5a6f97ece1e489c1df6bf43f557e2a90dedca7c3c	589	592	core09-03
+core_to_word	C0137		no_reliable_match		0	81	c20cd13f5de0edc82ab8a7b19fecea05ded74762bd3a2d3a20b518fb148286cc	595	595	core09-03
+core_to_word	C0138		no_reliable_match	0.4343	0	69	7907ba7a6a204f9c73bb45d021c5b36d714435ae336f02ca1f54afd8503409c6	596	596	core09-03
+core_to_word	C0139		no_reliable_match	0.287	0	74	ba494f30ad05282d1bbd8a6ad8e3e459624526680d33aeff816342e8afb061ad	597	597	core09-03
+core_to_word	C0140		no_reliable_match		0	74	07cf5d9eeb21d6a0c10868e5dc07ff2e139deaf8d9087c231371bbfc72055a54	598	598	core09-03
+core_to_word	C0141		no_reliable_match		0	65	ffd024083157131206660d4397cf1e35436effb1c2a87e801642449e445d0ad3	599	599	core09-03
+core_to_word	C0142		no_reliable_match		0	163	5c2d51c53b369a9495084f9bfd5e65e3d171e8e985681f74ce3a08705c27e7f7	602	608	core09-03
+core_to_word	C0143	P0292,P0293	changed_candidate	0.5517	1	24	a347f8254d88561aec9a22bbe1b3c488d8e7d0d035cceeb75fe78678483427b2	614	614	core09-04
+core_to_word	C0144		no_reliable_match	0.2734	0	241	6452326b055bff7e6e478b896a06735f87ebe5cbb034da9bbed213b4e02f4a44	616	621	core09-04
+core_to_word	C0145		no_reliable_match		0	187	d6d79e0f909a34dd971a265daf2901c7171c4f1773f143d20b1092e6cfc36695	623	627	core09-04
+core_to_word	C0146		no_reliable_match	0.4082	0	36	81d15a98e01214c600fcdfcb54539bee1992bcdb45a924ac427544adcaf97222	629	631	core09-04
+core_to_word	C0147		no_reliable_match		0	18	e72ba38058afdca92dfac3b555509a1ea13715c21fd6f93d472d75f0c7c05037	633	633	core09-04
+core_to_word	C0148		no_reliable_match		0	176	5161cc5ddc97e99130dda39e28de07f5cb604b6094ab3bad1eea2c8d24368197	635	639	core09-04
+core_to_word	C0149		no_reliable_match	0.278	0	138	41acf3734ef87a02760ed1086d75ac8fe0bd4d39eb2d5cb32ef6c52add6807aa	641	644	core09-04
+core_to_word	C0150		no_reliable_match	0.4138	0	41	193e2d6e5e6b7ac269d8e5835345c6ddaf6fb6d2e4f775e0db9ceab10f767620	646	648	core09-04
+core_to_word	C0151		no_reliable_match		0	16	07eba78ab5e8e387f89cf82859c87dd9a62271e5afab0653824e100bab1cbb7f	650	650	core09-04
+core_to_word	C0152		no_reliable_match		0	169	cb7db80ba75da2c15b015b81c9bbe8cb52e8b1e91d3051828f058e93b391eb2f	652	656	core09-04
+core_to_word	C0153		no_reliable_match		0	145	6cd059a4858757f801bc85f75494a2b312f830f31fd44c70d85756e6cc7774f6	658	662	core09-04
+core_to_word	C0154	P0222	changed_candidate	0.5556	1	31	4a9b9b2ae824f723dbdf43a1d57a1410ba5140ac9ff6151f360e5a12a7d4b7e2	664	666	core09-04
+core_to_word	C0155		no_reliable_match	0.45	0	27	1aa7505df134dfd40b8568259f2208942c63cc319e2d5c36f0de99fcf31f91e4	668	668	core09-04
+core_to_word	C0156		no_reliable_match	0.3734	0	96	d9bcb5011802f31081b884e67a236f68a9a75f705ddcd9ac66e62d0b14cc7b2b	670	673	core09-04
+core_to_word	C0157		no_reliable_match	0.3721	0	27	9f3ed6cc94db9d9ad0e3fce30c1d65aeb7de357849ae2886794919ac0ecc53e3	676	676	core09-04
+core_to_word	C0158		no_reliable_match	0.3636	0	28	92cdec05e57e7851614426adb4e39eceff44bf5565c22bc9315651744d482848	677	677	core09-04
+core_to_word	C0159		no_reliable_match		0	71	32495affad0485877324ffe71327ae8d98e724b36dcf4d3fcdb955789f7059a0	680	682	core09-04
+core_to_word	C0160		no_reliable_match	0.3077	0	26	bf5bf98ff1624b7dc4af282410d3356cb79916fde93c3135609f5fe0f2cfd095	684	684	core09-04
+core_to_word	C0161		no_reliable_match		0	152	bfe8b121961199f75d15f09ebaad6c56e2cb4da2d84f236de886eb440d0cc70f	686	690	core09-04
+core_to_word	C0162		no_reliable_match		0	65	741b1d7fd31bec23e27278cdfba60857b363c32f9603986771a54f0ed5f19456	692	694	core09-04
+core_to_word	C0163		no_reliable_match	0.4062	0	27	435f8785c9831eedd4f539176068c49a436e6a16be62b3a88735e5a6ab838b7e	696	696	core09-04
+core_to_word	C0164		no_reliable_match	0.3293	0	92	e895e5da60b3071fca19d3d3ebba1122ab617d11ceffbe8b10ea1ce6abaadda7	698	701	core09-04
+core_to_word	C0165		no_reliable_match		0	27	456189650122c94b26b41a6257388626a85ff48cffe4bd803bc2b06378653d5d	704	704	core09-04
+core_to_word	C0166		no_reliable_match		0	29	135dab064b04775e76ad9b2449bd0667438f048a7a3158cd6f5e1805ccc1ca30	705	705	core09-04
+core_to_word	C0167		no_reliable_match		0	95	1e2fc390c39ffdb725231085174c779c66b6a02e0d8ee1727748ab0656b0a3a5	708	711	core09-04
+core_to_word	C0168		no_reliable_match		0	18	6b0e3d42d9536c0439c621e90e282136406003a95395ec4699fb33c9e3c73355	713	713	core09-04
+core_to_word	C0169		no_reliable_match		0	119	65ec5bd97258fad768cb4767c642e2181d42558583c096d60b54a851bc860a4e	715	718	core09-04
+core_to_word	C0170		no_reliable_match		0	12	f5cea13a8d7b55c73964447dbb46dc5d9b9b536a3ecbc09eb40167d5dcaf3c4b	720	722	core09-04
+core_to_word	C0171		no_reliable_match		0	20	5b4c45814f271f8418cd3ca0ab54585a6719c823e6077aa10c755e3237bf925a	725	725	core09-04
+core_to_word	C0172		no_reliable_match		0	33	c482ecad60846116c280fcbe5225332aee9b5047a958db2d57289abb533722eb	726	726	core09-04
+core_to_word	C0173		no_reliable_match		0	81	43e277a1f9f330354243adb3e286f2d2566013254ec374a9dd205663f01b804e	729	732	core09-04
+core_to_word	C0174		no_reliable_match		0	14	184c3d93e3814a00769ad8a8749da500331351abaf09b1e6e3b1feb15478f72b	734	734	core09-04
+core_to_word	C0175		no_reliable_match		0	168	60687aa10e0cea1b7440e43dafd45d3d5dfd5e3f5dded7594927dadb7289b5ad	736	740	core09-04
+core_to_word	C0176		no_reliable_match		0	11	50defbaf46bdd30fb6678cebe88cda5edba6f383c54f21437bf90bec54509a1c	742	744	core09-04
+core_to_word	C0177		no_reliable_match		0	31	73a36cc404e71826f564adfb0bb5412b1dca87a649c863ecee029f0ccdde1f5b	747	747	core09-04
+core_to_word	C0178		no_reliable_match		0	26	d96a6a90caefecdeee1caf68b7b960f6f60670fdbd1cf88e6191060108574630	748	748	core09-04
+core_to_word	C0179		no_reliable_match		0	15	b18bbc35bc0c86d5be075be015ee3fd24897f6ef16b4ec16d486e8dc46c25c8b	749	749	core09-04
+core_to_word	C0180		no_reliable_match		0	67	6b4732e2d023aa7038be60a4bdf6e5fbe684c9ed0c8ae82b6f0f8926e2cd0711	752	754	core09-04
+core_to_word	C0181		no_reliable_match		0	69	ff5108ac30ccbab4772698bf52408f5f5a7cbb217ac444970ea075a73b6cac54	756	758	core09-04
+core_to_word	C0182		no_reliable_match		0	29	bd57b89ece3d2614c82402cd6e7a2eaefa94fcb746e70388cae2ff2f768f4321	760	760	core09-04
+core_to_word	C0183		no_reliable_match		0	81	4172a2a3b13f5a6789b812f438614e52bd3b45484af0e9c31da0ed87d48eec6c	762	765	core09-04
+core_to_word	C0184		no_reliable_match		0	17	3ebe2ff68bced66bf42b1f203b8455d15804e6c7ce9045b08dddcb937d3dde37	768	768	core09-04
+core_to_word	C0185		no_reliable_match		0	16	db581a1f5759ce9e77953de98e709e0dd74cde57eab36870649ed351817a97cc	769	769	core09-04
+core_to_word	C0186		no_reliable_match		0	28	95b5db795dde44a7bce54a309ab79d433af0cab300d503eaf21b8914090d0aa0	770	770	core09-04
+core_to_word	C0187		no_reliable_match	0.439	0	25	29ba200840482566ba7817e352158ab6371f9ffc7acb531d8b907cf9bfaa5a17	771	771	core09-04
+core_to_word	C0188		no_reliable_match		0	77	dcae10edb077154c088e99edb398d5f9a7436b005b9859b5c248fa84b7fc6ab9	774	777	core09-04
+core_to_word	C0189		no_reliable_match		0	19	17324b04a60cef492fa9c932c3dd4dc039c3af80026ae4ffc3a93611f8bcb63f	779	779	core09-04
+core_to_word	C0190		no_reliable_match	0.2899	0	53	00260009f10be92a9ff0a54648998bda5042bb0c3e1e3085d3167763ce868937	782	782	core09-04
+core_to_word	C0191		no_reliable_match	0.3158	0	45	4c0a57a2681569d1e82f00f323e3226050ae473b11f2ddaca10ef7264aec4a31	783	783	core09-04
+core_to_word	C0192		no_reliable_match	0.3883	0	48	05fa93951a9bd806d7fbee0d4dfbeb3112166b21091a353523ded2c6ecdc5eb5	784	784	core09-04
+core_to_word	C0193		no_reliable_match		0	59	617b3395dcca1704f9f08c6f16e07b6cfba8cc53b40e8c655080aa1fc976499c	785	785	core09-04
+core_to_word	C0194		no_reliable_match	0.2857	0	50	08e4816c3bc6438c78eae49704be14fc3594835a9d1c1239fa147f60be49e0ab	786	786	core09-04
+core_to_word	C0195		no_reliable_match		0	117	efde0b052e46d1b5a9526381c42b0a781d8e75228504e3eb945826dc4f0257f5	789	793	core09-04
+core_to_word	C0196		no_reliable_match		0	20	21e0bcfc8449c6bf5b56105185c082ac130f48b560ccc8f3e79f693588d4a782	799	799	core09-05
+core_to_word	C0197		no_reliable_match		0	257	646b9f65d1cb469df3abc3ab1d3d8fbbdec147013c8fb632b84c3c91e05c8d92	801	806	core09-05
+core_to_word	C0198		no_reliable_match		0	63	11b98ce0487d621ea5612dc54a24e6ee063f398eee0ce5970eeee9f447e31c13	808	810	core09-05
+core_to_word	C0199		no_reliable_match		0	20	0b9fbdde2f5f0f503a9751869610b447305b2eac9a4795a03c951bc36e22c441	812	812	core09-05
+core_to_word	C0200		no_reliable_match		0	172	d9c34bbae06599910429c6084098439fe2119069416ea2808eaa2c6a3924d515	814	818	core09-05
+core_to_word	C0201		no_reliable_match		0	85	8208a16a07c87a46ee292fb3b99882f30d911779be51d9df42cf6033ef7cb6e4	820	827	core09-05
+core_to_word	C0202		no_reliable_match		0	65	b9a3a38d3b2d17ac65fbb9d47fd5d020c79ef0e260767ad63a8dbaa082492b45	829	831	core09-05
+core_to_word	C0203		no_reliable_match	0.4776	0	29	e16fed2d93f42b5aa4ff2629210a932f79519782862e0660cac436338db38946	833	833	core09-05
+core_to_word	C0204		no_reliable_match		0	121	70d6de5ce48aa918d2203497f2409c22015705ab6a5fb8d09ff6b902d3a817bc	835	838	core09-05
+core_to_word	C0205		no_reliable_match		0	94	f0e1f9f9a082fc15c2bd9b21dbe680b6ed2c9fe2ccdd68961e7337a74c89d3b1	840	843	core09-05
+core_to_word	C0206		no_reliable_match	0.4727	0	29	51a95bdccc1898dce854054422e4fc38dca05742be5885a1734ce6e2c4187c45	845	845	core09-05
+core_to_word	C0207		no_reliable_match		0	174	159afca9fadd095a098368b4dd85179a82c719643d5007f9a7e5898b20d536f6	847	851	core09-05
+core_to_word	C0208		no_reliable_match		0	124	50a359654ba09ee893079bc504c3a1a442ca1212fd0c4a17e2babf709c676022	853	856	core09-05
+core_to_word	C0209		no_reliable_match	0.3871	0	70	77128b8dbea0d43aad3cb2c7c390d234506f513df485157eb72f71442aa15253	858	860	core09-05
+core_to_word	C0210		no_reliable_match	0.3774	0	27	b36b151e36f846e41c5893cc71ea4aba21f3d9295f700a29cdadb923cbddc21a	862	862	core09-05
+core_to_word	C0211		no_reliable_match		0	162	c79d65ac77a733784dbb76a92d2e8b2d79617eb3d09df4f9090f72fa9639ba26	864	868	core09-05
+core_to_word	C0212		no_reliable_match		0	44	b0e82863488546fa39f028a3aacf3034fde63e7027c1ef6cfe3fb0efb8d50fee	871	871	core09-05
+core_to_word	C0213		no_reliable_match		0	49	11cece7ae76138ba1fef088ef5f0243ee97ec0393a62a7cab6e382f84e5d7917	872	872	core09-05
+core_to_word	C0214		no_reliable_match	0.2951	0	35	fb1a340036ec093ccc3588f19cd7176f3f7b3d86341f2886efe1057e2569adfa	873	873	core09-05
+core_to_word	C0215		no_reliable_match		0	68	efe078d1320e6cb02c20993fc56e23c17bdfedf4e11e4deaa7dc77d705920747	876	878	core09-05
+core_to_word	C0216		no_reliable_match		0	20	e850aacf15c7df5825399071b95e908b31ce4dcd8c14f6732d463c4a07152fab	880	880	core09-05
+core_to_word	C0217		no_reliable_match		0	147	fa1b87060163aed551391505b9280953f2cd0b7a3ede6f6778e1f94fbe016d32	882	886	core09-05
+core_to_word	C0218		no_reliable_match		0	67	ff0ed4f2432b7f537e7c01461893afb8f6b69e422fdcef2d8e8b81639d04ad27	888	890	core09-05
+core_to_word	C0219		no_reliable_match		0	73	6ed6e1921f280fcfe798e4a7b5a29657fc2df0a546120a10cdbc01d7f51e049f	892	894	core09-05
+core_to_word	C0220		no_reliable_match	0.3846	0	26	56c5a11d6cfa4529f06344185d7976fdccce17133187ab9e916c83ae761918c3	896	896	core09-05
+core_to_word	C0221		no_reliable_match		0	144	0651784f076f84cfadafebee915e4ad99097d919bf6f334858a6366b4066172a	898	902	core09-05
+core_to_word	C0222		no_reliable_match		0	10	4adf2a66b5cbf1f0f2e9d25cef8ce8465aea0280a5d94ebc5cb0f9c7f93a5209	904	906	core09-05
+core_to_word	C0223		no_reliable_match		0	13	9e505f01ded8c183c9dcb598a0bba3e62851e5df4ada7e32ec19596ac3fe48f3	909	909	core09-05
+core_to_word	C0224		no_reliable_match	0.4444	0	26	b62b4f42e7c3e67108d1c28673a375cce5d1f20543bbecc6ac308934803af269	910	910	core09-05
+core_to_word	C0225		no_reliable_match		0	39	02682b151fb4d8ea120777be5a9df35e8b8f05cc45970e9abedd12ab370fd8cc	911	911	core09-05
+core_to_word	C0226		no_reliable_match		0	19	fa7b34845da68384660cbdc79268d501cc2c4ee82f831283115e4adc0395c818	914	914	core09-05
+core_to_word	C0227		no_reliable_match		0	55	db27335de44056a9778e49e451bcee8b98139f1e9a3b85265f95c1a942a7e8ef	916	918	core09-05
+core_to_word	C0228		no_reliable_match		0	16	d99c1fc6ef3978460ebde872f48ee1e550541019361ca55a1b9c4a10351b753f	921	921	core09-05
+core_to_word	C0229		no_reliable_match		0	20	2cef56c8c1a325040c32a922e973cf5edb56c716c64e06cf12043346a178b84d	922	922	core09-05
+core_to_word	C0230		no_reliable_match		0	22	f7c2a0c8e410e6e29e61facebe88cc2093dd2c96a7188a4cf08670705641a281	923	923	core09-05
+core_to_word	C0231		no_reliable_match		0	43	95ccee82a6b09379f07fcaa140da8d6a1f936d53cd103d57af3e29eb77d2e176	926	928	core09-05
+core_to_word	C0232		no_reliable_match		0	61	89f905362671a51965966ff68f2feeffd89a39b1325e8b89c4a921918c736903	930	932	core09-05
+core_to_word	C0233		no_reliable_match		0	19	e6770ce11219c387f7843ee7028f8a67e6d973630827311851feb58319467797	934	934	core09-05
+core_to_word	C0234		no_reliable_match		0	35	ac25037b5dabbba406889a8d886faf07a81a7332710a25f1c25f5bb87c8d6823	937	937	core09-05
+core_to_word	C0235		no_reliable_match		0	25	b1e1c2b082fd11479f059bbc28b84e4a15f9a3ea53cbaf399a03e6e3973c48a1	938	938	core09-05
+core_to_word	C0236		no_reliable_match		0	48	40b8059891bd8d96fb8d125b9d3b28c28348ec75995f0a4eed05323c9992c20b	939	939	core09-05
+core_to_word	C0237		no_reliable_match		0	35	be76e875b03819c78dc0cb013b86e2e0d9342276e8222c94b4aa231793da627d	940	940	core09-05
+core_to_word	C0238		no_reliable_match	0.3939	0	40	72bd9f90e180d3e15f0af13ae7de7b047b8e7ed040ed50c4f3306506d4f9b69b	941	941	core09-05
+core_to_word	C0239		no_reliable_match		0	38	bbdafb366a35d0f199d63f759e50dec40131f02afb6aba6279f00f782d6f5164	942	942	core09-05
+core_to_word	C0240		no_reliable_match		0	109	92c4af55224281a8bf822309033d7e4480243e088fac9af88227ae4f46b6f76d	945	948	core09-05
+core_to_word	C0241		no_reliable_match		0	53	8c2c8ce0fb34b5b74add1d037f7839c53d51aa2bc38bebf512ad255aa02c2b57	954	954	core09-06
+core_to_word	C0242		no_reliable_match		0	266	a5379d9a5a5808624fabe0996deeb1e30d894eb95455ee75bf1d5da597ee2830	956	961	core09-06
+core_to_word	C0243		no_reliable_match		0	60	8bedfec5be254ed68d73bcd1721405186916a164c7f93f8406b83b2f90046d5d	963	965	core09-06
+core_to_word	C0244		no_reliable_match		0	39	7d05aa62507a3fa85565385d2233fac038e132fb5f17ac821fb30e6c8daeb0f5	967	967	core09-06
+core_to_word	C0245		no_reliable_match		0	241	4f9cf648ffe716591838aff5a08e5143899d45b7d38732d77eba54a44dac2885	969	974	core09-06
+core_to_word	C0246		no_reliable_match		0	221	f73fb2ca7e83054e568041687a5469d050487c7e16d2886d57487ab6b529cd43	976	981	core09-06
+core_to_word	C0247		no_reliable_match		0	85	bb8fdc12ba61340435ec1f5466c668efe3b700a102809d9ffed0cf1ea36e86aa	983	985	core09-06
+core_to_word	C0248		no_reliable_match		0	28	fb050646a1dfdc18cb0da0464ca55100cc47299534b715a3e24a194ce8383f51	987	987	core09-06
+core_to_word	C0249		no_reliable_match		0	95	23c28757a6406f7bec640e8cad00bd48bedc670d58e1c4eb5652a1f51f9d7258	989	992	core09-06
+core_to_word	C0250		no_reliable_match		0	48	e8162dc1c430610055ffe4ed422b400ffc1c372129a79f6bc9cde0df8d6790eb	995	995	core09-06
+core_to_word	C0251		no_reliable_match	0.2571	0	54	ff2fa2cfcd93ef026fe9f38ed42e37113cb45829fc81e97679927fde1689a867	996	996	core09-06
+core_to_word	C0252		no_reliable_match	0.3889	0	44	d3270ee789f1b2d0dee422ba528d00a3d90fa1ba8fe2a26db5f4d22505037762	997	997	core09-06
+core_to_word	C0253		no_reliable_match		0	46	42786b85c7a7682a450cc8daca3287b2fcc6b5b693a889f3b3dc41df73e83774	998	998	core09-06
+core_to_word	C0254		no_reliable_match	0.3438	0	38	5d3562bb32c8975cd83a373431509c486e1039d098f66d7d6e0eb6baad4b7ddd	999	999	core09-06
+core_to_word	C0255		no_reliable_match		0	107	fe7567e073ce92e38db3d6d04eb76bc653d43e0d4393f0f33c6ccec99f34c733	1002	1005	core09-06
+core_to_word	C0256		no_reliable_match		0	72	bb4c4810ec600eacc47f0972d8e635dd9550da4fca2df0897dd405eedd949e60	1007	1009	core09-06
+core_to_word	C0257		no_reliable_match	0.4727	0	29	9481129399dc6f27018f182dfb7c6e2ba2bb73a44ba8c7a4dc2e676c15e41c32	1011	1011	core09-06
+core_to_word	C0258		no_reliable_match		0	102	4190c884b606785d940f861a72d5e7e2a19b117b63d59d6314ae191f85a052c6	1013	1016	core09-06
+core_to_word	C0259		no_reliable_match		0	32	ddfa3aea09e1a1a0fa29cc0c90458290d187fb28e549be18af4472205b8b08f7	1019	1019	core09-06
+core_to_word	C0260		no_reliable_match		0	22	0fddf858d048d930369b4ee85e5a9a2a1c1d4faa6d14e436000189ed42507eda	1020	1020	core09-06
+core_to_word	C0261		no_reliable_match		0	36	d6a0f55a9a5b4c859833d2de16d4239139fbf250c8a73ba0c88b53e397ecb072	1021	1021	core09-06
+core_to_word	C0262		no_reliable_match		0	30	20193d6337def06d6ebc5321d01d12cb20e2c3a00951f3912e90133c1fa5dc44	1022	1022	core09-06
+core_to_word	C0263		no_reliable_match		0	92	3b4c9c67b8519881bde13b7a05b92202a01979823f8d65cd18817735b3b84d4d	1025	1028	core09-06
+core_to_word	C0264		no_reliable_match	0.3562	0	30	8ea50c428ca991e70b76796243d98d14d459b2c0672e75a22a04d9dd7c4a12b1	1030	1030	core09-06
+core_to_word	C0265		no_reliable_match		0	137	b1bc6731b8e1e3674bf538e872824dcb2d843d45ddd50d800d43c5387aed1210	1032	1036	core09-06
+core_to_word	C0266		no_reliable_match		0	125	bdb6026bcf9a37b63bc1c7f080d619b0cac5b4ae3837ee2df4b92b5fec6101bc	1038	1041	core09-06
+core_to_word	C0267		no_reliable_match		0	54	304c11ddcdd280c48116bd8b8946c78222a20255b44ee82fd225c0964e165b1f	1043	1045	core09-06
+core_to_word	C0268		no_reliable_match	0.4545	0	32	3ad5c95580f9cad3810d7235bfdc120cc260ddee73d1476b6363ecac38ba67c4	1047	1047	core09-06
+core_to_word	C0269		no_reliable_match		0	206	7a41883f9d560ab73b5703c21a5bd09f0dd3fc241c108c9ebb32acb2a0e4fc65	1049	1054	core09-06
+core_to_word	C0270		no_reliable_match		0	218	a74e7a6e25bd6050663a360b4a02f168caf516df111a079d0f1150ffc7f3af37	1056	1061	core09-06
+core_to_word	C0271		no_reliable_match		0	80	81b732c29b2694ea57bdd205cbe1d92087cdfd6fb5bcfd8038a7330198a23861	1063	1065	core09-06
+core_to_word	C0272		no_reliable_match		0	26	47a912642eb506197090325840ee28499ff5e0df3c05da69f4e9038839955d0c	1067	1067	core09-06
+core_to_word	C0273		no_reliable_match		0	161	5c4fdc001d5a1672f0ce7c134ed53b65f72b25f36e6b6c77f68ae14c12881967	1069	1073	core09-06
+core_to_word	C0274		no_reliable_match		0	141	07a9787abcc3b5d49cd65a74d8ef16557e0fca5e7628ebeab3c9bb6e83d4802f	1075	1079	core09-06
+core_to_word	C0275		no_reliable_match		0	19	63e27c434dd01f4338159382ff7a905f03dcc39d12deaa0779adc8719f0b40d2	1081	1081	core09-06
+core_to_word	C0276		no_reliable_match		0	50	7292c70f0621117c84839d4bde6bde558893c87464507a87d9960c308bb47fa2	1084	1084	core09-06
+core_to_word	C0277		no_reliable_match		0	61	cd3fea9f41bd2578f2d4eaf7f394190c1d84e733377ecc71f686d4a01d21bb27	1085	1085	core09-06
+core_to_word	C0278		no_reliable_match	0.3226	0	46	384180e6b7b57b04a61027a3f31375d8e4b64f03e28a9a621499ca4929519ff2	1086	1086	core09-06
+core_to_word	C0279		no_reliable_match		0	60	df145c523d682647d9f73208a1e593ed3be0701375ed1e719e0b74e9b2ee831d	1087	1087	core09-06
+core_to_word	C0280		no_reliable_match		0	80	d52b95eb55247733f6ba96257f2bc49cfa954b3e2b0b1decfaa8b1c4c4359e72	1088	1088	core09-06
+core_to_word	C0281		no_reliable_match		0	50	14637f2062d30be331dc6d745f0501bf6c73a510a8e3d2785acaa7576328edaf	1089	1089	core09-06
+core_to_word	C0282		no_reliable_match		0	158	c44104162f438dc7d8088cbb87b31380f505cf35728799aa3a2c07b620d66c1f	1092	1097	core09-06
+core_to_word	C0283		no_reliable_match		0	32	2bce75b8722cb02ea9f4b6b9468619f862e443e0b5b2a2396352c02266c060da	1103	1103	core09-07
+core_to_word	C0284		no_reliable_match	0.3133	0	272	76fd2ed5aded9d9c963cfcfe34a3b9a7de41351eb6488af983172db53813c9df	1105	1111	core09-07
+core_to_word	C0285		no_reliable_match	0.2059	0	87	0146bfb94b682a5107590a6b1cb4865e9ac467e006faec35429d27f7d459362a	1113	1116	core09-07
+core_to_word	C0286		no_reliable_match		0	33	4f8e30a8d6bf6694168d588266fc103953705fe00c9d4083193f534e913553b7	1118	1118	core09-07
+core_to_word	C0287		no_reliable_match	0.45	0	66	d35d7711176a3340e28eca3960b98fba3707d25f28b9df87bde92a74fd6a8dde	1120	1122	core09-07
+core_to_word	C0288		no_reliable_match		0	42	2e9f1067092419a0377918b1d323a1eaeb154c671e4d68b3a40c202359e72935	1125	1125	core09-07
+core_to_word	C0289		no_reliable_match		0	31	4ee9096f0c6f240d957c3ffd3de7db6aaf9c8fd65a4e26a5b962bf0cadc63a89	1126	1126	core09-07
+core_to_word	C0290		no_reliable_match		0	34	07e303317bd5e5a90c3860b6d18b24c0b79f9855b0d797afbb00cb89d8acb0ff	1127	1127	core09-07
+core_to_word	C0291		no_reliable_match	0.3175	0	30	d5c1e48fc9b7eef1fde11ba7c99d696c9d1bf0af5dd619a40a1652a08b93c6d6	1128	1128	core09-07
+core_to_word	C0292		no_reliable_match	0.3824	0	39	84184d56b0c322052100b167f1e50ecd21bfe82dabf0b15eb83c62dea997aac5	1129	1129	core09-07
+core_to_word	C0293		no_reliable_match		0	35	3ace0bf26ec7014a616ff22a27a721e10f9f08c1047a0664906d5bae3d468d78	1130	1130	core09-07
+core_to_word	C0294		no_reliable_match	0.2745	0	25	ebdb2a42ca363a26e75dc29d69955ef3a2a7b19f36c33206805bcdb3b61b37e4	1131	1131	core09-07
+core_to_word	C0295		no_reliable_match		0	102	9c5923773dffea59deea7b05b7f0d9d55080c912b6c221075b23cf4aac3af72b	1134	1137	core09-07
+core_to_word	C0296		no_reliable_match	0.3396	0	27	cf7686ffe11cd063f0bf2c0c3a26fd7f23b9352dcc91acc894d932a88edb04ee	1139	1139	core09-07
+core_to_word	C0297		no_reliable_match		0	117	1b76974e2d7648de829e48f8c84bd1f98ee428cb0953536457e62835315b5882	1141	1144	core09-07
+core_to_word	C0298		no_reliable_match		0	59	7bbc02b6001421f484e76648ad3993ecee27f48f830032d39efa9954efd622ed	1147	1147	core09-07
+core_to_word	C0299		no_reliable_match	0.3301	0	54	64dd927392692223d3d83dc5a73d66a062d09daa87db11b4f01eee820b4bf27e	1148	1148	core09-07
+core_to_word	C0300		no_reliable_match	0.3438	0	48	a74ec6186bdc59e21c71518ad60526d0ab77795e79e65035b03d3f60b2b332da	1149	1149	core09-07
+core_to_word	C0301		no_reliable_match		0	76	2bde199e3961ab1d8c256115888ccc10f57b3559242c38e8156bbeab4355df24	1152	1155	core09-07
+core_to_word	C0302		no_reliable_match	0.4179	0	29	4dca465938fa6f8b208bb64fd1c9bb196c3f9548ff79122c61597db49465ae7e	1157	1157	core09-07
+core_to_word	C0303		no_reliable_match	0.3429	0	67	64cea384732a10676f3c6e4d95a5b0465c84a22ee3e7f52f62789ac8d8cdbd4a	1159	1161	core09-07
+core_to_word	C0304		no_reliable_match		0	47	971462f172c0c110b977f9ce4d470a0929bb68e9714efdcd707a7419b92fc985	1164	1164	core09-07
+core_to_word	C0305		no_reliable_match	0.2769	0	39	166d309ee99eb8e5dbe4038d7d0e4dcc339d02013915c662ca58292dbf66ae1a	1165	1165	core09-07
+core_to_word	C0306		no_reliable_match		0	42	5d195431181345fe30923bd03384819d0557d4b92612963bb690392b20c659aa	1166	1166	core09-07
+core_to_word	C0307		no_reliable_match		0	44	7a19e6d6346a08a146edee5a15da4acd895e826379afc59a328a3aec77076dfa	1167	1167	core09-07
+core_to_word	C0308		no_reliable_match		0	44	78c3ab560c69418b46ba675ee84b8e74efbec4620fcbb8b3bf3c8cde2b25050e	1168	1168	core09-07
+core_to_word	C0309		no_reliable_match		0	96	2c24bd937213383528f95526baaa7454376b95846251dfc2b03f652b60a1679d	1171	1174	core09-07
+core_to_word	C0310	P0157,P0158	changed_candidate	0.6047	1	25	bd72f60e70603d42daff535e1a6b91003b299eb232cd15d09a702b6fda2420cf	1176	1176	core09-07
+core_to_word	C0311		no_reliable_match		0	160	e9c617dfc222e2e91e03771d7f9395ee479bfb70b10126e068dff55935252cba	1178	1182	core09-07
+core_to_word	C0312		no_reliable_match		0	75	aef4a473a76d7dd491680f256509d02b6d67715a9bd31803cea8288e9a4e7a37	1184	1187	core09-07
+core_to_word	C0313		no_reliable_match		0	31	689c287f4b93b0a4ab797a23ebcdf79ee1be330a9855ae462fccc0e93b5027e4	1189	1189	core09-07
+core_to_word	C0314		no_reliable_match		0	223	9839c1237bdbdb93a6fdfd138c4d9821163e9c32c01f7ee557f3058bccfd07d2	1191	1196	core09-07
+core_to_word	C0315		no_reliable_match		0	133	4fe6552604d0910c011eaff2f9346bc7740a98f23feebb58926c05957a2c0977	1198	1202	core09-07
+core_to_word	C0316		no_reliable_match	0.3774	0	27	14add90d5ceebde962d832223217240277b8ecda9033380cc83ea824558e19b7	1204	1204	core09-07
+core_to_word	C0317		no_reliable_match		0	193	1b695009e917cb001c658d6bd53003639081b43ba6a38d49b593f14ec0a03c0e	1206	1210	core09-07
+core_to_word	C0318		no_reliable_match		0	62	16432a8f3cc4deec2b98557a11bcafa364b740f82c50bd886fcd009a90e96795	1212	1214	core09-07
+core_to_word	C0319		no_reliable_match		0	19	ee14623affcd4c7ed6c92728382edfdf62b3721bfef4aa00ae59c2ca524d7486	1216	1216	core09-07
+core_to_word	C0320		no_reliable_match	0.4138	0	35	4ca129f62e22080671af3883fc12bb16c081ddcb2b8996040962415a6afff1c5	1219	1219	core09-07
+core_to_word	C0321		no_reliable_match		0	44	31a9b2aee018c1f6c3765f4f20802c748f5b6cfd97fd3d12f11c760e72848658	1220	1220	core09-07
+core_to_word	C0322		no_reliable_match		0	54	276fce6e6fbaae8e0f37387c68ee3e6ea7351df798d86017260cf0aa71e27665	1221	1221	core09-07
+core_to_word	C0323		no_reliable_match		0	37	454b81c44310c198b4efc696daf284c16b0e4739a4fe8073085d469f1489d90b	1222	1222	core09-07
+core_to_word	C0324		no_reliable_match		0	41	336b6714ec93a45e95cd0d2e37fc359f1a24bb7dca7bb8bf23cb357ce3b0eb6e	1223	1223	core09-07
+core_to_word	C0325		no_reliable_match		0	114	8ad00e91581862886cd20ed5a2b7ecabb593baf1b774dc16795d2144a6bfed60	1226	1229	core09-07
+core_to_word	C0326		no_reliable_match	0.3896	0	50	99230048cccc789ed9912d56a59d57289b899c1f9689fed422b5616f202352d1	1235	1235	core09-08
+core_to_word	C0327		no_reliable_match		0	294	67c5f307d360c2f138e28a2fb73a719bff98e0081cce81f57a6faa9fd27664b1	1237	1243	core09-08
+core_to_word	C0328		no_reliable_match	0.2205	0	78	a7fc25ace00639748b32660f325ec905c20e5ea314f0c8bb3247006a5a9e5ba2	1245	1247	core09-08
+core_to_word	C0329		no_reliable_match	0.4286	0	32	38755265045134183f65bd3dd3a6ad9aa55efdc8e9f79cf29c0b0f9750e2c376	1249	1249	core09-08
+core_to_word	C0330		no_reliable_match		0	226	7e229501167e99a81ce4775a27b1e0ae91d94eb6193cef40c8fbcfa7d49509e4	1251	1256	core09-08
+core_to_word	C0331		no_reliable_match		0	39	35ab7c53a672be1d9ec58059b2ddc04c1446cf00f5ed6f30c8e0a6bf40b1944f	1259	1259	core09-08
+core_to_word	C0332		no_reliable_match		0	48	6c57dc78057d8472fe92b8df4452f0f8a090e81cdff300f621a9f679042dc954	1260	1260	core09-08
+core_to_word	C0333		no_reliable_match	0.2462	0	39	827628ce8930c375bee1e6d820f775ccf9a70368a4780f9e129b2ad9b0d24e02	1261	1261	core09-08
+core_to_word	C0334		no_reliable_match		0	91	6400b0dc5ebb8da24f6030b7c5659b2b60e759982bb5778d3e7f9c8894fdb27f	1264	1267	core09-08
+core_to_word	C0335		no_reliable_match		0	24	0e13b3a1706b90fb239ddeb9d90ca33596d715b3cbdd5762fc3eac03c2b4f0ac	1269	1269	core09-08
+core_to_word	C0336		no_reliable_match		0	166	1473934e19790a77a2a002557053195e4696621f73224b2e7ee1125e41b1c44e	1271	1275	core09-08
+core_to_word	C0337		no_reliable_match		0	113	a0a488c26ae4c0b44d12e42e4ce194776d53e47f928c82151ac043c31331a694	1277	1280	core09-08
+core_to_word	C0338		no_reliable_match		0	23	426ce2b8927a82ed57b5ec53d07c8e2de6d983f032bfb8c7fa47cfdab8758547	1282	1282	core09-08
+core_to_word	C0339		no_reliable_match		0	203	43f4298c62842ebed9ae14742f78d936d327c427c1b7b344f4edce100ddd5f6b	1284	1289	core09-08
+core_to_word	C0340		no_reliable_match		0	117	5ecce437e32b35f933395cc39e77633d840789875d023cae274e213ad17eeb09	1291	1294	core09-08
+core_to_word	C0341		no_reliable_match	0.2	0	103	3c7c15415e10feb5f260eb624cf8e34caf88213818ba783840fed0ced96f1481	1296	1299	core09-08
+core_to_word	C0342		no_reliable_match	0.3333	0	29	1dbbb19024b88f80a2eda525423068a0972280784ade7576def4a74245bb2a4f	1301	1301	core09-08
+core_to_word	C0343		no_reliable_match		0	179	e243ce066044f6d4dca136f19eec940473f9abdbc7d31a4900dc1eb14b8e73f6	1303	1307	core09-08
+core_to_word	C0344		no_reliable_match		0	14	98d1a56be0b8bb323cdab0c7f476c0c9b2de6cda4f20d4186993928ebaf78831	1309	1311	core09-08
+core_to_word	C0345		no_reliable_match		0	18	1b1b772778e7b298e1f28e2e10aac961f9bdedbd8089f469977e4c169747204b	1314	1314	core09-08
+core_to_word	C0346		no_reliable_match		0	23	e69594120b50c91897b3baa7143ccf2085e8167f5e2e849fcd510b7fbc22a67e	1315	1315	core09-08
+core_to_word	C0347		no_reliable_match		0	21	eaa8e36a571174dda31b023e0cfe9a59f4e9a8255adcf78961c7a492506f62d4	1316	1316	core09-08
+core_to_word	C0348		no_reliable_match		0	16	b673d9597512c3e9864753facc93e1a0e0ad36dda59a14ea4bf85bf7684a3e8c	1317	1317	core09-08
+core_to_word	C0349		no_reliable_match		0	21	6ac0bfb10ca5fa0faab1955ccad0f5a5d87b76fdbbc6ee5d711f042360dbdecc	1320	1322	core09-08
+core_to_word	C0350		no_reliable_match	0.36	0	24	5565504c2979a97b44cd9c7e003c278d88b7c0d87ea2376f40482a183b757f06	1324	1324	core09-08
+core_to_word	C0351		no_reliable_match		0	154	f6768ec95b94ab2e1d1ec82d078a526044669e4f77d6decbd6d64e932ca50fe5	1326	1330	core09-08
+core_to_word	C0352		no_reliable_match		0	73	cad249b39e19e17c9cca89f9d427a0163c9a73a532c02012e5d68a5320d08fd6	1332	1335	core09-08
+core_to_word	C0353		no_reliable_match		0	64	f5fc21f7364881d1da24367d23708c4247866830ac4ec63b187086caa7d71c78	1337	1339	core09-08
+core_to_word	C0354		no_reliable_match		0	20	99e35f3017a1f51368938b5e1a9b163cb557a0dac1c36a3c941e9cca04399937	1341	1341	core09-08
+core_to_word	C0355		no_reliable_match		0	214	13552051e98bba8ee889c7fef61adc2a2e8009c7e7c392261393de514890b13c	1343	1348	core09-08
+core_to_word	C0356		no_reliable_match		0	108	08f8718b8a136fae29844efcafdd40082a173d4f14a7f5727762867e27e22449	1350	1353	core09-08
+core_to_word	C0357		no_reliable_match		0	19	f518d357a717562db6de255fae5b2981cbefc21e6e07eda3eb3b2d36a46a8ef3	1355	1355	core09-08
+core_to_word	C0358	P0238	changed_candidate	0.5806	1	43	cf0c639badbe1950919c1262ee230edeaaaac5fb4d742b930756b9347294e522	1358	1358	core09-08
+core_to_word	C0359		no_reliable_match		0	54	173eb5483ce320d984260aca587f61105b13d9a51cc254b330b6333555b055d9	1359	1359	core09-08
+core_to_word	C0360		no_reliable_match		0	67	e7807ffffa1aa0c0b20b73d04c1314bf17df2b13cc1cc0fc77f85b06403f2a14	1360	1360	core09-08
+core_to_word	C0361		no_reliable_match		0	57	e4a7361f90a7119b08ce43c1360b6e9ee7facbc5480c15aa165b29c52ab548cc	1361	1361	core09-08
+core_to_word	C0362		no_reliable_match		0	44	c98f177a82cfa79ec944c301ad3b5d8edc90d63ee05935fb1ace921511c92d74	1362	1362	core09-08
+core_to_word	C0363		no_reliable_match		0	125	ca16fdde2884f4b3de0384da69766d69175402d481fb5809c0021b47025378cb	1365	1369	core09-08
+core_to_word	C0364		no_reliable_match		0	61	6545e34e19695db6c82ea3617fe64467436d9b72ae2c12b5a0f3606c1c1416a1	1375	1375	core09-09
+core_to_word	C0365		no_reliable_match	0.2445	0	228	fc1b172dc416bfcf2775ccee6979315149e602560c568093bf3cea7a2bc64af4	1377	1382	core09-09
+core_to_word	C0366		no_reliable_match		0	71	5c63fa8f9d7d052a1e0bc2659cff2e32f9a93394baaaac83127214355e6c00f9	1384	1386	core09-09
+core_to_word	C0367		no_reliable_match		0	23	a6a0866685f61072a6f8044254878cbf537a03506dc50c6be8bc43a21ca6eeb7	1388	1388	core09-09
+core_to_word	C0368		no_reliable_match		0	121	0e6fa77cfa99a6c415a8a3a774f69d990e06e9fe3d6abed1be8831e346f0df6e	1390	1393	core09-09
+core_to_word	C0369		no_reliable_match		0	65	86ec0f26d1a388f468ce6583429c1e3ab350e750e84f888247efae471891fe8c	1395	1396	core09-09
+core_to_word	C0370		no_reliable_match		0	83	24f4c4ccde8aabd8b448cd8cc9c97ed5129766b7bc3c079612ea7b7056f6a6c0	1398	1401	core09-09
+core_to_word	C0371		no_reliable_match		0	23	4eccda5b8293a95d760c1921352bee1496145678f6e34d29aa4acbaae248c97c	1403	1403	core09-09
+core_to_word	C0372		no_reliable_match		0	83	986141130d43ab6212e41732f1457acd544318acaae04ebb2b8baf4c491d306f	1405	1408	core09-09
+core_to_word	C0373		no_reliable_match	0.2388	0	51	b00a6650eb4b1038f440142cdb3e2539350450fbe67ad057040bc4838eed66dc	1411	1411	core09-09
+core_to_word	C0374		no_reliable_match		0	62	0bbccde2cae7e94cb4f5496f1430b81392812e51fee4165959d0316dfde2eeb7	1412	1412	core09-09
+core_to_word	C0375		no_reliable_match		0	61	79d6480392b6fdc9136acc34c01e60926c8e48ba54a65b791a11c672b6ba5ca2	1413	1413	core09-09
+core_to_word	C0376		no_reliable_match		0	87	6159beec7c7e2b8cac5f56d4967246adcf5254f8825fc134f45bb87fad018af5	1416	1419	core09-09
+core_to_word	C0377		no_reliable_match	0.3548	0	49	6474b373509e850575683be93c974e2f008aefcdc634d5201843a264a2ff58d4	1421	1423	core09-09
+core_to_word	C0378		no_reliable_match	0.5357	0	27	7b0dc77b92fd647c315dbf8892dc01fc8f785a8745da00ada674d006e479f791	1425	1425	core09-09
+core_to_word	C0379		no_reliable_match		0	66	1886f96df94714c89adad30e830c3150e28acd30cb5bb064f5de97f4c48f3320	1427	1429	core09-09
+core_to_word	C0380		no_reliable_match		0	69	8ec5f430b17aec691805e16d1518ca8cea18cce30c727f4e18bf66b43f8e4abc	1431	1433	core09-09
+core_to_word	C0381		no_reliable_match	0.4217	0	148	77633d2c277aa9508d1c34b9572b3348eaa057863e8566e39f643ce2fb94a319	1435	1439	core09-09
+core_to_word	C0382		no_reliable_match		0	22	09565a9b13c40f88264dc3ab0eb7ed46261f701b4bc53ed6ceeb9881add04ca6	1441	1441	core09-09
+core_to_word	C0383		no_reliable_match		0	201	2f00fa409b885f08107af82b5085a5d9d9cc11c4bbfecc6901a168dfb410a5c1	1443	1447	core09-09
+core_to_word	C0384		no_reliable_match		0	294	f7d0823ae70d246df0d2ec6d053c3d7b90414c0aa4b10d1fc4c974a18e69d409	1449	1455	core09-09
+core_to_word	C0385		no_reliable_match		0	57	9057f7bedfbe9e85e4b171ffcfda743b34f7dd498b6f48de4700fa801b0694cc	1457	1459	core09-09
+core_to_word	C0386		no_reliable_match		0	28	bbf8a890fd238ce406ba77710a488a9ed4e26c057247fda97443bff347d67b4c	1461	1461	core09-09
+core_to_word	C0387		no_reliable_match		0	101	e306624f639b7bdb1fecde905f1be33502a208fe1016c7de4bb40b167d1982e5	1463	1466	core09-09
+core_to_word	C0388		no_reliable_match		0	44	a8ba72212fe9f9dcea2f63d82c3f7cf4e8d5f84b288813cdcc56d7a81a34f3de	1469	1469	core09-09
+core_to_word	C0389		no_reliable_match		0	43	cbf0bd15370ab6d4d8f85d4c6c5e1999988540e1a5987562a6d09866fdc4b042	1470	1470	core09-09
+core_to_word	C0390		no_reliable_match		0	33	c71c78eb950f0bb45007812c2fb2179465600e8b190f806d2f13b9291fbfd9ba	1471	1471	core09-09
+core_to_word	C0391		no_reliable_match	0.4857	0	47	e4b4d547de8c45c0f0daec8a3c6ef1fd547b5553dc6b5d15948dabc8b5eedff4	1472	1472	core09-09
+core_to_word	C0392		no_reliable_match		0	91	189b2af09bbf0fe1638a827e51037c5824607d2d9ef36d2fcdbd4b39de79e79e	1475	1478	core09-09
+core_to_word	C0393		no_reliable_match		0	26	05dfa4f2fca14e40ddf286e8d5915e8c61821f3480f4bfc5a5387a4f007c0496	1480	1480	core09-09
+core_to_word	C0394		no_reliable_match		0	211	728a0dbe2dcd47beb591db22fc3c288d0ff18951b1296a0592bb09ff41d4c614	1482	1486	core09-09
+core_to_word	C0395		no_reliable_match	0.3829	0	131	e5b070f48817e2e558812ea0cd7d55cf294556aa4a13aae78d00c4b861985bb0	1488	1491	core09-09
+core_to_word	C0396		no_reliable_match		0	19	0ac4f33cbb3464cd7722c64f014e403a03569a6b64880c6b4c2e54ca3c0809d8	1493	1493	core09-09
+core_to_word	C0397		no_reliable_match	0.4667	0	27	ce83660f6707502068f57af4c816e92090b5ea344ed924a72f8c8a86af0119e4	1496	1496	core09-09
+core_to_word	C0398		no_reliable_match		0	22	4bb92fcaed59ad0b1a55c424c12c4c6f1b7d8b0fa839a7660746df1db78b0373	1497	1497	core09-09
+core_to_word	C0399		no_reliable_match		0	32	a182a965d022ba93cd050ce93135465b0603603c8cdadcf7e1ea517713ca54ed	1498	1498	core09-09
+core_to_word	C0400		no_reliable_match		0	37	eda52326c836d1ff6192a83410918ef4c6baf2a21d3eb82008962669ac4fe332	1499	1499	core09-09
+core_to_word	C0401		no_reliable_match		0	46	e4953e26c5f93b28d2ee2d20d12fb26eef433f129f4fa8035d0f91629bf80a66	1500	1500	core09-09
+core_to_word	C0402		no_reliable_match		0	41	3aecb2994c65c287c6f08a787243a294c94fc212705895fadcef6887115df059	1501	1501	core09-09
+core_to_word	C0403		no_reliable_match		0	123	f322caca26ef7912f7d34c030602938565598c7e4ace99f1694d7b42416328b4	1504	1509	core09-09

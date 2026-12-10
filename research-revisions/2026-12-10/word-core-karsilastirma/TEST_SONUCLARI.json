@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-10",
+  "baseline_commit": "89db052b077bdc93a985a41337e2a432fbcc8a2d",
+  "scope": "Source/text/provenance checks only; no scientific experiment or application deployment.",
+  "in_memory_checks": [
+    {
+      "name": "NFC and whitespace normalization",
+      "result": "PASS"
+    },
+    {
+      "name": "Turkish dotted I is stable",
+      "result": "PASS"
+    },
+    {
+      "name": "nested block extraction without duplicated text",
+      "result": "PASS"
+    },
+    {
+      "name": "scripts excluded",
+      "result": "PASS"
+    },
+    {
+      "name": "paragraph split detected",
+      "result": "PASS"
+    },
+    {
+      "name": "short unrelated text is not matched",
+      "result": "PASS"
+    },
+    {
+      "name": "W01 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W01 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W01 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W01 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W02 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W02 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W02 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W02 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W03 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W03 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W03 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W03 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W04 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W04 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W04 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W04 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W05 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W05 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W05 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W05 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W06 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W06 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W06 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W06 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W07 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W07 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W07 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W07 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W08 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W08 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W08 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W08 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W09 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W09 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W09 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W09 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W10 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W10 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W10 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W10 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W11 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W11 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W11 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W11 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "W12 complete forward coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W12 complete reverse coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "W12 valid paragraph/block references",
+      "result": "PASS"
+    },
+    {
+      "name": "W12 candidate status is explicitly uncertain",
+      "result": "PASS"
+    },
+    {
+      "name": "12 selected Word sources have distinct byte checksums",
+      "result": "PASS"
+    },
+    {
+      "name": "mislabeled Kurdish file is an Akil variant",
+      "result": "PASS"
+    },
+    {
+      "name": "recovered Kurdish source differs from mislabeled variant",
+      "result": "PASS"
+    }
+  ],
+  "distributed_script_self_test": {
+    "passed": 7,
+    "exit_code": 0
+  },
+  "manual_anchor_location_check": {
+    "passed": 9,
+    "exit_code": 0
+  },
+  "distributed_script_table_parity": [
+    {
+      "key": "W01",
+      "result": "PASS",
+      "rows": 715,
+      "sha256": "941649887ce800526212202a7d961e35f2540f69228b2f895d2b9726f47aaf3b"
+    },
+    {
+      "key": "W02",
+      "result": "PASS",
+      "rows": 605,
+      "sha256": "34cb6509d7215a9527c3555fe390c4ee8fde93da94bbe471be249803b4c730f1"
+    },
+    {
+      "key": "W03",
+      "result": "PASS",
+      "rows": 255,
+      "sha256": "478f34da1aa96138d80e004dc7b00f17d118712b497b048c32345316bf27da15"
+    },
+    {
+      "key": "W04",
+      "result": "PASS",
+      "rows": 487,
+      "sha256": "0951a02b16383b91eb1e9566136abbcb3db3e6d579670ca4264589fc24def925"
+    },
+    {
+      "key": "W05",
+      "result": "PASS",
+      "rows": 302,
+      "sha256": "fcbf2c09409027bd4a3f0953933d19abd0b639935d88e7171800131903ee7943"
+    },
+    {
+      "key": "W06",
+      "result": "PASS",
+      "rows": 488,
+      "sha256": "b0b641715815058a9c643a1937e04624a50e41167cf73c5ed3d24a179a62703e"
+    },
+    {
+      "key": "W07",
+      "result": "PASS",
+      "rows": 391,
+      "sha256": "d95543cdac85e9227fc0870986c23cb0feb06d014f93596d3117a0b82f5084e9"
+    },
+    {
+      "key": "W08",
+      "result": "PASS",
+      "rows": 537,
+      "sha256": "94399073ffb43e3c94a75894ea2d4db82e8a0436260344e3a695648c76363105"
+    },
+    {
+      "key": "W09",
+      "result": "PASS",
+      "rows": 1015,
+      "sha256": "9e9b777974b7c86d2836d84d11fbffa0d11e63eee381389eff823f9b39e8a8db"
+    },
+    {
+      "key": "W10",
+      "result": "PASS",
+      "rows": 767,
+      "sha256": "485e9fcc703220f42bdc8c33dc832cf98221216d768ba9d17ec33997c356cb1e"
+    },
+    {
+      "key": "W11",
+      "result": "PASS",
+      "rows": 672,
+      "sha256": "ec827d302e4fd58ebb2dde74219eb67be67cd008ec6e79cea08d93fa7906960e"
+    },
+    {
+      "key": "W12",
+      "result": "PASS",
+      "rows": 218,
+      "sha256": "6c37feba06f6ee4597c21a3685351ee78c817b691a349ce4f4d400e9c3afc4b7"
+    }
+  ],
+  "raw_docx_integrity": {
+    "selected_canonical_sources": 12,
+    "zip_crc": "PASS",
+    "drive_provider_checksum_matches": "PASS",
+    "gmail_varlik_matches_drive_sha256": true,
+    "gmail_kurdish_sha256": "computed; no independent provider checksum claimed"
+  },
+  "scope_validation": {
+    "new_directory_only": "checked before object creation; existing tree preservation checked separately before/after commit",
+    "protected_sources_modified": false
+  },
+  "not_run": [
+    "application/API/UI test suites (no application code changes)",
+    "scientific experiments or raw-data reanalysis",
+    "embedded figure visual analysis",
+    "independent expert semantic review of every fuzzy candidate"
+  ]
+}
