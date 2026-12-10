@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W08",
+  "source_sha256": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024",
+  "core_path": "core-07-hukuk.html",
+  "core_blob": "8c11ab88ecb05e6e13b6ae119526d0b6feeff68e",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 17,
+  "decisions": [
+    {
+      "id": "W08:word_to_core:P0001",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0001",
+      "prior_targets": [
+        "C0237"
+      ],
+      "review_targets": [
+        "C0237"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5507,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "HUKUKUN EVRENSELLİĞİNİN GEÇERLİLİĞİ",
+      "core_excerpt": "5. Yargı Sistemlerinin Geçerliliği",
+      "word_sha256": "cd6677e99e2889d5d53180f190ef10cd8873e987334e5545822a61eda7708a81",
+      "core_sha256": "e687df8962c5074afbd6790eba32b2d5c1b6f3da8b73044234e020a248b5b9ab",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "HUKUKUN EVRENSELLİĞİNİN GEÇERLİLİĞİ",
+          "new": "5 . Yargı Sistemlerinin Geçerliliği"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:word_to_core:P0009",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0009",
+      "prior_targets": [
+        "C0237"
+      ],
+      "review_targets": [
+        "C0237"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5507,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "HUKUKUN EVRENSELLİĞİNİN GEÇERLİLİĞİ",
+      "core_excerpt": "5. Yargı Sistemlerinin Geçerliliği",
+      "word_sha256": "cd6677e99e2889d5d53180f190ef10cd8873e987334e5545822a61eda7708a81",
+      "core_sha256": "e687df8962c5074afbd6790eba32b2d5c1b6f3da8b73044234e020a248b5b9ab",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "HUKUKUN EVRENSELLİĞİNİN GEÇERLİLİĞİ",
+          "new": "5 . Yargı Sistemlerinin Geçerliliği"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:word_to_core:P0062",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0062",
+      "prior_targets": [
+        "C0302"
+      ],
+      "review_targets": [
+        "C0302"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6383,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.1 HUKUKUN KAYNAĞI VE AMACI",
+      "core_excerpt": "Hukukun Nihai Amacı",
+      "word_sha256": "2c80f0f6b176ee1fcbe16a1483f82808c9f9e089d2f5fc7419f52fed6eff218a",
+      "core_sha256": "14bdd3389a4ca2d385d51300fb27595a6e50aab4f2ebd29334c005450de9603a",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1 . 1 HUKUKUN KAYNAĞI VE AMACI",
+          "new": "Hukukun Nihai Amacı"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:word_to_core:P0082",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0082",
+      "prior_targets": [
+        "C0229"
+      ],
+      "review_targets": [
+        "C0229"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9429,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "hukuki_terim_değişimi_yazım_sayılmadı"
+      ],
+      "word_excerpt": "1.2 HUKUK DÜZENLEMESİNİN MEŞRUTİYETİ",
+      "core_excerpt": "4. Hukuk Düzenlemesinin Meşruiyeti",
+      "word_sha256": "db05183e61d97e3647d813bf29b4dfafa57a41461597dd89094a735607cb0635",
+      "core_sha256": "7d728aab3f478f45949c5595a1c44aae17de82d5ff10dc621b7e9879e30c8fc9",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "4"
+        },
+        {
+          "op": "replace",
+          "old": "2 HUKUK DÜZENLEMESİNİN MEŞRUTİYETİ",
+          "new": "Hukuk Düzenlemesinin Meşruiyeti"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:word_to_core:P0093",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0093",
+      "prior_targets": [
+        "C0237"
+      ],
+      "review_targets": [
+        "C0237"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7901,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.3 YARGI SİSTEMLERİNİN GEÇERLİLİĞİ MEŞRUTİYETİ",
+      "core_excerpt": "5. Yargı Sistemlerinin Geçerliliği",
+      "word_sha256": "c5f14e97bed87cbb2425bc7eb19a04a75050b3ac1cf0f3a50e01978dae0eef47",
+      "core_sha256": "e687df8962c5074afbd6790eba32b2d5c1b6f3da8b73044234e020a248b5b9ab",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "5"
+        },
+        {
+          "op": "replace",
+          "old": "3 YARGI SİSTEMLERİNİN GEÇERLİLİĞİ MEŞRUTİYETİ",
+          "new": "Yargı Sistemlerinin Geçerliliği"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:word_to_core:P0104",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0104",
+      "prior_targets": [
+        "C0246"
+      ],
+      "review_targets": [
+        "C0246"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9388,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.4 KANUNUN GEÇERLİ ŞEKLİ",
+      "core_excerpt": "6. Kanunun Geçerli Şekli",
+      "word_sha256": "0ff534c3aaaaa3fc539b87f9eb4a352a85417afb5f741f7356cbdc5d8b838be5",
+      "core_sha256": "1eca8733ac42bc48e28d3528096bc16a99f4ee427f89c8c8f3061e74a8580d65",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "6"
+        },
+        {
+          "op": "replace",
+          "old": "4 KANUNUN GEÇERLİ ŞEKLİ",
+          "new": "Kanunun Geçerli Şekli"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:word_to_core:P0177",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0177",
+      "prior_targets": [
+        "C0257"
+      ],
+      "review_targets": [
+        "C0257"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8158,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.6 ADİL CEZALANDIRMANIN SUÇA UYGUNLUĞU",
+      "core_excerpt": "8. Adil Cezalandırma ve Suça Uygunluk",
+      "word_sha256": "c0572c15f71090f07efbd9c005149f877d9beb6c444d0b60751bb5822bf0cbb2",
+      "core_sha256": "cdbf47b9b08f769b5b1e86d1a25b65589b85755986cac87f2a3bfec4bf8d540f",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "8"
+        },
+        {
+          "op": "replace",
+          "old": "6 ADİL CEZALANDIRMANIN SUÇA UYGUNLUĞU",
+          "new": "Adil Cezalandırma ve Suça Uygunluk"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:word_to_core:P0197",
+      "word": "W08",
+      "direction": "word_to_core",
+      "source_id": "P0197",
+      "prior_targets": [
+        "C0276"
+      ],
+      "review_targets": [
+        "C0276"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8519,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Bağlamda saptanan kavram, yükümlülük, gerekçe veya kapsam farkı nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "hukuk_hüküm_terimleri_değişmiş"
+      ],
+      "word_excerpt": "1.7 AHLAK VE HUKUK İLİŞKİSİ",
+      "core_excerpt": "11. Ahlak ve Hüküm İlişkisi",
+      "word_sha256": "922f18ed1dfce5af3e8f4e4b919414e038a780b41594ee8cb1fb4027dd3346ff",
+      "core_sha256": "825e0806f32915facea66e4fe14b36e1e655479cb87429f2badf4e259dad9c50",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "11"
+        },
+        {
+          "op": "replace",
+          "old": "7 AHLAK VE HUKUK İLİŞKİSİ",
+          "new": "Ahlak ve Hüküm İlişkisi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0006",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0006",
+      "prior_targets": [
+        "P0002",
+        "P0010"
+      ],
+      "review_targets": [
+        "P0002",
+        "P0010"
+      ],
+      "prior_status": "normalized_equal",
+      "prior_score": 1,
+      "decision": "same_text_multiple_locations",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Metin eşitliği doğrulandı; tekrarlanan başlık/paragrafların tekil kökeni seçilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "HUKUK HUKUK",
+      "core_excerpt": "Hukuk",
+      "word_sha256": "688027c39ee8fb408fb59a2643bee2af248b8e74a1940e8f4708aacdaefda1f8",
+      "core_sha256": "8c2d6195b61d700cd3d962d43dc44cf2efcb4c7d233030762e621f09a25f63ce",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "HUKUK HUKUK",
+          "new": "Hukuk"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0047",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0047",
+      "prior_targets": [
+        "P0197"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7636,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Fıtrat–hukuk başlığı ile ahlak–hukuk başlığı farklı kavramları ilişkilendiriyor.",
+      "scope_flags": [],
+      "word_excerpt": "1.7 AHLAK VE HUKUK İLİŞKİSİ",
+      "core_excerpt": "3.3 Fıtrat ve Hukuk İlişkisi",
+      "word_sha256": "922f18ed1dfce5af3e8f4e4b919414e038a780b41594ee8cb1fb4027dd3346ff",
+      "core_sha256": "15c5053e5999e6caeda5df6a12580e56d66f9739a4f46ecb5ca5da9d681cfd7b",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "3"
+        },
+        {
+          "op": "replace",
+          "old": "7 AHLAK VE HUKUK İLİŞKİSİ",
+          "new": "3 Fıtrat ve Hukuk İlişkisi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0214",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0214",
+      "prior_targets": [
+        "P0062"
+      ],
+      "review_targets": [
+        "P0062"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5614,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.1 HUKUKUN KAYNAĞI VE AMACI",
+      "core_excerpt": "1. Hukukun Katmanlı Diyagramı",
+      "word_sha256": "2c80f0f6b176ee1fcbe16a1483f82808c9f9e089d2f5fc7419f52fed6eff218a",
+      "core_sha256": "8e1933abe12abe85367a9a87cbc3f667c0763593c7e5580786b5944f3aa17bf5",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1 HUKUKUN KAYNAĞI VE AMACI",
+          "new": "Hukukun Katmanlı Diyagramı"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0229",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0229",
+      "prior_targets": [
+        "P0082"
+      ],
+      "review_targets": [
+        "P0082"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9429,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "hukuki_terim_değişimi_yazım_sayılmadı"
+      ],
+      "word_excerpt": "1.2 HUKUK DÜZENLEMESİNİN MEŞRUTİYETİ",
+      "core_excerpt": "4. Hukuk Düzenlemesinin Meşruiyeti",
+      "word_sha256": "db05183e61d97e3647d813bf29b4dfafa57a41461597dd89094a735607cb0635",
+      "core_sha256": "7d728aab3f478f45949c5595a1c44aae17de82d5ff10dc621b7e9879e30c8fc9",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "4"
+        },
+        {
+          "op": "replace",
+          "old": "2 HUKUK DÜZENLEMESİNİN MEŞRUTİYETİ",
+          "new": "Hukuk Düzenlemesinin Meşruiyeti"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0237",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0237",
+      "prior_targets": [
+        "P0093"
+      ],
+      "review_targets": [
+        "P0093"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7901,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.3 YARGI SİSTEMLERİNİN GEÇERLİLİĞİ MEŞRUTİYETİ",
+      "core_excerpt": "5. Yargı Sistemlerinin Geçerliliği",
+      "word_sha256": "c5f14e97bed87cbb2425bc7eb19a04a75050b3ac1cf0f3a50e01978dae0eef47",
+      "core_sha256": "e687df8962c5074afbd6790eba32b2d5c1b6f3da8b73044234e020a248b5b9ab",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "5"
+        },
+        {
+          "op": "replace",
+          "old": "3 YARGI SİSTEMLERİNİN GEÇERLİLİĞİ MEŞRUTİYETİ",
+          "new": "Yargı Sistemlerinin Geçerliliği"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0246",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0246",
+      "prior_targets": [
+        "P0104"
+      ],
+      "review_targets": [
+        "P0104"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9388,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.4 KANUNUN GEÇERLİ ŞEKLİ",
+      "core_excerpt": "6. Kanunun Geçerli Şekli",
+      "word_sha256": "0ff534c3aaaaa3fc539b87f9eb4a352a85417afb5f741f7356cbdc5d8b838be5",
+      "core_sha256": "1eca8733ac42bc48e28d3528096bc16a99f4ee427f89c8c8f3061e74a8580d65",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "6"
+        },
+        {
+          "op": "replace",
+          "old": "4 KANUNUN GEÇERLİ ŞEKLİ",
+          "new": "Kanunun Geçerli Şekli"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0250",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0250",
+      "prior_targets": [
+        "P0134",
+        "P0135",
+        "P0136"
+      ],
+      "review_targets": [
+        "P0134",
+        "P0135",
+        "P0136"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6667,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "Hüküm Etkisi",
+      "core_excerpt": "7. Hüküm Etkisi ve Resetleme",
+      "word_sha256": "e9800a4b12ef71e616649f4b731550e3997fccba38bab2a22652f0e16a6e6dbd",
+      "core_sha256": "515afd49da74ac02acfdf13a1537b6b5cd5919f5d35e4175acc8e8c811bdea09",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": "7 ."
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "ve Resetleme"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0257",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0257",
+      "prior_targets": [
+        "P0177"
+      ],
+      "review_targets": [
+        "P0177"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8158,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.6 ADİL CEZALANDIRMANIN SUÇA UYGUNLUĞU",
+      "core_excerpt": "8. Adil Cezalandırma ve Suça Uygunluk",
+      "word_sha256": "c0572c15f71090f07efbd9c005149f877d9beb6c444d0b60751bb5822bf0cbb2",
+      "core_sha256": "cdbf47b9b08f769b5b1e86d1a25b65589b85755986cac87f2a3bfec4bf8d540f",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "8"
+        },
+        {
+          "op": "replace",
+          "old": "6 ADİL CEZALANDIRMANIN SUÇA UYGUNLUĞU",
+          "new": "Adil Cezalandırma ve Suça Uygunluk"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W08:core_to_word:C0276",
+      "word": "W08",
+      "direction": "core_to_word",
+      "source_id": "C0276",
+      "prior_targets": [
+        "P0197"
+      ],
+      "review_targets": [
+        "P0197"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8519,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Bağlamda saptanan kavram, yükümlülük, gerekçe veya kapsam farkı nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "hukuk_hüküm_terimleri_değişmiş"
+      ],
+      "word_excerpt": "1.7 AHLAK VE HUKUK İLİŞKİSİ",
+      "core_excerpt": "11. Ahlak ve Hüküm İlişkisi",
+      "word_sha256": "922f18ed1dfce5af3e8f4e4b919414e038a780b41594ee8cb1fb4027dd3346ff",
+      "core_sha256": "825e0806f32915facea66e4fe14b36e1e655479cb87429f2badf4e259dad9c50",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "11"
+        },
+        {
+          "op": "replace",
+          "old": "7 AHLAK VE HUKUK İLİŞKİSİ",
+          "new": "Ahlak ve Hüküm İlişkisi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    }
+  ]
+}

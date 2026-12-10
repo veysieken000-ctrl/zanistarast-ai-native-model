@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W12",
+  "source_sha256": "879dbca606343831d5e431b9d237d5844ca9fc70b7be51ebfeb813ff77769745",
+  "core_path": "core-12-yasam-temelli-ekonomi.html",
+  "core_blob": "35211b737a12e4e97fc3efb769bf0d81bd8a7cd6",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 2,
+  "decisions": [
+    {
+      "id": "W12:core_to_word:C0017",
+      "word": "W12",
+      "direction": "core_to_word",
+      "source_id": "C0017",
+      "prior_targets": [
+        "P0013",
+        "P0014"
+      ],
+      "review_targets": [
+        "P0013",
+        "P0014"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5714,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "DOĞA EKONOMİ MECLİSİ",
+      "core_excerpt": "Ekonomi Meclisi → üretim ve dağıtım",
+      "word_sha256": "86be0718e6bf3fd1c4e3ea4c37c9f832a5408513996847172106fc5b1f3b6d04",
+      "core_sha256": "a5bff918fc4492083f850784f7248c9d4127b6efdfdc17583d46a49d723f7b37",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "DOĞA EKONOMİ MECLİSİ",
+          "new": "Ekonomi Meclisi → üretim ve dağıtım"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W12:core_to_word:C0019",
+      "word": "W12",
+      "direction": "core_to_word",
+      "source_id": "C0019",
+      "prior_targets": [
+        "P0012",
+        "P0013",
+        "P0014"
+      ],
+      "review_targets": [
+        "P0012",
+        "P0013",
+        "P0014"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7347,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "DOĞA EKONOMİ MECLİSİ",
+      "core_excerpt": "04 — Ekonomi Meclisi Görevi",
+      "word_sha256": "a837b34b43b60a64a48fe72b1e5484aa5921b7d9c587fa3f1981c468d31353eb",
+      "core_sha256": "d3dca40b3340e4d883c312a6adfcba6484ed5550f3bae3de04e374c80812c4a8",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "DOĞA EKONOMİ MECLİSİ",
+          "new": "04 — Ekonomi Meclisi Görevi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    }
+  ]
+}

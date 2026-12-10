@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-10",
+  "scope": "Sixteen anchored text-comparison findings; proposed corrections remain in this separate file only. No empirical verification of the underlying philosophical or scientific claims.",
+  "findings": [
+    {
+      "id": "F01",
+      "word": "W01",
+      "word_id": "gmail:19b52956fd54360c:1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+      "word_paragraph": "P0036",
+      "word_text_sha256": "f55f0687fb43f412d927775e56e1cc6cd5a2f556859517fe75e9555f06ca6d28",
+      "core_path": "core-01.html",
+      "core_block": "C0034",
+      "core_lines": [
+        155,
+        161
+      ],
+      "core_text_sha256": "80fd2a604bccec6c423c413de28dc82aaf9ba3c7d4f9091f96301ac14f23343b",
+      "title": "Duyu, duyguya dönüştürülmüş",
+      "reason": "Kaynakta duyu, sinir sistemi, bellek üçlüsü var. Duygu farklı kavramdır; metin aktarımında otomatik eşanlamlı sayılmaz.",
+      "separate_draft_recommendation": "Özgün sav aktarılacaksa 'duyu, sinir sistemi ve bellek' korunmalı; bilimsel eksiksizlik ayrıca değerlendirilmelidir.",
+      "word_excerpt": "Fizikle başlayan kâinattaki varlıkların oluşum sistemi üç temel bileşen ile bir araya gelmekte ve üç temel bileşeni sarmalayan kanunla varlığını devam ettirmektedir. Bu sisteme göre var olan varlıklar: gözlemlenebilen üç ayrı boyuta sahiptir. Aynı şekilde her üç boyuttaki varlıklar üç temel bileşenden oluşmakta ve 4. Boyut (kanun) olan başka bir boyutun varlığını zorunlu kılmaktadır. 4. Boyut her üç sistemi yönlendiren boyuttur. Üç bileşen: Atomda proton, nötron ve elektron; hücrede DNA, RNA ve protein; zihinli varlıklarda duyu, sinir sistemi ve bellektir. Fiziksel alem, biyolojik ve zihinli (beyinli) varlıkların işleyiş kanunu 4. Boyuttur. 4. Boyutun açılmasını sağlayan her boyutun 2’li düzenidir. Üç bileşeni saran kanun ikinci bir atom (helyum, hidrojen), hücre (hücre bölünmesi) ve zihinli (erkek ve dişi zekâsı) gibi 2'li düzenle başlar. Doğrusallık aynı düzlemde olması 4. Boyutu açar. Bu bakımdan temel üç bileşenin aynı anda varlığı zorunludur. Biri olmadan diğeri olamaz. Kanunlar da kendiliğinden olmayıp üst bir bilgiden oluşur. Boyut sınıflandırılmasında her boyut alt boyut varlık ve varlıksılara hükmeder. Biyolojik varlıkların fiziki bedenlerine hükmetmesi, biyoloji fiziksele hükmeder ve biyoloji fiziği kapsar. Ön kabulün geçerliliği için kainatın da tek bir canlı türü gibi bir sisteme sahip olması gerekir. Evrende farklı boyutların aynı veya benzer sistemde olması bilginin kanunsuz (düzensiz) olmadığını ve kanunun hükümsüz olamayacağını bunun böyle devam etmesi ve bir başlangıcının olmasını gerekli kılar.",
+      "core_excerpt": "Üç bileşen; atomda proton, nötron ve elektron; hücrede DNA, RNA ve protein; zihinsel varlıklarda ise duygu, sinir sistemi ve bellek olarak görülmektedir. Fiziksel, biyolojik ve zihinsel varlıkların işleyiş kanunu bu dördüncü boyut üzerinden anlaşılmaktadır.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F02",
+      "word": "W02",
+      "word_id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+      "word_paragraph": "P0056",
+      "word_text_sha256": "77b67b20406b5632fbc32c9d606999aef26cfdaf6fa0d9cd14248dab8c47b776",
+      "core_path": "core-03.html",
+      "core_block": "C0045",
+      "core_lines": [
+        220,
+        222
+      ],
+      "core_text_sha256": "64ac48e3e4dbc1c58e9eab92a2287ef9020100c573da285ac11c9875aacea5fd",
+      "title": "Gözlenebilir durum, temel kanuna yükseltilmiş",
+      "reason": "Gözlemlenebilirlik ifadesi bilimsel kanun statüsünü kendiliğinden vermez; Core daha kesin bir iddia kuruyor.",
+      "separate_draft_recommendation": "Ayrı taslakta gözlem, yazar hipotezi ve doğrulanmış bilimsel kanun açıkça ayrılmalı.",
+      "word_excerpt": "Var olmak ve varlık alanını genişletme tüm varlıklarda gözlenebilir bir durumdur.",
+      "core_excerpt": "Var olmak ve varlık alanını genişletmek, tüm varlıklarda gözlenen temel bir kanundur. Bu kanun, evrenin her düzeyinde farklı biçimlerde ortaya çıkar.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F03",
+      "word": "W02",
+      "word_id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+      "word_paragraph": "P0206",
+      "word_text_sha256": "5e73232b7c78f74cd7b9566e2c65a2f85cc741278692401c5b4824e4a8e21bd2",
+      "core_path": "core-03.html",
+      "core_block": "C0198",
+      "core_lines": [
+        810,
+        812
+      ],
+      "core_text_sha256": "d2f81b86921c4e24444688a4231d7de7694dbf2269c2ac31379a0b417648fa09",
+      "title": "Olası sınıflama, kategorik sınıflamaya dönüşmüş",
+      "reason": "'Ayrılabilir' ve 'ayrılır' aynı kesinlik derecesinde değildir.",
+      "separate_draft_recommendation": "Özgün olasılık dili aktarımda korunmalı veya kesinleştirme editoryal karar olarak kaydedilmeli.",
+      "word_excerpt": "Ahlaki bilgiler ikiye ayrılabilir.",
+      "core_excerpt": "Ahlaki bilgiler ikiye ayrılır:",
+      "applied_to_source": false
+    },
+    {
+      "id": "F04",
+      "word": "W03",
+      "word_id": "1PKmRfIcFYaPv8SaDTAItdOTGIoxRirkY",
+      "word_paragraph": "P0055",
+      "word_text_sha256": "626ed8c7fe31330a32256a12fb890dbbfff301528feb64a1217ebcf895388c8b",
+      "core_path": "core-04.html",
+      "core_block": "C0037",
+      "core_lines": [
+        222,
+        227
+      ],
+      "core_text_sha256": "9b31f07f224c0200570bdac20b1bf2cca5d1100ae66803f7701a93a9e17abdca",
+      "title": "Özgürlüğün olumsuzlanma kapsamı değiştirilmiş",
+      "reason": "Özgür olmama ile bütünüyle özgür olmama farklı felsefi savlardır.",
+      "separate_draft_recommendation": "İki önerme ayrı sürüm olarak gösterilmeli; biri diğerinin sadece yazım düzeltmesi sayılamaz.",
+      "word_excerpt": "Yaşamak için bir şeylere ihtiyaç varsa o şey ihtiyaç duyduğu şeye bağımlıdır. Bir şeylere bağlı olan özgür değildir. Ölüm seçilebilen bir şey olduğuna göre de o şey özgürdür. Bu kelimeleri konuşmak için bile yaşamak gerekiyorsa Özgürlük yaşamayı seçen insanlar için konuşulabilir.",
+      "core_excerpt": "Yaşamak için bir şeye ihtiyaç duyan varlık, ihtiyaç duyduğu şeye bağlıdır. Bağımlı olan bütünüyle özgür değildir. Ölüm seçilebilen bir durum gibi görünse de, özgürlük ancak yaşam alanı içinde anlam kazanır. Bu nedenle özgürlük, yaşamayı seçen insan için konuşulabilir.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F05",
+      "word": "W03",
+      "word_id": "1PKmRfIcFYaPv8SaDTAItdOTGIoxRirkY",
+      "word_paragraph": "P0017",
+      "word_text_sha256": "4f1402802e0659a3222c9935e8bdef4b827bbb0894a32303b7c68b804695288f",
+      "core_path": "core-04.html",
+      "core_block": "C0024",
+      "core_lines": [
+        151,
+        154
+      ],
+      "core_text_sha256": "bc2687fce122a342d2c9ff3a84ce3a25221035da741d0d50578390b0e73e80b9",
+      "title": "Amaç, yükümlülüğe dönüşmüş",
+      "reason": "Bir toplum kurmayı amaçlamak, bu işi görev olarak yüklemekle aynı değildir.",
+      "separate_draft_recommendation": "Amaç ile normatif görev ayrı etiketlenmeli; özgün alıntıya 'görevlidir' eklenmemeli.",
+      "word_excerpt": "Tüm iyi ve doğruluk yolunu seçen insanlar etik değerler gereği amacı doğru ve devamlı bir toplum inşa etmektir. Bireysel, grupsal, topluluk sal ve türsel ve varlıksal görev görevdir.",
+      "core_excerpt": "İyi ve doğruluk yolunu seçen insanlar, etik değerler gereği doğru ve devamlı bir toplum inşa etmekle görevlidir. Bu görev bireysel, grupsal, toplumsal, türsel ve varlıksal düzeylerde geçerlidir.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F06",
+      "word": "W03",
+      "word_id": "1PKmRfIcFYaPv8SaDTAItdOTGIoxRirkY",
+      "word_paragraph": "P0065",
+      "word_text_sha256": "b0d0b45ca5011c7b91ca9c016085373d640fa6759a70f7dbc3ee917fb8eb0cdc",
+      "core_path": "core-04.html",
+      "core_block": "C0046",
+      "core_lines": [
+        284,
+        287
+      ],
+      "core_text_sha256": "087ba516263c7af9a0c25277faafa6b2350d5add22985d570ef720bfc6ff5990",
+      "title": "Maddi imkânsızlık gerekçesi eklenmiş",
+      "reason": "Core, özgün kısa istisna cümlesine yoksulluk ve içsel özgürlük açıklaması ekliyor.",
+      "separate_draft_recommendation": "Bu açıklama özgün cümleden birebir gelmiş gibi gösterilmemeli; sentez katkısı olarak ayrılmalı.",
+      "word_excerpt": "Erdemli bir hayat yaşayanlar müstesna olduğu için kimi insanlar 4. Boyutta özgür kimileri esirdir.",
+      "core_excerpt": "Erdemli bir hayat yaşamalarına rağmen maddi imkânsızlık içinde olan kimi insanlar, dördüncü boyutta özgür görünmeyebilir; fakat ahlaki tercihleriyle içsel özgürlüklerini koruyabilir.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F07",
+      "word": "W04",
+      "word_id": "1oyVV1_LEqVAkAgkoFAFPiZ-HHQj7cXRq",
+      "word_paragraph": "P0189",
+      "word_text_sha256": "89dd7703f7a498a36b7e5e816ccb863badadb7449aa97a3c5a1a9276377a748d",
+      "core_path": "core-02.html",
+      "core_block": "C0178",
+      "core_lines": [
+        894,
+        894
+      ],
+      "core_text_sha256": "2ca113a62e2e179aaaa39fd13f008d4df7a41966fad9daf137b4d3481bc3a858",
+      "title": "Din–yasa otorite ayrımı silinmiş",
+      "reason": "'Aynı dinin yasaları' yerine 'aynı yasanın kuralları' kullanılması kaynak çerçevesini genelleştiriyor.",
+      "separate_draft_recommendation": "Özgün dini ifade ile genel yasa yorumu iki ayrı katmanda gösterilmeli.",
+      "word_excerpt": "Aynı boyutta var olan tüm varlıklar aynı dinin yasalarına bağlıdır. (Tüm fiziksel varlıklar için fizik kanunları geçerlidir) Toplum yönetiminde hiçbir kişi, zümre, topluluk vb. ayrıcalıklı olamaz.",
+      "core_excerpt": "Aynı boyutta var olan tüm varlıklar aynı yasanın kurallarına bağlıdır. Tüm fiziksel varlıklar için fizik kanunları geçerlidir. Toplum yönetiminde hiçbir kişi, zümre veya topluluk ayrıcalıklı olamaz.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F08",
+      "word": "W05",
+      "word_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0030",
+      "word_text_sha256": "1509e159d950ab123634618b7dacd203c6b728e373a4081bdf3cbb9a99eff504",
+      "core_path": "core-05.html",
+      "core_block": "C0031",
+      "core_lines": [
+        174,
+        180
+      ],
+      "core_text_sha256": "9ac31e3deef65ec91acb9671b988a5cba9021db4d35e706a932cde86ac97879f",
+      "title": "Özne ile öz terimleri yer değiştirmiş",
+      "reason": "'Öznede iz' ile 'özde iz', bu modelin teknik terimleri bakımından otomatik eşdeğer değildir.",
+      "separate_draft_recommendation": "Özgün metin aktarılıyorsa 'öznede' korunmalı; öz yorumunun eklendiği ayrıca belirtilmeli.",
+      "word_excerpt": "Duygunun var olması için özne ve nesnenin var olması gerekir. Özneye etki eden ve öznede iz bırakan her şey görüntüsel (fiziksel), biyolojik (yapısal), zihinsel (kişisel), çevresel (doğal) ve duygusal (kültürel) bir tepkiye neden olmaktadır.",
+      "core_excerpt": "Duygunun var olması için özne ve nesnenin var olması gerekir. Özneye etki eden ve özde iz bırakan her şey görüntüsel (fiziksel), biyolojik (yapısal), zihinsel (kişisel), çevresel (doğal) ve duygusal (kültürel) bir tepkiye neden olmaktadır.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F09",
+      "word": "W05",
+      "word_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0031",
+      "word_text_sha256": "2d17eb5680bc9501229e59db00082b763a717c4d9686a780818ffa27f41fd458",
+      "core_path": "core-05.html",
+      "core_block": "C0035",
+      "core_lines": [
+        202,
+        206
+      ],
+      "core_text_sha256": "05319412014b91c05ac4620a4d945a39ab87e800d0c4c99c0f245413b765d86b",
+      "title": "Zemin metaforu, yürütücü role dönüşmüş",
+      "reason": "'Yeryüzüdür / yazının yazıldığı sayfadır' mekân metaforudur; 'yürütücüdür' etkin rol yükler.",
+      "separate_draft_recommendation": "Kaynak metaforu ile yeni yürütücü yorumu karıştırılmamalı.",
+      "word_excerpt": "Duygular insanların doğada belli durumlar karşısında ahlak sergilemesine neden olan en insani durumdur. Dolayısıyla insani olarak duygularımıza göre hareket ettiğimize göre türsel varlık kanunu olarak tanımlanabilir. Doğa gözlemlendiğinde düzen, nizam, intizam içinde varlığın devamını sağlayan fıtratları ve iç güdüleri olarak tanımlanabilecek yaşam şekilleri tarifsiz bir kombinasyon içinde tek bir hüküm sonucu varlık gösterildiğine delil: hayvan türlerinin gerek bir türün sosyal yapısı veya diğer türlerle ilişkileri bir kitabın sayfaları gibi tek kitaba gittiği görülür. Biyolojik denge tüm hayvan ve bitki türlerinde tek bedenin işlevi gibi tek beynin idaresinde olduğu açıktır. Yıldız ve gezegenler yada basitçe madde ve türevleri bu nizamın yeryüzüdür. Yazının yazıldığı sayfadır.",
+      "core_excerpt": "Biyolojik denge tüm hayvan ve bitki türlerinde tek bedenin işlevi gibi tek beynin idaresinde olduğu açıktır. Yıldız ve gezegenler ya da basitçe madde ve türevleri bu nizamın yürütücüdür.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F10",
+      "word": "W05",
+      "word_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0051",
+      "word_text_sha256": "810fa71c71796b56e1856dd3fc39d89895ce6743b6f92d68fbe40fd7c66c39ca",
+      "core_path": "core-05.html",
+      "core_block": "C0058",
+      "core_lines": [
+        326,
+        328
+      ],
+      "core_text_sha256": "61a4a4e91009d7cdfd6ced1eb76c12ac33eb75ea656630a9220fa58730a60284",
+      "title": "Yeni düzende, yerli düzende olmuş",
+      "reason": "Yeni/yerli sözcük farkı bağlamda beklenmeyen anlam kaymasıdır; aynı sözcük kabul edilemez.",
+      "separate_draft_recommendation": "Özgün aktarım için 'yeni düzende' kullanılmalı; mevcut Core değiştirilmedi.",
+      "word_excerpt": "Fizik ve biyolojik sistemden oluşan bedeni bir bütün olarak dış dünyayı algılamaktadır. Hafızası ile dış dünyayla iletişim kurarak özünün veri toplama bankası; 3 boyutlu evrende varlık göstermesini sağlayan yeni bir boyuta taşınmış olur. İnsan, hayvanlarında içinde bulunduğu zihin sistemindedir. 3 boyutlu algıya sahip yeni düzende doğal sistemden ve insan kültürlerinden veri toplamaya başlar. İnsan, hayvanlar gibi beyin, kalp ve organların oluşumu ile var olan sinir sistemi, duyu ve belleğe sahip bir varlıktır.",
+      "core_excerpt": "Fizik ve biyolojik sistemden oluşan bedeni bir bütün olarak dış dünyayı algılamaktadır. Hafızası ile dış dünyayla iletişim kurarak özünün veri toplama bankası, üç boyutlu evrende varlık göstermesini sağlayan yeni bir boyuta taşımış olur. İnsan, hayvanların da içinde bulunduğu zihin sistemindedir. Üç boyutlu algıya sahip yerli düzende doğal sistemden ve insan kültürlerinden veri toplamaya başlar. İnsan, hayvanlar gibi beyin, kalp ve organların oluşumu ile var olan sinir sistemi, duyu ve belleğe sahip bir varlıktır.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F11",
+      "word": "W05",
+      "word_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0057",
+      "word_text_sha256": "ba1ad7f97cb3ae3ece23433276974e97b3950f6d27a29b80fcd549398edbf28b",
+      "core_path": "core-05.html",
+      "core_block": "C0070",
+      "core_lines": [
+        377,
+        379
+      ],
+      "core_text_sha256": "fd7b6be311977a07338c469fcb1ed97409420ea3d14ee1b4eafeb8f6b6894a9a",
+      "title": "Yargılayan–yargılanan hiyerarşisi kaymış",
+      "reason": "Özgün cümlede altıncı boyutun yöneticisi beşinci boyut insanı yargılar; Core beşinci boyuta yönetici rolü veriyor.",
+      "separate_draft_recommendation": "Özgün teolojik sav aktarılacaksa hiyerarşi kaynak biçimiyle belirtilmeli; bu sav ampirik olarak doğrulanmış sayılmaz.",
+      "word_excerpt": "İnsan ahlakı doğada örneği olmayan fiil ve davranışlar doğurmakta ve insan toplumları akıl ve mantığa dayalı kanun ve kuralları tam olarak uygulayamadığı kesindir. Çoğunluğa veya bütünlüğe uyguladığı varsayılsa bile insanlık tarihi boyunca suçun cezasız kaldığı bir kişi bile olması doğa yasalarına aykırıdır. İnsan ahlakının bir kanuna bağlı olma zorunluluğu doğar. Bir kanunun olması için üst bilgi ( varlık) var olması gerekir. 6. Boyut iyi ve kötünün ayırım boyutu olarak 5. Boyutun üzerinde yeni bir boyut açılmalıdır. 6. Boyutun yöneticisi 5. Boyut varlığı olan insanı yargılamalı. Tanrı olarak kabul edilmesi gereken âlemlerin yöneticisi 5. Boyut varlığı insanı yargılaması var olmak ve varlık alanını korumak olarak başlattığı evrensel yasa olarak Tanrının bir kuralı ve aynı zamanda uyması gereken bir varlık yasasıdır.",
+      "core_excerpt": "İnsan ahlakının bir kanuna bağlı olma zorunluluğu doğar. Bir kanunun olması için üst bilgi, yani üst varlık olmalıdır. Altıncı boyut, iyi ve kötünün ayrım boyutu olarak beşinci boyutun üzerinde yeni bir boyut açılmalıdır. Beşinci boyut yönetici, altıncı boyut ise insanı yargılamalıdır.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F12",
+      "word": "W05",
+      "word_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0062",
+      "word_text_sha256": "a38c3d50dbd1a4e7e1dbca8a004ac939e140c5906b92b484a4bffebdb6545d54",
+      "core_path": "core-05.html",
+      "core_block": "C0082",
+      "core_lines": [
+        427,
+        429
+      ],
+      "core_text_sha256": "d2c17f468e67dbd4a1448446b1537ed1c1a2d54181a88ab68345ce2ca8177dfc",
+      "title": "Üçlü bileşimde RNA çıkarılmış ve duyu değişmiş",
+      "reason": "Özgün DNA–RNA–protein ve sinir sistemi–duyu–bellek dizileri, Core'da DNA–protein ve sinir sistemi–duygu–bellek olmuş.",
+      "separate_draft_recommendation": "Alıntı doğruluğu için özgün bileşen listesi korunmalı; benzetmenin bilimsel geçerliliği ayrı incelemedir.",
+      "word_excerpt": "2’li düzen oluştu. İnsan ve kâinat bu etkileşimden çıkan sonuç ile 3. Olan ahlak meydana gelir. Ahlakın hükme kavuşması gerekir. Konumuz gereği evrensel duygular iletişim halinde olduğumuz kâinatla şekillenebilir. Ama gerçeklik farklıdır. Etkileşim halinde olmak duyguların kâinattan kaynaklandığına ispat olmaz. Varlıktan kaynaklandığına göre bize etki eden daimî huzur ve huzursuzluk kaynağına erişim gerekir. Ahlakın hükümle birleştiği yer aynı zamanda ahlakın hükümden ayrıldığı yerdir. Ahlak ve hüküm 2’li düzeninden çıkan varlığımız temel duygusallığın kaynağıdır. Proton nötron ve elektron gibi veya dna rna ve protein gibi yada sinir sistemi duyu ve bellek gibi yada zihin biyoloji ve fiziki gibi kombinasyonu sağlayan 4. Güç ahlak hüküm ve duygusallığın kaynağı varlığımızı saracak 4. Güç ana bilgi ve temel varlık sebebi varlığımızın yaşam kaynağıdır.",
+      "core_excerpt": "Ahlak ve hüküm ikili düzeninden çıkan varlığımız, temel duygusallığın kaynağıdır. Proton, nötron ve elektron gibi; DNA ve protein gibi; sinir sistemi, duygu ve bellek gibi; zihin, biyoloji ve fizik gibi kombinasyonu sağlayan güç; ahlak, hüküm ve duygusallığın kaynağı varlığımızı saracak ana bilgi ve temel varlık sebebi olan yaşam kaynağıdır.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F13",
+      "word": "W05",
+      "word_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0066",
+      "word_text_sha256": "d9cb78aed058057bb903e85bc539ad7d07cca9464e18cce7a92e953b5608fc32",
+      "core_path": "core-05.html",
+      "core_block": "C0090",
+      "core_lines": [
+        459,
+        461
+      ],
+      "core_text_sha256": "422198a12412b352b9be6c157d252e92723939a0db52c28d0d156ab93005a02d",
+      "title": "Baskılama, başkalaşmaya dönüştürülmüş",
+      "reason": "İçgüdüleri baskılamak ile insanın başkalaşması farklı eylem ve nedensellik kurar.",
+      "separate_draft_recommendation": "Özgün eylem aktarılacaksa 'baskılar' korunmalı; 'başkalaşır' sentez yorumu olarak ayrılmalı.",
+      "word_excerpt": "Öz duygu ve akıl katmanıyla; ruh zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinenden çıkarım yaparken akıl bilineni türetir. İlimden ilim üretebilen insan içgüdülerini akılla yönlenebilen duygularıyla baskılar. İnsanın oluşum sırası Öz duygunun merkezi, akıl ahlakın, zekâ hareketin, biyolojik yapısı fiziğinin merkezidir.",
+      "core_excerpt": "İlimden ilim üretebilen insan, içgüdülerini akılla yönlendirebilen duygularıyla başkalaşır. İnsanın oluşum sırası; öz duygunun merkezi, akıl ahlakın, zekâ hareketin, biyolojik yapı fiziğin merkezidir.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F14",
+      "word": "W05",
+      "word_id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "word_paragraph": "P0123",
+      "word_text_sha256": "680bfc2d6157221fc5a2035c71fb115eb6fc4dea9a870d3f69eeb89df8aa6a9f",
+      "core_path": "core-05.html",
+      "core_block": "C0165",
+      "core_lines": [
+        730,
+        732
+      ],
+      "core_text_sha256": "4b12150a3b4ca4100aa43d598f0bcd99408b6013f1a2ce6be6e43b72048a74f0",
+      "title": "Sahiplik, yatkınlık savına dönüştürülmüş",
+      "reason": "Cinsiyet hakkındaki ifade korunmuş olsa da sahiplik ve yatkınlık farklı güçte iddialardır. Bu karşılaştırma iki savı da bilimsel olarak doğrulamaz.",
+      "separate_draft_recommendation": "Cümleler farklı sürümler olarak tutulmalı; geçerlilik için ayrıca birincil veri ve tanım gerekir.",
+      "word_excerpt": "Erkekler daha mantıklıyken kadınlar daha duygusal zekâya sahiptir.",
+      "core_excerpt": "Erkekler daha mantıksal, kadınlar daha duygusal zekâya yatkındır.",
+      "applied_to_source": false
+    },
+    {
+      "id": "F15",
+      "word": "W08",
+      "word_id": "1LQwQ3d4XV2rkppi6hYe16qnG4uzVPSFv",
+      "word_paragraph": "P0082",
+      "word_text_sha256": "db05183e61d97e3647d813bf29b4dfafa57a41461597dd89094a735607cb0635",
+      "core_path": "core-07-hukuk.html",
+      "core_block": "C0229",
+      "core_lines": [
+        1031,
+        1031
+      ],
+      "core_text_sha256": "7d728aab3f478f45949c5595a1c44aae17de82d5ff10dc621b7e9879e30c8fc9",
+      "title": "Meşrutiyet ve meşruiyet otomatik eşitlenemez",
+      "reason": "Terim değişimi olası yazım düzeltmesi de olabilir; yazar niyeti yalnız benzerlik puanından çıkarılamaz.",
+      "separate_draft_recommendation": "Kaynak başlığı aynen kaydedilmeli; düzeltilmiş başlık ayrı editoryal notta gösterilmeli.",
+      "word_excerpt": "1.2 HUKUK DÜZENLEMESİNİN MEŞRUTİYETİ",
+      "core_excerpt": "4. Hukuk Düzenlemesinin Meşruiyeti",
+      "applied_to_source": false
+    },
+    {
+      "id": "F16",
+      "word": "W08",
+      "word_id": "1LQwQ3d4XV2rkppi6hYe16qnG4uzVPSFv",
+      "word_paragraph": "P0197",
+      "word_text_sha256": "922f18ed1dfce5af3e8f4e4b919414e038a780b41594ee8cb1fb4027dd3346ff",
+      "core_path": "core-07-hukuk.html",
+      "core_block": "C0276",
+      "core_lines": [
+        1195,
+        1195
+      ],
+      "core_text_sha256": "825e0806f32915facea66e4fe14b36e1e655479cb87429f2badf4e259dad9c50",
+      "title": "Hukuk ilişkisi, hüküm ilişkisine dönüşmüş",
+      "reason": "Ahlak–hukuk ve ahlak–hüküm başlıkları farklı kavram ilişkileri kurar.",
+      "separate_draft_recommendation": "Başlıklar konu yakınlığıyla ilişkilendirilebilir; birebir eşdeğer başlık olarak işaretlenmemeli.",
+      "word_excerpt": "1.7 AHLAK VE HUKUK İLİŞKİSİ",
+      "core_excerpt": "11. Ahlak ve Hüküm İlişkisi",
+      "applied_to_source": false
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W11",
+  "source_sha256": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0",
+  "core_path": "core-11-zanistarast-egitim-sistemi.html",
+  "core_blob": "f581c0310e0b7e7cc1d104ed53d1e76484a80e8e",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 8,
+  "decisions": [
+    {
+      "id": "W11:core_to_word:C0029",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0029",
+      "prior_targets": [
+        "P0096",
+        "P0097"
+      ],
+      "review_targets": [
+        "P0096",
+        "P0097"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5641,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "KÂİNAT DÜZENİ",
+      "core_excerpt": "03 — 6+Ehad Kâinat Modeli",
+      "word_sha256": "290ab9e6104b890f612f57c091da4867b0ef73675762efb99b5afc418e5150c7",
+      "core_sha256": "87a246a512dc433958fa3849d4bf46c064ef992c0a923c9ac9f9ad30ce647dfa",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "KÂİNAT DÜZENİ",
+          "new": "03 — 6 + Ehad Kâinat Modeli"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W11:core_to_word:C0048",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0048",
+      "prior_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "review_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "EĞİTİM VE ÖĞRETİM",
+      "core_excerpt": "1.1 Eğitim ve Öğretim Farkı",
+      "word_sha256": "3ddc44338b9c6ee4ab81817acb0fd579bba3f665b3b985cebf5d3fc46bf16700",
+      "core_sha256": "132c936b30fdedc0edb891fb7aa495ad535e1df99ef3c516aba3de9da63c3be4",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "EĞİTİM VE ÖĞRETİM",
+          "new": "1 . 1 Eğitim ve Öğretim Farkı"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W11:core_to_word:C0051",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0051",
+      "prior_targets": [
+        "P0014",
+        "P0015",
+        "P0016"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6047,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Eğitimin varlık uyumu olarak tanımlanması, sistem/varlık anahtar listesinden çıkarılamaz.",
+      "scope_flags": [],
+      "word_excerpt": ". Sistem . Varlık",
+      "core_excerpt": "1.2 Eğitim = Varlık Uyumu",
+      "word_sha256": "87e8b2fbd05069fe4cfd9a6fbeff3ace93935bb5440ee88cf4148e6499109c3e",
+      "core_sha256": "85d8d79f43d4d27ea29849d5c55eefba7047305610a9bb27666b512a9afee03e",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": "1"
+        },
+        {
+          "op": "replace",
+          "old": "Sistem .",
+          "new": "2 Eğitim ="
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "Uyumu"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W11:core_to_word:C0064",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0064",
+      "prior_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "review_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5652,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "EĞİTİM VE ÖĞRETİM",
+      "core_excerpt": "1.4 Eğitim Neden Gereklidir?",
+      "word_sha256": "3ddc44338b9c6ee4ab81817acb0fd579bba3f665b3b985cebf5d3fc46bf16700",
+      "core_sha256": "a288323d2811dda680bd80357694da54b19089ebc61d3cee797933779737c24d",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "EĞİTİM VE ÖĞRETİM",
+          "new": "1 . 4 Eğitim Neden Gereklidir ?"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W11:core_to_word:C0353",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0353",
+      "prior_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "review_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6207,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "EĞİTİM VE ÖĞRETİM",
+      "core_excerpt": "gerçek eğitim ve öğretim sürecine girer.",
+      "word_sha256": "3ddc44338b9c6ee4ab81817acb0fd579bba3f665b3b985cebf5d3fc46bf16700",
+      "core_sha256": "5cf162fea1182c406ea7a4642f386896d3b6d1b184acf466cd8357cebf147811",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "EĞİTİM VE ÖĞRETİM",
+          "new": "gerçek eğitim ve öğretim sürecine girer ."
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W11:core_to_word:C0369",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0369",
+      "prior_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "review_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5652,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "EĞİTİM VE ÖĞRETİM",
+      "core_excerpt": "7.6 Eğitim ve Toplum Dengesi",
+      "word_sha256": "3ddc44338b9c6ee4ab81817acb0fd579bba3f665b3b985cebf5d3fc46bf16700",
+      "core_sha256": "5802ce5b9f759f321a03423490c71517b2a70682e967d661eafe7cd39cf5e9ce",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "EĞİTİM VE ÖĞRETİM",
+          "new": "7 . 6 Eğitim ve Toplum Dengesi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W11:core_to_word:C0412",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0412",
+      "prior_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "review_targets": [
+        "P0116",
+        "P0117"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5957,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "EĞİTİM VE ÖĞRETİM",
+      "core_excerpt": "8.5 Eğitim ve Devlet İlişkisi",
+      "word_sha256": "3ddc44338b9c6ee4ab81817acb0fd579bba3f665b3b985cebf5d3fc46bf16700",
+      "core_sha256": "9e5818d9909ab1ee64aa2e05b3d884e0b731c6630b405830ae6f42427935c4c7",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "EĞİTİM VE ÖĞRETİM",
+          "new": "8 . 5 Eğitim ve Devlet İlişkisi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W11:core_to_word:C0498",
+      "word": "W11",
+      "direction": "core_to_word",
+      "source_id": "C0498",
+      "prior_targets": [
+        "P0013",
+        "P0014"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6087,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Devletin düzen kurması, düzen/sistem sözcük listesinin eşdeğeri değildir.",
+      "scope_flags": [],
+      "word_excerpt": ". Düzen . Sistem",
+      "core_excerpt": "Devlet: düzen ve sistem kurucu",
+      "word_sha256": "c78928f9014db9fedee0541629166217965272b4e72c1dd8413e393d80a9ecd2",
+      "core_sha256": "d87a625fe1eaaf65d1997cbc414675eb5c2edf76cbf1423c15013a3d3a727629",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ". Düzen . Sistem",
+          "new": "Devlet : düzen ve sistem kurucu"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    }
+  ]
+}

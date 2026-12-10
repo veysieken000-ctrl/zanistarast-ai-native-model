@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W09",
+  "source_sha256": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a",
+  "core_path": "core-08-insan-ve-toplum.html",
+  "core_blob": "e07a540777cb4196ef2288554df3c2cbfecae775",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 18,
+  "decisions": [
+    {
+      "id": "W09:word_to_core:P0001",
+      "word": "W09",
+      "direction": "word_to_core",
+      "source_id": "P0001",
+      "prior_targets": [
+        "C0042"
+      ],
+      "review_targets": [
+        "C0042"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8571,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+      "core_excerpt": "02 — Giriş: Birey ve Toplumun Doğal Düzene Uyumu",
+      "word_sha256": "0311f3b3ba10aee9560a646435b371c80991c3b7faf3e05819e0b428a0e8b31a",
+      "core_sha256": "fa95047347550ffedaceaa91eac0dfc9530121b12bc9dd29981764236d030ed6",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+          "new": "02 — Giriş : Birey ve Toplumun Doğal Düzene Uyumu"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0042",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0042",
+      "prior_targets": [
+        "P0001"
+      ],
+      "review_targets": [
+        "P0001"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8571,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+      "core_excerpt": "02 — Giriş: Birey ve Toplumun Doğal Düzene Uyumu",
+      "word_sha256": "0311f3b3ba10aee9560a646435b371c80991c3b7faf3e05819e0b428a0e8b31a",
+      "core_sha256": "fa95047347550ffedaceaa91eac0dfc9530121b12bc9dd29981764236d030ed6",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+          "new": "02 — Giriş : Birey ve Toplumun Doğal Düzene Uyumu"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0088",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0088",
+      "prior_targets": [
+        "P0002",
+        "P0003"
+      ],
+      "review_targets": [
+        "P0002",
+        "P0003"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7273,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "İNSAN VE TOPLUM",
+      "core_excerpt": "03 — İnsan ve Toplumun Özeti",
+      "word_sha256": "28acf873d9959afa04431ffee237559af891cf86c179c02468950b7b50e16e91",
+      "core_sha256": "fb4694d1794933a165bc973b2a5326307b82cafaa655d8c047519ce767cd1d7d",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "İNSAN VE TOPLUM",
+          "new": "03 — İnsan ve Toplumun Özeti"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0095",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0095",
+      "prior_targets": [
+        "P0002",
+        "P0003",
+        "P0004"
+      ],
+      "review_targets": [
+        "P0002",
+        "P0003",
+        "P0004"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8261,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "İNSAN VE TOPLUM GİRİŞ",
+      "core_excerpt": "İnsan ve Toplum İlişkisi",
+      "word_sha256": "c45cf3bf7f6f74a3b6ae0aefb673588729aa09338e8b5cb08d317866db351ec7",
+      "core_sha256": "ffe13c89051d64c09e42681fb5591d666f060dcf7c51f74fadb6d53694153828",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "İNSAN VE TOPLUM GİRİŞ",
+          "new": "İnsan ve Toplum İlişkisi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0128",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0128",
+      "prior_targets": [
+        "P0019"
+      ],
+      "review_targets": [
+        "P0019"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6047,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "Varlık Dönemleri",
+      "core_excerpt": "4.2 İki Temel Varlık Dönemi",
+      "word_sha256": "a4025becc091b9447694185f845eaa493e763e2c2c8069b603f300b67827938a",
+      "core_sha256": "37e029d1c0bb9770adb6bc2759a3443010eb36e7689c50ef18761190ae3709c2",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": "4 . 2 İki Temel"
+        },
+        {
+          "op": "replace",
+          "old": "Dönemleri",
+          "new": "Dönemi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0140",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0140",
+      "prior_targets": [
+        "P0002",
+        "P0003",
+        "P0004"
+      ],
+      "review_targets": [
+        "P0002",
+        "P0003",
+        "P0004"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6316,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "İNSAN VE TOPLUM GİRİŞ",
+      "core_excerpt": "4.3 İnsan ve Toplum Açısından Önemi",
+      "word_sha256": "c45cf3bf7f6f74a3b6ae0aefb673588729aa09338e8b5cb08d317866db351ec7",
+      "core_sha256": "c269f96c69829492155a61e492b8bfeaba5a51adeeea1276725ff1d35c12730c",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "İNSAN VE TOPLUM GİRİŞ",
+          "new": "4 . 3 İnsan ve Toplum Açısından Önemi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0247",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0247",
+      "prior_targets": [
+        "P0002",
+        "P0003"
+      ],
+      "review_targets": [
+        "P0002",
+        "P0003"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6809,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "İNSAN VE TOPLUM",
+      "core_excerpt": "7.6 İnsan ve Toplumun Kurulması",
+      "word_sha256": "28acf873d9959afa04431ffee237559af891cf86c179c02468950b7b50e16e91",
+      "core_sha256": "37d13a480ed019126ac14ad3b725e0473d1f849ceae713179e0098bcb79cfe96",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "İNSAN VE TOPLUM",
+          "new": "7 . 6 İnsan ve Toplumun Kurulması"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0251",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0251",
+      "prior_targets": [
+        "P0051"
+      ],
+      "review_targets": [
+        "P0051"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.64,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "VARLIĞIN 2. EVRESİ",
+      "core_excerpt": "Varlığın 2. evresi ile birlikte:",
+      "word_sha256": "daa64a206035b4e5658a8a31cc05a16f52ac506613cdc727bdd9b34cbb4c1a2b",
+      "core_sha256": "167298e000cfd83573233bdf28929a0fcafcd42b195ad8daffbe06ceb9e5d437",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "VARLIĞIN",
+          "new": "Varlığın"
+        },
+        {
+          "op": "replace",
+          "old": "EVRESİ",
+          "new": "evresi ile birlikte :"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0262",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0262",
+      "prior_targets": [
+        "P0002"
+      ],
+      "review_targets": [
+        "P0002"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5641,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "İNSAN VE TOPLUM",
+      "core_excerpt": "8.2 İnsan Özünün Oluşumu",
+      "word_sha256": "dae8fcb5a80b798d4ddff66ea4611cd58e7ab9c7ee21ec9314b4beed34994bab",
+      "core_sha256": "f6e98483485e8d86268b393be449fedd61fc0df4e820a23ff4bd1bac055973dc",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "İNSAN VE TOPLUM",
+          "new": "8 . 2 İnsan Özünün Oluşumu"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0322",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0322",
+      "prior_targets": [
+        "P0088"
+      ],
+      "review_targets": [
+        "P0088"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.65,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "A) Dünya hayatı",
+      "core_excerpt": "9.3 Dünya Hayatı Evreleri",
+      "word_sha256": "228d14b76dd10c8ddf570da37f84cd097b806ab4d97d222d225efcec6bb39ca1",
+      "core_sha256": "ea1890cbb33fdd3c626b514934f1af5cb16f42998b0faff6382668f82ef7b240",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "A )",
+          "new": "9 . 3"
+        },
+        {
+          "op": "replace",
+          "old": "hayatı",
+          "new": "Hayatı Evreleri"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0431",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0431",
+      "prior_targets": [
+        "P0110"
+      ],
+      "review_targets": [
+        "P0110"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7843,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "BİREYİN TOPLUMDAKİ ROLÜ",
+      "core_excerpt": "11 — Bireyin Toplumdaki Yeri",
+      "word_sha256": "2cd776da2bb5d25f33b4978468eb36e940e37dc5a4620bc8195cede107c9c84b",
+      "core_sha256": "5b101217cf92e80e088ab277dccc45df07863076377019259fab944219aad3d4",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "BİREYİN TOPLUMDAKİ ROLÜ",
+          "new": "11 — Bireyin Toplumdaki Yeri"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0460",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0460",
+      "prior_targets": [
+        "P0001"
+      ],
+      "review_targets": [
+        "P0001"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.625,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+      "core_excerpt": "11.5 Birey ve Toplum Dengesi",
+      "word_sha256": "0311f3b3ba10aee9560a646435b371c80991c3b7faf3e05819e0b428a0e8b31a",
+      "core_sha256": "20d9fc975c2ac9dd7ee2e31cbf8ca2929f4f117256c85d4743817710b4c2add1",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+          "new": "11 . 5 Birey ve Toplum Dengesi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0680",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0680",
+      "prior_targets": [
+        "P0001"
+      ],
+      "review_targets": [
+        "P0001"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+      "core_excerpt": "birey ve toplum arasında",
+      "word_sha256": "0311f3b3ba10aee9560a646435b371c80991c3b7faf3e05819e0b428a0e8b31a",
+      "core_sha256": "c81dc37b6fb2c58592bad640f0b30b9032986c9a499fda520375b96a04c135dd",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+          "new": "birey ve toplum arasında"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0750",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0750",
+      "prior_targets": [
+        "P0001"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Doğal düzene uyum başlığı, uyumsuzluk maddesine eşdeğer olamaz.",
+      "scope_flags": [],
+      "word_excerpt": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+      "core_excerpt": "doğal düzenle uyumsuzluk",
+      "word_sha256": "0311f3b3ba10aee9560a646435b371c80991c3b7faf3e05819e0b428a0e8b31a",
+      "core_sha256": "0496f5e28f53376605a6f1191e84cffce1e67c633d92d04af89126b45001f961",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+          "new": "doğal düzenle uyumsuzluk"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0753",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0753",
+      "prior_targets": [
+        "P0087",
+        "P0088"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5614,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Dünya Savaşları tarihsel olaydır; dünya hayatı varoluş evresidir. Eşsesli 'dünya' yanıltmıştır.",
+      "scope_flags": [],
+      "word_excerpt": "Hayatın 1. Evresi A) Dünya hayatı",
+      "core_excerpt": "1. ve 2. Dünya Savaşları",
+      "word_sha256": "0c4f0942d6519c9ae71f1650f6e4f0921c83237708c2dcf7f7ee4979eef416d2",
+      "core_sha256": "7533300dbbe7ae6f62e18e67834ea8221de6271bf7cf2ee00d3e5971cbff5709",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Hayatın",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "Evresi A )",
+          "new": "ve 2 ."
+        },
+        {
+          "op": "replace",
+          "old": "hayatı",
+          "new": "Savaşları"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0815",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0815",
+      "prior_targets": [
+        "P0097",
+        "P0098"
+      ],
+      "review_targets": [
+        "P0097",
+        "P0098"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.625,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "Toplumun Evreleri",
+      "core_excerpt": "Hebûn → toplumun varlık temeli",
+      "word_sha256": "9e66b7069b7e6af1abd12deee831decc9d1e61d28f947b947b1a0a36ea7d910e",
+      "core_sha256": "cea29840c184522a0ec563549e7f4dcb20580c0284a5a69688abc169b903fc54",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "Toplumun Evreleri",
+          "new": "Hebûn → toplumun varlık temeli"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0817",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0817",
+      "prior_targets": [
+        "P0151",
+        "P0152"
+      ],
+      "review_targets": [
+        "P0151",
+        "P0152"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.72,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "Toplumun İşleyişi",
+      "core_excerpt": "Mabûn → toplumun işleyiş sistemi",
+      "word_sha256": "631e3f647c02f73234bd30e14e56a8bf2f1e175caa545930e7d2a15a60fc9455",
+      "core_sha256": "dac403aad5a6f8f1c251c363cf0730a60abbacd6f792164476e2cc58a623ca12",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "Toplumun İşleyişi",
+          "new": "Mabûn → toplumun işleyiş sistemi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W09:core_to_word:C0826",
+      "word": "W09",
+      "direction": "core_to_word",
+      "source_id": "C0826",
+      "prior_targets": [
+        "P0001"
+      ],
+      "review_targets": [
+        "P0001"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+      "core_excerpt": "birey ve toplum arasında",
+      "word_sha256": "0311f3b3ba10aee9560a646435b371c80991c3b7faf3e05819e0b428a0e8b31a",
+      "core_sha256": "c81dc37b6fb2c58592bad640f0b30b9032986c9a499fda520375b96a04c135dd",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "BİREY VE TOPLUMUN DOĞAL DÜZENE UYUMU",
+          "new": "birey ve toplum arasında"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    }
+  ]
+}

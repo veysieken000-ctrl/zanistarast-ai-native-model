@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W06",
+  "source_sha256": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168",
+  "core_path": "core-10-estetik-sanat-guzellik.html",
+  "core_blob": "9447bfbc3c2e8ca27108bafe761021c5c6dcdc96",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 5,
+  "decisions": [
+    {
+      "id": "W06:word_to_core:P0009",
+      "word": "W06",
+      "direction": "word_to_core",
+      "source_id": "P0009",
+      "prior_targets": [
+        "C0006"
+      ],
+      "review_targets": [
+        "C0006"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9804,
+      "decision": "editorial_notation_only",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Sözcükler ve aynı sayısal değerler korunuyor; yalnız harf büyüklüğü, ayraç/noktalama veya sayı yazımı farklı.",
+      "scope_flags": [],
+      "word_excerpt": "ESTETİK SANAT VE GÜZELLİK",
+      "core_excerpt": "Estetik, Sanat ve Güzellik",
+      "word_sha256": "38977c8c6dce20ddd3addee093a2737872a1da122c0d0f3cfdb068f9f27ef7be",
+      "core_sha256": "01fdbf61cdcd06f762654e1d569343a15da6dca8bb2e12d2ff6714db32202e4a",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "ESTETİK SANAT VE GÜZELLİK",
+          "new": "Estetik , Sanat ve Güzellik"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W06:core_to_word:C0034",
+      "word": "W06",
+      "direction": "core_to_word",
+      "source_id": "C0034",
+      "prior_targets": [
+        "P0009",
+        "P0010",
+        "P0011"
+      ],
+      "review_targets": [
+        "P0009",
+        "P0010",
+        "P0011"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5625,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "ESTETİK SANAT VE GÜZELLİK ESTETİK",
+      "core_excerpt": "Estetik: Algı ve Değer Üretimi",
+      "word_sha256": "ce83f3c8941210d443b88d55f0469dc4f670e5cfa15f946b03ddcee5a11b4ffe",
+      "core_sha256": "89f823c8af7c8082ff1db39c79823b018e2a091b7372e049e09bdb84c3bfa0e8",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "ESTETİK SANAT VE GÜZELLİK ESTETİK",
+          "new": "Estetik : Algı ve Değer Üretimi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W06:core_to_word:C0104",
+      "word": "W06",
+      "direction": "core_to_word",
+      "source_id": "C0104",
+      "prior_targets": [
+        "P0008",
+        "P0009"
+      ],
+      "review_targets": [
+        "P0008",
+        "P0009"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5818,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "ESTETİK SANAT VE GÜZELLİK",
+      "core_excerpt": "4.2 Estetik ve 6+Tek İlişkisi",
+      "word_sha256": "a831e5e7923e5d09a075a60710345ca26c9fff840490b23a70d396a27f7085ec",
+      "core_sha256": "9fffff0dab18804df4cf0db43773e43f24085525f7e1dce34b032544819bf53d",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "ESTETİK SANAT VE GÜZELLİK",
+          "new": "4 . 2 Estetik ve 6 + Tek İlişkisi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W06:core_to_word:C0140",
+      "word": "W06",
+      "direction": "core_to_word",
+      "source_id": "C0140",
+      "prior_targets": [
+        "P0001"
+      ],
+      "review_targets": [
+        "P0001"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5763,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "ESTETİK, SANAT VE GÜZELLİK",
+      "core_excerpt": "5.1 Fizik ve Matematikte Güzellik",
+      "word_sha256": "e27e681e175d6139a64b760119d7c3a937d4e1e43640279d8e25a0e3f44068a7",
+      "core_sha256": "49a3bf452ca9e1ae4c84f69d395e59ac11dff995ebcc6f2f719fcdb9a4b2e305",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "ESTETİK , SANAT VE GÜZELLİK",
+          "new": "5 . 1 Fizik ve Matematikte Güzellik"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W06:core_to_word:C0144",
+      "word": "W06",
+      "direction": "core_to_word",
+      "source_id": "C0144",
+      "prior_targets": [
+        "P0009"
+      ],
+      "review_targets": [
+        "P0009"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5882,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "ESTETİK SANAT VE GÜZELLİK",
+      "core_excerpt": "5.2 Aynısızlık ve Güzellik",
+      "word_sha256": "38977c8c6dce20ddd3addee093a2737872a1da122c0d0f3cfdb068f9f27ef7be",
+      "core_sha256": "72340adb64ed1009349167f066920fdc7681445f8f68a7fcb01c98c26b2ecbe7",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "ESTETİK SANAT VE GÜZELLİK",
+          "new": "5 . 2 Aynısızlık ve Güzellik"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    }
+  ]
+}

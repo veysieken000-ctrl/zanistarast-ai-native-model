@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_count": 12,
+  "xml_parts_scanned": 101,
+  "scientific_raster_images": 0,
+  "image_chart_diagram_ole_relationships": 0,
+  "word_media_members": 0,
+  "pict_containers": 4,
+  "vml_primitive_instances": 5,
+  "interpretation": "Only W02 contains page decorations: blank page-number textbox, horizontal header line, an unfilled rectangle and two side bars. No scientific image payload was found.",
+  "scan": [
+    {
+      "key": "W01",
+      "sha256": "bce2fb8618f951bf920bb7dbacb9576e5d29aa82afee360a42e44778b9072f18",
+      "bytes": 49572,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 9,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W02",
+      "sha256": "723593bf4f662e654ede01a8c4f04b0fe20a886f35f7bea368071d5f5d58aadd",
+      "bytes": 86272,
+      "media": [],
+      "objects": [
+        {
+          "part": "word/document.xml",
+          "paragraph": 67,
+          "kind": "pict",
+          "shapes": [
+            {
+              "attributes": {
+                "id": "Otomatik Şekil 13",
+                "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s2051",
+                "type": "#_x0000_t176",
+                "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:40.35pt;height:34.75pt;z-index:251659264;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:center;mso-position-horizontal-relative:right-margin-area;mso-position-vertical:center;mso-position-vertical-relative:bottom-margin-area;mso-width-percent:0;mso-height-percent:0;mso-width-relative:page;mso-height-relative:page;v-text-anchor:top",
+                "filled": "f",
+                "fillcolor": "#5c83b4",
+                "stroked": "f",
+                "strokecolor": "#737373"
+              },
+              "text": "",
+              "paragraph_borders": [
+                {
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "single",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}sz": "12",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}space": "1",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}color": "9BBB59",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}themeColor": "accent3"
+                },
+                {
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "single",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}sz": "48",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}space": "1",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}color": "9BBB59",
+                  "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}themeColor": "accent3"
+                }
+              ],
+              "embedded_graphics_package": {
+                "sha256": "63821075d9a30fbcda3ba070a0ee0e1040f1242842881dd32b364061cc1221fa",
+                "parts": [
+                  "[Content_Types].xml",
+                  "_rels/.rels",
+                  "drs/e2oDoc.xml",
+                  "drs/downrev.xml"
+                ],
+                "text": [],
+                "parse_warnings": []
+              }
+            }
+          ],
+          "text": "",
+          "page_number_gallery": true
+        },
+        {
+          "part": "word/header1.xml",
+          "paragraph": 2,
+          "kind": "pict",
+          "shapes": [
+            {
+              "attributes": {
+                "id": "AutoShape 4",
+                "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1042",
+                "type": "#_x0000_t32",
+                "style": "position:absolute;left:9;top:1431;width:15822;height:0;visibility:visible;mso-wrap-style:square",
+                "{urn:schemas-microsoft-com:office:office}connectortype": "straight",
+                "strokecolor": "#31849b"
+              },
+              "text": "",
+              "paragraph_borders": [],
+              "embedded_graphics_package": {
+                "sha256": "3500cbea68717afb8641633fd56d1b9c1141ebe1d3bee91b276a4b690eabe129",
+                "parts": [
+                  "[Content_Types].xml",
+                  "_rels/.rels",
+                  "drs/connectorxml.xml",
+                  "drs/downrev.xml"
+                ],
+                "text": [],
+                "parse_warnings": [
+                  {
+                    "part": "drs/connectorxml.xml",
+                    "bytes": 57,
+                    "error": "no element found: line 2, column 0"
+                  }
+                ]
+              }
+            }
+          ],
+          "text": "",
+          "page_number_gallery": false
+        },
+        {
+          "part": "word/header1.xml",
+          "paragraph": 2,
+          "kind": "pict",
+          "shapes": [],
+          "text": "",
+          "page_number_gallery": false
+        },
+        {
+          "part": "word/header1.xml",
+          "paragraph": 2,
+          "kind": "pict",
+          "shapes": [],
+          "text": "",
+          "page_number_gallery": false
+        }
+      ],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 15,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 4,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": [
+        {
+          "part": "word/document.xml",
+          "tag": "shape",
+          "attributes": {
+            "id": "Otomatik Şekil 13",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s2051",
+            "type": "#_x0000_t176",
+            "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:40.35pt;height:34.75pt;z-index:251659264;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:center;mso-position-horizontal-relative:right-margin-area;mso-position-vertical:center;mso-position-vertical-relative:bottom-margin-area;mso-width-percent:0;mso-height-percent:0;mso-width-relative:page;mso-height-relative:page;v-text-anchor:top",
+            "filled": "f",
+            "fillcolor": "#5c83b4",
+            "stroked": "f",
+            "strokecolor": "#737373"
+          },
+          "text": ""
+        },
+        {
+          "part": "word/header1.xml",
+          "tag": "shape",
+          "attributes": {
+            "id": "AutoShape 4",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1042",
+            "type": "#_x0000_t32",
+            "style": "position:absolute;left:9;top:1431;width:15822;height:0;visibility:visible;mso-wrap-style:square",
+            "{urn:schemas-microsoft-com:office:office}connectortype": "straight",
+            "strokecolor": "#31849b"
+          },
+          "text": ""
+        },
+        {
+          "part": "word/header1.xml",
+          "tag": "rect",
+          "attributes": {
+            "id": "Rectangle 470",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1043",
+            "style": "position:absolute;left:8;top:9;width:4031;height:1439;visibility:visible;mso-wrap-style:square;v-text-anchor:top",
+            "filled": "f",
+            "stroked": "f"
+          },
+          "text": ""
+        },
+        {
+          "part": "word/header1.xml",
+          "tag": "rect",
+          "attributes": {
+            "id": "Dikdörtgen 471",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1040",
+            "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:7.15pt;height:64.8pt;z-index:251662336;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:900;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:center;mso-position-horizontal-relative:right-margin-area;mso-position-vertical:top;mso-position-vertical-relative:page;mso-width-percent:0;mso-height-percent:900;mso-width-relative:page;mso-height-relative:top-margin-area;v-text-anchor:top",
+            "fillcolor": "#4bacc6 [3208]",
+            "strokecolor": "#4f81bd [3204]"
+          },
+          "text": ""
+        },
+        {
+          "part": "word/header1.xml",
+          "tag": "rect",
+          "attributes": {
+            "id": "Dikdörtgen 472",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1039",
+            "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:7.15pt;height:64.8pt;z-index:251661312;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:900;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:center;mso-position-horizontal-relative:left-margin-area;mso-position-vertical:top;mso-position-vertical-relative:page;mso-width-percent:0;mso-height-percent:900;mso-width-relative:page;mso-height-relative:top-margin-area;v-text-anchor:top",
+            "fillcolor": "#4bacc6 [3208]",
+            "strokecolor": "#4f81bd [3204]"
+          },
+          "text": ""
+        }
+      ]
+    },
+    {
+      "key": "W03",
+      "sha256": "22ef6e6e80ca9fc1ad9bc7b2a2e8a85231c2a3b60f758519f0e36b46890a18ec",
+      "bytes": 41559,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 6,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W04",
+      "sha256": "bc20c889196403ceea2a1d2da44066e4b8ad4675bbdf6e057d2cc8fd1d14b6b3",
+      "bytes": 56694,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 15,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W05",
+      "sha256": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb",
+      "bytes": 44900,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 7,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W06",
+      "sha256": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168",
+      "bytes": 31316,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 7,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W07",
+      "sha256": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a",
+      "bytes": 32515,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 7,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W08",
+      "sha256": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024",
+      "bytes": 58421,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 7,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W09",
+      "sha256": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a",
+      "bytes": 42011,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 7,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W10",
+      "sha256": "5d030d0f81ead5b505fbeb0cc59c22b6673da7aad772b909d2ed553b844fdba4",
+      "bytes": 68606,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 7,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W11",
+      "sha256": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0",
+      "bytes": 41376,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 8,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    },
+    {
+      "key": "W12",
+      "sha256": "879dbca606343831d5e431b9d237d5844ca9fc70b7be51ebfeb813ff77769745",
+      "bytes": 39380,
+      "media": [],
+      "objects": [],
+      "graphics_relationships": [],
+      "xml_parts_scanned": 6,
+      "external_images": [],
+      "xml_parse_warnings": [],
+      "xml_object_counts": {
+        "pict": 0,
+        "drawing": 0,
+        "object": 0
+      },
+      "vml_instances": []
+    }
+  ],
+  "detailed_vml_objects": [
+    {
+      "part": "word/document.xml",
+      "paragraph": 67,
+      "elements": [
+        {
+          "tag": "shapetype",
+          "attributes": {
+            "id": "_x0000_t176",
+            "coordsize": "21600,21600",
+            "{urn:schemas-microsoft-com:office:office}spt": "176",
+            "adj": "2700",
+            "path": "m@0,qx0@0l0@2qy@0,21600l@1,21600qx21600@2l21600@0qy@1,xe"
+          },
+          "text": null
+        },
+        {
+          "tag": "stroke",
+          "attributes": {
+            "joinstyle": "miter"
+          },
+          "text": null
+        },
+        {
+          "tag": "path",
+          "attributes": {
+            "gradientshapeok": "t",
+            "limo": "10800,10800",
+            "{urn:schemas-microsoft-com:office:office}connecttype": "custom",
+            "{urn:schemas-microsoft-com:office:office}connectlocs": "@8,0;0,@9;@8,@7;@6,@9",
+            "textboxrect": "@3,@3,@4,@5"
+          },
+          "text": null
+        },
+        {
+          "tag": "shape",
+          "attributes": {
+            "id": "Otomatik Şekil 13",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s2051",
+            "type": "#_x0000_t176",
+            "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:40.35pt;height:34.75pt;z-index:251659264;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:center;mso-position-horizontal-relative:right-margin-area;mso-position-vertical:center;mso-position-vertical-relative:bottom-margin-area;mso-width-percent:0;mso-height-percent:0;mso-width-relative:page;mso-height-relative:page;v-text-anchor:top",
+            "filled": "f",
+            "fillcolor": "#5c83b4",
+            "stroked": "f",
+            "strokecolor": "#737373"
+          },
+          "text": null
+        },
+        {
+          "tag": "textbox",
+          "attributes": {},
+          "text": null
+        }
+      ]
+    },
+    {
+      "part": "word/header1.xml",
+      "paragraph": 2,
+      "elements": [
+        {
+          "tag": "group",
+          "attributes": {
+            "id": "Grup 468",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1041",
+            "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:791.15pt;height:1in;z-index:251663360;mso-width-percent:1000;mso-height-percent:925;mso-position-horizontal:center;mso-position-horizontal-relative:page;mso-position-vertical:top;mso-position-vertical-relative:page;mso-width-percent:1000;mso-height-percent:925;mso-height-relative:top-margin-area",
+            "coordorigin": "8,9",
+            "coordsize": "15823,1439"
+          },
+          "text": null
+        },
+        {
+          "tag": "shapetype",
+          "attributes": {
+            "id": "_x0000_t32",
+            "coordsize": "21600,21600",
+            "{urn:schemas-microsoft-com:office:office}spt": "32",
+            "{urn:schemas-microsoft-com:office:office}oned": "t",
+            "path": "m,l21600,21600e",
+            "filled": "f"
+          },
+          "text": null
+        },
+        {
+          "tag": "path",
+          "attributes": {
+            "arrowok": "t",
+            "fillok": "f",
+            "{urn:schemas-microsoft-com:office:office}connecttype": "none"
+          },
+          "text": null
+        },
+        {
+          "tag": "shape",
+          "attributes": {
+            "id": "AutoShape 4",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1042",
+            "type": "#_x0000_t32",
+            "style": "position:absolute;left:9;top:1431;width:15822;height:0;visibility:visible;mso-wrap-style:square",
+            "{urn:schemas-microsoft-com:office:office}connectortype": "straight",
+            "strokecolor": "#31849b"
+          },
+          "text": null
+        },
+        {
+          "tag": "rect",
+          "attributes": {
+            "id": "Rectangle 470",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1043",
+            "style": "position:absolute;left:8;top:9;width:4031;height:1439;visibility:visible;mso-wrap-style:square;v-text-anchor:top",
+            "filled": "f",
+            "stroked": "f"
+          },
+          "text": null
+        }
+      ]
+    },
+    {
+      "part": "word/header1.xml",
+      "paragraph": 2,
+      "elements": [
+        {
+          "tag": "rect",
+          "attributes": {
+            "id": "Dikdörtgen 471",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1040",
+            "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:7.15pt;height:64.8pt;z-index:251662336;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:900;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:center;mso-position-horizontal-relative:right-margin-area;mso-position-vertical:top;mso-position-vertical-relative:page;mso-width-percent:0;mso-height-percent:900;mso-width-relative:page;mso-height-relative:top-margin-area;v-text-anchor:top",
+            "fillcolor": "#4bacc6 [3208]",
+            "strokecolor": "#4f81bd [3204]"
+          },
+          "text": null
+        }
+      ]
+    },
+    {
+      "part": "word/header1.xml",
+      "paragraph": 2,
+      "elements": [
+        {
+          "tag": "rect",
+          "attributes": {
+            "id": "Dikdörtgen 472",
+            "{urn:schemas-microsoft-com:office:office}spid": "_x0000_s1039",
+            "style": "position:absolute;left:0;text-align:left;margin-left:0;margin-top:0;width:7.15pt;height:64.8pt;z-index:251661312;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:900;mso-wrap-distance-left:9pt;mso-wrap-distance-top:0;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:0;mso-position-horizontal:center;mso-position-horizontal-relative:left-margin-area;mso-position-vertical:top;mso-position-vertical-relative:page;mso-width-percent:0;mso-height-percent:900;mso-width-relative:page;mso-height-relative:top-margin-area;v-text-anchor:top",
+            "fillcolor": "#4bacc6 [3208]",
+            "strokecolor": "#4f81bd [3204]"
+          },
+          "text": null
+        }
+      ]
+    }
+  ],
+  "preview": "W02_SUS_NESNELERI.svg",
+  "preview_method": "Diagnostic reconstruction from VML dimensions and explicit colors; not an original Word screenshot.",
+  "warning": "A 57-byte legacy connector cache XML has only an XML declaration. The actual line geometry/color are present in outer VML. No chart data or missing scientific image inferred."
+}

@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "semantic_checks": [
+    {
+      "name": "529 previous ambiguous rows covered once",
+      "result": "PASS"
+    },
+    {
+      "name": "classification counts sum to input count",
+      "result": "PASS"
+    },
+    {
+      "name": "only marked rows were reviewed",
+      "result": "PASS"
+    },
+    {
+      "name": "all decisions have reasons",
+      "result": "PASS"
+    },
+    {
+      "name": "all token edits retained",
+      "result": "PASS"
+    },
+    {
+      "name": "no full semantic equivalence invented",
+      "result": "PASS"
+    },
+    {
+      "name": "18 false matches rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "World Wars and world life separated",
+      "result": "PASS"
+    },
+    {
+      "name": "3 context links corrected",
+      "result": "PASS"
+    },
+    {
+      "name": "all reviewed target IDs exist",
+      "result": "PASS"
+    },
+    {
+      "name": "sense/emotion term shift detected",
+      "result": "PASS"
+    },
+    {
+      "name": "inhibition/transformation shift detected",
+      "result": "PASS"
+    },
+    {
+      "name": "possibility/categorical shift detected",
+      "result": "PASS"
+    },
+    {
+      "name": "16 full-context findings grounded",
+      "result": "PASS"
+    },
+    {
+      "name": "no correction applied to protected sources",
+      "result": "PASS"
+    },
+    {
+      "name": "cosmetic number writing accepted",
+      "result": "PASS"
+    },
+    {
+      "name": "different phase values not normalized away",
+      "result": "PASS"
+    },
+    {
+      "name": "sense/emotion not normalized away",
+      "result": "PASS"
+    }
+  ],
+  "graphics_checks": [
+    {
+      "name": "12 kaynak DOCX özeti sabit envanterle aynı",
+      "result": "PASS"
+    },
+    {
+      "name": "101 Word XML parçası tarandı",
+      "result": "PASS"
+    },
+    {
+      "name": "Medya, grafik, diyagram ve OLE dosyası yok",
+      "result": "PASS"
+    },
+    {
+      "name": "Harici resim veya grafik bağı yok",
+      "result": "PASS"
+    },
+    {
+      "name": "Dört pict kapsayıcısı bütünüyle envanterlendi",
+      "result": "PASS"
+    },
+    {
+      "name": "Beş VML şekil örneği var",
+      "result": "PASS"
+    },
+    {
+      "name": "Çizimlerde bilimsel metin veya etiket yok",
+      "result": "PASS"
+    },
+    {
+      "name": "Boş nesnenin sayfa numarası galerisi bağı doğrulandı",
+      "result": "PASS"
+    },
+    {
+      "name": "Dış Word XML parçalarında ayrıştırma hatası yok",
+      "result": "PASS"
+    },
+    {
+      "name": "Eski çizgi önbelleği uyarısı açıkça kaydedildi",
+      "result": "PASS"
+    },
+    {
+      "name": "12 Core kaynağında img/svg/canvas yok; 120 metin diyagramı ayrı sayıldı",
+      "result": "PASS"
+    },
+    {
+      "name": "Şematik SVG geçerli ve harici resim içermiyor",
+      "result": "PASS"
+    }
+  ],
+  "distributed_script_self_test": {
+    "passed": 7,
+    "exit_code": 0
+  },
+  "distributed_script_actual_corpus": {
+    "ambiguous_records": 529,
+    "findings": 16,
+    "semantic_checks": 18,
+    "result": "PASS"
+  },
+  "classification_counts": {
+    "editorial_notation_only": 49,
+    "rejected_false_match": 18,
+    "meaning_or_claim_scope_changed": 33,
+    "partial_rewrite_not_equivalent": 285,
+    "heading_or_keyword_overlap_only": 135,
+    "same_text_multiple_locations": 6,
+    "corrected_context_link": 3
+  },
+  "core_graphics_scan": [
+    {
+      "key": "W01",
+      "path": "core-01.html",
+      "blob": "d5aa5208e7d1af687676af3d04b53fd74de61f18",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 0
+    },
+    {
+      "key": "W02",
+      "path": "core-03.html",
+      "blob": "6895cf5e3c1ff5bc23d6c57767e9b180c5022d2b",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 0
+    },
+    {
+      "key": "W03",
+      "path": "core-04.html",
+      "blob": "d20794b598d7fee789d998924d026d8b1379bb48",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 0
+    },
+    {
+      "key": "W04",
+      "path": "core-02.html",
+      "blob": "e02a8301f5259face7c146684cf7698289237b20",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 0
+    },
+    {
+      "key": "W05",
+      "path": "core-05.html",
+      "blob": "d3180d0fe0c1b370a7122f835e35b3a8483fd775",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 0
+    },
+    {
+      "key": "W06",
+      "path": "core-10-estetik-sanat-guzellik.html",
+      "blob": "9447bfbc3c2e8ca27108bafe761021c5c6dcdc96",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 26
+    },
+    {
+      "key": "W07",
+      "path": "core-06-bilim.html",
+      "blob": "b85f3e137c2a907a4ea7ceca33d6e664d3ab5ee6",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 0
+    },
+    {
+      "key": "W08",
+      "path": "core-07-hukuk.html",
+      "blob": "8c11ab88ecb05e6e13b6ae119526d0b6feeff68e",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 3
+    },
+    {
+      "key": "W09",
+      "path": "core-08-insan-ve-toplum.html",
+      "blob": "e07a540777cb4196ef2288554df3c2cbfecae775",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 21
+    },
+    {
+      "key": "W10",
+      "path": "core-09-kurdistan-ortadogu-varlik-tarihi.html",
+      "blob": "235ab92f28dd1daf42d0c2883fd5816109c71ceb",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 18
+    },
+    {
+      "key": "W11",
+      "path": "core-11-zanistarast-egitim-sistemi.html",
+      "blob": "f581c0310e0b7e7cc1d104ed53d1e76484a80e8e",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 44
+    },
+    {
+      "key": "W12",
+      "path": "core-12-yasam-temelli-ekonomi.html",
+      "blob": "35211b737a12e4e97fc3efb769bf0d81bd8a7cd6",
+      "img": 0,
+      "svg": 0,
+      "canvas": 0,
+      "text_pre_blocks": 8
+    }
+  ],
+  "read_files": [
+    {
+      "kind": "word",
+      "source": "1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+      "id": "gmail:19b52956fd54360c:1-VARLIK SİSTEMLERİ VE BOYUTLARI.docx",
+      "sha256": "bce2fb8618f951bf920bb7dbacb9576e5d29aa82afee360a42e44778b9072f18",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "2-Akıl ve bilginin varlığı.docx",
+      "id": "1nuAz3VMsYAKtFWZ1JEo_gwCHy7I-PUWp",
+      "sha256": "723593bf4f662e654ede01a8c4f04b0fe20a886f35f7bea368071d5f5d58aadd",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "3-Etik ve ahlak.docx",
+      "id": "1PKmRfIcFYaPv8SaDTAItdOTGIoxRirkY",
+      "sha256": "22ef6e6e80ca9fc1ad9bc7b2a2e8a85231c2a3b60f758519f0e36b46890a18ec",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "4-varlık yönetim düzeni.docx",
+      "id": "1oyVV1_LEqVAkAgkoFAFPiZ-HHQj7cXRq",
+      "sha256": "bc20c889196403ceea2a1d2da44066e4b8ad4675bbdf6e057d2cc8fd1d14b6b3",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "5-duygu.docx",
+      "id": "1B2aInuBmH1fxqCjgHp6UX4XhqLO56i6D",
+      "sha256": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "6-Estetil, sanat ve güzellik.docx",
+      "id": "1_-8GOvgRtsAMLDt6QVqnJCf_IDClE6vs",
+      "sha256": "a2222b71000231622bf17126a1463ac55b5bfa868ece62d587e07deab4a94168",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "7-Bilim.docx",
+      "id": "1aD6r9kkBJVAfUfhJw7xMsKplm91ZCkzM",
+      "sha256": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "8-hukuk felsefesi.docx",
+      "id": "1LQwQ3d4XV2rkppi6hYe16qnG4uzVPSFv",
+      "sha256": "b202c498dfec2cc9269e7c89e1954149da1f220ec43a069beca49d3b0cbba024",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "9-insan ve toplum.docx",
+      "id": "1PhX9K34BV_u1s5vEORqSmBEl-5qr-VlX",
+      "sha256": "1c8d16bf6b30cc9adf6bbf887d5698adf6251135ea4a2b154b9c4346ba47051a",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "10-Kürdistan'ın toplumsal iletişim yöntemi.docx",
+      "id": "gmail:19b52956fd54360c:10-Kürdistan'ın toplumsal iletişim yöntemi.docx",
+      "sha256": "5d030d0f81ead5b505fbeb0cc59c22b6673da7aad772b909d2ed553b844fdba4",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "11- EĞİTİM VE ÖĞRETİM.docx",
+      "id": "1wmppORgxILj36X9tP5jAmWMHyx1T5dKh",
+      "sha256": "9fa09a6d933652864ce2e5d39891bcf4d86aa339158027b2c65c302e9a16cda0",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "word",
+      "source": "12-EKONOMİ.docx",
+      "id": "1aC_xiNop4ivLH4EzqPRPS3xmT51IW2Bi",
+      "sha256": "879dbca606343831d5e431b9d237d5844ca9fc70b7be51ebfeb813ff77769745",
+      "scope": "raw DOCX package XML/media and prior verified paragraph text"
+    },
+    {
+      "kind": "core",
+      "path": "core-01.html",
+      "blob": "d5aa5208e7d1af687676af3d04b53fd74de61f18",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-03.html",
+      "blob": "6895cf5e3c1ff5bc23d6c57767e9b180c5022d2b",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-04.html",
+      "blob": "d20794b598d7fee789d998924d026d8b1379bb48",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-02.html",
+      "blob": "e02a8301f5259face7c146684cf7698289237b20",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-05.html",
+      "blob": "d3180d0fe0c1b370a7122f835e35b3a8483fd775",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-10-estetik-sanat-guzellik.html",
+      "blob": "9447bfbc3c2e8ca27108bafe761021c5c6dcdc96",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-06-bilim.html",
+      "blob": "b85f3e137c2a907a4ea7ceca33d6e664d3ab5ee6",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-07-hukuk.html",
+      "blob": "8c11ab88ecb05e6e13b6ae119526d0b6feeff68e",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-08-insan-ve-toplum.html",
+      "blob": "e07a540777cb4196ef2288554df3c2cbfecae775",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-09-kurdistan-ortadogu-varlik-tarihi.html",
+      "blob": "235ab92f28dd1daf42d0c2883fd5816109c71ceb",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-11-zanistarast-egitim-sistemi.html",
+      "blob": "f581c0310e0b7e7cc1d104ed53d1e76484a80e8e",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "core",
+      "path": "core-12-yasam-temelli-ekonomi.html",
+      "blob": "35211b737a12e4e97fc3efb769bf0d81bd8a7cd6",
+      "scope": "full extracted main text and candidate context; image/pre tags"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W01_PARAGRAF.tsv",
+      "blob": "1a58ba973ebd1c366e876967cd5a170d6de72d92",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W02_PARAGRAF.tsv",
+      "blob": "acae6a9b59879e8c80f16c10ca9623b2e9c7fee7",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W03_PARAGRAF.tsv",
+      "blob": "f8e1a6ce5e65f81475bb1903547c02e3bf83c932",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W04_PARAGRAF.tsv",
+      "blob": "cd3aa2c9d288f06bb0704c26a2c799268ed5668d",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W05_PARAGRAF.tsv",
+      "blob": "14186b54cf45e9687f3bcde762d95c698b933c07",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W06_PARAGRAF.tsv",
+      "blob": "3684d6fca56f3e14707f6abff5e765d55b3cb58b",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W07_PARAGRAF.tsv",
+      "blob": "8bcd5ec3237065ee512f1e2433936451f0755b57",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W08_PARAGRAF.tsv",
+      "blob": "8d732c656d4ba5dd60dd4d98b2aec22dbfd45947",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W09_PARAGRAF.tsv",
+      "blob": "2be94c3cd9cdc27aea1d60b42c09a1764c6ec1b5",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W10_PARAGRAF.tsv",
+      "blob": "767a63e43100163f6d106ffe67e7f6aac1ce6f60",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W11_PARAGRAF.tsv",
+      "blob": "b97d0dfb9fbaf224049e91caf58027c1d89e2c53",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/W12_PARAGRAF.tsv",
+      "blob": "1dc62bd71772e7e054026bb8d50c04b8bdf7514a",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/KAYNAK_ENVANTERI.json",
+      "blob": "2368d646179860318fe1dc5557e15f98104003f8",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/REVIZYON_KARSILASTIRMA.json",
+      "blob": "580fcb6f8adee5df48264cb0ed3854d1b34719c0",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/karsilastir.py",
+      "blob": "77fa6ffcc51ee893531d88f2128b2077f6f16446",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/RAPOR.md",
+      "blob": "afbac355c26437c4c4d8e8ba0ffec8db6b4923de",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    },
+    {
+      "kind": "prior_comparison_artifact",
+      "path": "research-revisions/2026-12-10/word-core-karsilastirma/TEST_SONUCLARI.json",
+      "blob": "3026fea83e12779404cc6d5ff39d11cadb996444",
+      "scope": "immutable cached/readback-verified artifact; current tree blob confirmed before work"
+    }
+  ],
+  "limitations": [
+    "Rule-based differences and selected contextual findings are not an independent scientific or philological review.",
+    "No original Word renderer screenshot was produced; the SVG is an inspected XML-derived diagnostic reconstruction.",
+    "No original, Core, prior revision, main, live site, Science Core v1, or tracking repository modified."
+  ],
+  "scope_checks": "All created paths must be new within this directory; full Git tree and readback are verified before/after commit."
+}

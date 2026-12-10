@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W07",
+  "source_sha256": "3a3eeee732fdab4cc2f6866fc505ec946f7ee3bb79782d5a15b7bb58a625269a",
+  "core_path": "core-06-bilim.html",
+  "core_blob": "b85f3e137c2a907a4ea7ceca33d6e664d3ab5ee6",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 0,
+  "decisions": []
+}

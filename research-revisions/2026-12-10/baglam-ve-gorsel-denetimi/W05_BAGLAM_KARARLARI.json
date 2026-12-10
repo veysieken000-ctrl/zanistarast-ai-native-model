@@ -1,0 +1,4559 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W05",
+  "source_sha256": "6f2cfcf1f4c7e22447292ed8fc1cba9ffdc17b0e8902cd5f0536188c62740fcb",
+  "core_path": "core-05.html",
+  "core_blob": "d3180d0fe0c1b370a7122f835e35b3a8483fd775",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 79,
+  "decisions": [
+    {
+      "id": "W05:word_to_core:P0005",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0005",
+      "prior_targets": [
+        "C0009"
+      ],
+      "review_targets": [
+        "C0009"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9979,
+      "decision": "editorial_notation_only",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Sözcükler ve aynı sayısal değerler korunuyor; yalnız harf büyüklüğü, ayraç/noktalama veya sayı yazımı farklı.",
+      "scope_flags": [],
+      "word_excerpt": "Ruh ve duygular bir canlının var olma ve varlığını devam ettirme kaygısının temelini oluşturur. Gözlemlenebilen tüm varlıklarda ve varlık kombinasyonlarında genel geçer kanunların varlığı hayatın var olma çabası olarak t",
+      "core_excerpt": "Ruh ve duygular bir canlının var olma ve varlığını devam ettirme kaygısının temelini oluşturur. Gözlemlenebilen tüm varlıklarda ve varlık kombinasyonlarında genel geçer kanunların varlığı, hayatın var olma çabası olarak ",
+      "word_sha256": "abdd8a7f379808467d10147cd493d89c221ab2891eb3f5a3845e08f4e6d714af",
+      "core_sha256": "bbe6d7f95c0c17b01fbeaae7a6837420e6af7c5e4001cb0e5c1169474a5c3a4b",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0006",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0006",
+      "prior_targets": [
+        "C0010",
+        "C0011",
+        "C0012"
+      ],
+      "review_targets": [
+        "C0010",
+        "C0011",
+        "C0012"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9964,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Her varlığın görünürlüğünü sağlayan fiziki boyutu, canlıların biyolojik boyutu, beyinli varlıkların duyu ve bellekten oluşan zihinsel boyut veya fıtrat özelikleri, Fiziki, biyolojik ve zihinsel varlıkların kombinasyonunu",
+      "core_excerpt": "Her varlığın görünürlüğünü sağlayan fiziki boyutu, canlıların biyolojik boyutu, beyinli varlıkların duyu ve bellekten oluşan zihinsel boyutu veya fıtrat özellikleri, fiziki, biyolojik ve zihinsel varlıkların kombinasyonu",
+      "word_sha256": "f2b2a1f7729299d16c5deb96c9b975d395462a8192789ec02641297b1597dea6",
+      "core_sha256": "ea8c448cc0979431ab17a0e2aa5bf0afe976493be15d9ab55fb6a5b67ff5794d",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "boyut",
+          "new": "boyutu"
+        },
+        {
+          "op": "replace",
+          "old": "özelikleri",
+          "new": "özellikleri"
+        },
+        {
+          "op": "replace",
+          "old": "Fiziki",
+          "new": "fiziki"
+        },
+        {
+          "op": "replace",
+          "old": "etkinin",
+          "new": "etkisinin"
+        },
+        {
+          "op": "replace",
+          "old": "kuralı",
+          "new": "kural"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0008",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0008",
+      "prior_targets": [
+        "C0015"
+      ],
+      "review_targets": [
+        "C0015"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9971,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygu kaynağının ne olduğunun açıklamaya çalışılmasının oluşturulduğu bu bakış açısıyla geçmişten beri gelen duygunun ne olduğunun varlıksal nedeni üzerinde durulacaktır.",
+      "core_excerpt": "Duygu kaynağının ne olduğunun açıklanmaya çalışılmasının oluşturulduğu bu bakış açısıyla geçmişten beri gelen duygunun ne olduğunun varlıksal nedeni üzerinde durulacaktır.",
+      "word_sha256": "84495307e24880f79e288ea427fda3f14d102f8bd84197a0e052044a35d2ad64",
+      "core_sha256": "630ada270a86e4594bd1550fdd700b9761609b90d0f8b7bdc1910ceccabcfdd1",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "açıklamaya",
+          "new": "açıklanmaya"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0013",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0013",
+      "prior_targets": [
+        "C0018"
+      ],
+      "review_targets": [
+        "C0018"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.993,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Bu çalışmada duygunun oluşumu ve kaynağının ne olduğuna dair kâinattaki düzene bakılarak sistemin çözümlemesine giden yolun tanımı yapılacaktır.",
+      "core_excerpt": "Bu çalışmada duygunun oluşumu ve kaynağının ne olduğuna dair kâinattaki düzene bakılarak sistemin çözülmesine giden yolun tanımı yapılacaktır.",
+      "word_sha256": "6ead1c47ce3b7988c0d8901c8f119d8dffb6d37ad93e92055fd63e632bb5cf1e",
+      "core_sha256": "9db02e880828b6d0bae07e008f23151b848afbcf3e7b2b4e2fd23dcfd04afb6f",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "çözümlemesine",
+          "new": "çözülmesine"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0015",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0015",
+      "prior_targets": [
+        "C0020",
+        "C0021",
+        "C0022",
+        "C0023"
+      ],
+      "review_targets": [
+        "C0020",
+        "C0021",
+        "C0022",
+        "C0023"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9971,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygu, insanın var olması ile var olduğundan varlık tanımı; duyguların sebeplerinin açıklaması bulunabilir. İnsan varlığı ve varlıkların açıklaması yapılmadan birçok konu felsefi konu olarak kalmaya devam eder. Duygu yal",
+      "core_excerpt": "Duygu, insanın var olması ile var olduğundan varlık tanımı, duyguların sebeplerinin açıklaması bulunabilir. İnsan varlığı ve varlıkların açıklaması yapılmadan birçok konu felsefi konu olarak kalmaya devam eder. Duygu yal",
+      "word_sha256": "a6f5812081c5853c85251f6ba5a18ef63e2e0ee1ac96b9c7efef8c39ab1302a1",
+      "core_sha256": "4648b9feb24501e9befb11bf6187c32aaae2edf4d9b7a8546e19926a8be08649",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "açıklamaya",
+          "new": "açıklanmaya"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0030",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0030",
+      "prior_targets": [
+        "C0031"
+      ],
+      "review_targets": [
+        "C0031"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9958,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "özne_öz_terim_değişimi"
+      ],
+      "word_excerpt": "Duygunun var olması için özne ve nesnenin var olması gerekir. Özneye etki eden ve öznede iz bırakan her şey görüntüsel (fiziksel), biyolojik (yapısal), zihinsel (kişisel), çevresel (doğal) ve duygusal (kültürel) bir tepk",
+      "core_excerpt": "Duygunun var olması için özne ve nesnenin var olması gerekir. Özneye etki eden ve özde iz bırakan her şey görüntüsel (fiziksel), biyolojik (yapısal), zihinsel (kişisel), çevresel (doğal) ve duygusal (kültürel) bir tepkiy",
+      "word_sha256": "1509e159d950ab123634618b7dacd203c6b728e373a4081bdf3cbb9a99eff504",
+      "core_sha256": "9ac31e3deef65ec91acb9671b988a5cba9021db4d35e706a932cde86ac97879f",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "öznede",
+          "new": "özde"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0031",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0031",
+      "prior_targets": [
+        "C0032",
+        "C0033",
+        "C0034",
+        "C0035"
+      ],
+      "review_targets": [
+        "C0032",
+        "C0033",
+        "C0034",
+        "C0035"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9622,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "yer_metaforu_yürütücü_rolüne_dönüşmüş"
+      ],
+      "word_excerpt": "Duygular insanların doğada belli durumlar karşısında ahlak sergilemesine neden olan en insani durumdur. Dolayısıyla insani olarak duygularımıza göre hareket ettiğimize göre türsel varlık kanunu olarak tanımlanabilir. Doğ",
+      "core_excerpt": "Duygular insanların doğada belli durumlar karşısında ahlak sergilemesine neden olan en insani durumdur. Dolayısıyla insani olarak duygularımıza göre hareket ettiğimize göre türel varlık kanunu olarak tanımlanabilir. Doğa",
+      "word_sha256": "2d17eb5680bc9501229e59db00082b763a717c4d9686a780818ffa27f41fd458",
+      "core_sha256": "0baae7310e206787fe74e5378f0e4f09b74dbd05758a76bf74f78f6d0647bf16",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "türsel",
+          "new": "türel"
+        },
+        {
+          "op": "replace",
+          "old": ",",
+          "new": "ve"
+        },
+        {
+          "op": "replace",
+          "old": "fıtratları",
+          "new": "fıtratlar"
+        },
+        {
+          "op": "replace",
+          "old": "güdüleri",
+          "new": "güdüler"
+        },
+        {
+          "op": "replace",
+          "old": "gösterildiğine",
+          "new": "gösterdiğinde"
+        },
+        {
+          "op": "replace",
+          "old": ": hayvan",
+          "new": "olur . Hayvan"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "genel"
+        },
+        {
+          "op": "replace",
+          "old": "yada",
+          "new": "ya da"
+        },
+        {
+          "op": "replace",
+          "old": "yeryüzüdür",
+          "new": "yürütücüdür"
+        },
+        {
+          "op": "delete",
+          "old": "Yazının yazıldığı sayfadır .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0032",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0032",
+      "prior_targets": [
+        "C0036",
+        "C0037",
+        "C0038",
+        "C0039"
+      ],
+      "review_targets": [
+        "C0036",
+        "C0037",
+        "C0038",
+        "C0039"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8545,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Hayatın devamlılığı düzenlerle var olduğuna göre bir varlığın var olmasını sağlayan sistem veya kanun duyguyla aynı şey olarak tanımlanabilir. Bireyi saran düzen içindeki sistem tanesi olarak tanımlanabilir. Umut etme, b",
+      "core_excerpt": "Hayatın devamlılığı düzenlerle var olduğuna göre bir varlığın var olmasını sağlayan sistem veya kanun duyguyla aynı şey olarak tanımlanabilir. Umut etme, beklenti, istek, arzu gibi mutluluk ve mutsuzluk kaynağı nedir? So",
+      "word_sha256": "e96af145af445c1c8fad942ed6b091f5f04aaddee77ed26f6c319a803764fbba",
+      "core_sha256": "cde79f06c15e9c839bec2b5102be680e7e48d89609b9d231cc3a07c35c5fcc7c",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Bireyi saran düzen içindeki sistem tanesi olarak tanımlanabilir .",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "Sorusunu",
+          "new": "Sonucunu"
+        },
+        {
+          "op": "delete",
+          "old": "Doğada durum böyle işliyor öyleyse en doğru yaşam duygunun bilgisidir .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0033",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0033",
+      "prior_targets": [
+        "C0040"
+      ],
+      "review_targets": [
+        "C0040"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.97,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsan fiziksel, biyolojik, zihinsel beden ve çevresel etki sonucu verdiği tepkilerle şekillenen ahlakı; doğal düzende tepkilerin doğru veya yanlış olması karşısında maruz kalacağı var olma sorunu ve varlık sahası genişle",
+      "core_excerpt": "İnsan fiziksel, biyolojik, zihinsel beden ve çevresel etki sonucu verdiği tepkilerle şekillenen ahlakı; doğal düzende tepkilerin doğru veya yanlış olması karşısında maruz kalacağı var olma sorunu ve varlık sahası genişle",
+      "word_sha256": "20762b7834eb615c46d8f0f93267d19f7365351cce128d05e33c90d9a642d83f",
+      "core_sha256": "dc28830019e91209e43f91900c4b3df54b838f553bcf6b23c70fe221c3e90352",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "korunmak",
+          "new": "korumak"
+        },
+        {
+          "op": "replace",
+          "old": "arzusu duygulardır , denilebilir",
+          "new": "arzusudur duygular"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0034",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0034",
+      "prior_targets": [
+        "C0041"
+      ],
+      "review_targets": [
+        "C0041"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9966,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Her ne kadar doğada açıklanmaya kavuşmamış bilinemeyenler varsa da akıl ve mantık veya gözlem ve deneye konu sihir ve büyü düzeni gözlemlenmemiştir.",
+      "core_excerpt": "Her ne kadar doğada açıklanmaya kavuşmamış bilinmeyenler varsa da akıl ve mantık veya gözlem ve deneye konu sihir ve büyü düzeni gözlemlenmemiştir.",
+      "word_sha256": "9a7011ff493e7014e0b4f0c3ca86ae9f7b68c761fc728923779a5216c50cf506",
+      "core_sha256": "92c8dca0047d237b14353430d78f440197827055e31378b016e67745d670cda4",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "bilinemeyenler",
+          "new": "bilinmeyenler"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0035",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0035",
+      "prior_targets": [
+        "C0042",
+        "C0043",
+        "C0044"
+      ],
+      "review_targets": [
+        "C0042",
+        "C0043",
+        "C0044"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9714,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Her varlık öz ve özü saran varlık katmanlarından oluşur. Evrende her bir kar tanesi dahi ayrı olduğuna göre evren bir üzerine birlik oluşturmuştur. Öyleyse her varlık bir özdür. Her var olan şey bir bilgi sayılırsa; kura",
+      "core_excerpt": "Her varlık öz ve özü saran varlık katmanlarından oluşur. Evren de her bir kar tanesi dahi ayrı olduğuna göre evren bir bütün olarak birlik oluşturmuştur. Öyleyse her varlık bir özdür. Her var olan şey bir bilgi sayılırsa",
+      "word_sha256": "508ec1f8a7961dcab9baccd94d7f5c53381aa0a5fecc9220c33977f46322eccc",
+      "core_sha256": "ed89a25bf46e83be7686b4ffbf8a0b11ac6be2bf4a36aeb75752750cd2ac94f5",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "Evrende",
+          "new": "Evren de"
+        },
+        {
+          "op": "replace",
+          "old": "üzerine",
+          "new": "bütün olarak"
+        },
+        {
+          "op": "delete",
+          "old": ";",
+          "new": ""
+        },
+        {
+          "op": "delete",
+          "old": "bilgi ,",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0037",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0037",
+      "prior_targets": [
+        "C0046",
+        "C0047",
+        "C0048",
+        "C0049"
+      ],
+      "review_targets": [
+        "C0046",
+        "C0047",
+        "C0048",
+        "C0049"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8062,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Kanun: Bir varlığın varlık alanını korumaya çalışması olarak tanımlanabilir. Zihinli bir canlının biyolojik yapısını koruması veya biyolojik bir varlığın fiziki yapısını koruması üst varlığın alt sistemini idaresi ve dol",
+      "core_excerpt": "Bir varlığın varlık alanını korumaya çalışması olarak tanımlanabilir. Zihnili bir canlının biyolojik yapısını koruması veya biyolojik bir varlığın fiziki varlığını koruması üst varlığın alt sistemini idaresi ve dolayısıy",
+      "word_sha256": "0c1671d285cd32d54984720402fb76e701c86cfe4e434c46d2696b13fbb0f3ed",
+      "core_sha256": "5f6810324c0f1fdf3ba23a3f9250a93fe359f9b2a89267d1a6339f3a1358ce08",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Kanun :",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "Zihinli",
+          "new": "Zihnili"
+        },
+        {
+          "op": "replace",
+          "old": "yapısını",
+          "new": "varlığını"
+        },
+        {
+          "op": "replace",
+          "old": "üsttün astta",
+          "new": "üstün altta"
+        },
+        {
+          "op": "replace",
+          "old": "biride",
+          "new": "biri de"
+        },
+        {
+          "op": "replace",
+          "old": "bedeni ;",
+          "new": "beden ,"
+        },
+        {
+          "op": "replace",
+          "old": "olamaz",
+          "new": "olmaz"
+        },
+        {
+          "op": "replace",
+          "old": "yâda",
+          "new": "ya da"
+        },
+        {
+          "op": "delete",
+          "old": "Her varlık merkezden yönetildiğine göre tüm varlıklarında merkezi olmalıdır . Tüm varlıkların merkezi yani özü olduğuna göre her şeyden müstağni bir varlık olması kural gereğidir . Her şey tekten türediğine göre ilah birdir .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0049",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0049",
+      "prior_targets": [
+        "C0057"
+      ],
+      "review_targets": [
+        "C0057"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.997,
+      "decision": "editorial_notation_only",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Sözcükler ve aynı sayısal değerler korunuyor; yalnız harf büyüklüğü, ayraç/noktalama veya sayı yazımı farklı.",
+      "scope_flags": [],
+      "word_excerpt": "Hücrelerden oluşan ve hücrelerden meydana gelen canlıların varlığı ile var olan bedeni; biyolojik bir varlık ve biyolojik varlıkların varlığı ile vardır. Tek hücreli ve çok hücreli canlılar arasında yer aldığı için insan",
+      "core_excerpt": "Hücrelerden oluşan ve hücrelerden meydana gelen canlıların varlığı ile var olan bedeni, biyolojik bir varlık ve biyolojik varlıkların varlığı ile vardır. Tek hücreli ve çok hücreli canlılar arasında yer aldığı için insan",
+      "word_sha256": "979b029a87de4268d21ce5dbf33b17b6db98e68e5b035a2b1a19c5661814d083",
+      "core_sha256": "f88f56a38140890561a453fa5ed67c7fd390221feecd204b0d6558c4fbd4651a",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0051",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0051",
+      "prior_targets": [
+        "C0058"
+      ],
+      "review_targets": [
+        "C0058"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9874,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "yeni_yerli_terim_kayması"
+      ],
+      "word_excerpt": "Fizik ve biyolojik sistemden oluşan bedeni bir bütün olarak dış dünyayı algılamaktadır. Hafızası ile dış dünyayla iletişim kurarak özünün veri toplama bankası; 3 boyutlu evrende varlık göstermesini sağlayan yeni bir boyu",
+      "core_excerpt": "Fizik ve biyolojik sistemden oluşan bedeni bir bütün olarak dış dünyayı algılamaktadır. Hafızası ile dış dünyayla iletişim kurarak özünün veri toplama bankası, üç boyutlu evrende varlık göstermesini sağlayan yeni bir boy",
+      "word_sha256": "810fa71c71796b56e1856dd3fc39d89895ce6743b6f92d68fbe40fd7c66c39ca",
+      "core_sha256": "61a4a4e91009d7cdfd6ced1eb76c12ac33eb75ea656630a9220fa58730a60284",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "; 3",
+          "new": ", üç"
+        },
+        {
+          "op": "replace",
+          "old": "taşınmış",
+          "new": "taşımış"
+        },
+        {
+          "op": "replace",
+          "old": "hayvanlarında",
+          "new": "hayvanların da"
+        },
+        {
+          "op": "replace",
+          "old": "3",
+          "new": "Üç"
+        },
+        {
+          "op": "replace",
+          "old": "yeni",
+          "new": "yerli"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0053",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0053",
+      "prior_targets": [
+        "C0059",
+        "C0060",
+        "C0061",
+        "C0062"
+      ],
+      "review_targets": [
+        "C0059",
+        "C0060",
+        "C0061",
+        "C0062"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7782,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Zihinsel bir varlık olarak özünün içinde yer aldığı doğa kanunları ( fiziki, biyolojik, zihin ve üçünün etkileşimini oluşturan yasalar) 4. Boyutu oluşturur. 4. Boyut ( doğa yasaları) etkileri ile insan ve tüm zihin ve bi",
+      "core_excerpt": "Zihinsel bir varlık olarak özünün içinde yer aldığı doğa kanunları; fizik, biyoloji, zihin ve üçünün etkileşimini oluşturan yasalar dördüncü boyutu oluşturur. Dördüncü boyut, doğa yasalarının etkileri ile insan ve tüm zi",
+      "word_sha256": "bd0671c242c0c677ba5de9c2b3150cbb48749ac94c4fc0c7b4e0a2597d578b8b",
+      "core_sha256": "3c3f7de6336db319b1347e396208d0b34a78d2295eaffed6dd7b3af54c905459",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "( fiziki",
+          "new": "; fizik"
+        },
+        {
+          "op": "replace",
+          "old": "biyolojik",
+          "new": "biyoloji"
+        },
+        {
+          "op": "replace",
+          "old": ") 4 . Boyutu",
+          "new": "dördüncü boyutu"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyut (",
+          "new": "Dördüncü boyut ,"
+        },
+        {
+          "op": "replace",
+          "old": "yasaları )",
+          "new": "yasalarının"
+        },
+        {
+          "op": "replace",
+          "old": "ve biyolojik varlıklar doğa yasaları ile dizayn edilir",
+          "new": "- biyoloji varlıklarını düzenler"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "düzen",
+          "new": "düzenle"
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": "düzeni ;"
+        },
+        {
+          "op": "replace",
+          "old": ",",
+          "new": "ve"
+        },
+        {
+          "op": "replace",
+          "old": ")",
+          "new": "düzenindeki"
+        },
+        {
+          "op": "replace",
+          "old": "; bitki",
+          "new": "gösterir . Bitki"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "ise"
+        },
+        {
+          "op": "replace",
+          "old": "oluşunu",
+          "new": "oluşumunu"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "3",
+          "new": "üç"
+        },
+        {
+          "op": "delete",
+          "old": "(",
+          "new": ""
+        },
+        {
+          "op": "delete",
+          "old": ")",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyut",
+          "new": "dördüncü boyut"
+        },
+        {
+          "op": "replace",
+          "old": "ve algıları işleyen beyin : fiziksel , biyolojik ve zihinsel ortamın verdiği ihtiyaca uyum sağlamaktadır",
+          "new": "gösterir"
+        },
+        {
+          "op": "delete",
+          "old": "3 ayrı boyutta yer alan varlıklar ( fizik , biyoloji ve zihin ) evrenin istikrarı için Ruh farz olarak görülmesi gerektiği gibi programı veren 4 . Boyut varlıkları da olmalı sonucuna erişilir . Her sistemin bir yönlendirici olduğuna göre doğanın yönlendirici melekler olarak tanımlanabilir . Ruh bedeni varlığın kanunu ; Melek evrensel varlığın kanunu olarak görülebilir .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0055",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0055",
+      "prior_targets": [
+        "C0065",
+        "C0066",
+        "C0067",
+        "C0068"
+      ],
+      "review_targets": [
+        "C0065",
+        "C0066",
+        "C0067",
+        "C0068"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9417,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsan doğrusal düzenin üzerinde bir varlık olmasını sağlayan sevgi, merhamet, rahmet gibi ahlaki değerler ile 5. Boyut varlığı olmalıdır. Doğa sisteminin üzerinde olmasını sağlayan akıl varlığı kanıttır. Akıl sahibi olma",
+      "core_excerpt": "İnsan, doğrusal düzenin üzerinde bir varlık olmasını sağlayan sevgi, merhamet, rahmet gibi ahlaki değerler ile beşinci boyut varlığı olmalıdır. Doğa sisteminin üzerinde olmasını sağlayan akıl varlığı kanıttır. Akıl sahib",
+      "word_sha256": "2f7a9e98d782de58ae7a3115e889ff5d54fc120c8058b31a87e283ea27011af2",
+      "core_sha256": "06c43ceecd4be81ea2f19342c1d34af5a106d70630573e3ada572636acac26b7",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyut",
+          "new": "beşinci boyut"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyutun",
+          "new": "dördüncü boyut"
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyuta",
+          "new": "beşinci boyuta"
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyut",
+          "new": "beşinci boyut"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "et",
+          "new": "en"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "nedenlerle",
+          "new": "nedenle"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "ayrıdır . 5 . Boyut",
+          "new": "ayıran beşinci boyut"
+        },
+        {
+          "op": "replace",
+          "old": "özelliklerin",
+          "new": ", özelliklerinin"
+        },
+        {
+          "op": "replace",
+          "old": "olması ( çoğu suçun",
+          "new": "olmasıdır . Suçun"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "ve kural dışılık gibi durumlar"
+        },
+        {
+          "op": "delete",
+          "old": "kural dışılığı )",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "5",
+          "new": "beşinci boyuta geçebileceğini gösteren önemli delillerdir"
+        },
+        {
+          "op": "replace",
+          "old": "Boyuta geçeceğini gösteren en önemli delildir . 4 . Boyut ,",
+          "new": "Dördüncü boyut"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0057",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0057",
+      "prior_targets": [
+        "C0069",
+        "C0070",
+        "C0071"
+      ],
+      "review_targets": [
+        "C0069",
+        "C0070",
+        "C0071"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9234,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "yargılayan_yargılanan_ilişkisi_değişmiş"
+      ],
+      "word_excerpt": "İnsan ahlakı doğada örneği olmayan fiil ve davranışlar doğurmakta ve insan toplumları akıl ve mantığa dayalı kanun ve kuralları tam olarak uygulayamadığı kesindir. Çoğunluğa veya bütünlüğe uyguladığı varsayılsa bile insa",
+      "core_excerpt": "İnsan ahlakı, doğada örneği olmayan fiil ve davranışlar doğurmakta ve insan toplumları akıl ve mantığa dayalı kanun ve kuralları tam olarak uygulayamadığı için sorunlar üretmektedir. Çoğunluğa veya bütünlüğe uyguladığı v",
+      "word_sha256": "ba1ad7f97cb3ae3ece23433276974e97b3950f6d27a29b80fcd549398edbf28b",
+      "core_sha256": "4290270e40869a9bcf86c069a0ae384ff40bb2cc8bf3e1dcea0e165c994ab492",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "kesindir",
+          "new": "için sorunlar üretmektedir"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "tek"
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": ", yani üst"
+        },
+        {
+          "op": "replace",
+          "old": ") var olması gerekir",
+          "new": "olmalıdır"
+        },
+        {
+          "op": "replace",
+          "old": "6 . Boyut",
+          "new": "Altıncı boyut ,"
+        },
+        {
+          "op": "replace",
+          "old": "ayırım",
+          "new": "ayrım"
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyutun",
+          "new": "beşinci boyutun"
+        },
+        {
+          "op": "replace",
+          "old": "6 . Boyutun yöneticisi 5 . Boyut varlığı olan",
+          "new": "Beşinci boyut yönetici , altıncı boyut ise"
+        },
+        {
+          "op": "replace",
+          "old": "yargılamalı",
+          "new": "yargılamalıdır"
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyut",
+          "new": ", beşinci boyut"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "Tanrının",
+          "new": "Tanrı ’ nın"
+        },
+        {
+          "op": "replace",
+          "old": "uyması",
+          "new": "uyulması"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0060",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0060",
+      "prior_targets": [
+        "C0073"
+      ],
+      "review_targets": [
+        "C0073"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9942,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Yapılan araştırmalarda tüm insanlarda ortak olarak görülen mutluluk, mutsuzluk, şaşkınlık, korku, iğrenme ve öfke gibi duygulara evrensel duygular denir. Evrensel duygular varlık olarak özümüzün boyutlar karşısında hisse",
+      "core_excerpt": "Yapılan araştırmalarda tüm insanlarda ortak olarak görülen mutluluk, mutsuzluk, şaşkınlık, korku, iğrenme ve öfke gibi duygulara evrensel duygular denir. Evrensel duygular, varlık olarak özümüzün boyutlar karşısında hiss",
+      "word_sha256": "e79aaf1ec96b556fbaf0a65055d6324254830ec8578c6b9c77737b444d90e8eb",
+      "core_sha256": "4b0115235088270e6dd0c45a78203989b2a62e3d2054a64cf62f19303781aa2c",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "haller",
+          "new": "hâller"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0061",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0061",
+      "prior_targets": [
+        "C0075",
+        "C0076",
+        "C0077",
+        "C0078"
+      ],
+      "review_targets": [
+        "C0075",
+        "C0076",
+        "C0077",
+        "C0078"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8175,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygularımıza göre hareket ederiz. Aklımız ahlakımıza yön veririz. Duygunun derinliği buradan anlaşılabilir. İnançlarımıza göre duygularımız şekillenir. İnsan olarak benliğimizin tahakküm altında tutan başka bir güç oldu",
+      "core_excerpt": "Akılla bunu çözümlediğimiz varsayımı hayatımıza uygularız. Kimi kendi varlığını temel öz kabul ederken kimisi kültürü, kimi dini inancıyla duygularını şekillendirir. Oysa bahsettiğimiz duygular doğuştan gelen en saf duyg",
+      "word_sha256": "e0fc0ee948cc0a8f723deceb3ae822de4131dee9e4c986b698f174105c022947",
+      "core_sha256": "1bbd9b316f2326ace9e89ffc0de0009209831ae0d8532759df5148c5adefd48e",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Duygularımıza göre hareket ederiz . Aklımız ahlakımıza yön veririz . Duygunun derinliği buradan anlaşılabilir . İnançlarımıza göre duygularımız şekillenir . İnsan olarak benliğimizin tahakküm altında tutan başka bir güç olduğu inancı bize yön verir .",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "sürsekte",
+          "new": "sürsek de"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ":"
+        },
+        {
+          "op": "replace",
+          "old": "sorununu çözümlenmeli",
+          "new": "sorunun çözümlemeli"
+        },
+        {
+          "op": "replace",
+          "old": "Ahlak :",
+          "new": "ahlak ,"
+        },
+        {
+          "op": "replace",
+          "old": "2 . Varlık",
+          "new": "ikinci varlık"
+        },
+        {
+          "op": "delete",
+          "old": "Doğa üstü bir yetkiye sahip olunduğuna göre insan ve 2 . insan yanında doğayla 32lü düzeni saran 4 . Güç olan 6 . Boyutla insan varlığı sarmalanır .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0062",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0062",
+      "prior_targets": [
+        "C0080",
+        "C0081",
+        "C0082"
+      ],
+      "review_targets": [
+        "C0080",
+        "C0081",
+        "C0082"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9576,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Bağlamda saptanan kavram, yükümlülük, gerekçe veya kapsam farkı nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "duyu_duygu_kavram_değişimi",
+        "RNA_bileşeni_çıkarılmış"
+      ],
+      "word_excerpt": "2’li düzen oluştu. İnsan ve kâinat bu etkileşimden çıkan sonuç ile 3. Olan ahlak meydana gelir. Ahlakın hükme kavuşması gerekir. Konumuz gereği evrensel duygular iletişim halinde olduğumuz kâinatla şekillenebilir. Ama ge",
+      "core_excerpt": "İkili düzen oluştu. İnsan ve kâinat bu etkileşimden çıkan sonuç ile üçüncü olan ahlak meydana gelir. Ahlakın hükme kavuşması gerekir. Konumuz gereği evrensel duygular iletişim halinde olduğumuz kâinatla şekillenebilir. A",
+      "word_sha256": "a38c3d50dbd1a4e7e1dbca8a004ac939e140c5906b92b484a4bffebdb6545d54",
+      "core_sha256": "845ddc3a7dd7c755856da38c84bcc18a8311c36e0d5807cd590eaa3dec136c6e",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "2 ’ li",
+          "new": "İkili"
+        },
+        {
+          "op": "replace",
+          "old": "3 . Olan",
+          "new": "üçüncü olan"
+        },
+        {
+          "op": "replace",
+          "old": "halinde",
+          "new": "hâlinde"
+        },
+        {
+          "op": "replace",
+          "old": "2 ’ li",
+          "new": "ikili"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "veya dna rna",
+          "new": "; DNA"
+        },
+        {
+          "op": "replace",
+          "old": "yada",
+          "new": ";"
+        },
+        {
+          "op": "replace",
+          "old": "duyu",
+          "new": ", duygu"
+        },
+        {
+          "op": "replace",
+          "old": "yada",
+          "new": ";"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "fiziki",
+          "new": "fizik"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Güç",
+          "new": "güç ;"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "delete",
+          "old": "4 . Güç",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "varlığımızın",
+          "new": "olan"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0063",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0063",
+      "prior_targets": [
+        "C0083",
+        "C0084",
+        "C0085",
+        "C0086"
+      ],
+      "review_targets": [
+        "C0083",
+        "C0084",
+        "C0085",
+        "C0086"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9826,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Maksimum devamlılık ve mutluluk temel gayemizdir. Öyleyse varlığımızı saran kanun nedir? Dünya hayatımıza yön veren duyguların veri tabanı akıl; aklın veri tabanı ahlak, ahlakın veri tabanı fıtrat ve zekâsı temiz akıl sa",
+      "core_excerpt": "Maksimum devamlılık ve mutluluk temel gayemizdir. Öyleyse varlığımızı saran kanun nedir? Dünya hayatımıza yön veren duyguların veri tabanı akıl; aklın veri tabanı ahlak; ahlakın veri tabanı fıtrat ve zekâsı temiz akıl sa",
+      "word_sha256": "6d167e10ecb092b8a141ad0a1c1e7f4f398065d76856f04f86677dc5be72334c",
+      "core_sha256": "957c3edddbe70d2187e852db1aa2433ccf4779f268565d80d78d5d06aecf4f03",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ",",
+          "new": ";"
+        },
+        {
+          "op": "replace",
+          "old": "zihinli",
+          "new": "zihnî"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "ve",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "4",
+          "new": "dördüncü"
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyut",
+          "new": "beşinci boyut"
+        },
+        {
+          "op": "replace",
+          "old": "6 . Boyutun",
+          "new": "altıncı boyutun"
+        },
+        {
+          "op": "replace",
+          "old": "anlayışımızı",
+          "new": "anlayışımız"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0064",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0064",
+      "prior_targets": [
+        "C0087"
+      ],
+      "review_targets": [
+        "C0087"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9898,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Kâinattaki tüm varlıklar aynı yâda benzer kurallarla oluşmuştur. Ehadiyet sırrı gereği tüm varlıklar biricik denilebilir. Vahdetteki ehadiyetle ilk nasıl oluşmuşsa son da öyle oluşturulmuştur. Sonucu gereği her insanın y",
+      "core_excerpt": "Kâinattaki tüm varlıklar aynı ya da benzer kurallarla oluşmuştur. Ehadiyet sırrı gereği tüm varlıklar biricik denilebilir. Vahdetteki ehadiyetle ilk nasıl oluşmuşsa son da öyle oluşturulmuştur. Sonucu gereği her insanın ",
+      "word_sha256": "47be283d642d1ffe95e94450f0b2c6471c4e5e5a00ff1fd86f88864b0485d506",
+      "core_sha256": "228afd0a406e573866501711756960a40930b01db307da4951cfaa9a5e3148ae",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "yâda",
+          "new": "ya da"
+        },
+        {
+          "op": "replace",
+          "old": "yâda",
+          "new": "ya da"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0065",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0065",
+      "prior_targets": [
+        "C0088"
+      ],
+      "review_targets": [
+        "C0088"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9929,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Özümüzü koruyan doğal duyguların verisi ile dünya yaşantısından öğrenilenler kültürler ve inanışlarla bireyin zekâsına ve dolayısıyla akıl gelen bilgileri işleyerek duyguya aktarır. Akıldan gelen aktarımlar sonucu duygul",
+      "core_excerpt": "Özümüzü koruyan doğal duyguların verisi ile dünya yaşantısından öğrenilen kültürler ve inanışlarla bireyin zekâsına ve dolayısıyla akla gelen bilgileri işleyerek duyguya aktarır. Akıldan gelen aktarımlar sonucu duygular ",
+      "word_sha256": "4291d31a7567417ce254d6ef47622b0e13e0d572e6c04a9fd89be8516fd079aa",
+      "core_sha256": "b63ecf6ae7a4d92d1cd33565fa58160c43ff3f7d61f9ff9d45b8ff63ed79782c",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "öğrenilenler",
+          "new": "öğrenilen"
+        },
+        {
+          "op": "replace",
+          "old": "akıl",
+          "new": "akla"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0066",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0066",
+      "prior_targets": [
+        "C0089",
+        "C0090"
+      ],
+      "review_targets": [
+        "C0089",
+        "C0090"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9801,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "eylem_ve_nedensellik_değişimi"
+      ],
+      "word_excerpt": "Öz duygu ve akıl katmanıyla; ruh zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinenden çıkarı",
+      "core_excerpt": "Öz, duygu ve akıl katmanıyla; ruh, zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinenden çıka",
+      "word_sha256": "d9cb78aed058057bb903e85bc539ad7d07cca9464e18cce7a92e953b5608fc32",
+      "core_sha256": "1cb14b8b9a91ad98df45f16f6b677e0af33341ba073c3ee88797b85031ec2610",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "türetir",
+          "new": "üretir"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "yönlenebilen",
+          "new": "yönlendirebilen"
+        },
+        {
+          "op": "replace",
+          "old": "baskılar",
+          "new": "başkalaşır"
+        },
+        {
+          "op": "replace",
+          "old": "Öz",
+          "new": "; öz"
+        },
+        {
+          "op": "replace",
+          "old": "yapısı fiziğinin",
+          "new": "yapı fiziğin"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0067",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0067",
+      "prior_targets": [
+        "C0091"
+      ],
+      "review_targets": [
+        "C0091"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9928,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsan kendi varlığın neticesini ve çizilen kaderin sonunu bilir. Satranç oyununda bırakılan taşın konumu gibi bulunduğu yer ve gidebileceği kareler bellidir. Oyun kuralı gereği kurallara göre hareket edebilir.",
+      "core_excerpt": "İnsan kendi varlığının neticesini ve çizilen kaderin sonunu bilir. Satranç oyununda bırakılan taşın konumu gibi bulunduğu yer ve gidebileceği kareler bellidir. Oyun kural gereği kurallara göre hareket edebilir.",
+      "word_sha256": "73121db8f9cbea79a3f830ac9773ec7c92116b2ab8dd02ae92e5f6e94a2e7af9",
+      "core_sha256": "097ff93ae36f898eff17f1f57751127595965e6cdb0395d5d5000b9a5b8196ab",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "varlığın",
+          "new": "varlığının"
+        },
+        {
+          "op": "replace",
+          "old": "kuralı",
+          "new": "kural"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0071",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0071",
+      "prior_targets": [
+        "C0094",
+        "C0095",
+        "C0096"
+      ],
+      "review_targets": [
+        "C0094",
+        "C0095",
+        "C0096"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9231,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Fiziki bedenimizin üst bilgisi dolayısıyla üst kanunu biyolojik varlığımız, biyolojik varlığımızın üst bilgisi ve kanunu bedenimizi dışa bağlayan zihin yapımız. Zihnimizin doğadaki üst konumunu belirleyen ruhumuz ve fıtr",
+      "core_excerpt": "Fiziki bedenimizin üst bilgisi ve üst kanunu biyolojik varlığımızdır. Biyolojik varlığımızın üst bilgisi ve kanunu, bedenimizi dışa bağlayan zihin yapımızdır. Zihnimizin doğadaki üst konumunu belirleyen ruhumuz ve fıtrat",
+      "word_sha256": "5b83511ae24ca64542396ca28db170d7dc35afa2ddea460ab321de1c9aeee318",
+      "core_sha256": "0609c894fe37026cb8c5b5c65cc082800dc752f2b518b39c9004f0fb14fb147a",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "dolayısıyla",
+          "new": "ve"
+        },
+        {
+          "op": "replace",
+          "old": "varlığımız , biyolojik",
+          "new": "varlığımızdır . Biyolojik"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "yapımız",
+          "new": "yapımızdır"
+        },
+        {
+          "op": "delete",
+          "old": ",",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "koordinasyonunu",
+          "new": "koordinasyonu"
+        },
+        {
+          "op": "replace",
+          "old": "4",
+          "new": "dördüncü boyut varlıklarıdır"
+        },
+        {
+          "op": "replace",
+          "old": "Boyut varlıkları ( meleklerdir ) özgür irade gereği insanlar",
+          "new": "İnsanlık"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyutlu",
+          "new": "dördüncü boyutlu"
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyut ahlakı",
+          "new": "beşinci boyut ahlaki"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyuttan",
+          "new": "dördüncü boyuttan"
+        },
+        {
+          "op": "replace",
+          "old": ". 5 . Boyut",
+          "new": ", beşinci boyut"
+        },
+        {
+          "op": "delete",
+          "old": "bir",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "alemin",
+          "new": "âlemin"
+        },
+        {
+          "op": "replace",
+          "old": "alem",
+          "new": "âlem"
+        },
+        {
+          "op": "replace",
+          "old": "ve yahut",
+          "new": "veya"
+        },
+        {
+          "op": "replace",
+          "old": "alemin",
+          "new": "âlemin"
+        },
+        {
+          "op": "replace",
+          "old": "alemi",
+          "new": "âlemi"
+        },
+        {
+          "op": "delete",
+          "old": "bir",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "bir alanı",
+          "new": "alan"
+        },
+        {
+          "op": "delete",
+          "old": "bir",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "hayan",
+          "new": "hayat"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0072",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0072",
+      "prior_targets": [
+        "C0097"
+      ],
+      "review_targets": [
+        "C0097"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.929,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "4. boyutun üst bilgisi güzel ahlak sahibi insandır. Burada tanımlanan insan insanı kamildir. 4. Boyut veya alt boyutlara kadar düşmüş insanlar kastedilmemektedir.",
+      "core_excerpt": "Dördüncü boyutun üst bilgisi güzel ahlak sahibi insandır. Burada tanımlanan insan, insanı kâmildir. Dördüncü boyuta veya alt boyutlara kadar düşmüş insanlar kastedilmemektedir.",
+      "word_sha256": "6d4f02bdc93a7b729352fa34ffe9c76b1124cd5f026a80115f0f45a3133322a5",
+      "core_sha256": "6e3a3de62656f4bfe7a76c8416a9265e9b23dfbd29e1845f1d405128c4a2dee1",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "4 .",
+          "new": "Dördüncü"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "kamildir",
+          "new": "kâmildir"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyut",
+          "new": "Dördüncü boyuta"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0073",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0073",
+      "prior_targets": [
+        "C0098"
+      ],
+      "review_targets": [
+        "C0098"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9533,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Helyum ve hidrojen birleşimi sonucu 3. Bir atomun oluşması veya DNA VE RNA’nın protein üzerinde yer alması veya proton nötron ve elektronu saran kanun 2. Atom gibi insanda öz duygu ve akılla ahlak üzerinde yeşerir. Ahlak",
+      "core_excerpt": "Helyum ve hidrojen birleşimi sonucu üçüncü bir atomun oluşması veya DNA ve RNA’nın protein üzerinde yer alması veya proton, nötron ve elektronu saran kanun gibi insanda öz, duygu ve akılla ahlak üzerinde yeşerir. Ahlak i",
+      "word_sha256": "6af69b11d86c47b536ae4eabb67c115817a37152e23ed5a55b26617fea7dee02",
+      "core_sha256": "ab2b3519aad049eecb07e2666f9ca72c36c1e94187eee602fac00e62baba76c6",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "3 . Bir",
+          "new": "üçüncü bir"
+        },
+        {
+          "op": "replace",
+          "old": "VE",
+          "new": "ve"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "delete",
+          "old": "2 . Atom",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "2 . Varlık",
+          "new": "iki varlık"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0074",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0074",
+      "prior_targets": [
+        "C0100",
+        "C0101",
+        "C0102",
+        "C0103"
+      ],
+      "review_targets": [
+        "C0100",
+        "C0101",
+        "C0102",
+        "C0103"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6644,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İlah karşısında insan ahlakını gösterir. Her şey ilahın tasavvurundadır bu durum zamansızlık dairesinde düşünülmelidir. İlahın iyi veya kötü ahlakı yargılaması sonucu; Ruh halleri, ahlak varlığı olarak kişiye kanunun etk",
+      "core_excerpt": "Davranışlarının iyi ve kötü olduğunu bileceği ve bunun karşılığının olacağını gördüğünden olayın büyüklüğü karşısında bedensel haz veya acı, mükâfatın, affın veya azabın beklentisinin üzerinde olması karşısında yaşayacağ",
+      "word_sha256": "297de3d1fcac81519bbe8826725919792517217aa4f9f0de15be279a215f59e3",
+      "core_sha256": "c6b6c35fef516f9732375484cb8f7ef5b739a53c50db52872fd8f7faf97df1aa",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "İlah karşısında insan ahlakını gösterir . Her şey ilahın tasavvurundadır bu durum zamansızlık dairesinde düşünülmelidir . İlahın iyi veya kötü ahlakı yargılaması sonucu ; Ruh halleri , ahlak varlığı olarak kişiye kanunun etkileri ile mükâfatı sonucu alacağı ödül ; azabı karşısında alacağı zarar .",
+          "new": ""
+        },
+        {
+          "op": "delete",
+          "old": "( nesne olarak cennet ve cehennem gibi )",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "beklentinin",
+          "new": "beklentisinin"
+        },
+        {
+          "op": "replace",
+          "old": ") Her",
+          "new": "; her"
+        },
+        {
+          "op": "replace",
+          "old": "( hissettiği iğrenme ) ve",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "hallerini",
+          "new": "hâlleri"
+        },
+        {
+          "op": "delete",
+          "old": "da durum ve",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "duyacaktır",
+          "new": "duyulacaktır"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Sistemin",
+          "new": "dördüncü sistemin"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "çakışmasından",
+          "new": "çatışmasından"
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": "."
+        },
+        {
+          "op": "replace",
+          "old": "olmasıdır )",
+          "new": "oluşmasıdır"
+        },
+        {
+          "op": "replace",
+          "old": "karnın",
+          "new": "karın"
+        },
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "olacağını",
+          "new": "alacağını"
+        },
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": ". Mevcut",
+          "new": "; mevcut"
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": ")",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": ". Varlık",
+          "new": "; varlık"
+        },
+        {
+          "op": "replace",
+          "old": "savunması olsa da özün bu durumu rahatlatacak bir açıklamasının olmaması kahramanlık yiğitlik doğruluk gibi erdemli davranışların açığa çıkmaması tamamen hayvani hareketlerin olması ahlak boyutunun eksikliğinden kaynaklıdır",
+          "new": "savunmasıdır"
+        },
+        {
+          "op": "delete",
+          "old": "Ahlak varlığı olan insan , üst sistemin ayetlerine bağlı olduğundan ürettiği bilginin kanuna uyumu gerekir . Uymadığında iki farklı bilgi çatışma durumuna geçer . Doğru bilgi , yanlış bilgiyi siler , uyumlu bilgi birleşir . Mutluluk bilgilerin uyumu , mutsuzluksa bir bilginin diğer bilgiyi yok saymasıdır . Korku , öfke , iğrenme , şaşkınlık gibi duygular mutluluk ve mutsuzluk duyguların etrafında gelişir . Tıpkı fayda veya zarar karşısında organların savunmaya geçmesi ret veya kabul hamlesidir . Obje ve nesnenin tepkimesi sonucu oluşan durumdur .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0075",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0075",
+      "prior_targets": [
+        "C0107"
+      ],
+      "review_targets": [
+        "C0107"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9525,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Dünyaya gönderilen insan duygusal bir varlık olarak 6. Boyutun etkisi altındadır. İnsan ahiret için yaratılmıştır. Öz duygu ve aklının yeşereceği yer dindir ve en güzel ahlak Hz. Muhammed (sav) dir. Dolayısıyla son din İ",
+      "core_excerpt": "Dünyaya gönderilen insan, duygusal bir varlık olarak altıncı boyutun etkisi altındadır. İnsan ahiret için yaratılmıştır. Öz, duygu ve aklın yeşereceği yer dindir ve en güzel ahlak Hz. Muhammed’dir. Dolayısıyla son din İs",
+      "word_sha256": "02e5e71cb030fff499d6dbde85d7c6c302dcb6e31ec38e56cf89649b9e29ca85",
+      "core_sha256": "6e4921aea210f037f0fb52fb2609228835a0eb353419897119145a57dbf25957",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "6 . Boyutun",
+          "new": "altıncı boyutun"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "aklının",
+          "new": "aklın"
+        },
+        {
+          "op": "replace",
+          "old": "( sav )",
+          "new": "’"
+        },
+        {
+          "op": "delete",
+          "old": "Dolayısıyla",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0078",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0078",
+      "prior_targets": [
+        "C0109"
+      ],
+      "review_targets": [
+        "C0109"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9888,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsanın tüm varlığıyla yapıp ettiklerinin, üst kanuna uygun olup olmaması sonucu varlığının fiziki, biyolojik, zihinsel, doğal ve varlıksal benliğinin (özü ve özünü saran tüm boyutların) karşılaşacağı durumunun varlığına",
+      "core_excerpt": "İnsanın tüm varlığıyla yapıp ettiklerinin üst kanuna uygun olup olmaması sonucu varlığının fiziki, biyolojik, zihinsel, doğal ve varlıksal benliğinin; özü ve özünü saran tüm boyutların karşılaşacağı durumun varlığına ver",
+      "word_sha256": "b2fa488aae3afae64dad24ce9edafe810f32e67d1480ed87a4e1ddb8ad7b74fd",
+      "core_sha256": "18415da062a712a15c07cd3d2c1751f7a95963c7128c4158fdd687b7039b6e9e",
+      "edits": [
+        {
+          "op": "delete",
+          "old": ",",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": ";"
+        },
+        {
+          "op": "delete",
+          "old": ")",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "durumunun",
+          "new": "durumun"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0079",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0079",
+      "prior_targets": [
+        "C0110",
+        "C0111"
+      ],
+      "review_targets": [
+        "C0110",
+        "C0111"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9486,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Evrensel yasaları sezgisel olarak anladığı için (tanımlayamazsa bile) doğrusal düzenin ahlak (boyutsal gerçekliği) boyutunda yer aldığından 5. Boyut doğrusalının varlık şartı gereği 6. Boyut tarafından sarmalanması gerek",
+      "core_excerpt": "Evrensel yasaları sezgisel olarak anladığı için, tanımlayamasa bile, doğrusal düzenin ahlak boyutunda yer aldığından beşinci boyut doğrusallığının varlık şartı gereği altıncı boyut tarafından sarmalanması gerekecektir. K",
+      "word_sha256": "ff05f52a48a1d6c44ba3cfacf7b60f7e13397f18779958f52bdbf960b46c7150",
+      "core_sha256": "b2aa62e10e8075ab88bf0c0f72ace320b8203339cb80ccb23fb768039642bfc0",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "( tanımlayamazsa",
+          "new": ", tanımlayamasa"
+        },
+        {
+          "op": "replace",
+          "old": ")",
+          "new": ","
+        },
+        {
+          "op": "delete",
+          "old": "( boyutsal gerçekliği )",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyut doğrusalının",
+          "new": "beşinci boyut doğrusallığının"
+        },
+        {
+          "op": "replace",
+          "old": "6 . Boyut",
+          "new": "altıncı boyut"
+        },
+        {
+          "op": "delete",
+          "old": "(",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": ",",
+          "new": ";"
+        },
+        {
+          "op": "delete",
+          "old": ")",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "da"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0080",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0080",
+      "prior_targets": [
+        "C0112",
+        "C0113"
+      ],
+      "review_targets": [
+        "C0112",
+        "C0113"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9636,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": ". Tüm zihin sahibi canlılar doğal yaşamdaki konumları gereği fıtratlarıyla hareket eder. Mesela bir köpek birçok davranışı yaratılış gereği insanlara yakın olduğundan ahlakı diyebileceğimiz fıtratları gereği duygusal dav",
+      "core_excerpt": "Tüm zihin sahibi canlılar doğal yaşamdaki konumları gereği fıtratlarıyla hareket eder. Mesela bir köpek birçok davranışı yaratılışı gereği insanlara yakın olduğundan ahlaki diyebileceğimiz fıtratları gereği duygusal davr",
+      "word_sha256": "1e960ded4c8514b51ef1d2f8c99067977970a3aba29263fb842b201672a8a20f",
+      "core_sha256": "fa37eaa508713000d4aafb2863cd47339c705dc0cacd10595d171b0ca578aa1d",
+      "edits": [
+        {
+          "op": "delete",
+          "old": ".",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "yaratılış",
+          "new": "yaratılışı"
+        },
+        {
+          "op": "replace",
+          "old": "ahlakı",
+          "new": "ahlaki"
+        },
+        {
+          "op": "replace",
+          "old": "duygular",
+          "new": "duygu"
+        },
+        {
+          "op": "replace",
+          "old": "ancak ve",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "olarak tanımlanabilir",
+          "new": "davranış denilebilir"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0081",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0081",
+      "prior_targets": [
+        "C0114",
+        "C0115"
+      ],
+      "review_targets": [
+        "C0114",
+        "C0115"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9881,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygular zamanlı evrenimizde özgür irade sahibi bir varlığın özünü koruma yolu olarak tanımlanabilse de doğal olarak bu ahlaki davranış zamansız bir yaşamda gerekli olan ayırımı insana kazandırılması için zamanlı evrenim",
+      "core_excerpt": "Duygular zamanlı evrenimizde özgür irade sahibi bir varlığın özünü koruma yolu olarak tanımlanabilse de doğal olarak bu ahlaki davranış, zamansız bir yaşamda gerekli olan ayrımı insana kazandırmak için zamanlı evrenimizd",
+      "word_sha256": "6f7b59626f567cd0d76088203b42e31d9b9d9f45bfec12a6b433a72f446909be",
+      "core_sha256": "2764eebd0d2de2d8229c43679d0c10f200442b75175261ed8424f94bee1eb942",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "ayırımı",
+          "new": "ayrımı"
+        },
+        {
+          "op": "replace",
+          "old": "kazandırılması",
+          "new": "kazandırmak"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "replace",
+          "old": "Kainatın",
+          "new": "Kâinatın"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0082",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0082",
+      "prior_targets": [
+        "C0116",
+        "C0117"
+      ],
+      "review_targets": [
+        "C0116",
+        "C0117"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9784,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Ahlakında hükümden çıkması ve insanın ahlak varlığı olması gibi özümüz hüküm veren duygularımız bunun kanunu ve ahlakımız açığa çıkan şeydir. İnsana özgü akıl bizim ölçüm cihazımız temiz olarak çalışırsa ve bilgilenirse ",
+      "core_excerpt": "Ahlakında hükmünden çıkması ve insanın ahlak varlığı olması gibi özümüz, hüküm veren duygularımız; bunun kanunu ve ahlakımız açığa çıkan şeydir. İnsana özgü akıl bizim ölçüm cihazımız temiz olarak çalışırsa ve bilgilenir",
+      "word_sha256": "da655229ae6a565d204637f95f5fe4802da153ba75cc9e104e9e26eb8f85e879",
+      "core_sha256": "65f74e2f1b68b3e503750be84fbfbf012c1d4cdeaa0deb4b5c826d8cf1c775a3",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "hükümden",
+          "new": "hükmünden"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyutumuz",
+          "new": "beşinci boyutumuzu"
+        },
+        {
+          "op": "replace",
+          "old": "ahlakımızı",
+          "new": "ahlakımız"
+        },
+        {
+          "op": "replace",
+          "old": "Alemlerin",
+          "new": "Âlemlerin"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "Ademden hava",
+          "new": "Âdem ’ den Havva"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0084",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0084",
+      "prior_targets": [
+        "C0118"
+      ],
+      "review_targets": [
+        "C0118"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9851,
+      "decision": "editorial_notation_only",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Sözcükler ve aynı sayısal değerler korunuyor; yalnız harf büyüklüğü, ayraç/noktalama veya sayı yazımı farklı.",
+      "scope_flags": [],
+      "word_excerpt": "Ahlaki duygular ikiye ayrılabilir.",
+      "core_excerpt": "Ahlaki Duygular İkiye Ayrılabilir",
+      "word_sha256": "c8b3e35c64ad95fff436fdd52b4be0191d44217c57018ebd64915c0ea9857380",
+      "core_sha256": "10d8416e2e326e8e43186222efca925694b5c8f5523b68bac9634605d0dfd9f1",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "duygular ikiye ayrılabilir .",
+          "new": "Duygular İkiye Ayrılabilir"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0086",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0086",
+      "prior_targets": [
+        "C0120",
+        "C0121"
+      ],
+      "review_targets": [
+        "C0120",
+        "C0121"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9878,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Her bir insanın taşıdığı ahlak bir canlı türüne denk gelecek şekilde tasavvur edilebilir. Ahlaki evrenin büyüklüğü ağaçlar kalem denizler mürekkep olsa ve buna yedi deniz daha katılsa yine de ahlaki evrenin genişliğini y",
+      "core_excerpt": "Her bir insanın taşıdığı ahlak, bir canlı türüne denk gelecek şekilde tasavvur edilebilir. Ahlaki evrenin büyüklüğü ağaçlar kalem, denizler mürekkep olsa ve buna yedi deniz daha katılsa yine de ahlaki evrenin genişliğini",
+      "word_sha256": "c1615d837fcf18b55a5e694093e16f44d99799f7b3e90a2cd3af5b0819739617",
+      "core_sha256": "0b16c9d0e17665ae8d4cd0f95b04ff53f6e7cd16c71f13007cb986aa59cd0849",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "alem",
+          "new": "âlem"
+        },
+        {
+          "op": "replace",
+          "old": "yaratılmadan",
+          "new": "yaratılıştan"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0087",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0087",
+      "prior_targets": [
+        "C0122",
+        "C0123",
+        "C0124"
+      ],
+      "review_targets": [
+        "C0122",
+        "C0123",
+        "C0124"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9812,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsan ahlakı kuran hükmüne doğasına uygunda olabilir doğasına aykırıda olabilir. Aykırılık denilen şey insanın bir alt sisteme düşmesi kâinatın ayetleri olan güzel ahlakın yargısına uğramasıdır. Doğaya uygunluğunda insan",
+      "core_excerpt": "İnsan ahlakı kuran hükmüne doğasına uygun da olabilir, doğasına aykırı da olabilir. Aykırılık denilen şey, insanın bir alt sisteme düşmesi ve kâinatın ayetleri olan güzel ahlakın yargısına uğramasıdır. Doğaya uygunluğund",
+      "word_sha256": "ed6031885cbbfade904e7ffa61c4c2e86c8b46be1ea8b836619152d6eaf630d2",
+      "core_sha256": "9e7b45d21935429c806fc5e2f4e99741ab91638049608a4119da8e870155dd5d",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "uygunda",
+          "new": "uygun da"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "aykırıda",
+          "new": "aykırı da"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "ve"
+        },
+        {
+          "op": "delete",
+          "old": ",",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ":"
+        },
+        {
+          "op": "replace",
+          "old": ",",
+          "new": ";"
+        },
+        {
+          "op": "replace",
+          "old": "aşağıda",
+          "new": "aşağı"
+        },
+        {
+          "op": "replace",
+          "old": "hükümle",
+          "new": "hükmüyle"
+        },
+        {
+          "op": "replace",
+          "old": "‘ ’",
+          "new": "“"
+        },
+        {
+          "op": "replace",
+          "old": "’ ’",
+          "new": "” yasası"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0088",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0088",
+      "prior_targets": [
+        "C0125",
+        "C0126"
+      ],
+      "review_targets": [
+        "C0125",
+        "C0126"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9811,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Ölümün gerçekleşmesi sonucu bir hayvanın doğa, zihinsel, biyolojik boyuttan çıkıp fizik boyutunda kalması gibi ahlak varlığı olan insanın doğrusal düzenin ahlakından kopmasıyla 4.3.2.1. boyuttaki varlığı devam ettiğinden",
+      "core_excerpt": "Ölümün gerçekleşmesi sonucu bir hayvanın doğa, zihinsel ve biyolojik boyuttan çıkıp fizik boyutunda kalması gibi; ahlak varlığı olan insanın doğrusal düzenin ahlakından kopmasıyla 4.3.2.1 boyuttaki varlığı devam ettiğind",
+      "word_sha256": "059915185b2b9458033ec1e96f692a95f9831f0a2783c66e3ca1bffe9e1c28f2",
+      "core_sha256": "b96cb2ef2c50b7beddcf8be632b988763fdef51cfcf145c573b140c963267d9d",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ",",
+          "new": "ve"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "delete",
+          "old": ".",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyut",
+          "new": "dördüncü boyut"
+        },
+        {
+          "op": "replace",
+          "old": "4",
+          "new": "dört"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0089",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0089",
+      "prior_targets": [
+        "C0127"
+      ],
+      "review_targets": [
+        "C0127"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9841,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Kültürler, inanışlar gibi topluma ve kişiye hâkim ahlaki değerler bireyin var olma çabası nedeniyle varlığı tarafından tehdit veya sevinç olarak karşılanır.",
+      "core_excerpt": "Kültürler ve inanışlar gibi topluma ve kişiye hâkim ahlaki değerler, bireyin var olma çabası nedeniyle varlığı tarafından tehdit veya sevinç olarak karşılanır.",
+      "word_sha256": "f575cb0618a0a69f3e15437675ee3c44414dbeca5f5a7fe59ad15aad44a92ba0",
+      "core_sha256": "3cc972d82249c81cc3e7883b0fed2e9854ebffc0855ebadd191478dac7f5dc96",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ",",
+          "new": "ve"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0091",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0091",
+      "prior_targets": [
+        "C0130",
+        "C0131",
+        "C0132",
+        "C0133"
+      ],
+      "review_targets": [
+        "C0130",
+        "C0131",
+        "C0132",
+        "C0133"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8351,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Varlığını korumak, varlığına aykırı bir şeyi düzeltmek varlıkların genel prensibidir. Doğrusal düzene uygun bir ahlak gösteren insanlar, zihin varlığı olarak doğru bir arşive sahip olacaklardır. Herhangi bir konuda doğru",
+      "core_excerpt": "Herhangi bir konuda doğru arşive sahip insan, beşinci boyutuna zarar vermeyerek varlığını korumuş olacaktır. Bir insanın başka bir insan, hayvan, ağaç gibi herhangi bir boyutta yer alan bir varlığın ihtiyacını gidermesi,",
+      "word_sha256": "bbb26b172bd86abed3efbd342deac4346dbe108960fd8c7c27ca07f302ccee7e",
+      "core_sha256": "5d299339221b9e0e5b0ab8a3f6c23be404c572040575d058fa42fb746bbb88bc",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Varlığını korumak , varlığına aykırı bir şeyi düzeltmek varlıkların genel prensibidir . Doğrusal düzene uygun bir ahlak gösteren insanlar , zihin varlığı olarak doğru bir arşive sahip olacaklardır .",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "5",
+          "new": ", beşinci"
+        },
+        {
+          "op": "delete",
+          "old": "da",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "gidermesiyle aslından",
+          "new": "gidermesi , aslında"
+        },
+        {
+          "op": "delete",
+          "old": ";",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "2 . Boyutun",
+          "new": "İkinci boyutun"
+        },
+        {
+          "op": "replace",
+          "old": ",",
+          "new": "ve"
+        },
+        {
+          "op": "delete",
+          "old": "olarak",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": ")",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "boyutunda",
+          "new": "boyutun da"
+        },
+        {
+          "op": "replace",
+          "old": "düzelmek",
+          "new": "düzeltmek ,"
+        },
+        {
+          "op": "replace",
+          "old": "‘ ’",
+          "new": "“"
+        },
+        {
+          "op": "replace",
+          "old": "’ ’",
+          "new": "”"
+        },
+        {
+          "op": "replace",
+          "old": "Var",
+          "new": "var"
+        },
+        {
+          "op": "replace",
+          "old": "olmaya çalışmak ,",
+          "new": "olmak ;"
+        },
+        {
+          "op": "delete",
+          "old": "Varlık sistemleri bozulmadığından doğrusal sistemin 5 . Boyunda yer aldığı için özünü çemberleyen doğal bir duyguya sahip olacaktır . Tüm diğer boyutlardan kaynaklanan duyguların temelini doğal duygular almış olur .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0093",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0093",
+      "prior_targets": [
+        "C0136",
+        "C0137",
+        "C0138",
+        "C0139"
+      ],
+      "review_targets": [
+        "C0136",
+        "C0137",
+        "C0138",
+        "C0139"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7299,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Var olmayan bir şeyi var etme çabası. Var olan bir şeyi yok etmektir. Doğrusal düzende üst boyut olmadan alt boyut olamaz. Alt boyut olmadan da üst boyut olamaz. Sonsuz geri gidiş olamaması kısır döngü ise; üst boyutun v",
+      "core_excerpt": "Var olmayan bir şeyi var etme çabası, var olan bir şeyi yok etmektir. Doğrusal düzende üst boyut olmadan alt boyut olamaz, alt boyut olmadan da üst boyut olamaz. Sonsuz geri gidiş mümkün olmadığından boyutlardan münezzeh",
+      "word_sha256": "3309857d934a95bac91fbd65dab4f02ec361173cea18ad3343123f746b70b24c",
+      "core_sha256": "141ccceef0a1a2a32b4411036475f858ad9ba824c2c6de8e32578d59160705c9",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ". Var",
+          "new": ", var"
+        },
+        {
+          "op": "replace",
+          "old": ". Alt",
+          "new": ", alt"
+        },
+        {
+          "op": "delete",
+          "old": "olamaması kısır döngü ise ; üst boyutun varlığı ve alt boyuta olan ihtiyacı nedeniyle",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "olamayacağından",
+          "new": "olmadığından"
+        },
+        {
+          "op": "replace",
+          "old": "gerekecektir",
+          "new": "gerekir"
+        },
+        {
+          "op": "replace",
+          "old": "bir varlık temsilcisini",
+          "new": "temsilini"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "olduğu için ; kişi",
+          "new": "olduğundan"
+        },
+        {
+          "op": "replace",
+          "old": "çalışmış olacaktır",
+          "new": "çalışmasıdır"
+        },
+        {
+          "op": "replace",
+          "old": "ahlakını",
+          "new": "ahlakı"
+        },
+        {
+          "op": "replace",
+          "old": "duyguyu ( ahlaki tutarlılığı ; kanunu ) oluşturmalıdır",
+          "new": "duygu oluşturulmalıdır"
+        },
+        {
+          "op": "replace",
+          "old": "‘ ’",
+          "new": "“"
+        },
+        {
+          "op": "replace",
+          "old": "’ ’",
+          "new": "”"
+        },
+        {
+          "op": "replace",
+          "old": "sardığı ahlakı",
+          "new": "saran ahlak"
+        },
+        {
+          "op": "replace",
+          "old": "oluşturur",
+          "new": "oluşur"
+        },
+        {
+          "op": "delete",
+          "old": "söyleme",
+          "new": ""
+        },
+        {
+          "op": "delete",
+          "old": "etme",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "fiillerle",
+          "new": "eylemlerle"
+        },
+        {
+          "op": "replace",
+          "old": "korumak için yaptığı her eylem",
+          "new": "korumaya çalışan insan ,"
+        },
+        {
+          "op": "replace",
+          "old": "korumak için başvurduğu duyguyla hareketi oluşturur",
+          "new": "de kaybeder"
+        },
+        {
+          "op": "delete",
+          "old": "özünü koruma yolu olarak gördüğü",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "ile çemberlediğinden",
+          "new": ", özün çemberlediği"
+        },
+        {
+          "op": "replace",
+          "old": "gelişimini kaybederek oluşturduğu ahlakını çembere alarak ve artık",
+          "new": "gelişimi kaybettirerek ,"
+        },
+        {
+          "op": "replace",
+          "old": "kaynaklanan duygularının öz duygusunu oluşturmuş",
+          "new": "kopmuş bir duygu üretir . Davranışların temeli artık yapay duygular"
+        },
+        {
+          "op": "delete",
+          "old": "Tüm duygu yansıtmalarındaki duyguların temelini yapay evren tasavvurundan kaynaklanmış olacağından davranışlarının ( ahlakının ) temelini yapay duygular oluşturmuş olur .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0095",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0095",
+      "prior_targets": [
+        "C0140",
+        "C0141",
+        "C0142",
+        "C0143"
+      ],
+      "review_targets": [
+        "C0140",
+        "C0141",
+        "C0142",
+        "C0143"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6498,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Doğrusal düzenin 5. Boyuttun da yer alan insan duygunun kaynağı fayda ve zarar üzerine var olma sorunudur. Var olma sorunu insanda görülen mutluluk ve mutsuzluk olgusunun kaynağıdır. Doğal ve yapay duygu ile insan, doğru",
+      "core_excerpt": "Duygunun İşlevi İnsan duygusunun kaynağı fayda ve zarar üzerine var olma sorunudur. Mutluluk ve mutsuzluk bu temelin sonucudur. Duygu bir kanundur. Özümüzü korumaya yönelik tüm hareketlerin yönlendiricisidir. Duygu sayes",
+      "word_sha256": "316430f56511fdee1298a69f531c1cbf82f8421d00da54ac100173823fc4a4d1",
+      "core_sha256": "f1f9f0a3645cdbf96098bd51ad5d083ceba5528b07f8545dd0729f02d9de43b4",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "Doğrusal düzenin 5 . Boyuttun da yer alan insan duygunun",
+          "new": "Duygunun İşlevi İnsan duygusunun"
+        },
+        {
+          "op": "replace",
+          "old": "Var olma sorunu insanda görülen mutluluk",
+          "new": "Mutluluk"
+        },
+        {
+          "op": "replace",
+          "old": "olgusunun kaynağıdır . Doğal ve yapay duygu ile insan , doğrusal ve dairesel düzene uyum için gerekli olan çevre faktörünü oluşturana dek süren zamandaki harekettin kanunudur",
+          "new": "bu temelin sonucudur"
+        },
+        {
+          "op": "replace",
+          "old": "=",
+          "new": "bir"
+        },
+        {
+          "op": "replace",
+          "old": "doğal ve yapay olarak",
+          "new": "tüm"
+        },
+        {
+          "op": "replace",
+          "old": "yönlendirici kanunudur",
+          "new": "yönlendiricisidir"
+        },
+        {
+          "op": "replace",
+          "old": "bir hareketin oluşması sağlanır",
+          "new": "hareket oluşur"
+        },
+        {
+          "op": "replace",
+          "old": "duygunun işlevi sayesinde varlığın",
+          "new": "duygu belirleyicidir . Varlığın"
+        },
+        {
+          "op": "replace",
+          "old": "belirlenir",
+          "new": "duyguyla şekillenir"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0123",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0123",
+      "prior_targets": [
+        "C0165"
+      ],
+      "review_targets": [
+        "C0165"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.855,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "sahiplikten_yatkınlığa_geçiş"
+      ],
+      "word_excerpt": "Erkekler daha mantıklıyken kadınlar daha duygusal zekâya sahiptir.",
+      "core_excerpt": "Erkekler daha mantıksal, kadınlar daha duygusal zekâya yatkındır.",
+      "word_sha256": "680bfc2d6157221fc5a2035c71fb115eb6fc4dea9a870d3f69eeb89df8aa6a9f",
+      "core_sha256": "4b12150a3b4ca4100aa43d598f0bcd99408b6013f1a2ce6be6e43b72048a74f0",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "mantıklıyken",
+          "new": "mantıksal ,"
+        },
+        {
+          "op": "replace",
+          "old": "sahiptir",
+          "new": "yatkındır"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:word_to_core:P0129",
+      "word": "W05",
+      "direction": "word_to_core",
+      "source_id": "P0129",
+      "prior_targets": [
+        "C0172"
+      ],
+      "review_targets": [
+        "C0172"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7037,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsanlık, doğru ve doğal olan duyguya kavuşmasıyla varlığını evrelerde koruduğu gibi tüm boyutlarda varlık alanını genişleterek varlıksal isteğine kavuşabilir.",
+      "core_excerpt": "İnsanlık, doğru ve doğal duyguya ulaştığında tüm boyutlarda varlık alanını genişleterek varoluş amacına ulaşır.",
+      "word_sha256": "7f0448a78125692ca8f0e557377d3baa6c4979168e90e90d28998330a4ec2d95",
+      "core_sha256": "9862a7fbc7e47ac619bface6d3b90a50ab8fdfe5cc7421eba5b82d0b0158b1ce",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "olan",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "kavuşmasıyla varlığını evrelerde koruduğu gibi",
+          "new": "ulaştığında"
+        },
+        {
+          "op": "replace",
+          "old": "varlıksal isteğine kavuşabilir",
+          "new": "varoluş amacına ulaşır"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0009",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0009",
+      "prior_targets": [
+        "P0005"
+      ],
+      "review_targets": [
+        "P0005"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9979,
+      "decision": "editorial_notation_only",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Sözcükler ve aynı sayısal değerler korunuyor; yalnız harf büyüklüğü, ayraç/noktalama veya sayı yazımı farklı.",
+      "scope_flags": [],
+      "word_excerpt": "Ruh ve duygular bir canlının var olma ve varlığını devam ettirme kaygısının temelini oluşturur. Gözlemlenebilen tüm varlıklarda ve varlık kombinasyonlarında genel geçer kanunların varlığı hayatın var olma çabası olarak t",
+      "core_excerpt": "Ruh ve duygular bir canlının var olma ve varlığını devam ettirme kaygısının temelini oluşturur. Gözlemlenebilen tüm varlıklarda ve varlık kombinasyonlarında genel geçer kanunların varlığı, hayatın var olma çabası olarak ",
+      "word_sha256": "abdd8a7f379808467d10147cd493d89c221ab2891eb3f5a3845e08f4e6d714af",
+      "core_sha256": "bbe6d7f95c0c17b01fbeaae7a6837420e6af7c5e4001cb0e5c1169474a5c3a4b",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0010",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0010",
+      "prior_targets": [
+        "P0006"
+      ],
+      "review_targets": [
+        "P0006"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.705,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Her varlığın görünürlüğünü sağlayan fiziki boyutu, canlıların biyolojik boyutu, beyinli varlıkların duyu ve bellekten oluşan zihinsel boyut veya fıtrat özelikleri, Fiziki, biyolojik ve zihinsel varlıkların kombinasyonunu",
+      "core_excerpt": "Her varlığın görünürlüğünü sağlayan fiziki boyutu, canlıların biyolojik boyutu, beyinli varlıkların duyu ve bellekten oluşan zihinsel boyutu veya fıtrat özellikleri, fiziki, biyolojik ve zihinsel varlıkların kombinasyonu",
+      "word_sha256": "f2b2a1f7729299d16c5deb96c9b975d395462a8192789ec02641297b1597dea6",
+      "core_sha256": "dc9a83ca7128d6dc833d4b1b36adf51c3cf3bf7ee28666af406517c9acabcb5d",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "boyut",
+          "new": "boyutu"
+        },
+        {
+          "op": "replace",
+          "old": "özelikleri",
+          "new": "özellikleri"
+        },
+        {
+          "op": "replace",
+          "old": "Fiziki",
+          "new": "fiziki"
+        },
+        {
+          "op": "delete",
+          "old": "Ahlak üstü bir boyut olan hüküm etkinin daha olması gerekir ki ölümle beraber yok olma veya var olma ya da kişisel ahlakın çıkarımı sonucu var saydığı hüküm duygusunun neden kaynaklandığının açıklaması yapılabilsin . Her bilgi bir üst bilgiden oluşur , kuralı gereğidir . Üstün tahakkümü altındadır tüm varlıklar .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0015",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0015",
+      "prior_targets": [
+        "P0008"
+      ],
+      "review_targets": [
+        "P0008"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9971,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygu kaynağının ne olduğunun açıklamaya çalışılmasının oluşturulduğu bu bakış açısıyla geçmişten beri gelen duygunun ne olduğunun varlıksal nedeni üzerinde durulacaktır.",
+      "core_excerpt": "Duygu kaynağının ne olduğunun açıklanmaya çalışılmasının oluşturulduğu bu bakış açısıyla geçmişten beri gelen duygunun ne olduğunun varlıksal nedeni üzerinde durulacaktır.",
+      "word_sha256": "84495307e24880f79e288ea427fda3f14d102f8bd84197a0e052044a35d2ad64",
+      "core_sha256": "630ada270a86e4594bd1550fdd700b9761609b90d0f8b7bdc1910ceccabcfdd1",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "açıklamaya",
+          "new": "açıklanmaya"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0018",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0018",
+      "prior_targets": [
+        "P0013"
+      ],
+      "review_targets": [
+        "P0013"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.993,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Bu çalışmada duygunun oluşumu ve kaynağının ne olduğuna dair kâinattaki düzene bakılarak sistemin çözümlemesine giden yolun tanımı yapılacaktır.",
+      "core_excerpt": "Bu çalışmada duygunun oluşumu ve kaynağının ne olduğuna dair kâinattaki düzene bakılarak sistemin çözülmesine giden yolun tanımı yapılacaktır.",
+      "word_sha256": "6ead1c47ce3b7988c0d8901c8f119d8dffb6d37ad93e92055fd63e632bb5cf1e",
+      "core_sha256": "9db02e880828b6d0bae07e008f23151b848afbcf3e7b2b4e2fd23dcfd04afb6f",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "çözümlemesine",
+          "new": "çözülmesine"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0022",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0022",
+      "prior_targets": [
+        "P0015"
+      ],
+      "review_targets": [
+        "P0015"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5612,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygu, insanın var olması ile var olduğundan varlık tanımı; duyguların sebeplerinin açıklaması bulunabilir. İnsan varlığı ve varlıkların açıklaması yapılmadan birçok konu felsefi konu olarak kalmaya devam eder. Duygu yal",
+      "core_excerpt": "Duygu yalnızca nörolojik bir durum olmayıp fiziksel, biyolojik, zihinsel doğa sistemi ve varlıksal (ahlaksal) olarak insan tanımı ve içinde bulunduğu düzenin konumu bilinmesiyle açıklanmaya çalışılacaktır.",
+      "word_sha256": "a6f5812081c5853c85251f6ba5a18ef63e2e0ee1ac96b9c7efef8c39ab1302a1",
+      "core_sha256": "27cf0f97f6b511a7c85c357d799c26b5580080c1c02c77cc6264a1e5bdd3e30f",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Duygu , insanın var olması ile var olduğundan varlık tanımı ; duyguların sebeplerinin açıklaması bulunabilir . İnsan varlığı ve varlıkların açıklaması yapılmadan birçok konu felsefi konu olarak kalmaya devam eder .",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "açıklamaya",
+          "new": "açıklanmaya"
+        },
+        {
+          "op": "delete",
+          "old": "Düzen içinde olan kâinatta düzensizlik ve rastlantıdan bahsedilemez . Akıl en iyi veri tabanımız olacaktır .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0031",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0031",
+      "prior_targets": [
+        "P0030"
+      ],
+      "review_targets": [
+        "P0030"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9958,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "özne_öz_terim_değişimi"
+      ],
+      "word_excerpt": "Duygunun var olması için özne ve nesnenin var olması gerekir. Özneye etki eden ve öznede iz bırakan her şey görüntüsel (fiziksel), biyolojik (yapısal), zihinsel (kişisel), çevresel (doğal) ve duygusal (kültürel) bir tepk",
+      "core_excerpt": "Duygunun var olması için özne ve nesnenin var olması gerekir. Özneye etki eden ve özde iz bırakan her şey görüntüsel (fiziksel), biyolojik (yapısal), zihinsel (kişisel), çevresel (doğal) ve duygusal (kültürel) bir tepkiy",
+      "word_sha256": "1509e159d950ab123634618b7dacd203c6b728e373a4081bdf3cbb9a99eff504",
+      "core_sha256": "9ac31e3deef65ec91acb9671b988a5cba9021db4d35e706a932cde86ac97879f",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "öznede",
+          "new": "özde"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0040",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0040",
+      "prior_targets": [
+        "P0033"
+      ],
+      "review_targets": [
+        "P0033"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.97,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsan fiziksel, biyolojik, zihinsel beden ve çevresel etki sonucu verdiği tepkilerle şekillenen ahlakı; doğal düzende tepkilerin doğru veya yanlış olması karşısında maruz kalacağı var olma sorunu ve varlık sahası genişle",
+      "core_excerpt": "İnsan fiziksel, biyolojik, zihinsel beden ve çevresel etki sonucu verdiği tepkilerle şekillenen ahlakı; doğal düzende tepkilerin doğru veya yanlış olması karşısında maruz kalacağı var olma sorunu ve varlık sahası genişle",
+      "word_sha256": "20762b7834eb615c46d8f0f93267d19f7365351cce128d05e33c90d9a642d83f",
+      "core_sha256": "dc28830019e91209e43f91900c4b3df54b838f553bcf6b23c70fe221c3e90352",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "korunmak",
+          "new": "korumak"
+        },
+        {
+          "op": "replace",
+          "old": "arzusu duygulardır , denilebilir",
+          "new": "arzusudur duygular"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0041",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0041",
+      "prior_targets": [
+        "P0034"
+      ],
+      "review_targets": [
+        "P0034"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9966,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Her ne kadar doğada açıklanmaya kavuşmamış bilinemeyenler varsa da akıl ve mantık veya gözlem ve deneye konu sihir ve büyü düzeni gözlemlenmemiştir.",
+      "core_excerpt": "Her ne kadar doğada açıklanmaya kavuşmamış bilinmeyenler varsa da akıl ve mantık veya gözlem ve deneye konu sihir ve büyü düzeni gözlemlenmemiştir.",
+      "word_sha256": "9a7011ff493e7014e0b4f0c3ca86ae9f7b68c761fc728923779a5216c50cf506",
+      "core_sha256": "92c8dca0047d237b14353430d78f440197827055e31378b016e67745d670cda4",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "bilinemeyenler",
+          "new": "bilinmeyenler"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0057",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0057",
+      "prior_targets": [
+        "P0049"
+      ],
+      "review_targets": [
+        "P0049"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.997,
+      "decision": "editorial_notation_only",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Sözcükler ve aynı sayısal değerler korunuyor; yalnız harf büyüklüğü, ayraç/noktalama veya sayı yazımı farklı.",
+      "scope_flags": [],
+      "word_excerpt": "Hücrelerden oluşan ve hücrelerden meydana gelen canlıların varlığı ile var olan bedeni; biyolojik bir varlık ve biyolojik varlıkların varlığı ile vardır. Tek hücreli ve çok hücreli canlılar arasında yer aldığı için insan",
+      "core_excerpt": "Hücrelerden oluşan ve hücrelerden meydana gelen canlıların varlığı ile var olan bedeni, biyolojik bir varlık ve biyolojik varlıkların varlığı ile vardır. Tek hücreli ve çok hücreli canlılar arasında yer aldığı için insan",
+      "word_sha256": "979b029a87de4268d21ce5dbf33b17b6db98e68e5b035a2b1a19c5661814d083",
+      "core_sha256": "f88f56a38140890561a453fa5ed67c7fd390221feecd204b0d6558c4fbd4651a",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ";",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0058",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0058",
+      "prior_targets": [
+        "P0051"
+      ],
+      "review_targets": [
+        "P0051"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9874,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "yeni_yerli_terim_kayması"
+      ],
+      "word_excerpt": "Fizik ve biyolojik sistemden oluşan bedeni bir bütün olarak dış dünyayı algılamaktadır. Hafızası ile dış dünyayla iletişim kurarak özünün veri toplama bankası; 3 boyutlu evrende varlık göstermesini sağlayan yeni bir boyu",
+      "core_excerpt": "Fizik ve biyolojik sistemden oluşan bedeni bir bütün olarak dış dünyayı algılamaktadır. Hafızası ile dış dünyayla iletişim kurarak özünün veri toplama bankası, üç boyutlu evrende varlık göstermesini sağlayan yeni bir boy",
+      "word_sha256": "810fa71c71796b56e1856dd3fc39d89895ce6743b6f92d68fbe40fd7c66c39ca",
+      "core_sha256": "61a4a4e91009d7cdfd6ced1eb76c12ac33eb75ea656630a9220fa58730a60284",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "; 3",
+          "new": ", üç"
+        },
+        {
+          "op": "replace",
+          "old": "taşınmış",
+          "new": "taşımış"
+        },
+        {
+          "op": "replace",
+          "old": "hayvanlarında",
+          "new": "hayvanların da"
+        },
+        {
+          "op": "replace",
+          "old": "3",
+          "new": "Üç"
+        },
+        {
+          "op": "replace",
+          "old": "yeni",
+          "new": "yerli"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0073",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0073",
+      "prior_targets": [
+        "P0060"
+      ],
+      "review_targets": [
+        "P0060"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9942,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Yapılan araştırmalarda tüm insanlarda ortak olarak görülen mutluluk, mutsuzluk, şaşkınlık, korku, iğrenme ve öfke gibi duygulara evrensel duygular denir. Evrensel duygular varlık olarak özümüzün boyutlar karşısında hisse",
+      "core_excerpt": "Yapılan araştırmalarda tüm insanlarda ortak olarak görülen mutluluk, mutsuzluk, şaşkınlık, korku, iğrenme ve öfke gibi duygulara evrensel duygular denir. Evrensel duygular, varlık olarak özümüzün boyutlar karşısında hiss",
+      "word_sha256": "e79aaf1ec96b556fbaf0a65055d6324254830ec8578c6b9c77737b444d90e8eb",
+      "core_sha256": "4b0115235088270e6dd0c45a78203989b2a62e3d2054a64cf62f19303781aa2c",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "haller",
+          "new": "hâller"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0087",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0087",
+      "prior_targets": [
+        "P0064"
+      ],
+      "review_targets": [
+        "P0064"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9898,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Kâinattaki tüm varlıklar aynı yâda benzer kurallarla oluşmuştur. Ehadiyet sırrı gereği tüm varlıklar biricik denilebilir. Vahdetteki ehadiyetle ilk nasıl oluşmuşsa son da öyle oluşturulmuştur. Sonucu gereği her insanın y",
+      "core_excerpt": "Kâinattaki tüm varlıklar aynı ya da benzer kurallarla oluşmuştur. Ehadiyet sırrı gereği tüm varlıklar biricik denilebilir. Vahdetteki ehadiyetle ilk nasıl oluşmuşsa son da öyle oluşturulmuştur. Sonucu gereği her insanın ",
+      "word_sha256": "47be283d642d1ffe95e94450f0b2c6471c4e5e5a00ff1fd86f88864b0485d506",
+      "core_sha256": "228afd0a406e573866501711756960a40930b01db307da4951cfaa9a5e3148ae",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "yâda",
+          "new": "ya da"
+        },
+        {
+          "op": "replace",
+          "old": "yâda",
+          "new": "ya da"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0088",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0088",
+      "prior_targets": [
+        "P0065"
+      ],
+      "review_targets": [
+        "P0065"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9929,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Özümüzü koruyan doğal duyguların verisi ile dünya yaşantısından öğrenilenler kültürler ve inanışlarla bireyin zekâsına ve dolayısıyla akıl gelen bilgileri işleyerek duyguya aktarır. Akıldan gelen aktarımlar sonucu duygul",
+      "core_excerpt": "Özümüzü koruyan doğal duyguların verisi ile dünya yaşantısından öğrenilen kültürler ve inanışlarla bireyin zekâsına ve dolayısıyla akla gelen bilgileri işleyerek duyguya aktarır. Akıldan gelen aktarımlar sonucu duygular ",
+      "word_sha256": "4291d31a7567417ce254d6ef47622b0e13e0d572e6c04a9fd89be8516fd079aa",
+      "core_sha256": "b63ecf6ae7a4d92d1cd33565fa58160c43ff3f7d61f9ff9d45b8ff63ed79782c",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "öğrenilenler",
+          "new": "öğrenilen"
+        },
+        {
+          "op": "replace",
+          "old": "akıl",
+          "new": "akla"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0089",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0089",
+      "prior_targets": [
+        "P0066"
+      ],
+      "review_targets": [
+        "P0066"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7149,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Öz duygu ve akıl katmanıyla; ruh zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinenden çıkarı",
+      "core_excerpt": "Öz, duygu ve akıl katmanıyla; ruh, zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinenden çıka",
+      "word_sha256": "d9cb78aed058057bb903e85bc539ad7d07cca9464e18cce7a92e953b5608fc32",
+      "core_sha256": "06b341170dc220b6a2451248bcd44dcc8988c036c220159a7015c1a004608a57",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "türetir",
+          "new": "üretir"
+        },
+        {
+          "op": "delete",
+          "old": "İlimden ilim üretebilen insan içgüdülerini akılla yönlenebilen duygularıyla baskılar . İnsanın oluşum sırası Öz duygunun merkezi , akıl ahlakın , zekâ hareketin , biyolojik yapısı fiziğinin merkezidir .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0090",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0090",
+      "prior_targets": [
+        "P0066"
+      ],
+      "review_targets": [
+        "P0066"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5868,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "eylem_ve_nedensellik_değişimi"
+      ],
+      "word_excerpt": "Öz duygu ve akıl katmanıyla; ruh zihin, biyolojik ve fiziki yapımız olarak varlık gösteririz. Akılla duygular yönlendirilebilir. Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer. Zekâ bilinenden çıkarı",
+      "core_excerpt": "İlimden ilim üretebilen insan, içgüdülerini akılla yönlendirebilen duygularıyla başkalaşır. İnsanın oluşum sırası; öz duygunun merkezi, akıl ahlakın, zekâ hareketin, biyolojik yapı fiziğin merkezidir.",
+      "word_sha256": "d9cb78aed058057bb903e85bc539ad7d07cca9464e18cce7a92e953b5608fc32",
+      "core_sha256": "422198a12412b352b9be6c157d252e92723939a0db52c28d0d156ab93005a02d",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Öz duygu ve akıl katmanıyla ; ruh zihin , biyolojik ve fiziki yapımız olarak varlık gösteririz . Akılla duygular yönlendirilebilir . Hayvanlarda olmadığı için zekâlarına göre içgüdüleri harekete geçer . Zekâ bilinenden çıkarım yaparken akıl bilineni türetir .",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "yönlenebilen",
+          "new": "yönlendirebilen"
+        },
+        {
+          "op": "replace",
+          "old": "baskılar",
+          "new": "başkalaşır"
+        },
+        {
+          "op": "replace",
+          "old": "Öz",
+          "new": "; öz"
+        },
+        {
+          "op": "replace",
+          "old": "yapısı fiziğinin",
+          "new": "yapı fiziğin"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0091",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0091",
+      "prior_targets": [
+        "P0067"
+      ],
+      "review_targets": [
+        "P0067"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9928,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsan kendi varlığın neticesini ve çizilen kaderin sonunu bilir. Satranç oyununda bırakılan taşın konumu gibi bulunduğu yer ve gidebileceği kareler bellidir. Oyun kuralı gereği kurallara göre hareket edebilir.",
+      "core_excerpt": "İnsan kendi varlığının neticesini ve çizilen kaderin sonunu bilir. Satranç oyununda bırakılan taşın konumu gibi bulunduğu yer ve gidebileceği kareler bellidir. Oyun kural gereği kurallara göre hareket edebilir.",
+      "word_sha256": "73121db8f9cbea79a3f830ac9773ec7c92116b2ab8dd02ae92e5f6e94a2e7af9",
+      "core_sha256": "097ff93ae36f898eff17f1f57751127595965e6cdb0395d5d5000b9a5b8196ab",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "varlığın",
+          "new": "varlığının"
+        },
+        {
+          "op": "replace",
+          "old": "kuralı",
+          "new": "kural"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0097",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0097",
+      "prior_targets": [
+        "P0072"
+      ],
+      "review_targets": [
+        "P0072"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.929,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "4. boyutun üst bilgisi güzel ahlak sahibi insandır. Burada tanımlanan insan insanı kamildir. 4. Boyut veya alt boyutlara kadar düşmüş insanlar kastedilmemektedir.",
+      "core_excerpt": "Dördüncü boyutun üst bilgisi güzel ahlak sahibi insandır. Burada tanımlanan insan, insanı kâmildir. Dördüncü boyuta veya alt boyutlara kadar düşmüş insanlar kastedilmemektedir.",
+      "word_sha256": "6d4f02bdc93a7b729352fa34ffe9c76b1124cd5f026a80115f0f45a3133322a5",
+      "core_sha256": "6e3a3de62656f4bfe7a76c8416a9265e9b23dfbd29e1845f1d405128c4a2dee1",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "4 .",
+          "new": "Dördüncü"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "kamildir",
+          "new": "kâmildir"
+        },
+        {
+          "op": "replace",
+          "old": "4 . Boyut",
+          "new": "Dördüncü boyuta"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0098",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0098",
+      "prior_targets": [
+        "P0073"
+      ],
+      "review_targets": [
+        "P0073"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9533,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Helyum ve hidrojen birleşimi sonucu 3. Bir atomun oluşması veya DNA VE RNA’nın protein üzerinde yer alması veya proton nötron ve elektronu saran kanun 2. Atom gibi insanda öz duygu ve akılla ahlak üzerinde yeşerir. Ahlak",
+      "core_excerpt": "Helyum ve hidrojen birleşimi sonucu üçüncü bir atomun oluşması veya DNA ve RNA’nın protein üzerinde yer alması veya proton, nötron ve elektronu saran kanun gibi insanda öz, duygu ve akılla ahlak üzerinde yeşerir. Ahlak i",
+      "word_sha256": "6af69b11d86c47b536ae4eabb67c115817a37152e23ed5a55b26617fea7dee02",
+      "core_sha256": "ab2b3519aad049eecb07e2666f9ca72c36c1e94187eee602fac00e62baba76c6",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "3 . Bir",
+          "new": "üçüncü bir"
+        },
+        {
+          "op": "replace",
+          "old": "VE",
+          "new": "ve"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "delete",
+          "old": "2 . Atom",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "2 . Varlık",
+          "new": "iki varlık"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0107",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0107",
+      "prior_targets": [
+        "P0075"
+      ],
+      "review_targets": [
+        "P0075"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9525,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Dünyaya gönderilen insan duygusal bir varlık olarak 6. Boyutun etkisi altındadır. İnsan ahiret için yaratılmıştır. Öz duygu ve aklının yeşereceği yer dindir ve en güzel ahlak Hz. Muhammed (sav) dir. Dolayısıyla son din İ",
+      "core_excerpt": "Dünyaya gönderilen insan, duygusal bir varlık olarak altıncı boyutun etkisi altındadır. İnsan ahiret için yaratılmıştır. Öz, duygu ve aklın yeşereceği yer dindir ve en güzel ahlak Hz. Muhammed’dir. Dolayısıyla son din İs",
+      "word_sha256": "02e5e71cb030fff499d6dbde85d7c6c302dcb6e31ec38e56cf89649b9e29ca85",
+      "core_sha256": "6e4921aea210f037f0fb52fb2609228835a0eb353419897119145a57dbf25957",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "6 . Boyutun",
+          "new": "altıncı boyutun"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "aklının",
+          "new": "aklın"
+        },
+        {
+          "op": "replace",
+          "old": "( sav )",
+          "new": "’"
+        },
+        {
+          "op": "delete",
+          "old": "Dolayısıyla",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0109",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0109",
+      "prior_targets": [
+        "P0078"
+      ],
+      "review_targets": [
+        "P0078"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9888,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsanın tüm varlığıyla yapıp ettiklerinin, üst kanuna uygun olup olmaması sonucu varlığının fiziki, biyolojik, zihinsel, doğal ve varlıksal benliğinin (özü ve özünü saran tüm boyutların) karşılaşacağı durumunun varlığına",
+      "core_excerpt": "İnsanın tüm varlığıyla yapıp ettiklerinin üst kanuna uygun olup olmaması sonucu varlığının fiziki, biyolojik, zihinsel, doğal ve varlıksal benliğinin; özü ve özünü saran tüm boyutların karşılaşacağı durumun varlığına ver",
+      "word_sha256": "b2fa488aae3afae64dad24ce9edafe810f32e67d1480ed87a4e1ddb8ad7b74fd",
+      "core_sha256": "18415da062a712a15c07cd3d2c1751f7a95963c7128c4158fdd687b7039b6e9e",
+      "edits": [
+        {
+          "op": "delete",
+          "old": ",",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "(",
+          "new": ";"
+        },
+        {
+          "op": "delete",
+          "old": ")",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "durumunun",
+          "new": "durumun"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0110",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0110",
+      "prior_targets": [
+        "P0079"
+      ],
+      "review_targets": [
+        "P0079"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8623,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Evrensel yasaları sezgisel olarak anladığı için (tanımlayamazsa bile) doğrusal düzenin ahlak (boyutsal gerçekliği) boyutunda yer aldığından 5. Boyut doğrusalının varlık şartı gereği 6. Boyut tarafından sarmalanması gerek",
+      "core_excerpt": "Evrensel yasaları sezgisel olarak anladığı için, tanımlayamasa bile, doğrusal düzenin ahlak boyutunda yer aldığından beşinci boyut doğrusallığının varlık şartı gereği altıncı boyut tarafından sarmalanması gerekecektir. K",
+      "word_sha256": "ff05f52a48a1d6c44ba3cfacf7b60f7e13397f18779958f52bdbf960b46c7150",
+      "core_sha256": "c1639a9a04b55d5261b2e71cb1e64b7f8bd4daccaf11428d703d74590aa9d322",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "( tanımlayamazsa",
+          "new": ", tanımlayamasa"
+        },
+        {
+          "op": "replace",
+          "old": ")",
+          "new": ","
+        },
+        {
+          "op": "delete",
+          "old": "( boyutsal gerçekliği )",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyut doğrusalının",
+          "new": "beşinci boyut doğrusallığının"
+        },
+        {
+          "op": "replace",
+          "old": "6 . Boyut",
+          "new": "altıncı boyut"
+        },
+        {
+          "op": "delete",
+          "old": "(",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": ",",
+          "new": ";"
+        },
+        {
+          "op": "delete",
+          "old": ")",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": "da"
+        },
+        {
+          "op": "delete",
+          "old": "Ahlaki varlığı kurallar ve kanunlarla doğal düzene uygun olarak çevrelenmelidir .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0112",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0112",
+      "prior_targets": [
+        "P0080"
+      ],
+      "review_targets": [
+        "P0080"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6941,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": ". Tüm zihin sahibi canlılar doğal yaşamdaki konumları gereği fıtratlarıyla hareket eder. Mesela bir köpek birçok davranışı yaratılış gereği insanlara yakın olduğundan ahlakı diyebileceğimiz fıtratları gereği duygusal dav",
+      "core_excerpt": "Tüm zihin sahibi canlılar doğal yaşamdaki konumları gereği fıtratlarıyla hareket eder. Mesela bir köpek birçok davranışı yaratılışı gereği insanlara yakın olduğundan ahlaki diyebileceğimiz fıtratları gereği duygusal davr",
+      "word_sha256": "1e960ded4c8514b51ef1d2f8c99067977970a3aba29263fb842b201672a8a20f",
+      "core_sha256": "be4ff8eaa8c0d45e2fa2ebdfb60414ae0462d9b5ecf18c93d2d9f2bb71773617",
+      "edits": [
+        {
+          "op": "delete",
+          "old": ".",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "yaratılış",
+          "new": "yaratılışı"
+        },
+        {
+          "op": "replace",
+          "old": "ahlakı",
+          "new": "ahlaki"
+        },
+        {
+          "op": "replace",
+          "old": "duygular",
+          "new": "duygu"
+        },
+        {
+          "op": "replace",
+          "old": "ancak ve",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "olarak tanımlanabilir",
+          "new": "davranış denilebilir"
+        },
+        {
+          "op": "delete",
+          "old": "Tüm canlıların varlığını devam ettirme fıtratları gereğidir . Bir köpek kendine en iyi bakacak ve koruyacak kişiyi seçmiştir . Tüm canlılar bu dünyada nesnel olarak varlığını koruma ve devam ettirme arzusu üzerinedir .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0113",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0113",
+      "prior_targets": [
+        "P0080"
+      ],
+      "review_targets": [
+        "P0080"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.578,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": ". Tüm zihin sahibi canlılar doğal yaşamdaki konumları gereği fıtratlarıyla hareket eder. Mesela bir köpek birçok davranışı yaratılış gereği insanlara yakın olduğundan ahlakı diyebileceğimiz fıtratları gereği duygusal dav",
+      "core_excerpt": "Tüm canlıların varlığını devam ettirme fıtratları gereğidir. Bir köpek, kendine en iyi bakacak ve koruyacak kişiyi seçmiştir. Tüm canlılar bu dünyada nesnel olarak varlığını koruma ve devam ettirme arzusu üzerinedir.",
+      "word_sha256": "1e960ded4c8514b51ef1d2f8c99067977970a3aba29263fb842b201672a8a20f",
+      "core_sha256": "82e7a6a18d98cd8899d13ab0096308c2388a6ad595cca29241af39c0fa829437",
+      "edits": [
+        {
+          "op": "delete",
+          "old": ". Tüm zihin sahibi canlılar doğal yaşamdaki konumları gereği fıtratlarıyla hareket eder . Mesela bir köpek birçok davranışı yaratılış gereği insanlara yakın olduğundan ahlakı diyebileceğimiz fıtratları gereği duygusal davranışlar sergilese de bunlara duygular değil ancak ve ancak fıtratsal olarak tanımlanabilir .",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0114",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0114",
+      "prior_targets": [
+        "P0081"
+      ],
+      "review_targets": [
+        "P0081"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6256,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygular zamanlı evrenimizde özgür irade sahibi bir varlığın özünü koruma yolu olarak tanımlanabilse de doğal olarak bu ahlaki davranış zamansız bir yaşamda gerekli olan ayırımı insana kazandırılması için zamanlı evrenim",
+      "core_excerpt": "Duygular zamanlı evrenimizde özgür irade sahibi bir varlığın özünü koruma yolu olarak tanımlanabilse de doğal olarak bu ahlaki davranış, zamansız bir yaşamda gerekli olan ayrımı insana kazandırmak için zamanlı evrenimizd",
+      "word_sha256": "6f7b59626f567cd0d76088203b42e31d9b9d9f45bfec12a6b433a72f446909be",
+      "core_sha256": "e3546c41a0c8c2908dc3819edc5ddfb56b5b6672478cfadf3b196f91bc31cca9",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "ayırımı",
+          "new": "ayrımı"
+        },
+        {
+          "op": "replace",
+          "old": "kazandırılması",
+          "new": "kazandırmak"
+        },
+        {
+          "op": "delete",
+          "old": "Toprağı kapsayan bitkiler yani biyoloji onu kapsayan hayvanlar yani beyin gibi onu da ve her üçünü de kapsayan ruh ve doğa yasaları olduğu gibi bunların varlığı ve devamlılığı ahlak ile olur . Güzel ahlakın veya imanın bitimi kâinatın yok oluşudur . Kainatın ayetleri ancak ve ancak ahlaktır .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0115",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0115",
+      "prior_targets": [
+        "P0081"
+      ],
+      "review_targets": [
+        "P0081"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6889,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Duygular zamanlı evrenimizde özgür irade sahibi bir varlığın özünü koruma yolu olarak tanımlanabilse de doğal olarak bu ahlaki davranış zamansız bir yaşamda gerekli olan ayırımı insana kazandırılması için zamanlı evrenim",
+      "core_excerpt": "Toprağı kapsayan bitkiler, yani biyoloji; onu kapsayan hayvanlar, yani beyin gibi; onu da ve her üçünü de kapsayan ruh ve doğa yasaları olduğu gibi bunların varlığı ve devamlılığı ahlak ile olur. Güzel ahlakın veya imanı",
+      "word_sha256": "6f7b59626f567cd0d76088203b42e31d9b9d9f45bfec12a6b433a72f446909be",
+      "core_sha256": "53ca7671736af3016ceb67022a6a3a8320ebaf0603828c02646df7830c9a255c",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Duygular zamanlı evrenimizde özgür irade sahibi bir varlığın özünü koruma yolu olarak tanımlanabilse de doğal olarak bu ahlaki davranış zamansız bir yaşamda gerekli olan ayırımı insana kazandırılması için zamanlı evrenimizde insana verilmiş bir kuraldır .",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "replace",
+          "old": "Kainatın",
+          "new": "Kâinatın"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0116",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0116",
+      "prior_targets": [
+        "P0082"
+      ],
+      "review_targets": [
+        "P0082"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6515,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Ahlakında hükümden çıkması ve insanın ahlak varlığı olması gibi özümüz hüküm veren duygularımız bunun kanunu ve ahlakımız açığa çıkan şeydir. İnsana özgü akıl bizim ölçüm cihazımız temiz olarak çalışırsa ve bilgilenirse ",
+      "core_excerpt": "Ahlakında hükmünden çıkması ve insanın ahlak varlığı olması gibi özümüz, hüküm veren duygularımız; bunun kanunu ve ahlakımız açığa çıkan şeydir. İnsana özgü akıl bizim ölçüm cihazımız temiz olarak çalışırsa ve bilgilenir",
+      "word_sha256": "da655229ae6a565d204637f95f5fe4802da153ba75cc9e104e9e26eb8f85e879",
+      "core_sha256": "4290c552300765ceb5476f40efff724056a71033cef5111acffa666ac21a7038",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "hükümden",
+          "new": "hükmünden"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "delete",
+          "old": "Dünya hayatını saran ahiret hayatı gibi bizim 5 . Boyutumuz olan ahlakımızı da hüküm saracak ve hükme bağlanacaktır . Alemlerin sistemi budur . İlah ruhundan üfler ruhlar oluşur . Ademden hava ve ikisinden insanlık gibi tüm var olan canlı ve cansızlar böylece ortaya çıkar .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0117",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0117",
+      "prior_targets": [
+        "P0082"
+      ],
+      "review_targets": [
+        "P0082"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6559,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Ahlakında hükümden çıkması ve insanın ahlak varlığı olması gibi özümüz hüküm veren duygularımız bunun kanunu ve ahlakımız açığa çıkan şeydir. İnsana özgü akıl bizim ölçüm cihazımız temiz olarak çalışırsa ve bilgilenirse ",
+      "core_excerpt": "Dünya hayatını saran ahiret hayatı gibi bizim beşinci boyutumuzu olan ahlakımız da hüküm saracak ve hükme bağlanacaktır. Âlemlerin sistemi budur. İlah ruhundan üfler, ruhlar oluşur. Âdem’den Havva ve ikisinden insanlık g",
+      "word_sha256": "da655229ae6a565d204637f95f5fe4802da153ba75cc9e104e9e26eb8f85e879",
+      "core_sha256": "24ce5fcab828a2e9f94fb2460410a6a9c4230d1121f35c0781d564fe7c95d2ed",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "Ahlakında hükümden çıkması ve insanın ahlak varlığı olması gibi özümüz hüküm veren duygularımız bunun kanunu ve ahlakımız açığa çıkan şeydir . İnsana özgü akıl bizim ölçüm cihazımız temiz olarak çalışırsa ve bilgilenirse sağlıklı bir psikolojiye sahip oluruz .",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "5 . Boyutumuz",
+          "new": "beşinci boyutumuzu"
+        },
+        {
+          "op": "replace",
+          "old": "ahlakımızı",
+          "new": "ahlakımız"
+        },
+        {
+          "op": "replace",
+          "old": "Alemlerin",
+          "new": "Âlemlerin"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "replace",
+          "old": "Ademden hava",
+          "new": "Âdem ’ den Havva"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0118",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0118",
+      "prior_targets": [
+        "P0084"
+      ],
+      "review_targets": [
+        "P0084"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9851,
+      "decision": "editorial_notation_only",
+      "textual_link_accepted": true,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Sözcükler ve aynı sayısal değerler korunuyor; yalnız harf büyüklüğü, ayraç/noktalama veya sayı yazımı farklı.",
+      "scope_flags": [],
+      "word_excerpt": "Ahlaki duygular ikiye ayrılabilir.",
+      "core_excerpt": "Ahlaki Duygular İkiye Ayrılabilir",
+      "word_sha256": "c8b3e35c64ad95fff436fdd52b4be0191d44217c57018ebd64915c0ea9857380",
+      "core_sha256": "10d8416e2e326e8e43186222efca925694b5c8f5523b68bac9634605d0dfd9f1",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "duygular ikiye ayrılabilir .",
+          "new": "Duygular İkiye Ayrılabilir"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0120",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0120",
+      "prior_targets": [
+        "P0086"
+      ],
+      "review_targets": [
+        "P0086"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.8532,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Her bir insanın taşıdığı ahlak bir canlı türüne denk gelecek şekilde tasavvur edilebilir. Ahlaki evrenin büyüklüğü ağaçlar kalem denizler mürekkep olsa ve buna yedi deniz daha katılsa yine de ahlaki evrenin genişliğini y",
+      "core_excerpt": "Her bir insanın taşıdığı ahlak, bir canlı türüne denk gelecek şekilde tasavvur edilebilir. Ahlaki evrenin büyüklüğü ağaçlar kalem, denizler mürekkep olsa ve buna yedi deniz daha katılsa yine de ahlaki evrenin genişliğini",
+      "word_sha256": "c1615d837fcf18b55a5e694093e16f44d99799f7b3e90a2cd3af5b0819739617",
+      "core_sha256": "0b09b7361475e91483920e05f22d8fcc461e42d82fea83242cf00ab5d5b1c948",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "delete",
+          "old": "Her bir birey bir alem olduğuna göre bu paralel evrenlerin çıkış noktası özel yaratılmadan başka bir şey olamaz .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0124",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0124",
+      "prior_targets": [
+        "P0087"
+      ],
+      "review_targets": [
+        "P0087"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5818,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsan ahlakı kuran hükmüne doğasına uygunda olabilir doğasına aykırıda olabilir. Aykırılık denilen şey insanın bir alt sisteme düşmesi kâinatın ayetleri olan güzel ahlakın yargısına uğramasıdır. Doğaya uygunluğunda insan",
+      "core_excerpt": "İnsanlık olarak ahlak hükmüyle var olabilir. İnsan ahlakının hükmünü kendi veremez. “Her öz var olmaya çalışır” yasası tüm varlıklarda görülen bir varlık yasasıdır. İnsan ahlakla var olabilirken ahlakın hükme uygun olma ",
+      "word_sha256": "ed6031885cbbfade904e7ffa61c4c2e86c8b46be1ea8b836619152d6eaf630d2",
+      "core_sha256": "5645464fdc6dfd1b5788095075128db640a80bb89ba2f89634ed13857ff6a018",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "İnsan ahlakı kuran hükmüne doğasına uygunda olabilir doğasına aykırıda olabilir . Aykırılık denilen şey insanın bir alt sisteme düşmesi kâinatın ayetleri olan güzel ahlakın yargısına uğramasıdır . Doğaya uygunluğunda insan , doğrusal düzende yer edinir ve konum olarak daha yükseğe çıkar . Hayat bir dağa benzer insan bir konumda yaratıldı , yokuş aşağıda inebilir ve tepeye çıkmaya çalışabilir . Cehalet ve kötülük yokuşa sürebilirken sabır ve namaz yükseltir .",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "hükümle",
+          "new": "hükmüyle"
+        },
+        {
+          "op": "replace",
+          "old": "‘ ’",
+          "new": "“"
+        },
+        {
+          "op": "replace",
+          "old": "’ ’",
+          "new": "” yasası"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0125",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0125",
+      "prior_targets": [
+        "P0088"
+      ],
+      "review_targets": [
+        "P0088"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7773,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Ölümün gerçekleşmesi sonucu bir hayvanın doğa, zihinsel, biyolojik boyuttan çıkıp fizik boyutunda kalması gibi ahlak varlığı olan insanın doğrusal düzenin ahlakından kopmasıyla 4.3.2.1. boyuttaki varlığı devam ettiğinden",
+      "core_excerpt": "Ölümün gerçekleşmesi sonucu bir hayvanın doğa, zihinsel ve biyolojik boyuttan çıkıp fizik boyutunda kalması gibi; ahlak varlığı olan insanın doğrusal düzenin ahlakından kopmasıyla 4.3.2.1 boyuttaki varlığı devam ettiğind",
+      "word_sha256": "059915185b2b9458033ec1e96f692a95f9831f0a2783c66e3ca1bffe9e1c28f2",
+      "core_sha256": "eae13db2dd95f33b4e435dac3780ecd8ce4c4b62c8ff9688b476697c844644af",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ",",
+          "new": "ve"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ";"
+        },
+        {
+          "op": "delete",
+          "old": ".",
+          "new": ""
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        },
+        {
+          "op": "delete",
+          "old": "Kendisinin tasarladığı yapay evren modeli ile oluşan kanunda varlığının devamlılığını sağlayan yapay bir 4 . Boyut oluşturur . Her 4 boyutun etkilerinden oluşan duygunun kaynağını yapay duygular almış olur .",
+          "new": ""
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0127",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0127",
+      "prior_targets": [
+        "P0089"
+      ],
+      "review_targets": [
+        "P0089"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.9841,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "Kültürler, inanışlar gibi topluma ve kişiye hâkim ahlaki değerler bireyin var olma çabası nedeniyle varlığı tarafından tehdit veya sevinç olarak karşılanır.",
+      "core_excerpt": "Kültürler ve inanışlar gibi topluma ve kişiye hâkim ahlaki değerler, bireyin var olma çabası nedeniyle varlığı tarafından tehdit veya sevinç olarak karşılanır.",
+      "word_sha256": "f575cb0618a0a69f3e15437675ee3c44414dbeca5f5a7fe59ad15aad44a92ba0",
+      "core_sha256": "3cc972d82249c81cc3e7883b0fed2e9854ebffc0855ebadd191478dac7f5dc96",
+      "edits": [
+        {
+          "op": "replace",
+          "old": ",",
+          "new": "ve"
+        },
+        {
+          "op": "insert",
+          "old": "",
+          "new": ","
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0165",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0165",
+      "prior_targets": [
+        "P0123"
+      ],
+      "review_targets": [
+        "P0123"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.855,
+      "decision": "meaning_or_claim_scope_changed",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "İşaretlenen kavram, eylem, otorite veya kesinlik değişimi nedeniyle eşdeğer paragraf sayılmaz.",
+      "scope_flags": [
+        "sahiplikten_yatkınlığa_geçiş"
+      ],
+      "word_excerpt": "Erkekler daha mantıklıyken kadınlar daha duygusal zekâya sahiptir.",
+      "core_excerpt": "Erkekler daha mantıksal, kadınlar daha duygusal zekâya yatkındır.",
+      "word_sha256": "680bfc2d6157221fc5a2035c71fb115eb6fc4dea9a870d3f69eeb89df8aa6a9f",
+      "core_sha256": "4b12150a3b4ca4100aa43d598f0bcd99408b6013f1a2ce6be6e43b72048a74f0",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "mantıklıyken",
+          "new": "mantıksal ,"
+        },
+        {
+          "op": "replace",
+          "old": "sahiptir",
+          "new": "yatkındır"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W05:core_to_word:C0172",
+      "word": "W05",
+      "direction": "core_to_word",
+      "source_id": "C0172",
+      "prior_targets": [
+        "P0129"
+      ],
+      "review_targets": [
+        "P0129"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.7037,
+      "decision": "partial_rewrite_not_equivalent",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortak ifadelerle birlikte ekleme/çıkarma veya yeniden ifade var; tam önerme ve kapsam eşitliği kabul edilmedi.",
+      "scope_flags": [],
+      "word_excerpt": "İnsanlık, doğru ve doğal olan duyguya kavuşmasıyla varlığını evrelerde koruduğu gibi tüm boyutlarda varlık alanını genişleterek varlıksal isteğine kavuşabilir.",
+      "core_excerpt": "İnsanlık, doğru ve doğal duyguya ulaştığında tüm boyutlarda varlık alanını genişleterek varoluş amacına ulaşır.",
+      "word_sha256": "7f0448a78125692ca8f0e557377d3baa6c4979168e90e90d28998330a4ec2d95",
+      "core_sha256": "9862a7fbc7e47ac619bface6d3b90a50ab8fdfe5cc7421eba5b82d0b0158b1ce",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "olan",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "kavuşmasıyla varlığını evrelerde koruduğu gibi",
+          "new": "ulaştığında"
+        },
+        {
+          "op": "replace",
+          "old": "varlıksal isteğine kavuşabilir",
+          "new": "varoluş amacına ulaşır"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    }
+  ]
+}

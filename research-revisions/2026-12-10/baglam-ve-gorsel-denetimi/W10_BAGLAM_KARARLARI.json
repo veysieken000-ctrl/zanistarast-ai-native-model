@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "baseline_commit": "b3746989e308d34ceecccb2bc7e4eb82a84ab9cb",
+  "source_key": "W10",
+  "source_sha256": "5d030d0f81ead5b505fbeb0cc59c22b6673da7aad772b909d2ed553b844fdba4",
+  "core_path": "core-09-kurdistan-ortadogu-varlik-tarihi.html",
+  "core_blob": "235ab92f28dd1daf42d0c2883fd5816109c71ceb",
+  "method": "Reproducible token/context comparison with selected manual context corrections; not independent scientific peer review.",
+  "ambiguous_records_reviewed": 8,
+  "decisions": [
+    {
+      "id": "W10:word_to_core:P0210",
+      "word": "W10",
+      "direction": "word_to_core",
+      "source_id": "P0210",
+      "prior_targets": [
+        "C0338"
+      ],
+      "review_targets": [
+        "C0338"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5882,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "Kürdistan’nın Yönetim Düzeni",
+      "core_excerpt": "8.3 Kürdistan’ın Konumu",
+      "word_sha256": "97b6bc9c3f93192975423fff406456503a5e3e74b4b06d1015ee729e069cb5ff",
+      "core_sha256": "426ce2b8927a82ed57b5ec53d07c8e2de6d983f032bfb8c7fa47cfdab8758547",
+      "edits": [
+        {
+          "op": "insert",
+          "old": "",
+          "new": "8 . 3"
+        },
+        {
+          "op": "replace",
+          "old": "nın Yönetim Düzeni",
+          "new": "ın Konumu"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W10:word_to_core:P0238",
+      "word": "W10",
+      "direction": "word_to_core",
+      "source_id": "P0238",
+      "prior_targets": [
+        "C0358"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5591,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Evrensel hüküm alanı önermesi ile Ortadoğu'nun katmanlılığı farklı özne ve yüklemlerdir.",
+      "scope_flags": [],
+      "word_excerpt": "4-Her varlık başka bir varlığın hüküm alanındadır.",
+      "core_excerpt": "Ortadoğu, çok katmanlı bir varlık alanıdır.",
+      "word_sha256": "d456d508fc0978c58a2dc2cf9b0b9247c7dab4d9f6de49ef1ef2caccc0a2ff98",
+      "core_sha256": "cf0c639badbe1950919c1262ee230edeaaaac5fb4d742b930756b9347294e522",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "4 - Her",
+          "new": "Ortadoğu , çok katmanlı bir"
+        },
+        {
+          "op": "replace",
+          "old": "başka bir varlığın hüküm alanındadır",
+          "new": "alanıdır"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W10:word_to_core:P0326",
+      "word": "W10",
+      "direction": "word_to_core",
+      "source_id": "P0326",
+      "prior_targets": [
+        "C0216"
+      ],
+      "review_targets": [
+        "C0216"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6087,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "1.5 Fıtrat ve melek zamanı",
+      "core_excerpt": "5.5 Fıtrat ve Toplum",
+      "word_sha256": "6cabd3c4379b0c4de0dc7e4920ad79997b85b7a0676fb2ed8b49838fd6bdd852",
+      "core_sha256": "e850aacf15c7df5825399071b95e908b31ce4dcd8c14f6732d463c4a07152fab",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "1",
+          "new": "5"
+        },
+        {
+          "op": "replace",
+          "old": "melek zamanı",
+          "new": "Toplum"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W10:core_to_word:C0037",
+      "word": "W10",
+      "direction": "core_to_word",
+      "source_id": "C0037",
+      "prior_targets": [
+        "P0349",
+        "P0350"
+      ],
+      "review_targets": [
+        "P0349",
+        "P0350"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "ORTADOĞU’NUN KADERİ",
+      "core_excerpt": "1.5 Ortadoğu’dan Dünyaya Model",
+      "word_sha256": "6ceedeaf6f54183c72b9baba080767bd9d1183cc2b40639fe45695e28230cffa",
+      "core_sha256": "4879cc3d5f3b87553069fb5f4cc14346fff3f2176848b3a3869c0da9c4c1d3ea",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "ORTADOĞU",
+          "new": "1 . 5 Ortadoğu"
+        },
+        {
+          "op": "replace",
+          "old": "NUN KADERİ",
+          "new": "dan Dünyaya Model"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W10:core_to_word:C0143",
+      "word": "W10",
+      "direction": "core_to_word",
+      "source_id": "C0143",
+      "prior_targets": [
+        "P0292",
+        "P0293"
+      ],
+      "review_targets": [
+        "P0292",
+        "P0293"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5517,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "Hükmün Ahlak (hükümranlık) zamanı",
+      "core_excerpt": "04 — Ahlak ve Hüküm Çağı",
+      "word_sha256": "fdfec3880587ada0ad8cfd44005b6cad79aa9d122296b0aa4200174c26d519a7",
+      "core_sha256": "a347f8254d88561aec9a22bbe1b3c488d8e7d0d035cceeb75fe78678483427b2",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "Hükmün",
+          "new": "04 —"
+        },
+        {
+          "op": "replace",
+          "old": "( hükümranlık ) zamanı",
+          "new": "ve Hüküm Çağı"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W10:core_to_word:C0154",
+      "word": "W10",
+      "direction": "core_to_word",
+      "source_id": "C0154",
+      "prior_targets": [
+        "P0222"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5556,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Davranışın hüküm doğurması ile her varlığın öz olması farklı önermelerdir.",
+      "scope_flags": [],
+      "word_excerpt": "1-Her varlık bir özdür.",
+      "core_excerpt": "Her davranış bir hüküm doğurur.",
+      "word_sha256": "70ef6822a4574dba49f18c9fdfa610944ad7801540f8b1ce3b5012f05d781501",
+      "core_sha256": "4a9b9b2ae824f723dbdf43a1d57a1410ba5140ac9ff6151f360e5a12a7d4b7e2",
+      "edits": [
+        {
+          "op": "delete",
+          "old": "1 -",
+          "new": ""
+        },
+        {
+          "op": "replace",
+          "old": "varlık",
+          "new": "davranış"
+        },
+        {
+          "op": "replace",
+          "old": "özdür",
+          "new": "hüküm doğurur"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W10:core_to_word:C0310",
+      "word": "W10",
+      "direction": "core_to_word",
+      "source_id": "C0310",
+      "prior_targets": [
+        "P0157",
+        "P0158"
+      ],
+      "review_targets": [
+        "P0157",
+        "P0158"
+      ],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.6047,
+      "decision": "heading_or_keyword_overlap_only",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Başlık/etiket düzeyinde konu yakınlığı var; bu bağlantı paragraf içeriğinin aynı olduğunu kanıtlamaz.",
+      "scope_flags": [],
+      "word_excerpt": "Hayatın yönelimi;",
+      "core_excerpt": "7.4 Ortak Fıtrat Yönelimi",
+      "word_sha256": "d9467c5ee0ae096c83376017285a118cbdc6e146eea9c2357921a56ef68635a3",
+      "core_sha256": "bd72f60e70603d42daff535e1a6b91003b299eb232cd15d09a702b6fda2420cf",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "Hayatın yönelimi ;",
+          "new": "7 . 4 Ortak Fıtrat Yönelimi"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    },
+    {
+      "id": "W10:core_to_word:C0358",
+      "word": "W10",
+      "direction": "core_to_word",
+      "source_id": "C0358",
+      "prior_targets": [
+        "P0238"
+      ],
+      "review_targets": [],
+      "prior_status": "changed_candidate",
+      "prior_score": 0.5806,
+      "decision": "rejected_false_match",
+      "textual_link_accepted": false,
+      "complete_semantic_equivalence_claimed": false,
+      "reason": "Ortadoğu'nun katmanlılığı, evrensel hüküm alanı önermesinin birebir karşılığı değildir.",
+      "scope_flags": [],
+      "word_excerpt": "4-Her varlık başka bir varlığın hüküm alanındadır.",
+      "core_excerpt": "Ortadoğu, çok katmanlı bir varlık alanıdır.",
+      "word_sha256": "d456d508fc0978c58a2dc2cf9b0b9247c7dab4d9f6de49ef1ef2caccc0a2ff98",
+      "core_sha256": "cf0c639badbe1950919c1262ee230edeaaaac5fb4d742b930756b9347294e522",
+      "edits": [
+        {
+          "op": "replace",
+          "old": "4 - Her",
+          "new": "Ortadoğu , çok katmanlı bir"
+        },
+        {
+          "op": "replace",
+          "old": "başka bir varlığın hüküm alanındadır",
+          "new": "alanıdır"
+        }
+      ],
+      "edit_spans_complete": true,
+      "review_method": "deterministic_difference_rules_with_selected_contextual_corrections"
+    }
+  ]
+}
