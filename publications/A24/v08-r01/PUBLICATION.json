@@ -1,0 +1,41 @@
+{
+  "article_id": "A24",
+  "version": "v08-r01-p01",
+  "title": "After the Answer: Assistance History and the Next Teaching Decision",
+  "title_ku": "Piştî Bersivê: Dîroka Alîkariyê û Biryara Hînkirinê ya Paşîn",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "doi": "10.5281/zenodo.25060867",
+  "record_url": "https://zenodo.org/records/25060867",
+  "status": "AUTHOR_PREPRINT",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "original_zenodo_files": 13,
+  "translation": {
+    "article_id": "A24",
+    "version": "v08-r01-ku-t01",
+    "source_version": "v08-r01-p01",
+    "source_language": "en",
+    "target_language": "kmr",
+    "source_doi": "10.5281/zenodo.25060867",
+    "translation_doi": null,
+    "complete": true,
+    "ai_assisted": true,
+    "independent_human_translation_review_recorded": false,
+    "uploaded_to_zenodo": false,
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "original": "en.html",
+  "kurmanci": "ku.html",
+  "machine_readable": "MACHINE-READABLE.json",
+  "tables": 6,
+  "equations": 7,
+  "references": 7,
+  "journal_acceptance_claimed": false,
+  "updated_on": "2026-12-10"
+}

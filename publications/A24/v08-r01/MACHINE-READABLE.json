@@ -1,0 +1,28 @@
+{
+  "article_id": "A24",
+  "original_doi": "10.5281/zenodo.25060867",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "full_texts": [
+    {
+      "language": "en",
+      "markdown": "original/A24-v08-r01-p01-manuscript.md",
+      "json": "original/A24-v08-r01-p01-fulltext.json",
+      "jsonld": "original/A24-v08-r01-p01-article.jsonld",
+      "html_mathml": "en.html"
+    },
+    {
+      "language": "kmr",
+      "markdown": "ku.md",
+      "json": "fulltext-ku.json",
+      "jsonld": "ku.jsonld",
+      "html_mathml": "ku.html",
+      "is_translation": true,
+      "translation_doi": null
+    }
+  ],
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "research_materials": [
+    "original/research-materials.html",
+    "research-materials-ku.html"
+  ]
+}

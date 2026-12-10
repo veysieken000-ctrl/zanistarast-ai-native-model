@@ -1,0 +1,14 @@
+{
+  "article_id": "A24",
+  "version": "v08-r01-ku-t01",
+  "source_version": "v08-r01-p01",
+  "source_language": "en",
+  "target_language": "kmr",
+  "source_doi": "10.5281/zenodo.25060867",
+  "translation_doi": null,
+  "complete": true,
+  "ai_assisted": true,
+  "independent_human_translation_review_recorded": false,
+  "uploaded_to_zenodo": false,
+  "licence": "https://creativecommons.org/licenses/by/4.0/"
+}

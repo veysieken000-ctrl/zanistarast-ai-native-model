@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.ai-discovery.v2",
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -396,6 +396,24 @@
       "kurmanci": "publications/A08/v09/ku.html",
       "licence": "https://creativecommons.org/licenses/by/4.0/",
       "zenodo_url": "https://zenodo.org/records/25026879"
+    },
+    {
+      "article_id": "A24",
+      "version": "v08-r01-p01",
+      "title": "After the Answer: Assistance History and the Next Teaching Decision",
+      "title_ku": "Piştî Bersivê: Dîroka Alîkariyê û Biryara Hînkirinê ya Paşîn",
+      "doi": "10.5281/zenodo.25060867",
+      "status": "AUTHOR_PREPRINT",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "record": "publications/A24/v08-r01/PUBLICATION.json",
+      "reading_page": "publications/A24/v08-r01/index.html",
+      "original": "publications/A24/v08-r01/en.html",
+      "kurmanci": "publications/A24/v08-r01/ku.html",
+      "machine_readable": "publications/A24/v08-r01/MACHINE-READABLE.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

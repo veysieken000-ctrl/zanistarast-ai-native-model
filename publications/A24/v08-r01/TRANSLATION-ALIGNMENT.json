@@ -1,0 +1,210 @@
+{
+  "article_id": "A24",
+  "original_doi": "10.5281/zenodo.25060867",
+  "section_ids_equal": true,
+  "references_exactly_preserved": true,
+  "tables": 6,
+  "equations": 7,
+  "equations_source_and_mathml_equal": true,
+  "table_row_counts_equal": true,
+  "numeric_probe_table_equal": true,
+  "verification_scope": "Internal structural and translation review; no independent human review certified.",
+  "sections": [
+    {
+      "id": "abstract",
+      "heading_en": "Abstract",
+      "heading_ku": "Kurte",
+      "source_sha256": "29a97901bc6283b34089862b87fbcf85098f852221e622d7ba06b080b1ab1072",
+      "translation_sha256": "4522eb360eaf6d3d01bd245ca37728811e8b95ad951ece226bbd3eda613e604e"
+    },
+    {
+      "id": "1",
+      "heading_en": "1. Introduction and research question",
+      "heading_ku": "1. Destpêk û pirsa lêkolînê",
+      "source_sha256": "d5df035cca20eff8d643a180d0c0713cb50450ac474764949b4c89639cb12bfb",
+      "translation_sha256": "992262077cd2404571157fe2b9e48ac68def28f49f1cf85394564feac917645f"
+    },
+    {
+      "id": "2",
+      "heading_en": "2. Conceptual framework and method",
+      "heading_ku": "2. Çarçoveya têgihî û rêbaz",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "translation_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "2.1",
+      "heading_en": "2.1 The integrated learner, reason and moral formation",
+      "heading_ku": "2.1 Xwendekara yekgirtî, aqil û avakirina exlaqî",
+      "source_sha256": "ed79d741c4670567c0da78faa97565d59d3c14a8a649d8109c7b237111760a62",
+      "translation_sha256": "a4a059ae2a9d22f098b31d945275b4908c253d3e4d3922942e8ed7d4899938ec"
+    },
+    {
+      "id": "2.2",
+      "heading_en": "2.2 What is new, and to whom?",
+      "heading_ku": "2.2 Çi nû ye û ji bo kê?",
+      "source_sha256": "449078e1967827b032a1782f05d0daf27521cf92c6f75972b495ff24a6798d79",
+      "translation_sha256": "d0041f20a1f409f28a354618c07f903a8e6d1a6c1314351c1ac223e5a74bd6de"
+    },
+    {
+      "id": "2.3",
+      "heading_en": "2.3 What did the help supply?",
+      "heading_ku": "2.3 Alîkariyê çi peyda kir?",
+      "source_sha256": "1253eb80ba1ecf4c5eb8ed95cae79089f75990d9a215d3a819f553137a125a21",
+      "translation_sha256": "f11d59a6f5722b42514490b0bf6df428d02f9a6d7145ac7f3afd16bdb25d080b"
+    },
+    {
+      "id": "2.4",
+      "heading_en": "2.4 A qualifying response and a defensible decision",
+      "heading_ku": "2.4 Bersiveke guncaw û biryareke parêzbar",
+      "source_sha256": "b8a063fc40f8159173fadeb57da3ce8b5eb24db3f26c8109a673e3e15a4e1a49",
+      "translation_sha256": "f7a6f5050ddb163feddd50a8c351ae2205dab22e8088997beb8faf24780c38ca"
+    },
+    {
+      "id": "2.5",
+      "heading_en": "2.5 Scope of the analysis",
+      "heading_ku": "2.5 Qada analîzê",
+      "source_sha256": "f4268e20050cdffbca101d21f81fff847edb7130ffdaf64bb753c33e16a3092f",
+      "translation_sha256": "a3cd83f5618183d422504e43ce124b4135495651db16591e4599c2796b99a7e8"
+    },
+    {
+      "id": "2.6",
+      "heading_en": "2.6 Linear and circular development, deduction and induction",
+      "heading_ku": "2.6 Pêşketina xêzikî û dorhêlî, deduksiyon û înduksiyon",
+      "source_sha256": "63515c4e67e56176b20c82575506357c37170ef2ac029796134c23de70836055",
+      "translation_sha256": "fe247690e77ebe1931a3d00a91d7b73629430e791d577c8f5bb6cd525e209f60"
+    },
+    {
+      "id": "3",
+      "heading_en": "3. Results from the packing sequence",
+      "heading_ku": "3. Encamên rêza pakkirinê",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "translation_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "3.1",
+      "heading_en": "3.1 Six contrasts and their consequences for teaching",
+      "heading_ku": "3.1 Şeş berawirdkirin û encamên wan ji bo hînkirinê",
+      "source_sha256": "abb6c86d3b3e9d6e7d258f5a58261aed0c8bc1773ee5ff6b8813c02847406204",
+      "translation_sha256": "4909ea83c3c5d5163e8869b2c677df7760103b2596d87c89b82ec47d416340a8"
+    },
+    {
+      "id": "3.2",
+      "heading_en": "3.2 Conditional result for the number of boxes",
+      "heading_ku": "3.2 Encama şertî ji bo hejmara qutiyan",
+      "source_sha256": "f801dbf64f1b10eb4a0e5d21211df8fe7db7d2f46cc4d45a52d2d255d24ec001",
+      "translation_sha256": "b9efff86f9ccb426221f3c840e965774625c64ceefd2ecb24f073f7576750197"
+    },
+    {
+      "id": "3.3",
+      "heading_en": "3.3 Choosing a check when the follow-up is unobserved",
+      "heading_ku": "3.3 Hilbijartina kontrolê dema bersiva paşê nehat dîtin",
+      "source_sha256": "f31bd4f2bd11d46f78eabec59819ad04b9d1cd1b71d4ab5fe80168048e1dc1e7",
+      "translation_sha256": "76d45eb2431cdfa125e84fc1af538813c1b10170cfc53dd0c18318b29b55798d"
+    },
+    {
+      "id": "3.4",
+      "heading_en": "3.4 When the same total calls for different checks",
+      "heading_ku": "3.4 Kengî heman giştî kontrolên cuda dixwaze",
+      "source_sha256": "56f877e41579299d693b4aaa146056443f6dba15913d294d71755b1b57bff1ff",
+      "translation_sha256": "fcc522e99598ce6c8ad45da5f89e8fb6f7db3e837c6889bd083490c70d8d7b72"
+    },
+    {
+      "id": "3.5",
+      "heading_en": "3.5 When a probe supports a decision without identifying a rule",
+      "heading_ku": "3.5 Kengî ceribandin biryarekê piştgirî dike bêyî nasîna rêgezekê",
+      "source_sha256": "13ad5630fc43627069e3d3de68843f092f393e070cec1f94ca5aa98831e78bb5",
+      "translation_sha256": "005a9c09a19eccc019bd5bdf07580e45dd898383852dd0d4a60bb36366cdaaae"
+    },
+    {
+      "id": "3.6",
+      "heading_en": "3.6 Assistance can erase the distinction a probe was meant to reveal",
+      "heading_ku": "3.6 Alîkarî dikare cudahiya ku ceribandin dixwest eşkere bike jê bibe",
+      "source_sha256": "969d9d87167ee7d322e02aa1f5f61df5866f7f93a6c216f95fe401360120978a",
+      "translation_sha256": "dd4a58f9e8e6d9c4701f38f886dc5db30551bbf9451cec68da6b43235fe118fa"
+    },
+    {
+      "id": "3.7",
+      "heading_en": "3.7 Shared uncertainty, practical access and a conditional plan",
+      "heading_ku": "3.7 Nezelaliya hevpar, gihîştina pratîkî û planeke şertî",
+      "source_sha256": "f87daa34941401608aa8b77239cf3600eafa61ad5b79c20d225bda35593ae863",
+      "translation_sha256": "85564b476d36bfb65fda03a8403606a33694a3f5d16f7a4008426dbf5edc43ce"
+    },
+    {
+      "id": "3.8",
+      "heading_en": "3.8 Verification and the boundary of the result",
+      "heading_ku": "3.8 Piştrastkirin û sînorê encamê",
+      "source_sha256": "d5b13d09534ac761cc4b23957bcae3fc1ac25bc24c970fd34c6359516ed48b93",
+      "translation_sha256": "c5df3bf4a26c8c4a01aae9d6efd98582c0ca561ff70aa6c022fd8a3eca6a555f"
+    },
+    {
+      "id": "3.9",
+      "heading_en": "3.9 Carrying a decision forward after teaching",
+      "heading_ku": "3.9 Piştî hînkirinê biryarekê ber bi pêş ve birin",
+      "source_sha256": "c4cbb38d459285f2587481951bf808159bd4fa4dc80e67f260b916a21faf42ad",
+      "translation_sha256": "01d708f6c6223b6c5b867a2d53af79d133afdd1844871b141ee1200d9569c074"
+    },
+    {
+      "id": "3.10",
+      "heading_en": "3.10 A worked cycle from conjecture to a new application",
+      "heading_ku": "3.10 Dorheke bi mînak ji texmînê bo sepandineke nû",
+      "source_sha256": "6fbfc76af8bbc1484041db4eb28e02a77bafa3fcfc5209c2c83dec7c402f5cc4",
+      "translation_sha256": "575a978bc7e2b4b48184e095d340eba5f8cfd0d1d06755358591ecd9e098310e"
+    },
+    {
+      "id": "4",
+      "heading_en": "4. Discussion",
+      "heading_ku": "4. Nîqaş",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "translation_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "4.1",
+      "heading_en": "4.1 Prompting and preparation for later instruction",
+      "heading_ku": "4.1 Îşaretkirin û amadekirin ji bo hînkirina paşê",
+      "source_sha256": "aa646f18fd0ee76957de1cca066a40d446ebc87511b4752d98a9a132ff1d76e2",
+      "translation_sha256": "b9244711c654e26b58aec542a846d0695b7515790686ee35e73d38e0bea766df"
+    },
+    {
+      "id": "4.2",
+      "heading_en": "4.2 The next decision, the learner's standing and available support",
+      "heading_ku": "4.2 Biryara paşîn, rûmeta xwendekar û piştgiriya berdest",
+      "source_sha256": "1889599da60f5e59cc2d4fcef8f50118853765f133a5dd4e6ef6b439d6cf6004",
+      "translation_sha256": "0efb637e83a4f9960199b8b78f75b894ac1cfe8125af2a54db5fead073ddd27e"
+    },
+    {
+      "id": "4.3",
+      "heading_en": "4.3 Identification, learning and competing educational reasons",
+      "heading_ku": "4.3 Nasîn, fêrbûn û sedemên perwerdeyî yên pêşbaz",
+      "source_sha256": "c5ff65ee5bb3caf3372d20d0bfac4ad10ecb44f208676ba600c1522b1e326ee2",
+      "translation_sha256": "e096e6dcedda8d4b1e0d7e0a7c05d6074776754a73df0ae613b5ce447f34199d"
+    },
+    {
+      "id": "4.4",
+      "heading_en": "4.4 What a completed feedback cycle establishes",
+      "heading_ku": "4.4 Dorheke vegerandinê ya temambûyî çi destnîşan dike",
+      "source_sha256": "2f061548861e48dc6f9ac6b7cde525be6647b7cf06dd1ea861b403cca4892deb",
+      "translation_sha256": "0ebd13ab3de01f1a7d88b4b05ad0f0265f18b825910b651011597987b82bc1cb"
+    },
+    {
+      "id": "5",
+      "heading_en": "5. Limitations and conclusion",
+      "heading_ku": "5. Sînor û encam",
+      "source_sha256": "6285310edceb20c7a9d2f6006584eb0634166ef075f0b85224be7290121f1b0e",
+      "translation_sha256": "7702a60ae8f89ebe78c5141258900f5b715b34c98ab8d745da2d9da46417d6ed"
+    },
+    {
+      "id": "declarations",
+      "heading_en": "Declarations",
+      "heading_ku": "Beyan",
+      "source_sha256": "8e9869e7a8f4360b01b841da72d7d438018eb3a0387e46e34b605e7c7f8b1a31",
+      "translation_sha256": "ff43b9e883734dc2215933b4eef8fa8f45132d8afeaa00a49cb8602b681f950d"
+    },
+    {
+      "id": "references",
+      "heading_en": "References",
+      "heading_ku": "Çavkanî",
+      "source_sha256": "8070eacbef024a7cbb55d6cbb76a965f85030a7746c52da7e0d4da75424b1cf9",
+      "translation_sha256": "8070eacbef024a7cbb55d6cbb76a965f85030a7746c52da7e0d4da75424b1cf9"
+    }
+  ]
+}

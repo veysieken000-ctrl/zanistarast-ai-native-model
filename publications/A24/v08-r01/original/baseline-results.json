@@ -1,0 +1,245 @@
+{
+  "schema": "teaching_decision.finite-decision-checks.v1",
+  "date": "2026-11-18",
+  "rules": [
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "probes": {
+    "M": [
+      50,
+      6,
+      1
+    ],
+    "R": [
+      50,
+      6,
+      0
+    ],
+    "E": [
+      54,
+      6,
+      1
+    ],
+    "Z": [
+      50,
+      6,
+      2
+    ]
+  },
+  "policy_comparison": {
+    "nonempty_history_sets": 15,
+    "action_assignments": 81,
+    "probes": 4,
+    "configurations": 4860,
+    "policy_exists": 4508,
+    "policy_absent": 352,
+    "disagreements": 0
+  },
+  "help_inverse_comparison": {
+    "profiles": 240,
+    "attainable_response_cells": 342,
+    "disagreements": 0
+  },
+  "refinement": {
+    "nonempty_subset_pairs": 65,
+    "action_comparisons": 5265,
+    "disagreements": 0
+  },
+  "correct_total_on_M": [
+    {
+      "help": [
+        0,
+        0
+      ],
+      "compatible_rules": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "help": [
+        0,
+        1
+      ],
+      "compatible_rules": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "help": [
+        1,
+        0
+      ],
+      "compatible_rules": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "help": [
+        1,
+        1
+      ],
+      "compatible_rules": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "witnesses": {
+    "supplied_answer_false_diagnosis_detected": true,
+    "unknown_help_is_union_not_product_or_guess": true,
+    "partly_unknown_help_preserves_remainder_feature": true,
+    "unobserved_response_preserves_candidates": true,
+    "out_of_model_response_flags_repair": true,
+    "empty_history_guard": true,
+    "stable_R9_E10_rules": [
+      [
+        1,
+        1
+      ]
+    ],
+    "compatible_rule_transitions": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "joint_histories": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "false_independent_product_size": 4,
+    "joint_cells_after_R_first_pupil": {
+      "8": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "9": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    "action_sufficiency_without_full_rule_identification": true,
+    "repeated_M_does_not_resolve_targeted_action": true
+  },
+  "inherited_packing_and_old_probe_checks_reexecuted_as_new": false,
+  "new_learner_data": false,
+  "empirical_prevalence": false,
+  "independent_external_peer_review": false,
+  "scope": "Finite implementation checks and conditional witnesses;proof and substantive premises are in the manuscripts."
+}

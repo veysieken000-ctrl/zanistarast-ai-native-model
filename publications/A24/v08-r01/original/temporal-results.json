@@ -1,0 +1,55 @@
+{
+  "schema": "teaching_decision.temporal-checks.v1",
+  "date": "2026-12-10",
+  "revision": "s01",
+  "relation_image": {
+    "relations": 65536,
+    "nonempty_source_sets": 15,
+    "comparisons": 983040,
+    "empty_images_requiring_repair": 17985,
+    "disagreements": 0
+  },
+  "sequential_observation": {
+    "deterministic_transition_maps": 256,
+    "nonempty_source_sets": 15,
+    "probes": 4,
+    "nonempty_help_sets": 15,
+    "profiles": 230400,
+    "attainable_response_cells": 407322,
+    "disagreements": 0
+  },
+  "warrant_transport": {
+    "source_target_set_pairs": 225,
+    "action_assignments": 81,
+    "action_membership_comparisons": 36450,
+    "previously_warranted_actions": 16320,
+    "not_preserved_under_changed_candidate_set": 5536,
+    "disagreements": 0
+  },
+  "witnesses": {
+    "restricted_post_lesson_R9": [
+      [
+        1,
+        1
+      ]
+    ],
+    "unrestricted_post_lesson_R9": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "targeted_action_can_expire": true,
+    "missing_response_retains_prediction": true,
+    "supplied_answer_is_not_independent_learning": true,
+    "fresh_62_book_task": 11,
+    "fixed_stock_reserve_comparison": true,
+    "changed_action_premise_rechecked": true,
+    "empty_guard": true
+  },
+  "scope": "Internal finite implementation checks of declared conditional models; no learner data, teaching effect, transition calibration, independent external review or universal strategy coverage."
+}

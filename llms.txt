@@ -1,3 +1,12 @@
+# A24 v08-r01
+Original DOI: https://doi.org/10.5281/zenodo.25060867
+publications/A24/v08-r01/index.html
+publications/A24/v08-r01/en.html
+publications/A24/v08-r01/ku.html
+publications/A24/v08-r01/MACHINE-READABLE.json
+publications/A24/v08-r01/original/A24-v08-r01-p01-fulltext.json
+publications/A24/v08-r01/fulltext-ku.json
+
 # A08 v09 - Intention, Action, Outcome and Responsibility
 
 Author: Veysi yê MALA SAF

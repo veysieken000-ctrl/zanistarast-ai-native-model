@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -27,7 +27,8 @@
       "A03",
       "A07",
       "A12",
-      "A08"
+      "A08",
+      "A24"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -175,7 +176,15 @@
     "publications/A08/v09/fulltext-ku.json",
     "publications/A08/v09/original/A08-v09-p01-article.jsonld",
     "publications/A08/v09/ku.jsonld",
-    "publications/A08/v09/TRANSLATION.json"
+    "publications/A08/v09/TRANSLATION.json",
+    "publications/A24/v08-r01/index.html",
+    "publications/A24/v08-r01/en.html",
+    "publications/A24/v08-r01/ku.html",
+    "publications/A24/v08-r01/PUBLICATION.json",
+    "publications/A24/v08-r01/MACHINE-READABLE.json",
+    "publications/A24/v08-r01/TRANSLATION.json",
+    "publications/A24/v08-r01/original/A24-v08-r01-p01-fulltext.json",
+    "publications/A24/v08-r01/fulltext-ku.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -463,6 +472,24 @@
       "kurmanci": "publications/A08/v09/ku.html",
       "licence": "https://creativecommons.org/licenses/by/4.0/",
       "zenodo_url": "https://zenodo.org/records/25026879"
+    },
+    {
+      "article_id": "A24",
+      "version": "v08-r01-p01",
+      "title": "After the Answer: Assistance History and the Next Teaching Decision",
+      "title_ku": "Piştî Bersivê: Dîroka Alîkariyê û Biryara Hînkirinê ya Paşîn",
+      "doi": "10.5281/zenodo.25060867",
+      "status": "AUTHOR_PREPRINT",
+      "languages": [
+        "en",
+        "kmr"
+      ],
+      "record": "publications/A24/v08-r01/PUBLICATION.json",
+      "reading_page": "publications/A24/v08-r01/index.html",
+      "original": "publications/A24/v08-r01/en.html",
+      "kurmanci": "publications/A24/v08-r01/ku.html",
+      "machine_readable": "publications/A24/v08-r01/MACHINE-READABLE.json",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }
