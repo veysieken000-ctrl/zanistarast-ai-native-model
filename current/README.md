@@ -74,6 +74,11 @@ Kurmancî çeviri AI yardımıyla üretildi; son insan kabulü kaydedilmedi.
 Diğer makaleler kendi gönderim sıralarında izlenir.
 [Tarihsel arşiv](../archive/2026-11-28/README.md) · [Güncel makine kaydı](../CURRENT.json).
 
-## ANA-SENTEZ-01 — revision status
-The previous standalone full-text copies are withdrawn from the active tree. The replacement manuscript is not yet published here. Status: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/PUBLICATION.json
-Historical v05 DOI: 10.5281/zenodo.24696847.
+## ANA-SENTEZ-01 v06-r07 — central synthesis
+The complete replacement manuscript is available. Essence-centred maps of being, knowledge and human practice; 7 main sections, 23 subsections, 3 tables and 3 maps.
+Original version DOI: https://doi.org/10.5281/zenodo.25076369
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/en.html
+Türkçe: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/tr.html
+Full Kurmanci translation: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/ku.html
+Complete machine-readable text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json
+Kurmanci is AI assisted and has no separate DOI.

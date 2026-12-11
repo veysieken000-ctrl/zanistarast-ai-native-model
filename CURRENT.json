@@ -186,7 +186,14 @@
     "publications/A24/v08-r01/original/A24-v08-r01-p01-fulltext.json",
     "publications/A24/v08-r01/fulltext-ku.json",
     "publications/ANA-SENTEZ-01/index.html",
-    "publications/ANA-SENTEZ-01/PUBLICATION.json"
+    "publications/ANA-SENTEZ-01/PUBLICATION.json",
+    "publications/ANA-SENTEZ-01/v06-r07/en.html",
+    "publications/ANA-SENTEZ-01/v06-r07/tr.html",
+    "publications/ANA-SENTEZ-01/v06-r07/ku.html",
+    "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
+    "publications/ANA-SENTEZ-01/v06-r07/original/fulltext-en.json",
+    "publications/ANA-SENTEZ-01/v06-r07/source-tr/fulltext-tr.json",
+    "publications/ANA-SENTEZ-01/v06-r07/translation/fulltext-ku.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -495,14 +502,31 @@
     },
     {
       "article_id": "ANA-SENTEZ-01",
-      "version": null,
-      "status": "REVISION_IN_PROGRESS",
-      "replacement_full_text_available": false,
-      "doi": null,
-      "historical_version_doi": "10.5281/zenodo.24696847",
+      "version": "v06-r07",
+      "title": "The Zanistarast Synthesis: An Essence-Centred Account of Being, Knowledge and Human Practice",
+      "title_tr": "Zanistarast Sentezi: Öz Merkezli Varlık, Bilgi ve İnsan Dünyası",
+      "doi": "10.5281/zenodo.25076369",
+      "status": "AUTHOR_PREPRINT",
+      "central_synthesis": true,
+      "replacement_full_text_available": true,
       "record": "publications/ANA-SENTEZ-01/PUBLICATION.json",
       "reading_page": "publications/ANA-SENTEZ-01/index.html",
-      "languages": []
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
+      "kurmanci_translation": "v06-r07-ku-t01; AI assisted; final human acceptance not recorded",
+      "licence": "CC-BY-4.0"
     }
-  ]
+  ],
+  "central_synthesis": {
+    "article_id": "ANA-SENTEZ-01",
+    "version": "v06-r07",
+    "doi": "10.5281/zenodo.25076369",
+    "reading_page": "publications/ANA-SENTEZ-01/index.html",
+    "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
+    "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit."
+  }
 }

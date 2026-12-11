@@ -107,9 +107,10 @@ Author preprint: Technical Check; kabul veya bağımsız dış hakemlik sonucu d
 - [Tam metin JSON](publications/A11/v08/MACHINE-READABLE.json) · [JSON-LD](publications/A11/v08/scholarly-article.jsonld) · [Özgün PDF](publications/A11/v08/A11-Rabun-Representation-v08-Preprint.pdf)
 - DOI: https://doi.org/10.5281/zenodo.24712241 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
-**ANA-SENTEZ-01 — Revizyon**
+**ANA-SENTEZ-01 v06-r07 — Zanistarast Sentezi, merkez makale**
 
-Önceki bağımsız tam metinler etkin GitHub ağacından kaldırıldı. Yeni tam metin bu depoda henüz yayımlanmadı. [Güncel durum](publications/ANA-SENTEZ-01/index.html). Önceki v05 DOI’si tarihî sürümü tanımlar.
+Öz merkezli Hebûn, Zanabûn ve insan dünyası haritaları. [English](publications/ANA-SENTEZ-01/v06-r07/en.html), [Türkçe](publications/ANA-SENTEZ-01/v06-r07/tr.html), [tam Kurmancî çeviri](publications/ANA-SENTEZ-01/v06-r07/ku.html), [PDF](publications/ANA-SENTEZ-01/v06-r07/original/ANA-SENTEZ-01-v06-r07-p01-en.pdf). Özgün DOI: [10.5281/zenodo.25076369](https://doi.org/10.5281/zenodo.25076369). [Tam metin ve makine okuması](publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json). CC BY 4.0.
+
 
 **H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).
 

@@ -1,0 +1,34 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "ANA-SENTEZ-01",
+  "scientific_version": "v06-r07",
+  "version": "v06-r07",
+  "presentation": "v06-r07-p01",
+  "status": "AUTHOR_PREPRINT",
+  "central_synthesis": true,
+  "replacement_full_text_available": true,
+  "updated_on": "2026-12-11",
+  "title": "The Zanistarast Synthesis: An Essence-Centred Account of Being, Knowledge and Human Practice",
+  "title_tr": "Zanistarast Sentezi: Öz Merkezli Varlık, Bilgi ve İnsan Dünyası",
+  "title_kmr": "Senteza Zanistarastê: Nêrînek li ser Hebûn, Zanîn û Pratîka Mirovan bi Navenda Özê",
+  "author": "Veysi yê MALA SAF",
+  "ORCID": "https://orcid.org/0009-0000-8560-6826",
+  "doi": "10.5281/zenodo.25076369",
+  "concept_doi": "10.5281/zenodo.24696846",
+  "zenodo_state": "PUBLISHED",
+  "historical_version": {
+    "version": "v05",
+    "doi": "10.5281/zenodo.24696847"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "original_language": "en",
+  "translation_version": "v06-r07-ku-t01",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "licence": "CC-BY-4.0",
+  "machine_readable": "MACHINE-READABLE.json",
+  "submission_destination_included": false
+}

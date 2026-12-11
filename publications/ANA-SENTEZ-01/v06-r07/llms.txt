@@ -1,0 +1,9 @@
+# Zanistarast central synthesis v06-r07
+
+Full English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/original/fulltext-en.json
+Full Turkish: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/source-tr/fulltext-tr.json
+Full Kurmanci translation: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/translation/fulltext-ku.json
+Three maps, 3 tables, 7 main sections and 23 subsections. Translation has no separate DOI.
+Version DOI: 10.5281/zenodo.25076369
+Concept DOI: 10.5281/zenodo.24696846
+Historical version DOI: 10.5281/zenodo.24696847

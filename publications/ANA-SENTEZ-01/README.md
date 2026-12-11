@@ -1,5 +1,9 @@
-# ANA-SENTEZ-01 — revision status
+# Zanistarast Sentezi
 
-The earlier standalone manuscript and translation have been removed from the active tree. The replacement full text is not yet published here.
+Merkez makale: ANA-SENTEZ-01 v06-r07.
 
-The historical v05 DOI is https://doi.org/10.5281/zenodo.24696847. It does not identify a replacement version. Git history is retained.
+[English](v06-r07/en.html), [Türkçe](v06-r07/tr.html), [Kurmancî](v06-r07/ku.html), [PDF](v06-r07/original/ANA-SENTEZ-01-v06-r07-p01-en.pdf).
+
+Özgün DOI: https://doi.org/10.5281/zenodo.25076369
+
+[Makine okuması](v06-r07/MACHINE-READABLE.json). Tam Kurmancî çeviri AI desteklidir; ayrı DOI taşımaz.

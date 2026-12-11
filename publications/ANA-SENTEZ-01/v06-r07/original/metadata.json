@@ -1,0 +1,50 @@
+{
+  "schema": "zanistarast.original-author-preprint.v2",
+  "article_id": "ANA-SENTEZ-01",
+  "scientific_version": "v06-r07",
+  "public_presentation": "v06-r07-p01",
+  "title": "The Zanistarast Synthesis: An Essence-Centred Account of Being, Knowledge and Human Practice",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "ORCID": "https://orcid.org/0009-0000-8560-6826",
+    "sole_human_author": true
+  },
+  "language": "en",
+  "translation": false,
+  "licence": "CC-BY-4.0",
+  "version_doi": "10.5281/zenodo.25076369",
+  "concept_doi": "10.5281/zenodo.24696846",
+  "previous_version_doi": "10.5281/zenodo.24696847",
+  "abstract": "Explaining a being's wholeness, acquiring true knowledge of it, and applying knowledge in shared life are connected philosophical problems. The Zanistarast Synthesis connects them through Öz, essence: the centre of a particular being's constitution, individuality and continuity. Tek names its individuality; Yek names the same being's integrated existence through layers and relations. The source of Öz is Ehad. The article develops three maps. Hebûn ontology explains the general order of dimensions; Zanabûn epistemology examines knowing this order through individual beings' layers; the human-world map connects knowledge with voluntary judgement, morality and institutions. A fly is considered as a 4 + Tek whole and a human as a 6 + Tek whole. The second knower expresses a truth condition independent of human agreement. Rasterast examines the reasons for this correspondence through reading, tracing, criticism, evaluation and correction. Rabûn and Mabûn propose institutional applications in governance and economic organisation. Conceptual analysis, selected natural examples and competing explanations expose the premises of six central transitions. The result is an account connecting the three maps through traceable reasons. Its strength depends on making ontological commitments, observational support and normative premises explicit in their respective roles. The synthesis develops its own map through the same discipline of examination.",
+  "description": "Explaining a being's wholeness, acquiring true knowledge of it, and applying knowledge in shared life are connected philosophical problems. The Zanistarast Synthesis connects them through Öz, essence: the centre of a particular being's constitution, individuality and continuity. Tek names its individuality; Yek names the same being's integrated existence through layers and relations. The source of Öz is Ehad. The article develops three maps. Hebûn ontology explains the general order of dimensions; Zanabûn epistemology examines knowing this order through individual beings' layers; the human-world map connects knowledge with voluntary judgement, morality and institutions. A fly is considered as a 4 + Tek whole and a human as a 6 + Tek whole. The second knower expresses a truth condition independent of human agreement. Rasterast examines the reasons for this correspondence through reading, tracing, criticism, evaluation and correction. Rabûn and Mabûn propose institutional applications in governance and economic organisation. Conceptual analysis, selected natural examples and competing explanations expose the premises of six central transitions. The result is an account connecting the three maps through traceable reasons. Its strength depends on making ontological commitments, observational support and normative premises explicit in their respective roles. The synthesis develops its own map through the same discipline of examination.\n\nAuthor preprint, scientific version v06-r07; public presentation v06-r07-p01. This revision reconstructs the principal Zanistarast synthesis around Öz and three connected maps: Hebûn, Zanabûn and human practice. It supersedes the earlier v05 account within the same line of work. Previous version DOI: 10.5281/zenodo.24696847. All-versions DOI: 10.5281/zenodo.24696846.\n\nVeysi yê MALA SAF is the sole human author, ORCID https://orcid.org/0009-0000-8560-6826, and retains responsibility. ChatGPT/Codex assisted with conceptual organisation, source research, argument development, drafting, figure preparation and the English counterpart. AI assistance extends beyond language editing. No independent external peer review or new empirical dataset is claimed. CC BY 4.0.\n\nThis deposit contains only the English original-language author preprint and its machine-readable counterparts. No Kurmancî translation or translation DOI is included. A separately labelled full Kurmancî translation is distributed through the public repositories and site and refers to this original work.\n\nThe public text and metadata contain no submission-destination name or portal identifier.",
+  "source_markdown": "ANA-SENTEZ-01-v06-r07-p01-en.md",
+  "contains_full_text": true,
+  "submission_destination_included": false,
+  "AI_assistance": "Conceptual organisation, source research, argument development, drafting, figures and English counterpart; sole human author retains responsibility.",
+  "files": {
+    "ANA-SENTEZ-01-v06-r07-p01-en.md": {
+      "bytes": 61797,
+      "sha256": "cb540a8c078296de80a6cd26251fb007554e64ece33eab5101ac3986f1ac805d",
+      "md5": "0c9454e29ef3f8287a132217e85e994d",
+      "git_blob": "5323bc428f031a1f197698aeb4e0ee4e84a3cb89"
+    },
+    "ANA-SENTEZ-01-v06-r07-p01-en.pdf": {
+      "bytes": 729630,
+      "sha256": "bc8fd6e4e5827a677c9ad08e8a7cf5511975865b0e3a92458c174a75b5a79d1c",
+      "md5": "ff09923b7536aa80a32b7519b5ef4749",
+      "git_blob": "084abb4bf991831d6b5592375d633cb3528d472e"
+    },
+    "fulltext-en.json": {
+      "bytes": 205022,
+      "sha256": "9193314dcec22c4b790a4c82392f4d24f32b01617b595255e7cfb3e5c6a79662",
+      "md5": "169f4257e66476f1190b860cd741f3c9",
+      "git_blob": "65f917cd627641c11d4121f1fb0fbd23b631d6a5"
+    },
+    "scholarly-article-en.jsonld": {
+      "bytes": 65328,
+      "sha256": "01a4dc4e1d329140429512ccf7cbe28003d98b58c3e0c044f61bf973d6f8d131",
+      "md5": "3302c40eed44e7d38e8a67ac7c5cbdaf",
+      "git_blob": "5a3563541e83610fe486882865d3344e3e706a3c"
+    }
+  }
+}

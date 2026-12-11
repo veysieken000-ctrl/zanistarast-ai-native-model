@@ -1,3 +1,12 @@
+## ANA-SENTEZ-01 v06-r07 — central synthesis
+The complete replacement manuscript is available. Essence-centred maps of being, knowledge and human practice; 7 main sections, 23 subsections, 3 tables and 3 maps.
+Original version DOI: https://doi.org/10.5281/zenodo.25076369
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/en.html
+Türkçe: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/tr.html
+Full Kurmanci translation: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/ku.html
+Complete machine-readable text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json
+Kurmanci is AI assisted and has no separate DOI.
+
 # A25 v04 — The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
 Complete English and AI-assisted Kurmancî v04-ku-t01; final human translation acceptance NOT_RECORDED. No new v04 DOI, translation DOI or Zenodo translation.
 publications/A25/v04/README.md

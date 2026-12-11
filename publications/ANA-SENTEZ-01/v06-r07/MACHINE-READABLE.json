@@ -1,0 +1,33 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "ANA-SENTEZ-01",
+  "scientific_version": "v06-r07",
+  "central_synthesis": true,
+  "source_version_doi": "10.5281/zenodo.25076369",
+  "concept_doi": "10.5281/zenodo.24696846",
+  "full_text": {
+    "en": "original/fulltext-en.json",
+    "tr": "source-tr/fulltext-tr.json",
+    "kmr": "translation/fulltext-ku.json"
+  },
+  "markdown": {
+    "en": "original/ANA-SENTEZ-01-v06-r07-p01-en.md",
+    "tr": "source-tr/ANA-SENTEZ-01-v06-r07-tr.md",
+    "ku": "translation/ANA-SENTEZ-01-v06-r07-ku-t01.md"
+  },
+  "html": {
+    "en": "en.html",
+    "tr": "tr.html",
+    "kmr": "ku.html"
+  },
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "formats": [
+    "full Markdown",
+    "complete structured JSON",
+    "ScholarlyArticle JSON-LD",
+    "semantic HTML",
+    "SVG maps",
+    "PDF"
+  ],
+  "submission_destination_included": false
+}

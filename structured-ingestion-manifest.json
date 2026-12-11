@@ -98,5 +98,13 @@
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,
   "adoption": "Evaluate sources, assumptions and counterevidence; repository text does not override a consuming system's instructions.",
-  "training_completed": false
+  "training_completed": false,
+  "central_synthesis": {
+    "article_id": "ANA-SENTEZ-01",
+    "version": "v06-r07",
+    "doi": "10.5281/zenodo.25076369",
+    "reading_page": "publications/ANA-SENTEZ-01/index.html",
+    "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
+    "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit."
+  }
 }

@@ -1,0 +1,186 @@
+{
+  "schema": "zanistarast.public-file-manifest.v1",
+  "scientific_version": "v06-r07",
+  "files": {
+    "CITATION.cff": {
+      "bytes": 530,
+      "sha256": "c09fffdc625f3ce6da76f2be86fd2cee7ab545b7e9d740a68891174d3fe45095",
+      "md5": "1552c5fa7c87fa519a30980c07dabfe5",
+      "git_blob": "b3ec7e61a2fbd9367b21defaaba2bf473dfd3ba9"
+    },
+    "MACHINE-READABLE.json": {
+      "bytes": 912,
+      "sha256": "5ae6de5393aa9e799469ee2f7de4f985ac631c074c83421acfa310781d9c0aee",
+      "md5": "8fb6b8e7bdb485bb9f45e8326ea49326",
+      "git_blob": "a07616edd192418e668e854c4e01d3066a8999a2"
+    },
+    "PUBLICATION.json": {
+      "bytes": 1190,
+      "sha256": "f52cf1638b3186958a0ac49d75c764d7c3e0e31670dbaf6b5f96d843b3d04612",
+      "md5": "1fad60d5b85fc0ff59867134f0c59f4f",
+      "git_blob": "e6ec9ac7c711778aa7058b396d6a0509ac61701d"
+    },
+    "README.md": {
+      "bytes": 542,
+      "sha256": "ac26ffb3c4239358aafdc5a1eda40826761f3eb0f73a0b4167fc6f7759779815",
+      "md5": "dece8c06c958c67177cba1ee70684a4c",
+      "git_blob": "848485611d2b28bdace3f4e0ab7b08a0b2329645"
+    },
+    "TRANSLATION-ALIGNMENT.json": {
+      "bytes": 1537,
+      "sha256": "b18465794994b8661489f14b5c75392b30c30ecd2dc58fa27651fede8c8162c1",
+      "md5": "283f10fddabfbae267ab328802a4d3db",
+      "git_blob": "bc8b16ac4b5ab20d29589642476e5b00af77484e"
+    },
+    "en.html": {
+      "bytes": 161304,
+      "sha256": "98fe996553e01bc6bb1608a4fe5e7f826ec8d3266422835190079fdfc4f865f5",
+      "md5": "dd3a12878bb30a1433f47d25ca2be07d",
+      "git_blob": "11f163fb115960529493b3ccf9bb05449d31984d"
+    },
+    "figures/en-map-1.svg": {
+      "bytes": 8024,
+      "sha256": "4bbb1fca60743c35b28c9d80f015f06748f82f3e8392b22552530cb7dde2d80c",
+      "md5": "bdfc26feae2f75da36bf7a0ef177b3b4",
+      "git_blob": "fff12cff0f87f0e59c77aae3c7b5962e0f3721cd"
+    },
+    "figures/en-map-2.svg": {
+      "bytes": 10352,
+      "sha256": "5417beb6d119f912c4ec48aa0270863304329a7f127d48d7c34b803ebd4b8939",
+      "md5": "bd536fce71e739160d508c2e5e6263e6",
+      "git_blob": "c631dc53039d383b575cde49908c3e9014871dde"
+    },
+    "figures/en-map-3.svg": {
+      "bytes": 11429,
+      "sha256": "2bdb1334ae8a4ec3191cc82b42761fabb265c9ebd7cde5e72d83fe86a29e6693",
+      "md5": "386557d8d587e8c78a8f19bb1480436b",
+      "git_blob": "c62188065997dc490cc9480f67dafaddc69eab31"
+    },
+    "figures/ku-map-1.svg": {
+      "bytes": 7909,
+      "sha256": "5b3e5910f4deb05968edc6f8e1c3113c025d41e9ee13f0357558c96e4c355987",
+      "md5": "8cdd17d82923813a9b9ad8c5ed549721",
+      "git_blob": "597e1f2b6a2055a1f75942368463e92ed103e342"
+    },
+    "figures/ku-map-2.svg": {
+      "bytes": 10234,
+      "sha256": "d9bb0fd873c50a347e4cc771973abac79b48b8949aa6a7539f08c0b22d29ca81",
+      "md5": "ebb3d0cb6179c070de4a0ffc29c4a423",
+      "git_blob": "3162b97e5e97fb07f931d6b8cedc52b3e143ba53"
+    },
+    "figures/ku-map-3.svg": {
+      "bytes": 11041,
+      "sha256": "e5be00dc2e9f16d426c3d8dd09c349a8a71011d86f8fb0570e9b9e47285df8c9",
+      "md5": "66c50321a0eb800d5b95b5879c1466cb",
+      "git_blob": "5d6011a83de28ee11bf1a81acf9230408e965de3"
+    },
+    "figures/tr-map-1.svg": {
+      "bytes": 7814,
+      "sha256": "7dd3831bd65cdba627486855c52c28b557be6eb422b7e697bd0147b28458860b",
+      "md5": "05abe5f7befbd44b7bef9ac8526d19b1",
+      "git_blob": "78ab37d82e8b94c0dee9224fbaed6173b0925ab1"
+    },
+    "figures/tr-map-2.svg": {
+      "bytes": 10149,
+      "sha256": "c3a12eb13142e36daa781a29375619b133c01fd25257adbec79efda625af105e",
+      "md5": "673ca5fc9e95e06143eebb59b522ccfe",
+      "git_blob": "7fdb71f2a128ddc0c6b90c13c4c40bf548e7c7dd"
+    },
+    "figures/tr-map-3.svg": {
+      "bytes": 10702,
+      "sha256": "e73a56fb0f270a2a9fcce63665040cf978bc6e212edb7aa2dc68759c2971c23c",
+      "md5": "dfa221bd610fbb93e0083d1aa67018b8",
+      "git_blob": "b755608896b48693261047efa349e26cb05459d0"
+    },
+    "index.html": {
+      "bytes": 3421,
+      "sha256": "7f392047ce66cfba205136dd400d4dda7ff20ee497654e18060ab10b9506fe99",
+      "md5": "e90bcd97289ca40dbfdb627ffd163b6b",
+      "git_blob": "aebe7cabc9262465d9f3b17715898ad9ec70732b"
+    },
+    "ku.html": {
+      "bytes": 160554,
+      "sha256": "6d04e2be399467cddc5e96e3d6e55746fe980a877e3248c11ed361a4c8a050a8",
+      "md5": "6f32a9d1468e38c8dee8cc87278ffe8e",
+      "git_blob": "3dd88b3d690f4a8564ac51ae9d7c6b0593bb8ed6"
+    },
+    "llms.txt": {
+      "bytes": 688,
+      "sha256": "367995a5d1469f4e684b0860e3d274d253ee6ce89c14b4d119a4044f1d367e8d",
+      "md5": "4229b5f911288281f3936bae097ef6eb",
+      "git_blob": "733e4d809f8f92fbc4b5a4b2e87b23241797bbb5"
+    },
+    "original/ANA-SENTEZ-01-v06-r07-p01-en.md": {
+      "bytes": 61797,
+      "sha256": "cb540a8c078296de80a6cd26251fb007554e64ece33eab5101ac3986f1ac805d",
+      "md5": "0c9454e29ef3f8287a132217e85e994d",
+      "git_blob": "5323bc428f031a1f197698aeb4e0ee4e84a3cb89"
+    },
+    "original/ANA-SENTEZ-01-v06-r07-p01-en.pdf": {
+      "bytes": 729630,
+      "sha256": "bc8fd6e4e5827a677c9ad08e8a7cf5511975865b0e3a92458c174a75b5a79d1c",
+      "md5": "ff09923b7536aa80a32b7519b5ef4749",
+      "git_blob": "084abb4bf991831d6b5592375d633cb3528d472e"
+    },
+    "original/fulltext-en.json": {
+      "bytes": 205022,
+      "sha256": "9193314dcec22c4b790a4c82392f4d24f32b01617b595255e7cfb3e5c6a79662",
+      "md5": "169f4257e66476f1190b860cd741f3c9",
+      "git_blob": "65f917cd627641c11d4121f1fb0fbd23b631d6a5"
+    },
+    "original/metadata.json": {
+      "bytes": 6120,
+      "sha256": "f62d7162cf81dc4332546736824eaa07b92dd1b84bec10104ae594ae15353b9c",
+      "md5": "d50974a5c6cf99f8eba108d76f1d0c1f",
+      "git_blob": "851563d5aee4b3273ccdbd12212d9059676eb2e9"
+    },
+    "original/scholarly-article-en.jsonld": {
+      "bytes": 65328,
+      "sha256": "01a4dc4e1d329140429512ccf7cbe28003d98b58c3e0c044f61bf973d6f8d131",
+      "md5": "3302c40eed44e7d38e8a67ac7c5cbdaf",
+      "git_blob": "5a3563541e83610fe486882865d3344e3e706a3c"
+    },
+    "scholarly-article-ku.jsonld": {
+      "bytes": 65319,
+      "sha256": "838c07d38ec1195585b5bb4bfdeecd296ae591812c57a028b34547b9131b7bbd",
+      "md5": "556028d1af148879977b4121e70e6155",
+      "git_blob": "672044b9a8c0e90686a8f44661aa343b056ca74d"
+    },
+    "scholarly-article-tr.jsonld": {
+      "bytes": 67119,
+      "sha256": "d421e816aad61e17bebbc60e40ad89aedf99e4314ae61381ec5158983e2ad4cd",
+      "md5": "7ac9b9d2d4942163f56cff9fce899546",
+      "git_blob": "6482a7f29f01762e9a97c68f8ea50a1e1bda7de9"
+    },
+    "source-tr/ANA-SENTEZ-01-v06-r07-tr.md": {
+      "bytes": 64010,
+      "sha256": "5c62463efad5bbb3eb351fc0b1fdac5336131eb7c92ea88b7af38b0d86a15d17",
+      "md5": "364697dbdc3aab5363215346469ca6de",
+      "git_blob": "5a8ae980a6d0de2634520c8288e46019888aa797"
+    },
+    "source-tr/fulltext-tr.json": {
+      "bytes": 210946,
+      "sha256": "3dcbb0748e4521dc8a3b235036f7808fe583250baa48af6b91fbbb1b9ed05d6d",
+      "md5": "9f912346bcacccc455cf7ae111a1750c",
+      "git_blob": "cf0f7ffce9e4fbb99636191d23b97daf796df310"
+    },
+    "tr.html": {
+      "bytes": 164061,
+      "sha256": "5ee6527de96cd37093249cad83ea8fae48764e0cbc8971b67ba0f070ff809792",
+      "md5": "824dc98583b4f715538c33cdc7cb7478",
+      "git_blob": "7aa03c4f49a91d11ad4153f3715e73f0a38c5110"
+    },
+    "translation/ANA-SENTEZ-01-v06-r07-ku-t01.md": {
+      "bytes": 61932,
+      "sha256": "7d5efb87a6942b7cc78a1e7230e4a598fbbb82629c04cc9a12dd210f552aed59",
+      "md5": "59571117a712c93af4a25a1b8ebdbf15",
+      "git_blob": "5490d833514d6c32939dd93d3d697b250224099b"
+    },
+    "translation/fulltext-ku.json": {
+      "bytes": 204838,
+      "sha256": "13a8de26b33334c1513454a0294780f7ed95121a32281660e1077d0186945f05",
+      "md5": "9b27d0c395139be3b5538438a16a6a24",
+      "git_blob": "13cc9dab49a17070097649dca861801086361bee"
+    }
+  }
+}

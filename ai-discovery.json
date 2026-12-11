@@ -420,5 +420,13 @@
     "article_id": "ANA-SENTEZ-01",
     "record": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/PUBLICATION.json",
     "replacement_full_text_available": false
+  },
+  "central_synthesis": {
+    "article_id": "ANA-SENTEZ-01",
+    "version": "v06-r07",
+    "doi": "10.5281/zenodo.25076369",
+    "reading_page": "publications/ANA-SENTEZ-01/index.html",
+    "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
+    "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit."
   }
 }
