@@ -1,0 +1,38 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "scientific_version": "v01-r03",
+  "source_version_doi": "10.5281/zenodo.25084837",
+  "full_text": {
+    "en": "original/fulltext-en.json",
+    "tr": "source-tr/fulltext-tr.json",
+    "kmr": "translation/fulltext-ku.json"
+  },
+  "markdown": {
+    "en": "original/VAROLMA-DUZEN-SISTEM-01-v01-r03-p01-en.md",
+    "tr": "source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r03-tr.md",
+    "kmr": "translation/VAROLMA-DUZEN-SISTEM-01-v01-r03-ku-t01.md"
+  },
+  "html": {
+    "en": "en.html",
+    "tr": "tr.html",
+    "kmr": "ku.html"
+  },
+  "scholarly_article": {
+    "en": "original/scholarly-article-en.jsonld",
+    "tr": "scholarly-article-tr.jsonld",
+    "kmr": "scholarly-article-ku.jsonld"
+  },
+  "equations": "Semantic MathML with preserved LaTeX in every full-text JSON",
+  "figures": "figures/",
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "formats": [
+    "complete Markdown",
+    "complete structured JSON",
+    "ScholarlyArticle JSON-LD",
+    "semantic HTML/MathML",
+    "SVG",
+    "PDF"
+  ],
+  "submission_destination_included": false
+}

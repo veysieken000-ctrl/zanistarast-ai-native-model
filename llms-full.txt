@@ -1,3 +1,18 @@
+# VAROLMA-DUZEN-SISTEM-01 v01-r03 · The Order of Existence and the System Map
+Original DOI: https://doi.org/10.5281/zenodo.25084837
+Author: Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
+CC BY 4.0 · Author preprint; independent peer review not claimed.
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/en.html
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/tr.html
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/ku.html
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/MACHINE-READABLE.json
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/original/fulltext-en.json
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/source-tr/fulltext-tr.json
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/translation/fulltext-ku.json
+publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/TRANSLATION-ALIGNMENT.json
+Kurmanci translation v01-r03-ku-t01 has no separate DOI; final human translation acceptance is not recorded.
+
 ## ANA-SENTEZ-01 v06-r07 — central synthesis
 The complete replacement manuscript is available. Essence-centred maps of being, knowledge and human practice; 7 main sections, 23 subsections, 3 tables and 3 maps.
 Original version DOI: https://doi.org/10.5281/zenodo.25076369

@@ -1,0 +1,10 @@
+# VAROLMA-DUZEN-SISTEM-01 v01-r03
+Original DOI: https://doi.org/10.5281/zenodo.25084837
+Author: Veysi yê MALA SAF
+Licence: CC BY 4.0
+MACHINE-READABLE.json
+original/fulltext-en.json
+source-tr/fulltext-tr.json
+translation/fulltext-ku.json
+TRANSLATION-ALIGNMENT.json
+English is the original version. Kurmanci is an AI-assisted translation without a separate DOI; human final translation acceptance is not recorded.

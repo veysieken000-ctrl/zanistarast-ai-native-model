@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the original author preprint."
+type: article
+title: "The Order of Existence and the System Map"
+authors:
+  - family-names: "Veysi yê MALA SAF"
+    orcid: "https://orcid.org/0009-0000-8560-6826"
+version: "v01-r03"
+date-released: "2026-12-11"
+doi: "10.5281/zenodo.25084837"
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.25084837"

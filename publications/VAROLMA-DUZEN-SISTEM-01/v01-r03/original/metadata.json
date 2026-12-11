@@ -1,0 +1,33 @@
+{
+  "schema": "zanistarast.public-preprint-metadata.v1",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "title": "The Order of Existence and the System Map",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "version": "v01-r03",
+  "presentation": "v01-r03-p01",
+  "date": "2026-12-11",
+  "doi": "10.5281/zenodo.25084837",
+  "licence": "CC-BY-4.0",
+  "language": "en",
+  "resource_type": "publication-preprint",
+  "abstract": "How does a common order encompass distinct beings without erasing individuality? This article connects a being's layered unity with different individuals of one kind and with a wider order among kinds. Öz names the centre of constitution, Tek its singularity, and Yek the same being's integrated wholeness. Physical parthood, retention of necessary supports, integration, moral assessment and final judgement are distinguished. An embodied animal supplies the central case: mental functioning retains biological and physical supports, while given fitrat concerns that being's constitution and possibilities. Constitutive expansion into a higher scope requires retention of relevant lower roles and an additional justified role. The six-domain map states the premises of its transitions. Arguments from parthood, dependency and proper inclusion are developed through critical comparison with Said Nursi's alternatives, pharmacy, book-and-pen and justice examples. The resulting account defends common constitution and distinct Yeks together, including a specified Islamic interpretation of source and accountability. Universal qualitative uniqueness and superiority over every rival source ontology require further argument.",
+  "keywords": [
+    "individuality",
+    "constitution",
+    "system",
+    "essence",
+    "kinds",
+    "philosophy of religion"
+  ],
+  "ai_assistance": "AI assistance. ChatGPT, an OpenAI system, was used substantially for source discovery and inspection, analytical argument development, drafting, translation, reconstruction, revision and document preparation. Its role extended beyond language editing. AI is not an author, independent reviewer or evidential source. The human author must verify and accept the final text and takes responsibility for any submitted version. The grounds of the claims are the cited primary sources and explicitly presented arguments.",
+  "publication_status": "AUTHOR_PREPRINT",
+  "independent_peer_review": "NOT_CLAIMED",
+  "final_human_review": "NOT_RECORDED",
+  "tables": 4,
+  "figures": 3,
+  "numbered_equations": 6,
+  "blocks": 117,
+  "references": 16,
+  "scientific_text_changed_in_public_presentation": false
+}

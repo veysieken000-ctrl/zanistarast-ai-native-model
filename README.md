@@ -1,3 +1,19 @@
+# Varolmanın Düzeni ve Sistem Haritası · v01-r03
+
+The Order of Existence and the System Map
+
+Rêza Hebûnê û Nexşeya Sîstemê
+
+Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
+
+Original DOI: https://doi.org/10.5281/zenodo.25084837 · CC BY 4.0
+
+[English full text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/en.html) · [Türkçe](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/tr.html) · [Kurmancî](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/ku.html) · [Files and citation](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html) · [Complete machine-readable text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/MACHINE-READABLE.json)
+
+The full author preprint includes four tables, three maps and six equations. Substantial ChatGPT/OpenAI assistance is disclosed. The complete Kurmancî translation v01-r03-ku-t01 has no separate DOI; final human translation acceptance is not recorded. Independent peer review is not claimed. The central synthesis remains ANA-SENTEZ-01 v06-r07.
+
+---
+
 # After the Answer: Assistance History and the Next Teaching Decision
 
 Piştî Bersivê: Dîroka Alîkariyê û Biryara Hînkirinê ya Paşîn

@@ -1,0 +1,29 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r03",
+  "scientific_version": "v01-r03",
+  "presentation": "v01-r03-p01",
+  "status": "AUTHOR_PREPRINT",
+  "title": "The Order of Existence and the System Map",
+  "title_tr": "Varolmanın Düzeni ve Sistem Haritası",
+  "title_kmr": "Rêza Hebûnê û Nexşeya Sîstemê",
+  "author": "Veysi yê MALA SAF",
+  "ORCID": "https://orcid.org/0009-0000-8560-6826",
+  "doi": "10.5281/zenodo.25084837",
+  "zenodo_state": "PUBLISHED",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "original_language": "en",
+  "translation_version": "v01-r03-ku-t01",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "independent_peer_review": "NOT_CLAIMED",
+  "licence": "CC-BY-4.0",
+  "machine_readable": "MACHINE-READABLE.json",
+  "submission_destination_included": false,
+  "updated_on": "2026-12-11",
+  "concept_doi": "10.5281/zenodo.25084836"
+}
