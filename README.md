@@ -107,13 +107,9 @@ Author preprint: Technical Check; kabul veya bağımsız dış hakemlik sonucu d
 - [Tam metin JSON](publications/A11/v08/MACHINE-READABLE.json) · [JSON-LD](publications/A11/v08/scholarly-article.jsonld) · [Özgün PDF](publications/A11/v08/A11-Rabun-Representation-v08-Preprint.pdf)
 - DOI: https://doi.org/10.5281/zenodo.24712241 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
-**ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment** [açık preprint olarak yayımlandı](https://zenodo.org/records/24696847).
+**ANA-SENTEZ-01 — Revizyon**
 
-- [Özgün İngilizce tam metin](publications/ANA-SENTEZ-01/v05/en.html) · [Kurmancî tam çeviri v05-ku-t01](publications/ANA-SENTEZ-01/v05/ku.html)
-- [Özgün Türkçe Cj](publications/ANA-SENTEZ-01/v05/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/ANA-SENTEZ-01/v05/source-cj-ku.html)
-- [Tam metin JSON](publications/ANA-SENTEZ-01/v05/MACHINE-READABLE.json) · [JSON-LD](publications/ANA-SENTEZ-01/v05/scholarly-article.jsonld) · [Özgün PDF, 28 sayfa](publications/ANA-SENTEZ-01/v05/ANA-SENTEZ-01-v05-Preprint.pdf)
-
-CC BY 4.0. Yazar ön baskısı. dergi kararı bekleniyor. Çeviri AI desteğiyle hazırlandı; son insan çeviri kabulü kayıtlı değil. DOI özgün kaynağa aittir.
+Önceki bağımsız tam metinler etkin GitHub ağacından kaldırıldı. Yeni tam metin bu depoda henüz yayımlanmadı. [Güncel durum](publications/ANA-SENTEZ-01/index.html). Önceki v05 DOI’si tarihî sürümü tanımlar.
 
 **H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).
 
@@ -194,6 +190,3 @@ Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.
 [English full article](publications/VARLIK-TARIHI-01/v08/en.html) · [Kurmancî full translation](publications/VARLIK-TARIHI-01/v08/ku.html) · [Complete machine-readable texts](publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json) · [Publication metadata](publications/VARLIK-TARIHI-01/v08/PUBLICATION.json).
 
 Kurmancî v08-ku-t01 is an AI-assisted, separately labelled translation; final human translation acceptance is not recorded. It has no separate DOI or Zenodo upload. Both languages retain five tables, 109 mathematical expressions and the bibliography.
-
-
-

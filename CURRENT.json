@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-11",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -184,7 +184,9 @@
     "publications/A24/v08-r01/MACHINE-READABLE.json",
     "publications/A24/v08-r01/TRANSLATION.json",
     "publications/A24/v08-r01/original/A24-v08-r01-p01-fulltext.json",
-    "publications/A24/v08-r01/fulltext-ku.json"
+    "publications/A24/v08-r01/fulltext-ku.json",
+    "publications/ANA-SENTEZ-01/index.html",
+    "publications/ANA-SENTEZ-01/PUBLICATION.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -490,6 +492,17 @@
       "kurmanci": "publications/A24/v08-r01/ku.html",
       "machine_readable": "publications/A24/v08-r01/MACHINE-READABLE.json",
       "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "article_id": "ANA-SENTEZ-01",
+      "version": null,
+      "status": "REVISION_IN_PROGRESS",
+      "replacement_full_text_available": false,
+      "doi": null,
+      "historical_version_doi": "10.5281/zenodo.24696847",
+      "record": "publications/ANA-SENTEZ-01/PUBLICATION.json",
+      "reading_page": "publications/ANA-SENTEZ-01/index.html",
+      "languages": []
     }
   ]
 }

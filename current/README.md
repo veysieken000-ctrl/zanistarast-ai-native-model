@@ -74,6 +74,6 @@ Kurmancî çeviri AI yardımıyla üretildi; son insan kabulü kaydedilmedi.
 Diğer makaleler kendi gönderim sıralarında izlenir.
 [Tarihsel arşiv](../archive/2026-11-28/README.md) · [Güncel makine kaydı](../CURRENT.json).
 
-
-
-
+## ANA-SENTEZ-01 — revision status
+The previous standalone full-text copies are withdrawn from the active tree. The replacement manuscript is not yet published here. Status: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/PUBLICATION.json
+Historical v05 DOI: 10.5281/zenodo.24696847.

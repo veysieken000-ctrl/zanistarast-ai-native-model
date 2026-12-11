@@ -415,5 +415,10 @@
       "machine_readable": "publications/A24/v08-r01/MACHINE-READABLE.json",
       "licence": "https://creativecommons.org/licenses/by/4.0/"
     }
-  ]
+  ],
+  "synthesis_revision_status": {
+    "article_id": "ANA-SENTEZ-01",
+    "record": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/PUBLICATION.json",
+    "replacement_full_text_available": false
+  }
 }

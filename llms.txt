@@ -208,19 +208,10 @@ JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publica
 Translation is AI-assisted; final human translation acceptance is not recorded. It has no independent DOI and is not deposited on Zenodo.
 
 
-## Current publication: ANA-SENTEZ-01 v05 — The Zanistarast Synthesis: A Reasoned Integration of Being, Knowledge, Morality and Final Judgment
-Original source DOI: https://doi.org/10.5281/zenodo.24696847
-Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
-CC BY 4.0. Author preprint; Author preprint decision pending.
+## ANA-SENTEZ-01 — revision status
+The previous standalone full-text copies are withdrawn from the active tree. The replacement manuscript is not yet published here. Status: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/PUBLICATION.json
+Historical v05 DOI: 10.5281/zenodo.24696847.
 
-- English full text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/en.html
-- Kurmancî full translation v05-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/ku.html
-- Original Turkish Cj: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/source-cj-tr.html
-- Kurmancî Cj translation: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/source-cj-ku.html
-- Complete machine-readable full texts: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/MACHINE-READABLE.json
-- JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v05/scholarly-article.jsonld
-
-Translation is AI-assisted; final human translation acceptance is not recorded. The translation has no independent DOI.
 
 
 ## Earlier publication: H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis
@@ -413,4 +404,3 @@ Author: Veysi yê MALA SAF; ORCID 0009-0000-8560-6826. CC BY 4.0 author preprint
 Complete English and Kurmancî: publications/A12/v04/index.html; publications/A12/v04/en.html; publications/A12/v04/ku.html
 Machine-readable full texts and provenance: publications/A12/v04/MACHINE-READABLE.json; publications/A12/v04/PUBLICATION.json; publications/A12/v04/TRANSLATION.json
 Seven tables, seven numbered equations, nine references, all sections and accessible supplements. AI-assisted full translation v04-ku-t01; final human translation acceptance not recorded; no translation DOI and no Kurmancî upload to Zenodo.
-

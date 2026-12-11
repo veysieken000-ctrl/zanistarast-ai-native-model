@@ -1,0 +1,14 @@
+{
+  "schema": "zanistarast.public-revision-status.v1",
+  "article_id": "ANA-SENTEZ-01",
+  "status": "REVISION_IN_PROGRESS",
+  "replacement_full_text_available": false,
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/",
+  "updated_on": "2026-12-11",
+  "doi": null,
+  "historical_version": {
+    "version": "v05",
+    "doi": "10.5281/zenodo.24696847"
+  },
+  "note": "Earlier standalone full-text copies are superseded and withdrawn from the active tree; the replacement text is not yet publicly supplied here."
+}
