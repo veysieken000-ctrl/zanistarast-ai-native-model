@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.ai-discovery.v2",
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-12",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -29,9 +29,10 @@
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
   "public_context": {
-    "version": "v04",
-    "guide": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md",
-    "data": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/graph/evrenin-sistemi.json",
+    "version": "h01-v14-r19-context-2026-12-12",
+    "guide": "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+    "data": "HEBUN-CONTEXT.json",
+    "system_map": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/graph/evrenin-sistemi.json",
     "status": "FOUNDER_CONCEPTUAL_CONTEXT",
     "empirical_validation_implied": false,
     "replaces_final_manuscripts": false
@@ -131,7 +132,9 @@
     "publications/A12/v04/ku.jsonld",
     "publications/A12/v04/TRANSLATION.json",
     "publications/A12/v04/research-materials-en.html",
-    "publications/A12/v04/research-materials-ku.html"
+    "publications/A12/v04/research-materials-ku.html",
+    "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+    "HEBUN-CONTEXT.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -191,7 +194,9 @@
     "publications/A07/v09/en.jsonld",
     "publications/A07/v09/ku.jsonld",
     "publications/A07/v09/fulltext-ku.json",
-    "publications/A07/v09/TRANSLATION.json"
+    "publications/A07/v09/TRANSLATION.json",
+    "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+    "HEBUN-CONTEXT.json"
   ],
   "system_map": {
     "title": "Evrenin sistemi",
@@ -203,7 +208,8 @@
     "svg": "graph/evrenin-sistemi.svg",
     "epistemic_scope": "Labelled conceptual model; publication checks do not constitute empirical validation.",
     "canonical_context": "docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md",
-    "agent_instructions": "AGENTS.md"
+    "agent_instructions": "AGENTS.md",
+    "ontology_context": "HEBUN-CONTEXT.json"
   },
   "publications": [
     {

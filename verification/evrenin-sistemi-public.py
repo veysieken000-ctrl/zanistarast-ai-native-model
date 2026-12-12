@@ -16,7 +16,7 @@ def validate(m):
  nodes=unique(m['nodes'],'Kavram');edges=unique(m['edges'],'İlişki');unique(m['stages'],'Evre')
  check(m['schema_version']=='zanistarast.public-system-map/1','Şema sürümü')
  check(m['model_version']=='v04' and m['title']=='Evrenin sistemi','Sürüm ve ad')
- check(m['counts']['nodes']==len(nodes)==143 and m['counts']['edges']==len(edges)==245,'Kaynak kavram/ilişki sayıları')
+ check(m['counts']['nodes']==len(nodes)==144 and m['counts']['edges']==len(edges)==247,'Kaynak kavram/ilişki sayıları')
  check(all(e['source'] in nodes and e['target'] in nodes for e in m['edges']),'İlişki uçları çözülebilmeli')
  check(all(n in nodes for f in m['formulas'] for n in f.get('nodes',[])),'Formül kavramları çözülebilmeli')
  check(all(n in nodes for s in m['stages'] for n in (s.get('node_refs') or [])),'Evre kavramları çözülebilmeli')
@@ -50,7 +50,10 @@ def validate(m):
  check(h6['id']=='H6' and h6['name']=='İradî ahlak' and h6['role']=='İnsanın hükmü','H6 insan hükmü kapsamını korur')
  check(len(m['upper_applications'])==m['counts']['upper_applications']==33,'33 alan uygulaması')
  check(all(a['source_id']=='E' and a['return_id']=='E' and a['return_creates_source'] is False and a['equality_claim'] is False for a in m['upper_applications']),'Üst şema aynı kaynak/varış ve özdeşlik sınırı')
- allowed={'schema_version','title','model_version','site_revision','date','author','source','counts','integrity','creator','nodes','edges','axes','stages','binary_pairs','formulas','upper_rule','upper_applications','references','sections','knowledge_gate','source_validation','downloads'}
+ allowed={'schema_version','title','model_version','site_revision','date','author','source','counts','integrity','creator','nodes','edges','axes','stages','binary_pairs','formulas','upper_rule','upper_applications','references','sections','knowledge_gate','source_validation','downloads','hebun_context'}
+ check(m['hebun_context']['version']=='h01-v14-r19-context-2026-12-12','Güncel Hebûn bağlamı')
+ check(by_id['O']['label']=='Öz' and by_id['Tek']['type']=='Singularity','Öz ve Tek ayrı kavramlar')
+ check('ölçüt' in by_id['Varliksi']['description'] and 'Öz' in by_id['Varliksi']['description'],'Taşın Öz ve ölçüt kapsamı')
  check(set(m)==allowed,'Kamuya açık kök alanları: arşiv/sohbet/künye dökümü eklenmemeli')
  text=json.dumps(m,ensure_ascii=False)
  check(not re.search(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}|(?i:gh[pousr]_)[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN .*PRIVATE KEY',text),'Özel iletişim veya kimlik doğrulama verisi dışa aktarılmamalı')

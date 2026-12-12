@@ -1,3 +1,7 @@
+## Güncel Hebûn ontolojisi · 12 Aralık 2026
+
+[Güncel kavramlar ve iki yönlü araştırma yöntemi](../docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) · [Makine kaydı](../HEBUN-CONTEXT.json). Öz’ün zamansızlığı ve değişmezliği; Öz–Tek–Yek–Varlıksı ayrımı; insanın ölçü oluşu; Zelal–Delal; fıtrî ve iradî ahlak bu ortak kayıttan okunur. İlgili eski özetler bu kapsamda güncel tanım sayılmaz. Yayımlanmış metinler kendi sürümleriyle korunur.
+
 # A25 v04 — The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
 
 [English](../publications/A25/v04/en.html) · [Kurmancî](../publications/A25/v04/ku.html) · [All files](../publications/A25/v04/index.html) · [Machine-readable full texts](../publications/A25/v04/MACHINE-READABLE.json). CC BY 4.0 author preprint by Veysi yê MALA SAF. The economy is organized through time and place; the ecosystem expresses institutional development. Strategic-sector stewardship is combined with protection of individual creative enterprise. Six tables and ten numbered equation blocks are retained, with complete bilingual research materials and executable synthetic cases. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance is not recorded. No separate translation DOI or Zenodo translation. No new v04 DOI is claimed.

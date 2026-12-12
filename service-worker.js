@@ -1,6 +1,6 @@
 /* Public static files only. HTML and model data prefer the current published version. */
 const CACHE_PREFIX = 'zanistarast-ai-native-model-';
-const CACHE_NAME = CACHE_PREFIX + 'synthesis-revision-status-20261211-v1';
+const CACHE_NAME = CACHE_PREFIX + 'hebun-context-20261212-v1';
 const CORE_ASSETS = [
   './publications/ANA-SENTEZ-01/index.html',
   './', './index.html', './paper.html', './graph.html', './speech.html',
@@ -9,7 +9,7 @@ const CORE_ASSETS = [
   './js/zanistarast-formal-client.js', './css/evrenin-sistemi.css',
   './js/evrenin-sistemi.js', './graph/evrenin-sistemi.json',
   './graph/evrenin-sistemi.svg', './docs/evrenin-sistemi.md',
-  './docs/evrenin-sistemi-v04.pdf', './ai-discovery.json'
+  './docs/evrenin-sistemi-v04.pdf', './ai-discovery.json', './HEBUN-CONTEXT.json', './docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md'
 ];
 const staticPaths = new Set(CORE_ASSETS.map(path => new URL(path, self.location).pathname));
 const scopePath = new URL('./', self.location).pathname;

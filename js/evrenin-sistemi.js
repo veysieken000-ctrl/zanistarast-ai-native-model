@@ -47,7 +47,7 @@
     let selected = 'D1';
     const shortNames = ['Fizik','Biyoloji','Zihin','Ruh','Ahlak','Hüküm'];
     const colors = ['#2b6b83','#255b72','#214d63','#1c4156','#17354b','#132c40'];
-    $('es-version').textContent = model.model_version + ' · 22 Kasım 2026';
+    $('es-version').textContent = model.model_version + ' · Hebûn bağlamı 12 Aralık 2026';
     $('es-author').textContent = model.author;
     $('es-metrics').replaceChildren();
     [[model.counts.cosmic_dimensions,'boyut'],[model.counts.nodes,'kavram'],[model.counts.edges,'ilişki']].forEach(([count,label]) => {

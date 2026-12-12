@@ -1,3 +1,5 @@
+> Güncel yorum · 12 Aralık 2026: [Hebûn bağlamı](HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) bu altı konu için önceliklidir. Aşağıdaki 16 Ekim metni tarihsel kaynağıyla korunur; sonraki açıklamaları kendiliğinden içermez.
+
 # Tarihsel kamu sürümü
 
 Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.

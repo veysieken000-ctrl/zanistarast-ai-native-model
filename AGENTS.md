@@ -1,3 +1,7 @@
+## Güncel Hebûn bağlamı · 12 Aralık 2026
+
+Önce [docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md](docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) ve [HEBUN-CONTEXT.json](HEBUN-CONTEXT.json) dosyalarını oku. Bu altı kavram alanında H01 v14-r19 ve 18 kurucu açıklaması güncel yorum kaynağıdır. Öz’ü Tek’le özdeşleştirme; her Tek’i Yek sayma; taşı kategorik biçimde Yek dışında bırakma. Ölçüt ve ölçeği belirt. Zelal ve Delal’i yalnız sanat evresi veya kaçınılmaz ilerleme olarak kullanma. Araştırma sırası ile yaratılış yönlerini ayır. Eski, sürümlenmiş makaleleri ve alındıları geriye dönük değiştirme. Kaynak incelenmeden belirsizliği kapatma. Kaydın varlığından canlı modelin eğitildiği veya tüm yazılımın doğrulandığı sonucunu çıkarma.
+
 ## 11 Aralık 2026 — Merkez sentez v06-r07
 
 ANA-SENTEZ-01 v06-r07 merkez makaledir. Mevcut makalelerin yeni düzenlemelerinde ve yeni makalelerin hazırlanmasında [üç harita, argüman ve tam metin](publications/ANA-SENTEZ-01/v06-r07/en.html) ile [makine kaydı](publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json) okunur. Öz merkezini; Hebûn ontolojisi, Zanabûn epistemolojisi ve insan dünyası haritalarını; Tek/Yek ve boyut/katman/evre ayrımlarını koru. İkinci bilenin son açıklaması kişisel uzlaşmadan bağımsız değişmez gerçek ve hakikat karşılığıdır; eski iki insan onayı anlatımı aynı bağlamda tek başına bilgi ölçütü yapılmaz. Her makalenin ayrı sorusu, kanıtı ve özgün katkısı açıklanır. Yeni merkez kararı ilgili diğer makalelerin henüz yapılmamış revizyonlarını tamamlandı saymaz.

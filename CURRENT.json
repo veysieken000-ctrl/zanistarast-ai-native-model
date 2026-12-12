@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-12",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -33,9 +33,10 @@
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
   "public_context": {
-    "version": "v04",
-    "guide": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md",
-    "data": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/graph/evrenin-sistemi.json",
+    "version": "h01-v14-r19-context-2026-12-12",
+    "guide": "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+    "data": "HEBUN-CONTEXT.json",
+    "system_map": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/graph/evrenin-sistemi.json",
     "status": "FOUNDER_CONCEPTUAL_CONTEXT",
     "empirical_validation_implied": false,
     "replaces_final_manuscripts": false
@@ -193,7 +194,10 @@
     "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
     "publications/ANA-SENTEZ-01/v06-r07/original/fulltext-en.json",
     "publications/ANA-SENTEZ-01/v06-r07/source-tr/fulltext-tr.json",
-    "publications/ANA-SENTEZ-01/v06-r07/translation/fulltext-ku.json"
+    "publications/ANA-SENTEZ-01/v06-r07/translation/fulltext-ku.json",
+    "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+    "HEBUN-CONTEXT.json",
+    "AGENTS.md"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",

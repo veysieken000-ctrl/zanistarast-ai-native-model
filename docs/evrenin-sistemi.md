@@ -1,10 +1,38 @@
 # Evrenin sistemi
 
-Zanistarast bilimsel sentezi | Veysi yê MALA SAF | v04 | 22 Kasım 2026
+Zanistarast bilimsel sentezi | Veysi yê MALA SAF | v04 / Hebûn bağlamı 12 Aralık 2026
 
 Bu yayın, etiketli kavramsal model verisidir. Kaynak arşiv, eski modeller, sohbet dökümleri veya iletişim alanları bu dosyaya eklenmez.
 
 [Etkileşimli harita](../graph.html#evrenin-sistemi) · [PDF](evrenin-sistemi-v04.pdf) · [JSON](../graph/evrenin-sistemi.json) · [SVG](../graph/evrenin-sistemi.svg)
+
+## Öz, Tek ve Yek
+
+Öz kendine özgü, tekrarlanamaz, zamansız ve değişmezdir. Zamana bağlı olan, Öz’ün katmanlarıyla varlık gösterme biçimidir. Gelişen ve olgunlaşan bu görünüş ve gerçekleşmedir. Zamansızlık yaratılmamışlık veya sonsuz süre değildir. Kesilme, köklenme, doğum ya da konum değişimi Öz’ün yaratılma tarihi olarak kullanılamaz. Bir yetinin kaybı Öz’ün eksilmesi anlamına gelmez.
+
+Ehad yaratılmamış kurucu kaynaktır. Her yaratılmış varlığın kendine özgü Öz’ünü Ehad kendi kurucu hükmüyle yaratır. Hiçbir yaratılmış Öz Ehad’ın parçası değildir ve Ehad’dan bağımsız değildir. Yalnız Öz olan Ehad’dır. Öz ile katmanların ikisinin de kurucu kaynağı Ehad’dır.
+
+Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.
+
+## Zelal ve Delal
+
+Zelal doğal, saf ve ilk hâli; Delal olgunlaşmış hâli adlandırır. Kavramlar yalnız sanata değil bütün varlıklara kendi fıtratları içinde uygulanır. Delal her varlığın fıtratında gelişim imkânı ve yönelişidir; gerçekleşmesi zorunlu değildir. İç ve dış etkenler, insanda ayrıca iradî tercihler gelişimi engelleyebilir. Gelişen Öz değildir. İnsanda Delal, fıtrî ve iradî ahlakın Ehad’ın kurucu hükmüne uygun bütünleşmesi ve güzel ahlaka ulaşılmasıdır. Tek bir iyi tercih, yüksek bilgi veya ürün artışı Delal’e ulaşıldığını göstermez.
+
+İnsan kendi Delal’ine yönelirken diğer varlıkların Delal’ini gözetir. Çatışmada Ehad’ın kurucu hükmüne ve fıtrî düzene uygunluk esastır. Devamlılık zorunlu olmayan ek gelişim veya verimden önce gelir. Daha kapsayıcı bütünün fıtrî düzeni ve devamlılığı önceliklidir; küçük bütün de mümkün olduğunca korunur. Yaş veya ürün miktarı tek başına tercih gerekçesi değildir.
+
+## Fıtrî ve iradî ahlak
+
+Fıtrat verilmiş kuruluş, kabiliyet, sınır ve ilişkisel imkânları; fıtrî ahlak bunların işleyişini içerir. Fizik–biyoloji–zihin bütünleşmesi ile zihin–bilgi–güç işleyiş ilişkisi aynı sayım değildir. İradî ahlakta Öz, duygu ve akıl birlikte ele alınır; insan kendisine verilen iradeyle Ehad’ın kurucu hükmü içerisinde tercih eder. Koruyucu duygu ve güçlü akıl tek başına ahlaki isabeti garanti etmez. Bilgi, niyet, tercih, fiil ve sonuç birbirinden ayırt edilir.
+
+İnsan bilgi, kavrayış, tecrübe ve yapabilme imkânı ölçüsünde sorumludur; üstlendiği görevin ve başkaları üzerindeki etkisinin gerektirdiği bilgiyi ve tedbirleri edinmekle yükümlüdür. Bilgisizlik ancak bilme yükümlülüğü ile bilme imkânı birlikte varsa ihmal sayılır. Sonraki bilgi geçmişe taşınmaz. Bütün gerekçeler eşitse eşit imkânlı kura uygulanır. Giderilemeyen belirsizlikte bilgi eksikliği giderilemiyor, karar ertelenemiyor ve hiçbir tercih daha gerekçeli değilse yine kura uygulanır; bu, sonuçların gerçekte eşitliğini kanıtlamaz.
+
+Hebûn’da ölçü insandır; insan iradî ahlakıyla hükme en yakın varlık olarak yaptığı ayrımın ölçütünü ve gerekçesini açıklama sorumluluğu taşır. Ölçü insan, ölçüt ise incelenen ayrımın gerekçesidir. İnsan Öz yaratmaz; kişisel kanaat nesnel gerçeği yaratmaz. Bu ilke insanları verimliliklerine veya bir yetiye göre değer sırasına koymaz.
+
+## Hebûn’un iki yönlü araştırma yöntemi
+
+Tümdengelim Ehad’ın kurucu hükmünden Öz’e, katmanlara, Yek bütünlüğüne, diğer varlıklarla ilişkilere ve Zelal’den Delal’e yönelişe ilerler. Tümevarım gözlemlenebilen varlıklardan katmanlarına, bütünlüklerine ve fıtrî düzene; oradan kurucu hükmün araştırılmasına ilerler. İki yön birlikte işletilir, ek öncüller açıklanır, yorumlar karşı örneklerle sınanır ve gerektiğinde düzeltilir. Araştırmanın sırası yaratılışın zamanı veya mekanizması değildir. Gözlenen düzen metafizik kaynağı tek başına kanıtlamaz; benzetme, koşullu sınama ve ampirik bulgu ayrı statülerdedir.
+
+Bu açıklamalar H01 v14-r19 ile 18 kurucu kaydının kavramsal kapsamıdır; tam makale yayını, yeni DOI veya ampirik doğrulama değildir.
 
 ## Evren, Yek ve Ehad
 
@@ -38,13 +66,11 @@ Görünüm sözü kara deliğin içini doğrudan ışıkla görmek anlamında ku
 
 ## Merkez, katman ve varlıksı
 
-Varlıksı, kendi nesne ölçeğinde merkez-katman bütünlüğü oluşmamış parçadır.
+Varlıksı, seçilen nesne ölçeğinde merkez–katman bütünlüğü oluşmamış parçayı adlandırır; fiziksel yokluk veya Öz’süzlük anlamına gelmez. Taş kendine özgü Öz taşır. Ayırt edilen iki taş iki ayrı taştır; kullanılan bütünlük ölçütüne göre ayrı birer Yek sayılabilirler. “Taş asla Yek değildir” genellemesi uygulanmaz. Bilinmeyen yapı yok sayılmaz; ayrı konumlar zorunlu sıcaklık farkı veya her konum değişiminde yeni Öz anlamına gelmez.
 
-Merkez, yalnız geometrik bir nokta değil seçilen bütündeki yapısal/işlevsel örgütlenme odağıdır. Katmanlar bu merkezle ilişkili örgütlü çevre ve kuruluşları ifade eder. Bu terimler her alanda aynı maddi kabuğu veya aynı mekanizmayı göstermez.
+Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.
 
-Merkez-katman bütünlüğü oluşmamış taşsı parça makro ölçekte varlıksı sayılırken, onu oluşturan atomlar kendi ölçeklerinde Yek olabilir. Bileşenin niteliği üst bütüne otomatik aktarılmaz. Varlıksı fiziksel yokluk demek değildir; bilinmeyen yapı da yok sayılmaz.
-
-Meteor/taş örneği yapısal koşula bağlıdır; bütün taşların aynı iç yapıda olduğu varsayılmaz. Teknik astronomide uzaydaki parça meteoroid, atmosferdeki ışık olayı meteor, yere ulaşan parça meteorit diye ayrılır.
+Hebûn’da ölçü insandır; insan iradî ahlakıyla hükme en yakın varlık olarak yaptığı ayrımın ölçütünü ve gerekçesini açıklama sorumluluğu taşır. Ölçü insan, ölçüt ise incelenen ayrımın gerekçesidir. İnsan Öz yaratmaz; kişisel kanaat nesnel gerçeği yaratmaz. Bu ilke insanları verimliliklerine veya bir yetiye göre değer sırasına koymaz.
 
 ## Zanabûn: iki bilenin onayı
 
@@ -87,7 +113,7 @@ Haritadaki daireler ve ilişki çizgileri simgeseldir. Yarıçap, enerji, uzakl�
 
 ## Kavram ve ilişki dizini
 
-Veri 143 kavram, 245 ilişki, 33 ikili kapsam ve 31 simgesel kayıt içerir. Tüm kimlikler JSON dosyasında korunur.
+Veri 144 kavram, 247 ilişki, 33 ikili kapsam ve 31 simgesel kayıt içerir. Tüm kimlikler JSON dosyasında korunur.
 
 ## Kaynaklar
 
@@ -101,7 +127,7 @@ Veri 143 kavram, 245 ilişki, 33 ikili kapsam ve 31 simgesel kayıt içerir. Tü
 
 ## Sürüm ve yeniden denetim
 
-Kaynak model: `veysieken000-ctrl/zanistarast-academic-corpus`; commit `f937ba0b2a8fd4035d2c1d9bed8daab26d096f1b`. Bu sürüm sabit kaynağın aktif alanlarından üretilmiştir.
+Kaynak model: `veysieken000-ctrl/zanistarast-academic-corpus`; commit `f937ba0b2a8fd4035d2c1d9bed8daab26d096f1b`. Temel model bu sabit kaynaktan gelir; H01 v14-r19 kavram güncellemesi HEBUN-CONTEXT.json içindeki ayrı kaynak izinden uygulanır.
 
 Kamuya açık veri denetimi: `python3 verification/evrenin-sistemi-public.py`. Belge/SVG/PDF üretimi: `python3 tools/build-evren-public.py`. PDF için ReportLab gerekir.
 

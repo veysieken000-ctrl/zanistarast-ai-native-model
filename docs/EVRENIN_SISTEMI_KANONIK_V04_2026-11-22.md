@@ -1,3 +1,5 @@
+> 12 Aralık 2026 güncellemesi: [Güncel Hebûn bağlamı](HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) ve [makine kaydı](../HEBUN-CONTEXT.json) bu kavram alanlarında önceliklidir. Aşağıdaki v04 modelinin D/H/L kapsamları korunur; tarihsel sayılar v04 temel kaynağına aittir.
+
 # Evrenin sistemi — kanonik üretim bağlamı v04
 
 [CANONICAL_EVRENIN_SISTEMI_V04]
@@ -27,7 +29,7 @@ Yeni açık kurucu düzeltme varsa kaynağı doğrulanarak bu sürümün üzerin
 Evren bu modelde seçilen kapsamda bütünlük taşıyan **Yek**tir. Her atom, her
 insan, her kozmik boyutun alan bütünlüğü ve örgütlü birleşik bütünler kendi
 kapsamlarında Yek olarak okunur. Benzerlik aynı birey veya aynı mekanizma değildir.
-**Tek**, öz/tekillik bağlamıdır; başlık, metin dosyası veya makale kimliği Tek'in
+**Tek**, biriciklik bağlamıdır; Öz ise bireye özgü zamansız ve değişmez ontolojik temeldir. Bu roller özdeş değildir; başlık, metin dosyası veya makale kimliği Tek'in
 kendisi değildir. Bir yazının bilimsel özgünlüğü ayrıca gösterilir.
 
 **Ehad yaratılmamıştır; Tek ve Yek, her şeyin yaratıcısı ve bütün yaratılmışların
@@ -74,7 +76,7 @@ sınama açıkça belirtilmelidir. D1 ikinci evre yıldız ve gezegen evresidir.
 Merkez/çekirdek yapısal veya işlevsel örgütlenme odağıdır; yalnız geometrik
 nokta değildir. Katman örgütlü çevre/kuruluştur; her alanda aynı maddi kabuk değildir.
 **Varlıksı**, kendi nesne ölçeğinde merkez–katman bütünlüğü oluşmamış parçadır;
-fiziksel yokluk değildir. Taşsı parçanın atomları kendi ölçeğinde Yek olabilir.
+fiziksel yokluk değildir. Taşın kendine özgü Öz’ü vardır; kullanılan ölçüte göre taş ayrı Yek sayılabilir. Taşsı parçanın atomları kendi ölçeğinde Yek olabilir.
 Bilinmeyen yapı yok sayılmaz. Meteor/taş adı tek başına bu yapıyı ölçmüş sayılmaz.
 
 Kuantum, karanlık madde, ruh ve kara delik farklı kayıt/statülerdir; birbirine

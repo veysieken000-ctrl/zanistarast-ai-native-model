@@ -5,6 +5,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { buildRagContext } from "./rag_search.js";
+import { isHebunQuestion, buildHebunSystemPrompt, hebunContextVersion } from "./hebun_context.js";
 import miEngineRoutes from "./routes/mi_engine.js";
 
 const runtimeGateway =
@@ -466,8 +467,9 @@ app.post("/api/ask", async (req, res) => {
     }
 
     const { results, context } = buildRagContext(question, 8);
+    const hebunQuestion = isHebunQuestion(question);
 
-    if (!results.length) {
+    if (!results.length && !hebunQuestion) {
       return res.json({
         answer:
           language === "tr-TR"
@@ -481,7 +483,9 @@ app.post("/api/ask", async (req, res) => {
     }
 
     const languageRule = getLanguageRule(language, question);
-    const systemPrompt = buildAskSystemPrompt(question, context, languageRule);
+    const systemPrompt = hebunQuestion
+      ? buildHebunSystemPrompt(languageRule, context)
+      : buildAskSystemPrompt(question, context, languageRule);
     const firstPass = await callOpenAI(systemPrompt, question, 0.35);
 
     if (!firstPass.ok) {
@@ -492,7 +496,7 @@ app.post("/api/ask", async (req, res) => {
 
     let answer = firstPass.answer;
 
-    if (isBadSystemAnswer(question, answer, language)) {
+    if (!hebunQuestion && isBadSystemAnswer(question, answer, language)) {
       const repairPrompt = buildRepairSystemPrompt(question, context, answer, languageRule);
       const repairPass = await callOpenAI(repairPrompt, question, 0.2);
 
@@ -501,12 +505,13 @@ app.post("/api/ask", async (req, res) => {
       }
     }
 
-    const finalAnswer = enforceTruthFormat(answer, language);
+    const finalAnswer = hebunQuestion ? normalizeText(answer) : enforceTruthFormat(answer, language);
 
     return res.json({
       answer: finalAnswer,
       meta: {
         total: results.length,
+        ontology_context: hebunQuestion ? hebunContextVersion : null,
         chunks: results.map((item) => ({
           id: item.id,
           title: item.title,

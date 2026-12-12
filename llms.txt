@@ -1,3 +1,7 @@
+# Current Hebûn context — 12 December 2026
+
+Read docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md and HEBUN-CONTEXT.json for current definitions of essence, Tek, Yek, Varlıksı, the human measure, Zelal/Delal, morality and the two research directions. H01 v14-r19 context is distinct from the historical v13 full text and DOI. Current conceptual context does not imply empirical validation or model training.
+
 # VAROLMA-DUZEN-SISTEM-01 v01-r03 · The Order of Existence and the System Map
 Original DOI: https://doi.org/10.5281/zenodo.25084837
 Author: Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826

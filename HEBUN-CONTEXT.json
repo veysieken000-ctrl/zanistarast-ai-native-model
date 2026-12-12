@@ -1,0 +1,210 @@
+{
+  "schema": "zanistarast.hebun-context.v1",
+  "version": "h01-v14-r19-context-2026-12-12",
+  "updated_on": "2026-12-12",
+  "author": "Veysi yê MALA SAF",
+  "status": "FOUNDER_CONCEPTUAL_CONTEXT",
+  "source": {
+    "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+    "branch": "research/chatgpt-academic-2026-10-20",
+    "commit": "4a590e61c899403f9f21949fe3b25771f8f9a938",
+    "manuscript_revision": "v14-r19",
+    "manuscript_path": "02-cekirdek-makaleler/H01-v14/H01-TR-v14.md",
+    "founder_records": [
+      {
+        "path": "01-kanonik-denetim/H01-BILME-YUKUMLULUGU-IHMAL-KURUCU-2026-12-12.md",
+        "git_blob": "486f3edaf1c13b396338db2cc2a44b7ab8fb9aa2"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-DELAL-GOZETME-CATISMA-KURUCU-2026-12-12.md",
+        "git_blob": "3057bae638f3f86d16c49370fb706c2f77a9a747"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-DELAL-IMKAN-YONELIS-KURUCU-2026-12-12.md",
+        "git_blob": "dee129b13a17b9e4ae43e23f572b421e99c35429"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-DEVAMLILIK-VE-BUTUN-KURUCU-2026-12-12.md",
+        "git_blob": "1b6673c2cab0e3c8112408a9522e74c75418efa5"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-ESIT-GEREKCELER-KURA-KURUCU-2026-12-12.md",
+        "git_blob": "7d08966c2d847c80d279c9c4d23a9beb000ecf6e"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-IKI-YONLU-ARASTIRMA-YONTEMI-KURUCU-2026-12-12.md",
+        "git_blob": "291cfccd4a235b67a9a418a9b0db54f61b8d0715"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-IRADE-VE-IRADI-AHLAK-KURUCU-2026-12-12.md",
+        "git_blob": "c02ea434d289edf79aeafadb4a33c18adc630f3b"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-OZ-DEGISMEZLIK-ELEKTRIK-KURUCU-2026-12-12.md",
+        "git_blob": "6434107bfe2f399c4b9152e1abfcc24e8d242fdc"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-OZ-EHAD-TELLER-KURUCU-2026-12-12.md",
+        "git_blob": "4ab008350d438fae5b902fd1d90d93ea2e63813c"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-OZ-TEKRARLANAMAZLIK-EHAD-KURUCU-2026-12-12.md",
+        "git_blob": "06c986c67f5e41ee60267cb4a6e24bdb3dabff32"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-OZ-YARATILIS-KURUCU-2026-12-12.md",
+        "git_blob": "8765de540b1c91261976d958ce32fd44cfd288af"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-OZ-ZAMANSIZLIK-KATMANLAR-KURUCU-2026-12-12.md",
+        "git_blob": "7d2b683f923ddacb30c91cb8792bb127a23c176f"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-SORUMLULUK-BELIRSIZLIK-KURA-KURUCU-2026-12-12.md",
+        "git_blob": "a61182bae66243d1d8a1875a0a00ee99e0fb9ce7"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-TEK-YEK-VARLIKSI-TAS-KURUCU-2026-12-12.md",
+        "git_blob": "bc8a02fe6abd9c33ded97c06738c317bb70c89e0"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-YEK-KAPSAYICI-BUTUN-KURUCU-2026-12-12.md",
+        "git_blob": "a2f5a36e236ea6e51f64921b09ec9c264247c2b4"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-YEK-PARCA-HUCRE-BAKTERI-KURUCU-2026-12-12.md",
+        "git_blob": "7c21610d4bba62e8f90d73d2b2f2ad9772a83ed6"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-ZELAL-DELAL-EVRENSELLIK-KURUCU-2026-12-12.md",
+        "git_blob": "5db8e639f327891dbdba0249298b5fbc186b58f7"
+      },
+      {
+        "path": "01-kanonik-denetim/H01-ZELAL-DELAL-KURUCU-2026-12-12.md",
+        "git_blob": "2cc84a17d645eec06fc72bd0ba1bfd4ddd725cff"
+      }
+    ]
+  },
+  "precedence": {
+    "applies_to": [
+      "current repository interpretation",
+      "new conceptual documentation",
+      "future manuscript revisions",
+      "runtime context"
+    ],
+    "topics": [
+      "Öz’ün zamansızlığı ve değişmezliği",
+      "Öz, Tek, Yek ve Varlıksı ayrımı",
+      "İnsanın ölçü olması",
+      "Zelal ve Delal",
+      "Fıtrî ve iradî ahlak",
+      "Hebûn’un araştırma yöntemi"
+    ],
+    "earlier_definitions": "Use this context for these topics where earlier summaries differ. Keep dated original sources and previously published manuscript versions identifiable.",
+    "central_synthesis": "ANA-SENTEZ-01 v06-r07 remains the central synthesis."
+  },
+  "statements": [
+    {
+      "id": "EHAD",
+      "title_tr": "Ehad ve yaratılmış Öz",
+      "epistemic_status": "FOUNDER_ONTOLOGICAL_PREMISE",
+      "source_sections": "§§2–3.7",
+      "text_tr": "Ehad yaratılmamış kurucu kaynaktır. Her yaratılmış varlığın kendine özgü Öz’ünü Ehad kendi kurucu hükmüyle yaratır. Hiçbir yaratılmış Öz Ehad’ın parçası değildir ve Ehad’dan bağımsız değildir. Yalnız Öz olan Ehad’dır. Öz ile katmanların ikisinin de kurucu kaynağı Ehad’dır.",
+      "text_en": "Ehad is the uncreated constitutive source. Each created being has its own essence, created by Ehad, neither a part of Ehad nor independent of Ehad."
+    },
+    {
+      "id": "OZ",
+      "title_tr": "Öz’ün zamansızlığı, değişmezliği ve tekilliği",
+      "epistemic_status": "FOUNDER_ONTOLOGICAL_PREMISE",
+      "source_sections": "§§2–3.3",
+      "text_tr": "Öz kendine özgü, tekrarlanamaz, zamansız ve değişmezdir. Zamana bağlı olan, Öz’ün katmanlarıyla varlık gösterme biçimidir. Gelişen ve olgunlaşan bu görünüş ve gerçekleşmedir. Zamansızlık yaratılmamışlık veya sonsuz süre değildir. Kesilme, köklenme, doğum ya da konum değişimi Öz’ün yaratılma tarihi olarak kullanılamaz. Bir yetinin kaybı Öz’ün eksilmesi anlamına gelmez.",
+      "text_en": "Essence is unique, unrepeatable, timeless and immutable. Manifestation through layers changes in time. Timelessness does not mean being uncreated or lasting for an infinite duration."
+    },
+    {
+      "id": "TEK_YEK",
+      "title_tr": "Öz, Tek ve Yek ayrımı",
+      "epistemic_status": "FOUNDER_CONCEPTUAL_DISTINCTION",
+      "source_sections": "§§3–3.7",
+      "text_tr": "Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.",
+      "text_en": "Essence, singularity (Tek) and integrated wholeness (Yek) are distinct roles. Not every Tek is a Yek; component wholeness does not automatically establish wholeness at another scale."
+    },
+    {
+      "id": "VARLIKSI",
+      "title_tr": "Varlıksı ve taşın ölçüte bağlı değerlendirilmesi",
+      "epistemic_status": "FOUNDER_CONCEPTUAL_DISTINCTION",
+      "source_sections": "§§3.5–3.7",
+      "text_tr": "Varlıksı, seçilen nesne ölçeğinde merkez–katman bütünlüğü oluşmamış parçayı adlandırır; fiziksel yokluk veya Öz’süzlük anlamına gelmez. Taş kendine özgü Öz taşır. Ayırt edilen iki taş iki ayrı taştır; kullanılan bütünlük ölçütüne göre ayrı birer Yek sayılabilirler. “Taş asla Yek değildir” genellemesi uygulanmaz. Bilinmeyen yapı yok sayılmaz; ayrı konumlar zorunlu sıcaklık farkı veya her konum değişiminde yeni Öz anlamına gelmez.",
+      "text_en": "Varlıksı is a scale- and criterion-dependent description of incomplete centre–layer integration, not nonexistence or lack of essence. A stone has its own essence and may count as a Yek under an explicit criterion."
+    },
+    {
+      "id": "HUMAN_MEASURE",
+      "title_tr": "İnsanın ölçü olması",
+      "epistemic_status": "FOUNDER_NORMATIVE_PREMISE",
+      "source_sections": "§3.5",
+      "text_tr": "Hebûn’da ölçü insandır; insan iradî ahlakıyla hükme en yakın varlık olarak yaptığı ayrımın ölçütünü ve gerekçesini açıklama sorumluluğu taşır. Ölçü insan, ölçüt ise incelenen ayrımın gerekçesidir. İnsan Öz yaratmaz; kişisel kanaat nesnel gerçeği yaratmaz. Bu ilke insanları verimliliklerine veya bir yetiye göre değer sırasına koymaz.",
+      "text_en": "The human is the measure through voluntary morality and responsibility for judgment. The criterion and its justification must be stated; human judgment does not create essence or objective truth."
+    },
+    {
+      "id": "ZELAL_DELAL",
+      "title_tr": "Zelal ve Delal",
+      "epistemic_status": "FOUNDER_ONTOLOGICAL_AND_NORMATIVE_PREMISE",
+      "source_sections": "§§4.1–4.2, 6.2–6.5",
+      "text_tr": "Zelal doğal, saf ve ilk hâli; Delal olgunlaşmış hâli adlandırır. Kavramlar yalnız sanata değil bütün varlıklara kendi fıtratları içinde uygulanır. Delal her varlığın fıtratında gelişim imkânı ve yönelişidir; gerçekleşmesi zorunlu değildir. İç ve dış etkenler, insanda ayrıca iradî tercihler gelişimi engelleyebilir. Gelişen Öz değildir. İnsanda Delal, fıtrî ve iradî ahlakın Ehad’ın kurucu hükmüne uygun bütünleşmesi ve güzel ahlaka ulaşılmasıdır. Tek bir iyi tercih, yüksek bilgi veya ürün artışı Delal’e ulaşıldığını göstermez.",
+      "text_en": "Zelal names the natural, pure initial condition; Delal names maturity. Both apply beyond art. Development is a potential and orientation, not an inevitable outcome; essence itself does not mature."
+    },
+    {
+      "id": "MORALITY",
+      "title_tr": "Fıtrî ve iradî ahlak",
+      "epistemic_status": "FOUNDER_CONCEPTUAL_AND_NORMATIVE_PREMISE",
+      "source_sections": "§4",
+      "text_tr": "Fıtrat verilmiş kuruluş, kabiliyet, sınır ve ilişkisel imkânları; fıtrî ahlak bunların işleyişini içerir. Fizik–biyoloji–zihin bütünleşmesi ile zihin–bilgi–güç işleyiş ilişkisi aynı sayım değildir. İradî ahlakta Öz, duygu ve akıl birlikte ele alınır; insan kendisine verilen iradeyle Ehad’ın kurucu hükmü içerisinde tercih eder. Koruyucu duygu ve güçlü akıl tek başına ahlaki isabeti garanti etmez. Bilgi, niyet, tercih, fiil ve sonuç birbirinden ayırt edilir.",
+      "text_en": "Natural morality concerns given constitution and functioning. Voluntary morality concerns the human use of given will, with essence, feeling and reason. Knowledge, intention, choice, action and outcome remain distinct."
+    },
+    {
+      "id": "RESEARCH_METHOD",
+      "title_tr": "Hebûn’un iki yönlü araştırma yöntemi",
+      "epistemic_status": "FOUNDER_APPROVED_RESEARCH_METHOD",
+      "source_sections": "§6",
+      "text_tr": "Tümdengelim Ehad’ın kurucu hükmünden Öz’e, katmanlara, Yek bütünlüğüne, diğer varlıklarla ilişkilere ve Zelal’den Delal’e yönelişe ilerler. Tümevarım gözlemlenebilen varlıklardan katmanlarına, bütünlüklerine ve fıtrî düzene; oradan kurucu hükmün araştırılmasına ilerler. İki yön birlikte işletilir, ek öncüller açıklanır, yorumlar karşı örneklerle sınanır ve gerektiğinde düzeltilir. Araştırmanın sırası yaratılışın zamanı veya mekanizması değildir. Gözlenen düzen metafizik kaynağı tek başına kanıtlamaz; benzetme, koşullu sınama ve ampirik bulgu ayrı statülerdedir.",
+      "text_en": "Deduction proceeds from constitutive judgment through essence, layers and wholeness to relations and development. Induction proceeds from observable beings to layers, wholes and natural order, then investigates constitutive judgment. Counterexamples may revise interpretations; observed order alone does not prove its metaphysical source."
+    },
+    {
+      "id": "CONTINUITY",
+      "title_tr": "Diğer varlıkları gözetme, devamlılık ve bütün",
+      "epistemic_status": "FOUNDER_NORMATIVE_PREMISE",
+      "source_sections": "§§4.2, 6.4–6.5",
+      "text_tr": "İnsan kendi Delal’ine yönelirken diğer varlıkların Delal’ini gözetir. Çatışmada Ehad’ın kurucu hükmüne ve fıtrî düzene uygunluk esastır. Devamlılık zorunlu olmayan ek gelişim veya verimden önce gelir. Daha kapsayıcı bütünün fıtrî düzeni ve devamlılığı önceliklidir; küçük bütün de mümkün olduğunca korunur. Yaş veya ürün miktarı tek başına tercih gerekçesi değildir.",
+      "text_en": "Humans should consider other beings’ development. Continuity takes priority over nonessential additional yield. The wider whole receives priority in a genuine conflict while the smaller whole is preserved as far as possible."
+    },
+    {
+      "id": "RESPONSIBILITY",
+      "title_tr": "Sorumluluk, bilme yükümlülüğü ve kura",
+      "epistemic_status": "FOUNDER_NORMATIVE_PREMISE",
+      "source_sections": "§§4, 6.6–6.7",
+      "text_tr": "İnsan bilgi, kavrayış, tecrübe ve yapabilme imkânı ölçüsünde sorumludur; üstlendiği görevin ve başkaları üzerindeki etkisinin gerektirdiği bilgiyi ve tedbirleri edinmekle yükümlüdür. Bilgisizlik ancak bilme yükümlülüğü ile bilme imkânı birlikte varsa ihmal sayılır. Sonraki bilgi geçmişe taşınmaz. Bütün gerekçeler eşitse eşit imkânlı kura uygulanır. Giderilemeyen belirsizlikte bilgi eksikliği giderilemiyor, karar ertelenemiyor ve hiçbir tercih daha gerekçeli değilse yine kura uygulanır; bu, sonuçların gerçekte eşitliğini kanıtlamaz.",
+      "text_en": "Responsibility depends on knowledge, understanding, experience and capability, including the duty and opportunity to learn. Equal reasons support an equal-chance lottery. Unresolved uncertainty requires all three stated conditions; it does not establish equal outcomes."
+    },
+    {
+      "id": "AXES",
+      "title_tr": "Boyut, insan katmanı ve araştırma dizileri",
+      "epistemic_status": "FOUNDER_SCOPE_DISTINCTION",
+      "source_sections": "§4",
+      "text_tr": "D1–D6 kozmik boyut, H1–H6 insan katmanı ve L1–L6 araştırma üretimi ayrı sayımlardır. H1 fizik, H2 biyoloji, H3 zihin, H4 ruh, H5 fıtrî ahlak, H6 iradî ahlaktır. H6 insanın hükmü, D6 nihai ilahî hüküm kapsamıdır. Kozmik evreler, sanat evreleri ve bir varlığın gelişimi aynı zorunlu zaman çizgisi yapılmaz.",
+      "text_en": "Cosmic domains, individual human layers and research-production levels are separate enumerations. Human voluntary judgment H6 must not be identified with final divine judgment D6."
+    }
+  ],
+  "open_scope": [
+    "İnsan hücresinin Tek/Öz statüsü genel bir sınıflama olarak kesinleştirilmedi.",
+    "İkili sistemin her varlığa uygulanacak genel ölçütü bu kayıtla yeniden tanımlanmadı.",
+    "Taş örneğindeki Öz kararı tüm varlıksılara kanıtsız genellenmez."
+  ],
+  "publication_boundary": {
+    "full_v14_manuscript_released_by_this_context": false,
+    "new_doi_created": false,
+    "existing_manuscripts_rewritten": false,
+    "empirical_validation_implied": false,
+    "independent_peer_review_implied": false,
+    "automatic_model_training_implied": false
+  },
+  "guide": "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md"
+}

@@ -1,3 +1,7 @@
+## Güncel Hebûn ontolojisi · 12 Aralık 2026
+
+[Güncel kavramlar ve iki yönlü araştırma yöntemi](docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) · [Makine kaydı](HEBUN-CONTEXT.json). Öz’ün zamansızlığı ve değişmezliği; Öz–Tek–Yek–Varlıksı ayrımı; insanın ölçü oluşu; Zelal–Delal; fıtrî ve iradî ahlak bu ortak kayıttan okunur. İlgili eski özetler bu kapsamda güncel tanım sayılmaz. Yayımlanmış metinler kendi sürümleriyle korunur.
+
 # Varolmanın Düzeni ve Sistem Haritası · v01-r03
 
 The Order of Existence and the System Map

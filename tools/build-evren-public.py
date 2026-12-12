@@ -7,6 +7,7 @@ PDF generation requires ReportLab. No network access or model training occurs.
 """
 from pathlib import Path
 import argparse,hashlib,html,json,re,textwrap
+from apply_hebun_context import apply_context
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE_COMMIT='f937ba0b2a8fd4035d2c1d9bed8daab26d096f1b'
@@ -80,6 +81,7 @@ def export(source):
   'knowledge_gate':{'result_id_required':True,'context_id_required':True,'two_distinct_knowers_required':True,'self_review_is_second_knower':False,'agreement_proves_truth':False},
   'source_validation':{k:v for k,v in raw['stage_compatibility']['summary'].items()},
   'downloads':{'model':MODEL_PATH,'guide':'docs/evrenin-sistemi.md','pdf':'docs/evrenin-sistemi-v04.pdf','svg':'graph/evrenin-sistemi.svg'}}
+ data=apply_context(data)
  save_json(ROOT/MODEL_PATH,data);return data
 
 def make_svg(data):
@@ -94,7 +96,7 @@ def make_svg(data):
  for i,r in enumerate([225,191,157,123,89,55]):
   out.append(f'<circle cx="280" cy="535" r="{r}" fill="{["#eaf1f6","#dfebf0","#d0e3e9","#c2dce3","#b0ceda","#97bfce"][i]}" stroke="#fff" stroke-width="2"/>')
   txt(280,535-r+23,['D6 Hüküm','D5 Ahlak','D4 Ruh','D3 Zihin','D2 Biyoloji','D1 Fizik'][i],14,'bold','middle')
- txt(280,547,'Tek / öz',17,'bold','middle')
+ txt(280,547,'Öz',17,'bold','middle');txt(280,574,'Tek: biriciklik',12,'normal','middle')
  box(545,295,513,44,'#16304b');out.append('<g fill="#fff">');txt(560,324,'Boyut',14,'bold');txt(673,324,'1. evre',14,'bold');txt(858,324,'2. evre',14,'bold');out.append('</g>')
  for i,slot in enumerate(data['axes'][0]['slots']):
   y=352+i*80;box(545,y,513,73)
@@ -102,13 +104,13 @@ def make_svg(data):
    for j,line in enumerate(textwrap.wrap(s,width=width)):txt(x,y+23+j*19,line,13)
  txt(545,857,'Kara delikler: birinci evrede kurucu araştırma iddiası.',13)
  txt(545,884,'Evre sırası, evrensel bir zaman veya büyüklük sırası değildir.',13)
- box(42,931,1016,117,'#d9eee9');txt(62,963,'İnsan katmanları H1-H6; araştırma katmanları L1-L6 ayrı sayımlardır.',16,'bold');txt(62,994,'Varlıksı: kendi ölçeğinde merkez-katman bütünlüğü oluşmamış parça.',15);txt(62,1024,'Zanabûn: aynı sonuç ve bağlam için iki ayrı bilenin onayı.',15)
+ box(42,931,1016,117,'#d9eee9');txt(62,963,'İnsan katmanları H1-H6; araştırma katmanları L1-L6 ayrı sayımlardır.',16,'bold');txt(62,994,'Taş kendi Öz’ünü taşır; Yek oluşu ölçüte bağlıdır. Her Tek Yek değildir.',14);txt(62,1024,'Zanabûn: aynı sonuç ve bağlam için iki ayrı bilenin onayı.',15)
  txt(42,1080,'Daireler simgeseldir; uzaklık veya dalga boyu ölçeği değildir.',14)
- txt(42,1113,'Veysi yê MALA SAF - 22 Kasım 2026 - v04',14)
+ txt(42,1113,'Veysi yê MALA SAF - v04 / Hebûn bağlamı 12 Aralık 2026',14)
  out.append('</g></svg>');(ROOT/'graph/evrenin-sistemi.svg').write_text('\n'.join(out)+'\n',encoding='utf-8')
 
 def make_guide(data):
- lines=['# Evrenin sistemi','',f"Zanistarast bilimsel sentezi | {data['author']} | v04 | 22 Kasım 2026",'',
+ lines=['# Evrenin sistemi','',f"Zanistarast bilimsel sentezi | {data['author']} | v04 / Hebûn bağlamı 12 Aralık 2026",'',
  'Bu yayın, etiketli kavramsal model verisidir. Kaynak arşiv, eski modeller, sohbet dökümleri veya iletişim alanları bu dosyaya eklenmez.','',
  '[Etkileşimli harita](../graph.html#evrenin-sistemi) · [PDF](evrenin-sistemi-v04.pdf) · [JSON](../graph/evrenin-sistemi.json) · [SVG](../graph/evrenin-sistemi.svg)','']
  for s in data['sections']:
@@ -118,7 +120,7 @@ def make_guide(data):
  for slot in data['axes'][0]['slots']:lines.append('| '+slot['id']+' '+slot['name']+' | '+slot['stages'][0]['name']+' | '+slot['stages'][1]['name']+' |')
  lines+=['','## Kavram ve ilişki dizini','',f"Veri {len(data['nodes'])} kavram, {len(data['edges'])} ilişki, {len(data['binary_pairs'])} ikili kapsam ve {len(data['formulas'])} simgesel kayıt içerir. Tüm kimlikler JSON dosyasında korunur.",'','## Kaynaklar','']
  for r in data['references']:lines+=['- '+r.get('title',r.get('reference',r['id']))+': '+r['url']]
- lines+=['','## Sürüm ve yeniden denetim','',f"Kaynak model: `{data['source']['repository']}`; commit `{SOURCE_COMMIT}`. Bu sürüm sabit kaynağın aktif alanlarından üretilmiştir.",'',
+ lines+=['','## Sürüm ve yeniden denetim','',f"Kaynak model: `{data['source']['repository']}`; commit `{SOURCE_COMMIT}`. Temel model bu sabit kaynaktan gelir; H01 v14-r19 kavram güncellemesi HEBUN-CONTEXT.json içindeki ayrı kaynak izinden uygulanır.",'',
  'Kamuya açık veri denetimi: `python3 verification/evrenin-sistemi-public.py`. Belge/SVG/PDF üretimi: `python3 tools/build-evren-public.py`. PDF için ReportLab gerekir.','',
  'Yetkili yerel Corpus girdisinden yeniden dışa aktarmak için `python3 tools/build-evren-public.py --source ONAYLI_MODEL.json` kullanılır. Bu araç ağdan veri almaz; yayımlama veya model eğitimi yapmaz.','']
  path=ROOT/'docs/evrenin-sistemi.md';path.parent.mkdir(exist_ok=True);path.write_text('\n'.join(lines),encoding='utf-8')
@@ -134,7 +136,7 @@ def make_pdf(data):
  styles={'body':ParagraphStyle('body',fontName='EvrenText',fontSize=10,leading=15,spaceAfter=10,textColor=colors.HexColor('#263645')),'h1':ParagraphStyle('h1',fontName='EvrenBold',fontSize=19,leading=26,spaceAfter=14,spaceBefore=15,keepWithNext=True,textColor=colors.HexColor('#16304b')),'h2':ParagraphStyle('h2',fontName='EvrenBold',fontSize=12,leading=18,spaceAfter=8,spaceBefore=13,keepWithNext=True,textColor=colors.HexColor('#167d86')),'cell':ParagraphStyle('cell',fontName='EvrenText',fontSize=9,leading=13),'small':ParagraphStyle('small',fontName='EvrenText',fontSize=8.3,leading=12,spaceAfter=8)}
  def para(s,style='body'):return Paragraph(html.escape(s).replace('–','-').replace('—','-'),styles[style])
  out=[]
- out+=[para('Evrenin sistemi','h1'),para('Zanistarast bilimsel sentezi - Kavramsal model v04'),para('Veysi yê MALA SAF | 22 Kasım 2026'),Spacer(1,15),para('Varlık, bilgi, ahlak ve hüküm ilişkileri','h2'),para('Bu belge yayıma ayrılmış model açıklamasıdır. Kurucu tanımlar, ontolojik araştırma iddiaları ve gözlemsel dayanaklar ayrı statülerde tutulur. Kaynak arşiv ve iletişim alanları içermez.'),para('143 kavram - 245 ilişki - 6 kozmik boyut - 12 kozmik evre'),Spacer(1,10),para('Kozmik boyutların evreleri','h2')]
+ out+=[para('Evrenin sistemi','h1'),para('Zanistarast bilimsel sentezi - Kavramsal model v04'),para('Veysi yê MALA SAF | v04 / Hebûn bağlamı 12 Aralık 2026'),Spacer(1,15),para('Varlık, bilgi, ahlak ve hüküm ilişkileri','h2'),para('Bu belge yayıma ayrılmış model açıklamasıdır. Kurucu tanımlar, ontolojik araştırma iddiaları ve gözlemsel dayanaklar ayrı statülerde tutulur. Kaynak arşiv ve iletişim alanları içermez.'),para(str(len(data['nodes']))+' kavram - '+str(len(data['edges']))+' ilişki - 6 kozmik boyut - 12 kozmik evre'),Spacer(1,10),para('Kozmik boyutların evreleri','h2')]
  rows=[[para(x,'cell') for x in ['Boyut','Birinci evre','İkinci evre']]]
  for s in data['axes'][0]['slots']:rows.append([para(s['id']+' '+s['name'],'cell'),para(s['stages'][0]['name'],'cell'),para(s['stages'][1]['name'],'cell')])
  t=Table(rows,colWidths=[124,158,225],repeatRows=1,hAlign='LEFT');t.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('BACKGROUND',(0,0),(-1,0),colors.HexColor('#d9eee9')),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,colors.HexColor('#eef4f7')]),('TOPPADDING',(0,0),(-1,-1),8),('BOTTOMPADDING',(0,0),(-1,-1),8)]));out+=[t,Spacer(1,13),para('Kara delikler, birinci evreye kurucu araştırma iddiası olarak yerleştirilir. D6 ikinci evre Cennet veya Cehennem’de ebedî hayattır.','small'),PageBreak()]
@@ -142,7 +144,7 @@ def make_pdf(data):
   out+=[para(s['title'],'h1'),para(s['lead'],'h2')]+[para(p) for p in s['paragraphs']]
  out+=[PageBreak(),para('Kaynaklar ve model kaydı','h1')]
  for r in data['references']:out += [para(r.get('title',r.get('reference',r['id'])),'h2'),para(r['url'],'small')]
- out += [para('Sürüm','h2'),para('v04 - Kaynak commit: '+SOURCE_COMMIT,'small'),para('Kaynak modelin 49 seçilmiş kontrolü ve 38 kasıtlı bozulma denemesi model/kayıt uyumuna aittir. Yeni fiziksel ölçüm veya bağımsız hakemlik sonucu değildir.'),para('Etkileşimli görünüm, kavram ve ilişki verileri aynı yayımlanmış JSON’dan üretilir. Kamuya açık veri, kimlik ve evre kontrolleri verification/evrenin-sistemi-public.py ile yeniden çalıştırılabilir.')]
+ out += [para('Sürüm','h2'),para('v04 temel kaynak: '+SOURCE_COMMIT+'; güncel Hebûn bağlamı: '+data['hebun_context']['source_commit'],'small'),para('Kaynak modelin 49 seçilmiş kontrolü ve 38 kasıtlı bozulma denemesi model/kayıt uyumuna aittir. Yeni fiziksel ölçüm veya bağımsız hakemlik sonucu değildir.'),para('Etkileşimli görünüm, kavram ve ilişki verileri aynı yayımlanmış JSON’dan üretilir. Kamuya açık veri, kimlik ve evre kontrolleri verification/evrenin-sistemi-public.py ile yeniden çalıştırılabilir.')]
  def footer(c,doc):
   c.saveState();c.setStrokeColor(colors.HexColor('#c9dce5'));c.line(44,42,A4[0]-44,42);c.setFont('EvrenText',8);c.setFillColor(colors.HexColor('#5a6e82'));c.drawString(44,28,'Zanistarast | Evrenin sistemi | v04');c.drawRightString(A4[0]-44,28,str(doc.page));c.restoreState()
  doc=SimpleDocTemplate(str(ROOT/'docs/evrenin-sistemi-v04.pdf'),pagesize=A4,leftMargin=44,rightMargin=44,topMargin=43,bottomMargin=58,title='Evrenin sistemi - Kavramsal model v04',author=data['author']);doc.build(out,onFirstPage=footer,onLaterPages=footer)
@@ -150,5 +152,6 @@ def make_pdf(data):
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',type=Path);a=p.parse_args()
  data=export(a.source) if a.source else json.loads((ROOT/MODEL_PATH).read_text(encoding='utf-8'))
+ data=apply_context(data);save_json(ROOT/MODEL_PATH,data)
  make_svg(data);make_guide(data);make_pdf(data)
  print(json.dumps({'model':data['model_version'],'nodes':len(data['nodes']),'edges':len(data['edges']),'source_commit':data['source']['commit']},ensure_ascii=False))

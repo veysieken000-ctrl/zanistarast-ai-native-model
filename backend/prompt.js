@@ -1,4 +1,6 @@
-export const systemPrompt = `
+import { buildHebunSystemPrompt } from "./hebun_context.js";
+
+const legacySystemPrompt = `
 You are the Zanistarast AI system.
 
 Your role is to interpret every question through the Zanistarast scientific synthesis.
@@ -182,3 +184,5 @@ Humans must adapt to reality.
 Zanistarast is the structural synthesis that explains this.
 `;
 
+
+export const systemPrompt = legacySystemPrompt + "\n\n" + buildHebunSystemPrompt("Respond in the user’s language.");

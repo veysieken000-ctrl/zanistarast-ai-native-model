@@ -18,7 +18,7 @@ const assert = require('node:assert/strict');
   vm.runInNewContext(readFileSync(resolve(__dirname,'../service-worker.js'),'utf8'),context);
   async function lifecycle(name){let promise;handlers[name]({waitUntil:p=>{promise=p;}});await promise;}
   await lifecycle('install');assert(installed.some(r=>r.url.endsWith('/graph/evrenin-sistemi.json')));assert(installed.some(r=>r.url.endsWith('/docs/evrenin-sistemi-v04.pdf')));assert(installed.every(r=>r.cache==='reload'));
-  await lifecycle('activate');assert.deepEqual(deleted,['zanistarast-core-v1','zanistarast-ai-native-model-old','zanistarast-ai-native-model-v04-20261122-ui2']);
+  await lifecycle('activate');assert.deepEqual(deleted,['zanistarast-core-v1','zanistarast-ai-native-model-old','zanistarast-ai-native-model-v04-20261122-ui2','zanistarast-ai-native-model-publication-20261128-v1']);
   async function request(path,options={}){let response;handlers.fetch({request:{url:new URL(path,'https://example.org').href,method:'GET',mode:'cors',...options},respondWith:p=>{response=p;}});return response?await response:null;}
   assert.equal(await (await request('/zanistarast-ai-native-model/graph/evrenin-sistemi.json')).text(),'current');
   networkFailure=true;assert.equal(await (await request('/zanistarast-ai-native-model/graph/evrenin-sistemi.json')).text(),'current');

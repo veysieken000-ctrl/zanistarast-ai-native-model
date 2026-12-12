@@ -20,7 +20,8 @@
 <text x="280" y="469" font-size="14" font-weight="bold" text-anchor="middle">D2 Biyoloji</text>
 <circle cx="280" cy="535" r="55" fill="#97bfce" stroke="#fff" stroke-width="2"/>
 <text x="280" y="503" font-size="14" font-weight="bold" text-anchor="middle">D1 Fizik</text>
-<text x="280" y="547" font-size="17" font-weight="bold" text-anchor="middle">Tek / öz</text>
+<text x="280" y="547" font-size="17" font-weight="bold" text-anchor="middle">Öz</text>
+<text x="280" y="574" font-size="12" font-weight="normal" text-anchor="middle">Tek: biriciklik</text>
 <rect x="545" y="295" width="513" height="44" rx="12" fill="#16304b" stroke="#c2d5df"/>
 <g fill="#fff">
 <text x="560" y="324" font-size="14" font-weight="bold" text-anchor="start">Boyut</text>
@@ -61,8 +62,8 @@
 <text x="545" y="884" font-size="13" font-weight="normal" text-anchor="start">Evre sırası, evrensel bir zaman veya büyüklük sırası değildir.</text>
 <rect x="42" y="931" width="1016" height="117" rx="12" fill="#d9eee9" stroke="#c2d5df"/>
 <text x="62" y="963" font-size="16" font-weight="bold" text-anchor="start">İnsan katmanları H1-H6; araştırma katmanları L1-L6 ayrı sayımlardır.</text>
-<text x="62" y="994" font-size="15" font-weight="normal" text-anchor="start">Varlıksı: kendi ölçeğinde merkez-katman bütünlüğü oluşmamış parça.</text>
+<text x="62" y="994" font-size="14" font-weight="normal" text-anchor="start">Taş kendi Öz’ünü taşır; Yek oluşu ölçüte bağlıdır. Her Tek Yek değildir.</text>
 <text x="62" y="1024" font-size="15" font-weight="normal" text-anchor="start">Zanabûn: aynı sonuç ve bağlam için iki ayrı bilenin onayı.</text>
 <text x="42" y="1080" font-size="14" font-weight="normal" text-anchor="start">Daireler simgeseldir; uzaklık veya dalga boyu ölçeği değildir.</text>
-<text x="42" y="1113" font-size="14" font-weight="normal" text-anchor="start">Veysi yê MALA SAF - 22 Kasım 2026 - v04</text>
+<text x="42" y="1113" font-size="14" font-weight="normal" text-anchor="start">Veysi yê MALA SAF - v04 / Hebûn bağlamı 12 Aralık 2026</text>
 </g></svg>

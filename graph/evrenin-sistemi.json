@@ -2,7 +2,7 @@
   "schema_version": "zanistarast.public-system-map/1",
   "title": "Evrenin sistemi",
   "model_version": "v04",
-  "site_revision": "2026-11-22.1",
+  "site_revision": "2026-12-12.hebun-v14-r19",
   "date": "2026-11-22",
   "author": "Veysi yê MALA SAF",
   "source": {
@@ -12,8 +12,8 @@
     "access": "Kaynak arşive erişim yetkiye bağlıdır."
   },
   "counts": {
-    "nodes": 143,
-    "edges": 245,
+    "nodes": 144,
+    "edges": 247,
     "binary_pairs": 33,
     "formulas": 31,
     "upper_applications": 33,
@@ -21,8 +21,8 @@
     "cosmic_stages": 12
   },
   "integrity": {
-    "source_node_ids_sha256": "fdc73b0aae7afc6ae8b19140b3d1a0323e5130ddc11a4ec75dbd988ddbfacf05",
-    "source_edge_ids_sha256": "9da8c49990ba13eb1e38561c2b19c5488b4f5a67d03314adf6de7c367ae6dc86",
+    "source_node_ids_sha256": "e0e95d0b0fb658ce749f50056593acce2e45aa3ada225c67f1c080a391ad2460",
+    "source_edge_ids_sha256": "277e9f56af8d3c8f720051b47a5ca198b59f9c1dd564c171511cd08a63555d74",
     "source_stage_ids_sha256": "23544c9fba9e4825fcdc3d6432c1ee3ecb54039fc984e0fd10a691a043da58c1"
   },
   "creator": {
@@ -63,9 +63,9 @@
     },
     {
       "id": "O",
-      "label": "Tek / öz",
-      "description": "Tek, varlığın katmanlarındaki öz/kimlik odağıdır; Ehadın tecelli bağıyla açıklanır. Aynı varlık daha geniş ilişkide tekil görev, kendi bütünlüğünde Yek olarak izlenir. İnsan, atom ve boyut kapsamları ayrı kimliklerle korunur. Ehadın Tek ve Yek oluşu yaratılmamış kaynak bağlamındadır.",
-      "symbol": "oᵢ = Tekᵢ",
+      "label": "Öz",
+      "description": "Ehad yaratılmamış kurucu kaynaktır. Her yaratılmış varlığın kendine özgü Öz’ünü Ehad kendi kurucu hükmüyle yaratır. Hiçbir yaratılmış Öz Ehad’ın parçası değildir ve Ehad’dan bağımsız değildir. Yalnız Öz olan Ehad’dır. Öz ile katmanların ikisinin de kurucu kaynağı Ehad’dır. Öz kendine özgü, tekrarlanamaz, zamansız ve değişmezdir. Zamana bağlı olan, Öz’ün katmanlarıyla varlık gösterme biçimidir. Gelişen ve olgunlaşan bu görünüş ve gerçekleşmedir. Zamansızlık yaratılmamışlık veya sonsuz süre değildir. Kesilme, köklenme, doğum ya da konum değişimi Öz’ün yaratılma tarihi olarak kullanılamaz. Bir yetinin kaybı Öz’ün eksilmesi anlamına gelmez.",
+      "symbol": "Özᵢ",
       "group": "oz",
       "type": "Essence",
       "status": "Kurucu tanım",
@@ -133,8 +133,8 @@
     },
     {
       "id": "Y",
-      "label": "Yek - kapsamlı evren",
-      "description": "Sistemde evrenin en küçük kapsam tanımı Yek: insan, her bir atom, her boyutun alan bütünlüğü ve birleşik bütünler kendi kapsamlarında evrendir. Ehadın Yek oluşu yaratılmamış kaynak bağlamıyla ayrı korunur; bütün evrenler onun yaratıcılığına bağlıdır.",
+      "label": "Yek · ölçütü belirtilen bütünlük",
+      "description": "Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.",
       "symbol": "Yᵢ(eₖ)",
       "group": "ana",
       "type": "Whole",
@@ -323,8 +323,8 @@
     },
     {
       "id": "Af",
-      "label": "Fıtrî ahlak - varlığın hükmü",
-      "description": "Ortak ahlakın fıtrî türü: ilgili varlığın verilmiş kuruluşu, imkânı, sınırı, işleyişi ve bütünlüğü; o varlığın hükmü. D4 tümevarım yönü ve D5 birinci evreyle; insanda H5 ile ilişkilidir.",
+      "label": "Fıtrî ahlak · verilmiş işleyiş",
+      "description": "Fıtrat verilmiş kuruluş, kabiliyet, sınır ve ilişkisel imkânları; fıtrî ahlak bunların işleyişini içerir. Fizik–biyoloji–zihin bütünleşmesi ile zihin–bilgi–güç işleyiş ilişkisi aynı sayım değildir. İradî ahlakta Öz, duygu ve akıl birlikte ele alınır; insan kendisine verilen iradeyle Ehad’ın kurucu hükmü içerisinde tercih eder. Koruyucu duygu ve güçlü akıl tek başına ahlaki isabeti garanti etmez. Bilgi, niyet, tercih, fiil ve sonuç birbirinden ayırt edilir.",
       "symbol": "A_f",
       "group": "ahlak",
       "type": "NaturalOrder",
@@ -333,8 +333,8 @@
     },
     {
       "id": "Ai",
-      "label": "İradî ahlak - insanın hükmü",
-      "description": "Ortak ahlakın iradî türü; insan bağlamında kendi hükmü. Öz, duygu ve akıl; bilgi, niyet, tercih ve fiil birlikte ele alınır. D5 ikinci evre ve H6 insan katmanıyla ilişkilidir.",
+      "label": "İradî ahlak · insanın tercihi",
+      "description": "Fıtrat verilmiş kuruluş, kabiliyet, sınır ve ilişkisel imkânları; fıtrî ahlak bunların işleyişini içerir. Fizik–biyoloji–zihin bütünleşmesi ile zihin–bilgi–güç işleyiş ilişkisi aynı sayım değildir. İradî ahlakta Öz, duygu ve akıl birlikte ele alınır; insan kendisine verilen iradeyle Ehad’ın kurucu hükmü içerisinde tercih eder. Koruyucu duygu ve güçlü akıl tek başına ahlaki isabeti garanti etmez. Bilgi, niyet, tercih, fiil ve sonuç birbirinden ayırt edilir. İnsan bilgi, kavrayış, tecrübe ve yapabilme imkânı ölçüsünde sorumludur; üstlendiği görevin ve başkaları üzerindeki etkisinin gerektirdiği bilgiyi ve tedbirleri edinmekle yükümlüdür. Bilgisizlik ancak bilme yükümlülüğü ile bilme imkânı birlikte varsa ihmal sayılır. Sonraki bilgi geçmişe taşınmaz. Bütün gerekçeler eşitse eşit imkânlı kura uygulanır. Giderilemeyen belirsizlikte bilgi eksikliği giderilemiyor, karar ertelenemiyor ve hiçbir tercih daha gerekçeli değilse yine kura uygulanır; bu, sonuçların gerçekte eşitliğini kanıtlamaz.",
       "symbol": "Aᵢ",
       "group": "ahlak",
       "type": "VoluntaryEthics",
@@ -363,8 +363,8 @@
     },
     {
       "id": "Insan",
-      "label": "İnsan · 6+Tek",
-      "description": "Her bir insan, fizik–biyoloji–zihin–ruh–fıtrî ahlak–iradî ahlak altılısı ve Tek bağıyla ayrı Yek’tir. Kozmik bağlamda bir Tek’tir. H6 iradî ahlak insanın kendi hükmü; D6 bunun ilahî kaynağı/tecelli ve hesap verme merciidir.",
+      "label": "İnsan · iradî ahlak ve ölçü",
+      "description": "Hebûn’da ölçü insandır; insan iradî ahlakıyla hükme en yakın varlık olarak yaptığı ayrımın ölçütünü ve gerekçesini açıklama sorumluluğu taşır. Ölçü insan, ölçüt ise incelenen ayrımın gerekçesidir. İnsan Öz yaratmaz; kişisel kanaat nesnel gerçeği yaratmaz. Bu ilke insanları verimliliklerine veya bir yetiye göre değer sırasına koymaz. D1–D6 kozmik boyut, H1–H6 insan katmanı ve L1–L6 araştırma üretimi ayrı sayımlardır. H1 fizik, H2 biyoloji, H3 zihin, H4 ruh, H5 fıtrî ahlak, H6 iradî ahlaktır. H6 insanın hükmü, D6 nihai ilahî hüküm kapsamıdır. Kozmik evreler, sanat evreleri ve bir varlığın gelişimi aynı zorunlu zaman çizgisi yapılmaz.",
       "symbol": "Yₕ",
       "group": "ana",
       "type": "AgentExample",
@@ -1223,21 +1223,21 @@
     },
     {
       "id": "Art1",
-      "label": "Zelal",
-      "description": "Sanatın saf, duru ve doğal birinci evresi; fıtrî ahlak benzetmesi korunur.",
+      "label": "Zelal · doğal, saf ve ilk hâl",
+      "description": "Zelal doğal, saf ve ilk hâli; Delal olgunlaşmış hâli adlandırır. Kavramlar yalnız sanata değil bütün varlıklara kendi fıtratları içinde uygulanır. Delal her varlığın fıtratında gelişim imkânı ve yönelişidir; gerçekleşmesi zorunlu değildir. İç ve dış etkenler, insanda ayrıca iradî tercihler gelişimi engelleyebilir. Gelişen Öz değildir. İnsanda Delal, fıtrî ve iradî ahlakın Ehad’ın kurucu hükmüne uygun bütünleşmesi ve güzel ahlaka ulaşılmasıdır. Tek bir iyi tercih, yüksek bilgi veya ürün artışı Delal’e ulaşıldığını göstermez. Sanattaki Zelal bu genel kavramın alan uygulamasıdır.",
       "symbol": "Zₑ",
       "group": "uygarlik",
-      "type": "ArtStage",
+      "type": "DevelopmentState",
       "status": "Kurucu tanım",
       "claim_label": "Kurucu tanım"
     },
     {
       "id": "Art2",
-      "label": "Delal",
-      "description": "Sanatın içerikçe zengin, kemal ve Yek bütünlüğüyle anlatılan ikinci evresi; iradeli ahlak benzetmesi.",
+      "label": "Delal · olgunlaşmış hâl",
+      "description": "Zelal doğal, saf ve ilk hâli; Delal olgunlaşmış hâli adlandırır. Kavramlar yalnız sanata değil bütün varlıklara kendi fıtratları içinde uygulanır. Delal her varlığın fıtratında gelişim imkânı ve yönelişidir; gerçekleşmesi zorunlu değildir. İç ve dış etkenler, insanda ayrıca iradî tercihler gelişimi engelleyebilir. Gelişen Öz değildir. İnsanda Delal, fıtrî ve iradî ahlakın Ehad’ın kurucu hükmüne uygun bütünleşmesi ve güzel ahlaka ulaşılmasıdır. Tek bir iyi tercih, yüksek bilgi veya ürün artışı Delal’e ulaşıldığını göstermez. Sanattaki Delal bu genel kavramın alan uygulamasıdır.",
       "symbol": "Dₑ",
       "group": "uygarlik",
-      "type": "ArtStage",
+      "type": "DevelopmentState",
       "status": "Kurucu tanım",
       "claim_label": "Kurucu tanım"
     },
@@ -1274,7 +1274,7 @@
     {
       "id": "Sing",
       "label": "Fiziksel tekillik sorusu",
-      "description": "Kara delik, olay ufku ve matematiksel merkez tekilliği ayrı fizik sorularıdır. Ahlaki tekillik ve Tek=öz adlandırmasıyla sözcük benzerliğinden kimlik çıkarılmaz.",
+      "description": "Kara delik, olay ufku ve matematiksel merkez tekilliği ayrı fizik sorularıdır. Ahlaki tekillik ve Öz ve Tek kavramlarıyla sözcük benzerliğinden kimlik çıkarılmaz.",
       "symbol": "σBH",
       "group": "arastirma",
       "type": "ResearchTarget",
@@ -1453,13 +1453,23 @@
     },
     {
       "id": "Varliksi",
-      "label": "Varlıksı - ölçeğinde bütünleşmemiş parça",
-      "description": "Kurucu terim: kendi nesne ölçeğinde merkez/çekirdek ve örgütlü çevre/katman bütünlüğü oluşmamış parça veya oluşum. Fiziksel yokluk anlamına gelmez. Parçanın atomları kendi ölçeğinde Yek olabilir. Yapı bilinmiyorsa yok sayılmaz; sınıflama bilgi durumu açık kalır. Meteor/taş adı tek başına yapısal ölçümün yerine geçmez.",
+      "label": "Varlıksı · ölçek ve ölçüt",
+      "description": "Varlıksı, seçilen nesne ölçeğinde merkez–katman bütünlüğü oluşmamış parçayı adlandırır; fiziksel yokluk veya Öz’süzlük anlamına gelmez. Taş kendine özgü Öz taşır. Ayırt edilen iki taş iki ayrı taştır; kullanılan bütünlük ölçütüne göre ayrı birer Yek sayılabilirler. “Taş asla Yek değildir” genellemesi uygulanmaz. Bilinmeyen yapı yok sayılmaz; ayrı konumlar zorunlu sıcaklık farkı veya her konum değişiminde yeni Öz anlamına gelmez.",
       "symbol": "V?",
       "group": "arastirma",
       "type": "ScopedOrganizationCategory",
       "status": "Kurucu tanım; ölçekli uygulama ölçütü",
       "claim_label": "Kurucu tanım; ölçekli uygulama ölçütü"
+    },
+    {
+      "id": "Tek",
+      "label": "Tek · biriciklik",
+      "description": "Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.",
+      "symbol": "Tekᵢ",
+      "group": "oz",
+      "type": "Singularity",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım; H01 v14-r19"
     }
   ],
   "edges": [
@@ -1962,7 +1972,7 @@
       "id": "R056",
       "source": "O",
       "target": "Atom",
-      "label": "özün alan tecellisi +Tek",
+      "label": "Öz ve katmanların alan temsili; +Tek ile kavram özdeşliği kurulmaz",
       "kind": "islev_eslemesi",
       "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
       "epistemic_status": "Editoryal işlev/tecelli eşlemesi"
@@ -2007,7 +2017,7 @@
       "id": "R061",
       "source": "O",
       "target": "Hucre1",
-      "label": "özün alan tecellisi +Tek",
+      "label": "Öz ve katmanların alan temsili; +Tek ile kavram özdeşliği kurulmaz",
       "kind": "islev_eslemesi",
       "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
       "epistemic_status": "Editoryal işlev/tecelli eşlemesi"
@@ -3667,6 +3677,24 @@
       "kind": "bilesen",
       "scope": "Seçilen fiziksel nesne ölçeğinde merkez-katman ölçütü.",
       "epistemic_status": "Kurucu terim ve açık mantıksal yorum; yeni gözlem değil"
+    },
+    {
+      "id": "H01.R01",
+      "source": "Y",
+      "target": "Tek",
+      "label": "Yek’in tekil oluşu; tersi zorunlu değil",
+      "kind": "kavramsal-ayrim",
+      "scope": "H01 v14-r19 §§2–3.7; ölçüt ve ölçek açıklanır",
+      "epistemic_status": "Kurucu kavramsal açıklama; ampirik ölçüm değildir"
+    },
+    {
+      "id": "H01.R02",
+      "source": "O",
+      "target": "Tek",
+      "label": "Bireye özgü Öz ve tekillik; kavram özdeşliği değil",
+      "kind": "kavramsal-ayrim",
+      "scope": "H01 v14-r19 §§2–3.7; ölçüt ve ölçek açıklanır",
+      "epistemic_status": "Kurucu kavramsal açıklama; ampirik ölçüm değildir"
     }
   ],
   "axes": [
@@ -4343,17 +4371,17 @@
     },
     {
       "id": "IK05",
-      "first": "Öz/Tek",
+      "first": "Öz",
       "second": "Katmanlar",
       "kind": "Bütünleşme",
-      "reading": "Öz, katmanları ve koşullarıyla Yek olarak varlık gösterir."
+      "reading": "Öz ve katmanlar farklı rollerdir; zamana bağlı olan katmanlarla varlık göstermedir."
     },
     {
       "id": "IK06",
       "first": "Tek",
       "second": "Yek",
-      "kind": "Kapsama göre görev",
-      "reading": "Ayırt edilen öz/görev ile ilgili bütünlük; katman ve boyut kapsamları yazılır."
+      "kind": "Tekillik ve bütünlük ayrımı",
+      "reading": "Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez."
     },
     {
       "id": "IK07",
@@ -4548,11 +4576,13 @@
   "formulas": [
     {
       "id": "M01",
-      "title": "Tek ve öz",
-      "expression": "Tekᵢ := oᵢ ; Zamansız(oᵢ)",
-      "explanation": "Tek=öz ve özün zamansızlığı kurucu öncüldür. Yaratılmış özün yaratılmamış Ehad’la aynılaşması eklenmez. Katman içinde özel öz, boyutlar arasında ortak alan bağlamı izlenir; Tek=öz=Yek ifadesi aynı bütünlüğün görünümleridir.",
+      "title": "Öz ve Tek ayrımı",
+      "expression": "Zamansız(oᵢ) ∧ Değişmez(oᵢ); Tekᵢ: biriciklik; Yekᵢ: ölçütlü bütünlük",
+      "explanation": "Öz kendine özgü, tekrarlanamaz, zamansız ve değişmezdir. Zamana bağlı olan, Öz’ün katmanlarıyla varlık gösterme biçimidir. Gelişen ve olgunlaşan bu görünüş ve gerçekleşmedir. Zamansızlık yaratılmamışlık veya sonsuz süre değildir. Kesilme, köklenme, doğum ya da konum değişimi Öz’ün yaratılma tarihi olarak kullanılamaz. Bir yetinin kaybı Öz’ün eksilmesi anlamına gelmez. Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.",
       "nodes": [
         "O",
+        "Tek",
+        "Y",
         "At",
         "E"
       ]
@@ -4597,7 +4627,7 @@
       "id": "M05",
       "title": "3+Tek alan gösterimi",
       "expression": "I₍₃;d,id,e₎(a,b,c,o,C) := I_3d(d,(a,b,c),o,id,e,C)",
-      "explanation": "Katman içi atom/hücre/zihin üçlüsü ve özel Tek/özün kayıt köprüsü. Solda d, id ve e sabittir; beş değişken girdi sağda üçlünün paketlenmesiyle altı kod girdisine bağlanır. 3+Tek dört kuruluş konumudur; kimlik/olay/koşul sayımı değildir. D4 ortak alanı ve insanın 6+Tek kapsamı contextual_unity kaydındadır; bu fizik/biyoloji/zihin koduna melek bileşimi zorlanmaz.",
+      "explanation": "Katman içi atom/hücre/zihin üçlüsü ve bireye özgü Öz ve Tek ayrımının kayıt köprüsü. Solda d, id ve e sabittir; beş değişken girdi sağda üçlünün paketlenmesiyle altı kod girdisine bağlanır. 3+Tek dört kuruluş konumudur; kimlik/olay/koşul sayımı değildir. D4 ortak alanı ve insanın 6+Tek kapsamı contextual_unity kaydındadır; bu fizik/biyoloji/zihin koduna melek bileşimi zorlanmaz. Bu simgesel alan gösterimi bütün atomlar için zorunlu parçacık sayımı değildir.",
       "nodes": [
         "P",
         "Neu",
@@ -4899,9 +4929,9 @@
     },
     {
       "id": "M27",
-      "title": "Özün yerel tekliği",
+      "title": "Bireye özgü Öz",
       "expression": "∀y∈YaratılmışYekler ∃!o∈Özler: Özüdür(o,y)",
-      "explanation": "Bir Yek’in bütünlüğü için tek özle izleme gösterimidir. Farklı Yeklerin özleri hakkında kaynakta verilmemiş küresel nicelik hükmü eklenmez. Tek/öz, Yek ve fıtrî ahlak aynı taşıyıcı bütünlüğün görünümleridir; öz kaydı ile bütün kaydının türü bu nedenle silinmez.",
+      "explanation": "Ehad yaratılmamış kurucu kaynaktır. Her yaratılmış varlığın kendine özgü Öz’ünü Ehad kendi kurucu hükmüyle yaratır. Hiçbir yaratılmış Öz Ehad’ın parçası değildir ve Ehad’dan bağımsız değildir. Yalnız Öz olan Ehad’dır. Öz ile katmanların ikisinin de kurucu kaynağı Ehad’dır. Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.",
       "nodes": [
         "O",
         "Y",
@@ -7556,6 +7586,40 @@
   ],
   "sections": [
     {
+      "id": "hebun-oz-tek",
+      "title": "Öz, Tek ve Yek",
+      "lead": "Öz kendine özgü, tekrarlanamaz, zamansız ve değişmezdir. Zamana bağlı olan, Öz’ün katmanlarıyla varlık gösterme biçimidir. Gelişen ve olgunlaşan bu görünüş ve gerçekleşmedir. Zamansızlık yaratılmamışlık veya sonsuz süre değildir. Kesilme, köklenme, doğum ya da konum değişimi Öz’ün yaratılma tarihi olarak kullanılamaz. Bir yetinin kaybı Öz’ün eksilmesi anlamına gelmez.",
+      "paragraphs": [
+        "Ehad yaratılmamış kurucu kaynaktır. Her yaratılmış varlığın kendine özgü Öz’ünü Ehad kendi kurucu hükmüyle yaratır. Hiçbir yaratılmış Öz Ehad’ın parçası değildir ve Ehad’dan bağımsız değildir. Yalnız Öz olan Ehad’dır. Öz ile katmanların ikisinin de kurucu kaynağı Ehad’dır.",
+        "Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez."
+      ]
+    },
+    {
+      "id": "hebun-zelal-delal",
+      "title": "Zelal ve Delal",
+      "lead": "Zelal doğal, saf ve ilk hâli; Delal olgunlaşmış hâli adlandırır. Kavramlar yalnız sanata değil bütün varlıklara kendi fıtratları içinde uygulanır. Delal her varlığın fıtratında gelişim imkânı ve yönelişidir; gerçekleşmesi zorunlu değildir. İç ve dış etkenler, insanda ayrıca iradî tercihler gelişimi engelleyebilir. Gelişen Öz değildir. İnsanda Delal, fıtrî ve iradî ahlakın Ehad’ın kurucu hükmüne uygun bütünleşmesi ve güzel ahlaka ulaşılmasıdır. Tek bir iyi tercih, yüksek bilgi veya ürün artışı Delal’e ulaşıldığını göstermez.",
+      "paragraphs": [
+        "İnsan kendi Delal’ine yönelirken diğer varlıkların Delal’ini gözetir. Çatışmada Ehad’ın kurucu hükmüne ve fıtrî düzene uygunluk esastır. Devamlılık zorunlu olmayan ek gelişim veya verimden önce gelir. Daha kapsayıcı bütünün fıtrî düzeni ve devamlılığı önceliklidir; küçük bütün de mümkün olduğunca korunur. Yaş veya ürün miktarı tek başına tercih gerekçesi değildir."
+      ]
+    },
+    {
+      "id": "hebun-ahlak",
+      "title": "Fıtrî ve iradî ahlak",
+      "lead": "Fıtrat verilmiş kuruluş, kabiliyet, sınır ve ilişkisel imkânları; fıtrî ahlak bunların işleyişini içerir. Fizik–biyoloji–zihin bütünleşmesi ile zihin–bilgi–güç işleyiş ilişkisi aynı sayım değildir. İradî ahlakta Öz, duygu ve akıl birlikte ele alınır; insan kendisine verilen iradeyle Ehad’ın kurucu hükmü içerisinde tercih eder. Koruyucu duygu ve güçlü akıl tek başına ahlaki isabeti garanti etmez. Bilgi, niyet, tercih, fiil ve sonuç birbirinden ayırt edilir.",
+      "paragraphs": [
+        "İnsan bilgi, kavrayış, tecrübe ve yapabilme imkânı ölçüsünde sorumludur; üstlendiği görevin ve başkaları üzerindeki etkisinin gerektirdiği bilgiyi ve tedbirleri edinmekle yükümlüdür. Bilgisizlik ancak bilme yükümlülüğü ile bilme imkânı birlikte varsa ihmal sayılır. Sonraki bilgi geçmişe taşınmaz. Bütün gerekçeler eşitse eşit imkânlı kura uygulanır. Giderilemeyen belirsizlikte bilgi eksikliği giderilemiyor, karar ertelenemiyor ve hiçbir tercih daha gerekçeli değilse yine kura uygulanır; bu, sonuçların gerçekte eşitliğini kanıtlamaz.",
+        "Hebûn’da ölçü insandır; insan iradî ahlakıyla hükme en yakın varlık olarak yaptığı ayrımın ölçütünü ve gerekçesini açıklama sorumluluğu taşır. Ölçü insan, ölçüt ise incelenen ayrımın gerekçesidir. İnsan Öz yaratmaz; kişisel kanaat nesnel gerçeği yaratmaz. Bu ilke insanları verimliliklerine veya bir yetiye göre değer sırasına koymaz."
+      ]
+    },
+    {
+      "id": "hebun-yontem",
+      "title": "Hebûn’un iki yönlü araştırma yöntemi",
+      "lead": "Tümdengelim Ehad’ın kurucu hükmünden Öz’e, katmanlara, Yek bütünlüğüne, diğer varlıklarla ilişkilere ve Zelal’den Delal’e yönelişe ilerler. Tümevarım gözlemlenebilen varlıklardan katmanlarına, bütünlüklerine ve fıtrî düzene; oradan kurucu hükmün araştırılmasına ilerler. İki yön birlikte işletilir, ek öncüller açıklanır, yorumlar karşı örneklerle sınanır ve gerektiğinde düzeltilir. Araştırmanın sırası yaratılışın zamanı veya mekanizması değildir. Gözlenen düzen metafizik kaynağı tek başına kanıtlamaz; benzetme, koşullu sınama ve ampirik bulgu ayrı statülerdedir.",
+      "paragraphs": [
+        "Bu açıklamalar H01 v14-r19 ile 18 kurucu kaydının kavramsal kapsamıdır; tam makale yayını, yeni DOI veya ampirik doğrulama değildir."
+      ]
+    },
+    {
       "id": "yek",
       "title": "Evren, Yek ve Ehad",
       "lead": "Bu modelde evren, kendi kapsamında bütünlük taşıyan Yek olarak tanımlanır.",
@@ -7588,11 +7652,10 @@
     {
       "id": "varliksi",
       "title": "Merkez, katman ve varlıksı",
-      "lead": "Varlıksı, kendi nesne ölçeğinde merkez-katman bütünlüğü oluşmamış parçadır.",
+      "lead": "Varlıksı, seçilen nesne ölçeğinde merkez–katman bütünlüğü oluşmamış parçayı adlandırır; fiziksel yokluk veya Öz’süzlük anlamına gelmez. Taş kendine özgü Öz taşır. Ayırt edilen iki taş iki ayrı taştır; kullanılan bütünlük ölçütüne göre ayrı birer Yek sayılabilirler. “Taş asla Yek değildir” genellemesi uygulanmaz. Bilinmeyen yapı yok sayılmaz; ayrı konumlar zorunlu sıcaklık farkı veya her konum değişiminde yeni Öz anlamına gelmez.",
       "paragraphs": [
-        "Merkez, yalnız geometrik bir nokta değil seçilen bütündeki yapısal/işlevsel örgütlenme odağıdır. Katmanlar bu merkezle ilişkili örgütlü çevre ve kuruluşları ifade eder. Bu terimler her alanda aynı maddi kabuğu veya aynı mekanizmayı göstermez.",
-        "Merkez-katman bütünlüğü oluşmamış taşsı parça makro ölçekte varlıksı sayılırken, onu oluşturan atomlar kendi ölçeklerinde Yek olabilir. Bileşenin niteliği üst bütüne otomatik aktarılmaz. Varlıksı fiziksel yokluk demek değildir; bilinmeyen yapı da yok sayılmaz.",
-        "Meteor/taş örneği yapısal koşula bağlıdır; bütün taşların aynı iç yapıda olduğu varsayılmaz. Teknik astronomide uzaydaki parça meteoroid, atmosferdeki ışık olayı meteor, yere ulaşan parça meteorit diye ayrılır."
+        "Öz bireye özgü ontolojik temeldir; Tek o birin tekilliğini, Yek ise katmanları ve ilişkileriyle gerçekleşen bütünlüğünü anlatır. Her Tek bir Yek olmak zorunda değildir. Bir bütünün parçası olmak ayrı bir Yek olmayı tek başına ne kanıtlar ne dışlar. Bileşenin Yek oluşu üst bütüne otomatik aktarılmaz. Makale, dosya veya konuya yalnız özgün olduğu için ontolojik Yek denmez.",
+        "Hebûn’da ölçü insandır; insan iradî ahlakıyla hükme en yakın varlık olarak yaptığı ayrımın ölçütünü ve gerekçesini açıklama sorumluluğu taşır. Ölçü insan, ölçüt ise incelenen ayrımın gerekçesidir. İnsan Öz yaratmaz; kişisel kanaat nesnel gerçeği yaratmaz. Bu ilke insanları verimliliklerine veya bir yetiye göre değer sırasına koymaz."
       ]
     },
     {
@@ -7648,12 +7711,25 @@
     "boundary_cases_total": 25,
     "workflow_cases_total": 7,
     "center_layer_cases_total": 9,
-    "scale_cases_total": 7
+    "scale_cases_total": 7,
+    "historical_v04_checks_only": true
   },
   "downloads": {
     "model": "graph/evrenin-sistemi.json",
     "guide": "docs/evrenin-sistemi.md",
     "pdf": "docs/evrenin-sistemi-v04.pdf",
     "svg": "graph/evrenin-sistemi.svg"
+  },
+  "hebun_context": {
+    "version": "h01-v14-r19-context-2026-12-12",
+    "guide": "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+    "data": "HEBUN-CONTEXT.json",
+    "source_commit": "4a590e61c899403f9f21949fe3b25771f8f9a938",
+    "base_model_version": "v04",
+    "base_counts": {
+      "nodes": 143,
+      "edges": 245
+    },
+    "current_context_not_manuscript_release": true
   }
 }
