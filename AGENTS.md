@@ -1,3 +1,7 @@
+## Kalıcı makale yerleşimi · 12 Aralık 2026
+
+Önce [yerleşim kuralını](docs/YAYIN-YERLESIM-KURALI.md), `PUBLICATION-NAVIGATION-LOCK.json` ve `publication-catalog.json` dosyalarını oku. 35 Zanistarast ve 36 Newroza Kawa kaydı ilgili konu ve alt konu bağlantıları içinde gösterilir. Hebûn makaleleri Hebûn içinde, ilgili diğer başlıklardan da erişilebilir. Kalıcı `makaleler/KIMLIK.html` girişlerini koru; yeni açık HTML sürümlerini bu girişlere bağla. H03 bir kez sayılır. Yayımlanmamış metni yayımlanmış gösterme. Doğrulama dosyalarını yalnız AI-native model deposunda tut, vitrinden kaynakça bağlantısı ver. `python3 scripts/build-publication-navigation.py --check` ile denetle. Bu yerleşim bilimsel geliştirme veya dergi sırasını değiştirmez.
+
 ## Güncel Zanabûn ve Rasterast tanımı · 12 Aralık 2026
 
 Önce [ikinci bilen ve bilim–toplum açıklamasını](docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) ve [ZANABUN-CONTEXT.json](ZANABUN-CONTEXT.json) dosyasını oku. İkinci bilen epistemolojide sonucun kesinleşmiş doğruluk karşılığıdır. İnsan, hakem veya ikinci model sayısı bilgi tanımının koşulu değildir. İnsanların kaynak incelemesi ve bağımsız değerlendirmesi kendi görev adıyla yazılır. Rasterast’ın Hebûn ontolojisi ve Zanabûn epistemolojisine dayanan iki bağlamını bilimde doğrulama filtresi/kök, toplumda yaklaşım/gövde olarak açıkla; proje adlarını bu ayrımın tanımı yerine koyma. Kurucunun asgari durum ifadesini ve asistanın yorumunu ayrı tut; yeni eşik veya kurucu sözü ekleme. Eski iki insan koşulunu kaynaktan yeniden üretme.
@@ -43,4 +47,5 @@ eşzamanlı değişikliği koru ve aynı committen içerik geri okumasını doğ
 
 Mira'nın AGENTS.md'yi otomatik okuduğunu varsayma. Üretim sağlayıcısına verilen
 bağlam ayrı bir kod yoludur; bağlantı ve test kanıtı olmadan “Mira öğrendi” deme.
+
 

@@ -1,0 +1,31 @@
+{
+  "schema": "zanistarast.publication-navigation-lock.v1",
+  "version": "publication-navigation-2026-12-12-v1",
+  "founder_instruction_date": "2026-12-12",
+  "counts": {
+    "total": 71,
+    "ZS": 35,
+    "NK": 36
+  },
+  "catalog": "publication-catalog.json",
+  "rule": "docs/YAYIN-YERLESIM-KURALI.md",
+  "hierarchy": [
+    "phase",
+    "topic",
+    "subtopic_if_needed",
+    "stable_article_entry",
+    "versioned_html_reading"
+  ],
+  "stable_article_path": "makaleler/{existing_id_or_candidate_code}.html",
+  "shared_article": {
+    "id": "H03",
+    "counted_in": "ZS",
+    "cross_references_allowed": true
+  },
+  "verification_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "scientific_submission_order_changed": false,
+  "original_article_ids_and_numbers_preserved": true,
+  "unpublished_full_text_implied": false,
+  "build_command": "python3 scripts/build-publication-navigation.py",
+  "check_command": "python3 scripts/build-publication-navigation.py --check"
+}

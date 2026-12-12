@@ -1,7 +1,8 @@
 /* Public static files only. HTML and model data prefer the current published version. */
 const CACHE_PREFIX = 'zanistarast-ai-native-model-';
-const CACHE_NAME = CACHE_PREFIX + 'rasterast-20261212-v13-r01';
+const CACHE_NAME = CACHE_PREFIX + 'navigation-20261212-v1';
 const CORE_ASSETS = [
+  './makaleler.html', './zanistarast.html', './newroza-kawa.html', './hebun.html', './zanabun.html', './ontology-rasterast.html', './rabun.html', './mabun.html', './zaman.html', './ahlak.html', './publication-catalog.json', './PUBLICATION-NAVIGATION-LOCK.json', './css/publication-catalog.css',
   './publications/H03/v13-r01/tr.html', './publications/H03/v13-r01/en.html', './publications/H03/v13-r01/ku.html', './ZANABUN-CONTEXT.json', './docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md',
   './publications/ANA-SENTEZ-01/index.html',
   './', './index.html', './paper.html', './graph.html', './speech.html',
@@ -45,4 +46,5 @@ self.addEventListener('fetch', event => {
     return await cache.match(request) || network();
   }));
 });
+
 

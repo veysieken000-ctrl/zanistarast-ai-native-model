@@ -494,5 +494,15 @@
     "guide": "docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",
     "data": "ZANABUN-CONTEXT.json",
     "second_knower_is_second_person": false
+  },
+  "publication_navigation": {
+    "catalog": "publication-catalog.json",
+    "entry": "makaleler.html",
+    "lock": "PUBLICATION-NAVIGATION-LOCK.json",
+    "counts": {
+      "total": 71,
+      "ZS": 35,
+      "NK": 36
+    }
   }
 }

@@ -1,3 +1,9 @@
+## Konuya göre 71 çalışma
+
+[35 Zanistarast](zanistarast.html) · [36 Newroza Kawa](newroza-kawa.html) · [Hebûn](hebun.html) · [Zanabûn](zanabun.html) · [Rasterast](ontology-rasterast.html) · [Tüm makale girişleri](makaleler.html)
+
+Yerleşim [kalıcı kurala](docs/YAYIN-YERLESIM-KURALI.md) ve [tek kataloğa](publication-catalog.json) bağlıdır. Yayımlanmış HTML metinler dil bağlantılarıyla açılır; diğer çalışmaların tam metin durumu kendi girişinde belirtilir.
+
 ## Rasterast, bilim ve toplum
 
 H03 v13-r01: [Türkçe tam metin](publications/H03/v13-r01/tr.html), [English](publications/H03/v13-r01/en.html), [Kurmancî](publications/H03/v13-r01/ku.html).
@@ -217,4 +223,5 @@ Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.
 [English full article](publications/VARLIK-TARIHI-01/v08/en.html) · [Kurmancî full translation](publications/VARLIK-TARIHI-01/v08/ku.html) · [Complete machine-readable texts](publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json) · [Publication metadata](publications/VARLIK-TARIHI-01/v08/PUBLICATION.json).
 
 Kurmancî v08-ku-t01 is an AI-assisted, separately labelled translation; final human translation acceptance is not recorded. It has no separate DOI or Zenodo upload. Both languages retain five tables, 109 mathematical expressions and the bibliography.
+
 

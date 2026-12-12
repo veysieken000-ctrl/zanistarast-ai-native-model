@@ -204,7 +204,10 @@
     "publications/H03/v13-r01/en.html",
     "publications/H03/v13-r01/ku.html",
     "publications/H03/v13-r01/MACHINE-READABLE.json",
-    "publications/H03/v13-r01/PUBLICATION.json"
+    "publications/H03/v13-r01/PUBLICATION.json",
+    "makaleler.html",
+    "publication-catalog.json",
+    "PUBLICATION-NAVIGATION-LOCK.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -597,5 +600,16 @@
     "guide": "docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",
     "data": "ZANABUN-CONTEXT.json",
     "second_knower_is_second_person": false
+  },
+  "publication_navigation": {
+    "lock": "PUBLICATION-NAVIGATION-LOCK.json",
+    "catalog": "publication-catalog.json",
+    "entry": "makaleler.html",
+    "counts": {
+      "total": 71,
+      "ZS": 35,
+      "NK": 36
+    },
+    "rule": "docs/YAYIN-YERLESIM-KURALI.md"
   }
 }
