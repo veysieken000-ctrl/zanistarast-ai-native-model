@@ -1,0 +1,49 @@
+{
+  "article_id": "H03",
+  "version": "v13-r01",
+  "date": "2026-12-12",
+  "scientific_checks": {
+    "report": "results.json",
+    "passed": 15,
+    "scope": "Constructed analytical models and text alignment; no empirical performance claim"
+  },
+  "public_map": {
+    "nodes": 144,
+    "edges": 247,
+    "identities_and_endpoints_preserved": true,
+    "deliberate_corruptions_detected": 10,
+    "validator": "verification/evrenin-sistemi-public.py --self-test"
+  },
+  "document": {
+    "anonymous_english_pdf_pages": 28,
+    "native_word_tables": 6,
+    "rendered_all_pages": true,
+    "visual_review_completed": true,
+    "set_difference_glyph_repaired": true,
+    "author_identity_removed_from_anonymous_copy": true
+  },
+  "live_browser": {
+    "observed": true,
+    "languages": [
+      "tr",
+      "en",
+      "kmr"
+    ],
+    "tables_per_language": 6,
+    "viewport_width": 1348,
+    "document_width": 1348,
+    "verification_index_rows": 15,
+    "main_to_sources_link_worked": true,
+    "source_to_main_return_worked": true,
+    "mobile_visual_review_completed": false
+  },
+  "local_links": {
+    "reading_page_targets_checked": true,
+    "verification_files_in_showcase": false
+  },
+  "limits": [
+    "No independent peer review",
+    "No new empirical dataset or comparative performance experiment",
+    "No completed mobile browser screenshot check"
+  ]
+}
