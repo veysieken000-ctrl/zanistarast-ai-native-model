@@ -14,7 +14,7 @@ Di 3 Kanûna Pêşîn 2026 de hate amadekirin
 
 Rewşa weşanê
 
-Pêşçapa resen a nivîskar, v03, ji Journal of Moral Philosophy re hatiye şandin. Xebat hê ji aliyê nirxînerên serbixwe ve nehatiye nirxandin an ji aliyê kovarê ve nehatiye qebûlkirin. DOI ya depoyê nirxandina hevpar an piştrastkirina ezmûnî nîşan nade. Ev wergera Kurmancî v03-ku-t01 bi alîkariya AI hatiye amadekirin; qebûlkirina wê ya dawî ji aliyê mirovî ve di tomarê de tune ye. Werger DOI ya serbixwe nagire.
+Pêşçapa resen a nivîskar, v03 Xebat hê ji aliyê nirxînerên serbixwe ve nehatiye nirxandin an ji aliyê kovarê ve nehatiye qebûlkirin. DOI ya depoyê nirxandina hevpar an piştrastkirina ezmûnî nîşan nade. Ev wergera Kurmancî v03-ku-t01 bi alîkariya AI hatiye amadekirin; qebûlkirina wê ya dawî ji aliyê mirovî ve di tomarê de tune ye. Werger DOI ya serbixwe nagire.
 
 Beşdariya AI û berpirsiyarî
 

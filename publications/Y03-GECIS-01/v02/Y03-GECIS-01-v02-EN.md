@@ -14,7 +14,7 @@ Prepared 3 December 2026
 
 **Publication status**
 
-Author's original preprint, v02. Submitted to Philosophia. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.
+Author's original preprint, v02. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.
 
 **AI contribution and responsibility**
 

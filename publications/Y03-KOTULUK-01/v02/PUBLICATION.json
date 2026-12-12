@@ -11,11 +11,6 @@
   "source_record": "https://zenodo.org/records/24725810",
   "licence": "CC-BY-4.0",
   "publication_date": "2026-12-01",
-  "journal": {
-    "name": "International Journal for Philosophy of Religion",
-    "status": "Technical Check",
-    "decision": "Pending"
-  },
   "translation": {
     "version": "v02-ku-t01",
     "language": "kmr",
@@ -107,5 +102,7 @@
       "git_blob": "797965f320c5abff96e15e032b1469c0d807ca5a"
     }
   },
-  "note": "Original-only Zenodo deposit unchanged; exact approved English source retained. Translation is AI-assisted, without separate DOI or recorded final human acceptance."
+  "note": "Original-only Zenodo deposit unchanged; exact approved English source retained. Translation is AI-assisted, without separate DOI or recorded final human acceptance.",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

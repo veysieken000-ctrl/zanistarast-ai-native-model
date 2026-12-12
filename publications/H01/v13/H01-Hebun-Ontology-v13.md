@@ -4,7 +4,7 @@ Veysi yê MALA SAF
 
 ORCID: https://orcid.org/0009-0000-8560-6826
 
-Author preprint: H01 v13. Submitted to Erkenntnis on 29 November 2026; journal decision pending.
+Author preprint: H01 v13.
 
 ---
 

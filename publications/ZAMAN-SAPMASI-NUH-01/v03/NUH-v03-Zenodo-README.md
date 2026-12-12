@@ -10,7 +10,7 @@ Version: v03. DOI: 10.5281/zenodo.24716766. Licence: CC BY 4.0, https://creative
 
 ## Contents and status
 
-This original English preprint was submitted to Zygon: Journal of Religion and Science on 1 December 2026 as Article 34719. Submission does not mean acceptance or completed external peer review.
+This original English preprint is an author preprint. Submission does not mean acceptance or completed external peer review.
 
 - `NUH-v03-EN.md` is the byte-for-byte canonical English v03 source, including its 240-word abstract, full text, tables, mathematics, references and AI disclosure.
 - `NUH-v03-EN.pdf` adds a public author/title sheet to the 23 checked journal-presentation pages. The journal presentation has a 150-word abstract, author-date citations and five tables before References. Scientific results and limits are unchanged.

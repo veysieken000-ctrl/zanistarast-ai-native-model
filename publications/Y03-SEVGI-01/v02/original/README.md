@@ -4,7 +4,7 @@ Veysi yê MALA SAF | https://orcid.org/0009-0000-8560-6826
 
 Original DOI: https://doi.org/10.5281/zenodo.24915473
 
-Original English author preprint, Y03-SEVGI-01 v02 / TheoLogica-s01. Submitted to TheoLogica, Varia, as 94759. Journal acceptance and completed independent external peer review are not claimed.
+Original English author preprint, Y03-SEVGI-01 v02. Journal acceptance and completed independent external peer review are not claimed.
 
 Creative Commons Attribution 4.0 International (CC BY 4.0). The author licenses their own material; cited third-party works retain their own rights.
 

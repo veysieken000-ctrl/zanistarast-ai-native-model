@@ -8,8 +8,6 @@
     "orcid": "0009-0000-8560-6826"
   },
   "status": "AUTHOR_PREPRINT",
-  "journal": "Journal of Moral Philosophy",
-  "submitted": true,
   "journal_accepted": false,
   "independently_peer_reviewed": false,
   "doi": "10.5281/zenodo.24764050",
@@ -66,5 +64,7 @@
       "bytes": 224033,
       "sha256": "0255f714d4b45111f5eb89e43c74c9bf7b36f5ad82f83f185616264794539ce3"
     }
-  ]
+  ],
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

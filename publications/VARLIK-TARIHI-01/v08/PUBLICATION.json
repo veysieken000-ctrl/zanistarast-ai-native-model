@@ -12,10 +12,6 @@
   "original_source_record": "https://zenodo.org/records/24833498",
   "licence": "CC BY 4.0",
   "status": "AUTHOR_PREPRINT",
-  "journal_target": "Theoria",
-  "journal_finally_submitted": true,
-  "journal_manuscript_number": "THEO-26-00360",
-  "journal_last_verified_status": "In Screening",
   "journal_accepted": false,
   "external_peer_review_claimed": false,
   "languages": [
@@ -126,5 +122,7 @@
     ],
     "list_status": "PENDING_ACTUAL_PUBLICATION",
     "post_publication_verification_scheduled": true
-  }
+  },
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

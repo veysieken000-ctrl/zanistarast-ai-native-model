@@ -65,11 +65,11 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 ## H05 v08 — From Existing Knowledge to New Knowledge: Novelty and Akıl
 
-**From Existing Knowledge to New Knowledge: Novelty and Akıl** · [Original DOI](https://doi.org/10.5281/zenodo.24862928) · [English](publications/H05/v08/en.html) · [Kurmancî](publications/H05/v08/ku.html) · [Complete machine-readable texts](publications/H05/v08/MACHINE-READABLE.json). CC BY 4.0. Author preprint. journal acceptance and independent external peer-review outcome are not claimed. Complete separately labelled Kurmancî translation **v08-ku-t01 — Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl**; substantive AI assistance disclosed, final human translation acceptance not recorded, no separate DOI or Zenodo translation. All eleven main sections, two tables, two displayed mathematical objects and the bibliography are retained, with original supplements and separately labelled translations.
+**From Existing Knowledge to New Knowledge: Novelty and Akıl** · [Original DOI](https://doi.org/10.5281/zenodo.24862928) · [English](publications/H05/v08/en.html) · [Kurmancî](publications/H05/v08/ku.html) · [Complete machine-readable texts](publications/H05/v08/MACHINE-READABLE.json). CC BY 4.0. Author preprint. Journal acceptance and independent external peer-review outcome are not claimed. Complete separately labelled Kurmancî translation **v08-ku-t01 — Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl**; substantive AI assistance disclosed, final human translation acceptance not recorded, no separate DOI or Zenodo translation. All eleven main sections, two tables, two displayed mathematical objects and the bibliography are retained, with original supplements and separately labelled translations.
 
 ## A22 v09 — Social Roles and Responsibility for a Specified Operation
 
-**Social Roles and Responsibility for a Specified Operation** · [DOI](https://doi.org/10.5281/zenodo.24846757) · [English](publications/A22/v09/en.html) · [Kurmancî](publications/A22/v09/ku.html) · [Machine-readable full text](publications/A22/v09/MACHINE-READABLE.json). CC BY 4.0. Author preprint. editorial decision pending. Substantive AI assistance disclosed. Translation v09-ku-t01 final human acceptance not recorded; no translation DOI.
+**Social Roles and Responsibility for a Specified Operation** · [DOI](https://doi.org/10.5281/zenodo.24846757) · [English](publications/A22/v09/en.html) · [Kurmancî](publications/A22/v09/ku.html) · [Machine-readable full text](publications/A22/v09/MACHINE-READABLE.json). CC BY 4.0. Author preprint. Substantive AI assistance disclosed. Translation v09-ku-t01 final human acceptance not recorded; no translation DOI.
 
 ## L2-VARLIK v07 — original preprint and Kurmancî
 
@@ -88,7 +88,7 @@ Niyet, Kirin, Encam û Berpirsiyarî
 - [İngilizce tam metin](publications/L2-K03/v09/en.html) · [Kurmancî tam çeviri v09-ku-t01](publications/L2-K03/v09/ku.html)
 - [İki dilde tam metin JSON](publications/L2-K03/v09/MACHINE-READABLE.json) · [İngilizce JSON-LD](publications/L2-K03/v09/en.jsonld) · [Kurmancî JSON-LD](publications/L2-K03/v09/ku.jsonld) · [Özgün PDF](publications/L2-K03/v09/L2-K03-v09-EN.pdf)
 
-DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön baskısı. dergi kararı bekleniyor. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön baskısı. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
 
 **H04 v14 — Six-plus-Tek: From Possibility to Responsibility** [açık preprint](https://zenodo.org/records/24740320), CC BY 4.0.
 
@@ -96,7 +96,7 @@ DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön ba
 - [Özgün Türkçe Cj](publications/H04/v14/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/H04/v14/source-cj-ku.html)
 - [Tam metin JSON](publications/H04/v14/MACHINE-READABLE.json) · [Tam metin JSON-LD](publications/H04/v14/scholarly-article.jsonld) · [Özgün PDF](publications/H04/v14/H04-v14-EN.pdf)
 
-Author preprint: Technical Check; kabul veya bağımsız dış hakemlik sonucu değildir. AI destekli çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+Author preprint; kabul veya bağımsız dış hakemlik sonucu değildir. AI destekli çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
 
 **Y03-MABUN-FIN-01 v02 — Multiperiod Obligations and Resilience in Tax-Free Service Financing** [açık preprint olarak yayımlandı](https://zenodo.org/records/24729959).
 
@@ -150,7 +150,7 @@ AI araçlarının gerçek kullanımı makale bazındaki açıklamalarda korunur.
 
 **H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
-Yazar ön baskısı. dergi kararı bekleniyor.
+Yazar ön baskısı.
 
 - [Kurmancî tam çeviri t01](publications/H02/v12/ku.html) · [Cj · Kurmancî](publications/H02/v12/source-cj-ku.html)
 - [Makine tarafından okunabilir tam metin JSON](publications/H02/v12/MACHINE-READABLE.json) · [JSON-LD](publications/H02/v12/scholarly-article.jsonld)
@@ -164,7 +164,7 @@ Kurmancî çeviri AI yardımıyla hazırlandı; son insan çeviri kabulü kayded
 
 **H01 v13 — Hebûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24664707).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24664707](https://doi.org/10.5281/zenodo.24664707) · **CC BY 4.0**.
-Yazar ön baskısı. dergi kararı bekleniyor.
+Yazar ön baskısı.
 
 - [Özgün İngilizce tam metin](publications/H01/v13/H01-Hebun-Ontology-v13.md)
 - [Kurmancî tam çeviri t01](publications/H01/v13/H01-Hebun-Ontology-v13-ku.md)

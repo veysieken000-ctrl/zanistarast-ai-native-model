@@ -12,12 +12,6 @@
   "licence": "CC-BY-4.0",
   "publication_date": "2026-12-01",
   "bilingual_distribution_date": "2026-12-02",
-  "journal": {
-    "name": "Systemic Practice and Action Research",
-    "status": "Technical Check",
-    "status_last_observed_on": "2026-12-01",
-    "decision": "Pending"
-  },
   "AI_assistance": "Formalisation, computation and bilingual writing were developed with AI assistance. ChatGPT/Codex assisted submission, preprint presentation and this separately labelled translation. Internal checks are not independent external review. The sole author retains responsibility.",
   "translation": {
     "version": "v02-ku-t01",
@@ -112,5 +106,7 @@
       "git_blob": "c2efb463978b6ba69e8705f1547f33e5b8746e88"
     }
   },
-  "note": "Original-only Zenodo deposit unchanged; exact approved English source retained. Translation is AI-assisted, without separate DOI or recorded final human acceptance. Checks here concern structural and source identity verification, not independent external peer review."
+  "note": "Original-only Zenodo deposit unchanged; exact approved English source retained. Translation is AI-assisted, without separate DOI or recorded final human acceptance. Checks here concern structural and source identity verification, not independent external peer review.",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

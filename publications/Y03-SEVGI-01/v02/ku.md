@@ -5,7 +5,7 @@ ORCID: https://orcid.org/0009-0000-8560-6826
 Wergera Kurmancî: v02-ku-t01 | 7 Kanûna Pêşîn 2026  
 DOI ya çavkaniya resen a Îngilîzî: https://doi.org/10.5281/zenodo.24915473
 
-Ev wergera tam a Kurmancî bi alîkariya ChatGPT/Codex hatiye amadekirin. Qebûla dawî ya wergerê ji aliyê mirov ve nehatiye tomarkirin. Werger DOI ya serbixwe nagire û li Zenodo nayê barkirin. Metna resen a nivîskar li TheoLogica, beşa Varia, bi hejmara 94759 hatiye şandin; qebûla kovarê an encama hakemtiya derveyî ya serbixwe nayê îdiakirin. Yekane nivîskarê mirov berpirsiyariya naverokê, çavkanî, arguman û guhertoya dawî digire ser xwe. CC BY 4.0 li materyala xwe ya nivîskar tê sepandin; berhemên kesên din mafên xwe diparêzin.
+Ev wergera tam a Kurmancî bi alîkariya ChatGPT/Codex hatiye amadekirin. Qebûla dawî ya wergerê ji aliyê mirov ve nehatiye tomarkirin. Werger DOI ya serbixwe nagire û li Zenodo nayê barkirin. qebûla kovarê an encama hakemtiya derveyî ya serbixwe nayê îdiakirin. Yekane nivîskarê mirov berpirsiyariya naverokê, çavkanî, arguman û guhertoya dawî digire ser xwe. CC BY 4.0 li materyala xwe ya nivîskar tê sepandin; berhemên kesên din mafên xwe diparêzin.
 
 ## Kurte
 

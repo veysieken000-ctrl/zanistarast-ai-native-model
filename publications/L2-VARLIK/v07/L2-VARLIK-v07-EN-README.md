@@ -4,7 +4,7 @@ Veysi yê MALA SAF, Independent Researcher. ORCID https://orcid.org/0009-0000-85
 
 L2-VARLIK v07, original English author preprint. DOI https://doi.org/10.5281/zenodo.24814351
 
-Author’s original English preprint, L2-VARLIK v07. Intended journal: Synthese. Final journal submission has not yet been completed. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation.
+Author’s original English preprint, L2-VARLIK v07. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation.
 
 ## Reading and machine-readable files
 

@@ -2,7 +2,7 @@
 Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826
 Original English source DOI: https://doi.org/10.5281/zenodo.24833498
 Licence: CC BY 4.0
-Status: Author preprint submitted to Theoria, not accepted or independently peer reviewed.
+Status: Author preprint, not accepted or independently peer reviewed.
 English complete text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN.md
 English full-text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-fulltext.json
 English JSON-LD: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN-scholarlyarticle.jsonld

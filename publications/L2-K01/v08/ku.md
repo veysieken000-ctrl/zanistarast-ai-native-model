@@ -8,7 +8,7 @@ Lêkolînerê serbixwe, Diyarbakır, Tirkiye
 
 ORCID: https://orcid.org/0009-0000-8560-6826
 
-Pêşçapa nivîskarî ya orîjînal bi Îngilîzî, L2-K01 v08-p01, di 8 Kanûna Pêşîn 2026 de ji Philosophy of Management re hatiye şandin. Qebûlkirina kovarê û temambûna nirxandina derveyî ya serbixwe nayên îdiakirin. DOIya depoyekê nirxandina hakeman an derbasdariya ezmûnî saz nake.
+Pêşçapa nivîskarî ya orîjînal bi Îngilîzî, L2-K01 v08-p01 Qebûlkirina kovarê û temambûna nirxandina derveyî ya serbixwe nayên îdiakirin. DOIya depoyekê nirxandina hakeman an derbasdariya ezmûnî saz nake.
 
 DOIya çavkaniya orîjînal: https://doi.org/10.5281/zenodo.24974586
 

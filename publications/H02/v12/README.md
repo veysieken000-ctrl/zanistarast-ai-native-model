@@ -5,7 +5,7 @@
 Veysi yê MALA SAF · [ORCID](https://orcid.org/0009-0000-8560-6826) · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652)
 
 30 Kasım 2026 · Zenodo açık yazar preprint’i · **CC BY 4.0**.
-Episteme’ye gönderildi; dergi kararı bekleniyor.
+
 
 | Dosya | Okuma |
 |---|---|
@@ -17,7 +17,7 @@ Episteme’ye gönderildi; dergi kararı bekleniyor.
 | Özgün yayın metadata dosyası | [JSON](H02-v12-metadata.json) |
 | Dört dosyanın kalıcı kaydı | [Zenodo](https://zenodo.org/records/24668652) |
 
-Dört kaynak dosyası yayımlanan Zenodo dosyalarıyla bayt düzeyinde aynıdır.
+Açık üstveri kopyasından başvuru bilgileri çıkarılmıştır.
 Bu okuma kopyaları yeni bir bilimsel sürüm veya dergi kabulü değildir.
 AI desteği ve tek insan yazarın sorumluluğu özgün metindeki kapsamıyla korunur.
 

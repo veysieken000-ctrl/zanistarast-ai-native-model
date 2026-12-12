@@ -2,7 +2,7 @@
 
 Gotar: Pêkhatin û Pîvandina Hestan (Emotion Formation and Measurement)
 
-Kovara armanc: Phenomenology and the Cognitive Sciences
+
 
 Piştgiriya nirxandina anonîm. Hêmanên li jêr heman naveroka tablon bi rêza xwendina xêzî dubare dikin; ew çavdêriyên nû an encamên nû yên modelê peyda nakin.
 

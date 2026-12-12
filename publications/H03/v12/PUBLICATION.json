@@ -8,7 +8,7 @@
   "source_doi": "10.5281/zenodo.24687782",
   "source_record": "https://zenodo.org/records/24687782",
   "licence": "CC-BY-4.0",
-  "article_status": "Author preprint; journal decision pending",
+  "article_status": "Author preprint",
   "original_language": "en",
   "translation_language": "kmr",
   "translation_version": "v12-ku-t01",
@@ -103,5 +103,7 @@
   ],
   "zenodo_original_only": true,
   "translation_has_own_doi": false,
-  "source_doi_role_for_translation": "Citation of original source, not a DOI assigned to the translation"
+  "source_doi_role_for_translation": "Citation of original source, not a DOI assigned to the translation",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

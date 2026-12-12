@@ -4,7 +4,7 @@
 
 [Read English](en.html) · [Kurmancî / Metna tam](ku.html) · [All files](index.html) · [Original source DOI](https://doi.org/10.5281/zenodo.24886025) · [Zenodo](https://zenodo.org/records/24886025).
 
-This is the complete original author preprint submitted to Review of Philosophy and Psychology, with original supplements and individual reproducibility files. Journal acceptance and an independent external peer-review outcome are not claimed. All twelve original files match the published Zenodo package byte for byte.
+This is the complete original author preprint, with original supplements and individual reproducibility files. Journal acceptance and an independent external peer-review outcome are not claimed. All twelve original files match the published Zenodo package byte for byte.
 
 The full Kurmancî translation **v05-ku-t01 — Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de** retains all 52 section/subsection headings, six tables, four numbered expressions and twelve references. Substantive AI assistance is disclosed; final human translation acceptance is **NOT_RECORDED**. The translation is not uploaded to Zenodo and has no separate DOI. Source Cj retains original Turkish passages and their original English translations.
 

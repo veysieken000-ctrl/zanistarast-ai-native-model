@@ -6,7 +6,7 @@ Lêkolînerê serbixwe, Diyarbakır, Türkiye
 
 ORCID: https://orcid.org/0009-0000-8560-6826
 
-Wergera Kurmancî v09-ku-t01 ya pêşçapa nivîskar a Îngilîzî v09, 5 Kanûna Pêşîn 2026. Metna resen di 4 Kanûna Pêşîn 2026 de ji Journal of Social Philosophy re hatiye şandin; dergiyê ew qebûl nekiriye û encameke hakemtiya serbixwe ya derveyî nayê îdiakirin.
+Wergera Kurmancî v09-ku-t01 ya pêşçapa nivîskar a Îngilîzî v09, 5 Kanûna Pêşîn 2026.  dergiyê ew qebûl nekiriye û encameke hakemtiya serbixwe ya derveyî nayê îdiakirin.
 
 Ev werger bi alîkariya ChatGPT/Codex (OpenAI) hatiye amadekirin. Alîkariya AI di pêşxistina argûmanan û kontrolên metna çavkanî de jî hatiye bikaranîn; AI ne nivîskar e û kontrola wê ne hakemtiya serbixwe ye. Qebûla dawî ya mirovî ya vê wergerê **nehatiye tomarkirin**. Nasnameya DOI ya jêrê tenê ya metna çavkanî ye; ev werger ne di Zenodo de ye û DOI ya wê ya taybet tune ye.
 
@@ -254,7 +254,7 @@ Fînansman: Vê lêkolînê tu fînansman an piştgiriya derveyî wergirt.
 
 Nakokiya berjewendiyan: Nivîskar dibêje ku tu nakokiya berjewendiyan tune ye.
 
-Nivîskarê vê versiyonê Veysi yê MALA SAF e, ORCID 0009-0000-8560-6826, lêkolînerê serbixwe li Diyarbakır, Türkiye. Nivîskar destnivîsa dawî ya Îngilîzî v09 ya hilbijartî vekolî û qebûl kir û berpirsiyariya argûman, hesab, jêgirtin û naveroka bi alîkariya AI dipejirîne. Codex di 17 Mijdara 2026 de di sentezê, wergera Tirkî, zêdekirinên sînordar, kontrola çavkaniyên bingehîn ên hilbijartî û hesabê dubarehilberînbar de alîkar bû. Îngilîziya mîrasmayî v08 di arşîvê de diparêzê. Tomara erkê û pêvajoya saziyî pêşniyareke edîtoryal a bi alîkariya AI ne ku li ser pêşferzên damezrîner ên diyarkirî ava bûye; ew ne qanûndanîna damezrîner a ku yek bi yek hatiye pejirandin e. Tu amûra AI ne nivîskar e û kontrola bi alîkariya AI ne hakemtiya serbixwe ya derveyî ye. Tu daneya qadê ya nû nayê raporkirin. Destnivîs di 4 Kanûna Pêşîn 2026 de ji Journal of Social Philosophy re hatiye şandin; ev depo pêşçapa nivîskar e, ne gotareke ji aliyê dergiyê ve qebûlkirî an bi forma weşanger e. Lihevhatina Word a dîrokî û vegirtina berfirehtir a çavkaniyan hîn vekirî ne.
+Nivîskarê vê versiyonê Veysi yê MALA SAF e, ORCID 0009-0000-8560-6826, lêkolînerê serbixwe li Diyarbakır, Türkiye. Nivîskar destnivîsa dawî ya Îngilîzî v09 ya hilbijartî vekolî û qebûl kir û berpirsiyariya argûman, hesab, jêgirtin û naveroka bi alîkariya AI dipejirîne. Codex di 17 Mijdara 2026 de di sentezê, wergera Tirkî, zêdekirinên sînordar, kontrola çavkaniyên bingehîn ên hilbijartî û hesabê dubarehilberînbar de alîkar bû. Îngilîziya mîrasmayî v08 di arşîvê de diparêzê. Tomara erkê û pêvajoya saziyî pêşniyareke edîtoryal a bi alîkariya AI ne ku li ser pêşferzên damezrîner ên diyarkirî ava bûye; ew ne qanûndanîna damezrîner a ku yek bi yek hatiye pejirandin e. Tu amûra AI ne nivîskar e û kontrola bi alîkariya AI ne hakemtiya serbixwe ya derveyî ye. Tu daneya qadê ya nû nayê raporkirin.  ev depo pêşçapa nivîskar e, ne gotareke ji aliyê dergiyê ve qebûlkirî an bi forma weşanger e. Lihevhatina Word a dîrokî û vegirtina berfirehtir a çavkaniyan hîn vekirî ne.
 
 Têbîniya vê wergerê: ChatGPT/Codex di 5 Kanûna Pêşîn 2026 de wergera Kurmancî v09-ku-t01 amade kir. Qebûla nivîskar a metna Îngilîzî ya resen ne qebûla dawî ya vê wergera nû ye; qebûla dawî ya mirovî ya wergerê nehatî tomarkirin e. Serê gotarê, pênc tablo, şert û hejmarên modelê, têkiliyên çavkanî û beyana alîkariya AI hatine parastin. Di lîsteya çavkaniyan a jêr de navên berheman, agahiyên bibliyografîk û girêdan di zimanê resen de mane.
 

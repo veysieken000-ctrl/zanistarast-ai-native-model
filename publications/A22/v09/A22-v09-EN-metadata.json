@@ -17,12 +17,6 @@
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "status": "AUTHOR_PREPRINT",
-  "journal": {
-    "name": "Journal of Social Philosophy",
-    "submitted_on": "2026-12-04",
-    "accepted": false,
-    "peer_review_completed_claimed": false
-  },
   "abstract": "When does a social role ground responsibility for a particular operation, and which failures remain attributable to an institution? This conceptual article develops Zanistarast's account of the integrated person through distinctions among a task's purpose, an applicable duty, authority, usable means, conduct and attribution. Six inherited contrasts, three correction histories and six handoff histories retain the separation between valid assignment and timely practical control. A further two-operation example shows that individually feasible contributions can lack a jointly feasible schedule. An implemented review route can restore a joint option if its transmission, decision and resource provision finish in time. Unknown assignment and unknown resources require different evidence, while later provision leaves earlier duties and opportunities to their own record. A finite integer model checks 11,520 stipulated schedule configurations against independent enumeration. The result does not compute fault, institutional moral agency or a permissible sanction. Comparison with role theory, shared cooperative activity, corporate responsibility and selected observational research identifies the premises those further conclusions require. The contribution is an operation-sensitive account of delegation, coordination and correction that preserves personal agency and makes institutional support duties inspectable.",
   "keywords": [
     "social role",
@@ -34,7 +28,7 @@
   ],
   "funding": false,
   "competing_interests": false,
-  "AI_assistance": "The author of this version is Veysi yê MALA SAF, ORCID 0009-0000-8560-6826, an independent researcher in Diyarbakır, Türkiye. The author reviewed and accepted the selected final English v09 manuscript and accepts responsibility for its arguments, calculations, citations and AI-assisted content. Codex assisted with synthesis, the Turkish translation, the bounded additions, selected primary-source checking and reproducible calculation on 17 November 2026. The inherited English v08 remains archived. The task record and institutional procedure are an AI-assisted editorial proposal grounded in the identified founder premises; they are not individually approved founder legislation. No AI tool is an author, and AI-assisted checking is not independent external peer review. No new field data are reported. The manuscript was submitted to the Journal of Social Philosophy on 4 December 2026; this deposit is the author's preprint, not a journal-accepted or publisher-formatted article. The historical Word concordance and broader source coverage retain their open status.",
+  "AI_assistance": "The author of this version is Veysi yê MALA SAF, ORCID 0009-0000-8560-6826, an independent researcher in Diyarbakır, Türkiye. The author reviewed and accepted the selected final English v09 manuscript and accepts responsibility for its arguments, calculations, citations and AI-assisted content. Codex assisted with synthesis, the Turkish translation, the bounded additions, selected primary-source checking and reproducible calculation on 17 November 2026. The inherited English v08 remains archived. The task record and institutional procedure are an AI-assisted editorial proposal grounded in the identified founder premises; they are not individually approved founder legislation. No AI tool is an author, and AI-assisted checking is not independent external peer review. No new field data are reported. this deposit is the author's preprint, not a journal-accepted or publisher-formatted article. The historical Word concordance and broader source coverage retain their open status.",
   "scientific_body_preserved": true,
   "restored_masked_labels": {
     "Author": "Eken, Veysi",

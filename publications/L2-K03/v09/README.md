@@ -2,7 +2,7 @@
 
 Veysi yê MALA SAF · ORCID https://orcid.org/0009-0000-8560-6826 · CC BY 4.0.
 
-Original English author preprint: https://doi.org/10.5281/zenodo.24759830. Published on Zenodo on 2 December 2026. Submitted to Journal of the Philosophy of History; journal acceptance and independent external peer review are not claimed.
+Original English author preprint: https://doi.org/10.5281/zenodo.24759830. Published on Zenodo on 2 December 2026. Journal acceptance and independent external peer review are not claimed.
 
 - [English full text](en.html) · [English PDF](L2-K03-v09-EN.pdf) · [English Markdown](L2-K03-v09-EN.md)
 - [Kurmancî full translation](ku.html) · [Kurmancî Markdown](L2-K03-v09-KU.md)

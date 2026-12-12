@@ -1,6 +1,6 @@
 # H04 v14 — Six-plus-Tek: From Possibility to Responsibility
 
-H04 v14 · Original English author preprint. Submitted to Sophia on 2 December 2026; last verified status: Technical Check. AI assistance with editing, translation and formal checks is disclosed; the sole human author retains responsibility. Journal acceptance or completed independent external peer review is not claimed.
+H04 v14 · Original English author preprint. AI assistance with editing, translation and formal checks is disclosed; the sole human author retains responsibility. Journal acceptance or completed independent external peer review is not claimed.
 
 Author: Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
 

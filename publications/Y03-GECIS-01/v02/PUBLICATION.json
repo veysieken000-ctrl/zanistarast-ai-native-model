@@ -8,8 +8,6 @@
     "orcid": "0009-0000-8560-6826"
   },
   "status": "AUTHOR_PREPRINT",
-  "journal": "Philosophia",
-  "submitted": true,
   "journal_accepted": false,
   "independently_peer_reviewed": false,
   "doi": "10.5281/zenodo.24787001",
@@ -71,5 +69,7 @@
       "bytes": 175933,
       "sha256": "daeb35a2bb8514616445b2fefbf701f96e0556524fc57a3531861a7687ab0737"
     }
-  ]
+  ],
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

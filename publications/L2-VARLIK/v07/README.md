@@ -4,7 +4,7 @@ L2-VARLIK v07, original English author preprint. Veysi yê MALA SAF, ORCID https
 
 Original DOI: https://doi.org/10.5281/zenodo.24814351. CC BY 4.0.
 
-Author’s original English preprint, L2-VARLIK v07. Submitted to Synthese on 4 December 2026. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation.
+Author’s original English preprint, L2-VARLIK v07. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation.
 
 [Read English](en.html), [Kurmancî](ku.html), [original PDF](L2-VARLIK-v07-EN.pdf), [both complete texts in JSON](MACHINE-READABLE.json).
 

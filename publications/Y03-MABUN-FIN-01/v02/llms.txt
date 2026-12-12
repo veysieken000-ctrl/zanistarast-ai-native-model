@@ -4,7 +4,7 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Source DOI: https://doi.org/10.5281/zenodo.24729959
 Licence: CC BY 4.0
-Status: Author preprint; submitted to Systemic Practice and Action Research; last observed status Technical Check on 1 December 2026; editorial decision pending. No journal acceptance or independent external peer-review result is claimed.
+Status: Author preprint; No journal acceptance or independent external peer-review result is claimed.
 AI assistance: Formalisation, computation and bilingual writing were developed with AI assistance. ChatGPT/Codex assisted submission, preprint presentation and this separately labelled translation. Internal checks are not independent external review. The sole author retains responsibility.
 
 This directory contains the full English article and complete AI-assisted Kurmancî translation v02-ku-t01, each with 105 aligned body blocks, twelve numbered sections, three tables, nine display equations and four bibliography entries.

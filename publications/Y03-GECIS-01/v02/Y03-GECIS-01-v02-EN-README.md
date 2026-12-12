@@ -6,7 +6,7 @@ Y03-GECIS-01 · v02 · Original English author preprint
 
 DOI: https://doi.org/10.5281/zenodo.24787001
 
-Author’s original preprint, v02. Submitted to Philosophia. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.
+Author’s original preprint, v02. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.
 
 ## Files
 

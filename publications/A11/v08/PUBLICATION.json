@@ -11,11 +11,6 @@
   "source_record": "https://zenodo.org/records/24712241",
   "licence": "CC-BY-4.0",
   "publication_date": "2026-12-01",
-  "journal": {
-    "name": "Ethical Theory and Moral Practice",
-    "status": "Technical Check",
-    "decision": "Pending"
-  },
   "translation": {
     "version": "v08-ku-t01",
     "language": "kmr",
@@ -102,5 +97,7 @@
       "git_blob": "f2d6e9d3db40e4afeda5c4d398cc15b320bc0031"
     }
   },
-  "note": "Original Zenodo deposit unchanged. Kurmancî translation distributed only through the authorized public repositories/site/Medium. No independent translation DOI. Exact original companion metadata describes original-only source scope."
+  "note": "Original Zenodo deposit unchanged. Kurmancî translation distributed only through the authorized public repositories/site/Medium. No independent translation DOI. Exact original companion metadata describes original-only source scope.",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

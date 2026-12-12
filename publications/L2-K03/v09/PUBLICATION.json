@@ -12,8 +12,6 @@
   "proposed_licence": "CC-BY-4.0",
   "licence_approval_recorded": true,
   "release_state": "READY_FOR_AUTHORIZED_DISTRIBUTION",
-  "journal": "Journal of the Philosophy of History",
-  "journal_submitted_on": "2026-12-02",
   "journal_accepted": false,
   "independent_peer_review_claimed": false,
   "canonical_scientific_body_modified": false,
@@ -30,5 +28,7 @@
   "AI_disclosure": {
     "en": "The author supplied the founding philosophical ideas and original source manuscripts and accepted responsibility for final v09. ChatGPT/Codex assisted with substantive drafting and English translation, source comparison, argument revision and verification of constructed calculations. It also prepared the dissemination formats. This assistance is not independent peer review.",
     "ku": "Nivîskar ramanên felsefî yên bingehîn û metnên çavkaniyê yên eslî pêşkêş kirine û berpirsiyariya v09 a dawî qebûl kiriye. ChatGPT/Codex di amadekirina navendî ya nivîsê, wergera Îngilîzî, berawirdiya çavkaniyan, sererastkirina argumanê, verastkirina hesabên çêkirî û vê wergera Kurmancî de alîkarî kiriye. Ev werger v09-ku-t01 e; qebûlkirina dawî ya mirovî ya wergerê nehatiye tomarkirin. Ev alîkarî ne nirxandina hakemî ya serbixwe ye."
-  }
+  },
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

@@ -45,8 +45,8 @@
     {
       "id": "b005",
       "type": "paragraph",
-      "source_markdown": "Original English author preprint, L2-K01 v08-p01. Submitted to Philosophy of Management on 8 December 2026. Journal acceptance and completed independent external peer review are not claimed. A repository DOI does not establish peer review or empirical validation.",
-      "translation_markdown": "Pêşçapa nivîskarî ya orîjînal bi Îngilîzî, L2-K01 v08-p01, di 8 Kanûna Pêşîn 2026 de ji Philosophy of Management re hatiye şandin. Qebûlkirina kovarê û temambûna nirxandina derveyî ya serbixwe nayên îdiakirin. DOIya depoyekê nirxandina hakeman an derbasdariya ezmûnî saz nake.",
+      "source_markdown": "Original English author preprint, L2-K01 v08-p01. Journal acceptance and completed independent external peer review are not claimed. A repository DOI does not establish peer review or empirical validation.",
+      "translation_markdown": "Pêşçapa nivîskarî ya orîjînal bi Îngilîzî, L2-K01 v08-p01 Qebûlkirina kovarê û temambûna nirxandina derveyî ya serbixwe nayên îdiakirin. DOIya depoyekê nirxandina hakeman an derbasdariya ezmûnî saz nake.",
       "source_sha256": "6a504a9f95dfba66765df3478bec3fd66c540e41c7d7fd72bcd897b6aaefaecb",
       "translation_sha256": "b39d762349c45e80443b96bb826b175af81647b051a108dd45b0c3d9e99850a6",
       "numeric_sequence_equal": true

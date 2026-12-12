@@ -15,11 +15,6 @@
   "source_record": "https://zenodo.org/records/24664707",
   "license": "CC-BY-4.0",
   "published_on": "2026-11-30",
-  "journal": {
-    "name": "Erkenntnis",
-    "submitted_on": "2026-11-29",
-    "decision": "PENDING"
-  },
   "source_files": [
     {
       "file": "H01-Hebun-Ontology-v13-Preprint.pdf",
@@ -76,5 +71,7 @@
     "structural_alignment": "TRANSLATION-ALIGNMENT.json"
   },
   "independent_journal_peer_review_claimed": false,
-  "journal_acceptance_claimed": false
+  "journal_acceptance_claimed": false,
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

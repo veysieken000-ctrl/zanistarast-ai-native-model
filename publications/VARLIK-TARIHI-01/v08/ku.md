@@ -9,7 +9,7 @@
 **Dîrok:** 4 Kanûna Pêşîn 2026  
 **Lîsans:** CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
-Ev wergera bi alîkariya ChatGPT/Codex hatiye amadekirin e; pejirandina dawî ya mirovî ji bo wergerê nehatiye tomarkirin. Werger DOI ya xwe ya cuda nîne û li Zenodo nehatiye barkirin. DOI ya li jor tenê çavkaniya İngilîzî nas dike. Çavkaniya İngilîzî di 4 Kanûna Pêşîn 2026 de ji Theoria re hatiye şandin (THEO-26-00360); ji bo weşana kovarê nehatiye pejirandin û hakemîya derveyî ya serbixwe li ser nehatiye temamkirin.
+Ev wergera bi alîkariya ChatGPT/Codex hatiye amadekirin e; pejirandina dawî ya mirovî ji bo wergerê nehatiye tomarkirin. Werger DOI ya xwe ya cuda nîne û li Zenodo nehatiye barkirin. DOI ya li jor tenê çavkaniya İngilîzî nas dike. Ji bo weşana kovarê nehatiye pejirandin û hakemîya derveyî ya serbixwe li ser nehatiye temamkirin.
 
 ## Kurte
 

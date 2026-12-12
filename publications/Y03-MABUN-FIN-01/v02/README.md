@@ -4,7 +4,7 @@
 
 [Original preprint DOI 10.5281/zenodo.24729959](https://doi.org/10.5281/zenodo.24729959) · CC BY 4.0 · 1 December 2026
 
-Author preprint; submitted to Systemic Practice and Action Research; last observed status Technical Check on 1 December 2026; editorial decision pending. No journal acceptance or independent external peer-review result is claimed.
+Author preprint; No journal acceptance or independent external peer-review result is claimed.
 
 Formalisation, computation and bilingual writing were developed with AI assistance. ChatGPT/Codex assisted submission, preprint presentation and this separately labelled translation. Internal checks are not independent external review. The sole author retains responsibility.
 

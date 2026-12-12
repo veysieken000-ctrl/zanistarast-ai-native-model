@@ -10,7 +10,7 @@ ORCID: https://orcid.org/0009-0000-8560-6826
 
 **DOI ya çavkaniya resen:** https://doi.org/10.5281/zenodo.24862928. Ev DOI ya nivîsa Îngilîzî ya çavkanî ye; werger DOI an tomareke Zenodo ya xwe nîne.
 
-**Rewş:** Wergera nivîsa resen a nivîskar a berî nirxandina hakemî. Nivîsa Îngilîzî di 5 Kanûna 2026 de ji Philosophical Psychology re hat şandin. Pejirandina kovarê û temambûna nirxandina hakemî ya derveyî nayên îdiakirin. Mînak şertî û avakirî ne; daneyên ampîrîk ên nû nayên pêşkêşkirin.
+**Rewş:** Wergera nivîsa resen a nivîskar a berî nirxandina hakemî. Nivîsa Îngilîzî di 5 Kanûna 2026 de  Pejirandina kovarê û temambûna nirxandina hakemî ya derveyî nayên îdiakirin. Mînak şertî û avakirî ne; daneyên ampîrîk ên nû nayên pêşkêşkirin.
 
 **AI û berpirsiyarî:** Fikrên damezrîner û nivîsên çavkanî yên resen ji xebata Zanistarast a nivîskar a 21 salan in. OpenAI ChatGPT/Codex di rêxistinkirina têgehî, nivîsandina bingehîn, werger, berawirdkirina çavkaniyan, formalkirin, avakirina modelên dijber û kontrolên formel/editoryal ên hundirîn de alîkar bû. Hejmarên weşanên modelên dîrokî nehatine tomarkirin û ne berdest in. Nivîskar destnivîsa Îngilîzî ya dawî ya v08 xwend û pejirand û berpirsiyariya naveroka wê li xwe girt. Ev ne pejirandina dawî ya wergera Kurmancî ye; pejirandina mirovî ya dawî ya vê wergerê nehatiye tomarkirin. Codex (GPT-6) di 5 Kanûna 2026 de ev werger û formatên belavkirinê amade kir. Amûrên AI nivîskar nînin û kontrolên wan ne nirxandina hakemî ya serbixwe an delîla ampîrîk in.
 

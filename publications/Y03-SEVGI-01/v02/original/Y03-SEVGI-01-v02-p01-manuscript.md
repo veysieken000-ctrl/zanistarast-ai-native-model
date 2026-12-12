@@ -5,7 +5,7 @@ ORCID: https://orcid.org/0009-0000-8560-6826
 Original DOI: https://doi.org/10.5281/zenodo.24915473  
 Version: v02-p01 | Prepared: 7 December 2026 | Language: English
 
-Original English author preprint, Y03-SEVGI-01 v02 / TheoLogica-s01. Submitted to TheoLogica, Varia, as 94759. Journal acceptance and completed independent external peer review are not claimed.
+Original English author preprint, Y03-SEVGI-01 v02. Journal acceptance and completed independent external peer review are not claimed.
 
 Veysi yê MALA SAF is the sole human author and accepts responsibility for the content, sources, arguments and final version. The author is the originator of the Zanistarast synthesis discussed here. No external funding or external support is declared; no competing financial interests are declared.
 

@@ -2,7 +2,7 @@
 
 Author: Veysi yê MALA SAF
 Original DOI: https://doi.org/10.5281/zenodo.24915473
-Status: author preprint; submitted to TheoLogica 94759; no acceptance claimed.
+Status: Author preprint. No acceptance claimed.
 English complete text: en.html
 Kurmanci complete translation: ku.html
 Complete machine-readable texts: MACHINE-READABLE.json

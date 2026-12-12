@@ -6,7 +6,7 @@
 **DOI:** https://doi.org/10.5281/zenodo.24687782  
 **Licence:** CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
 
-The manuscript has been submitted to the European Journal for Philosophy of Science. A journal decision is pending; this is not an accepted journal article and no independent journal peer review is claimed. The complete submitted main manuscript follows. The public copy excludes private contact information and editor-only documents.
+This is not an accepted journal article and no independent journal peer review is claimed. The complete submitted main manuscript follows. The public copy excludes private contact information and editor-only documents.
 
 ## Abstract
 

@@ -10,7 +10,7 @@ Original English author preprint, L2-VARLIK v07
 
 DOI: https://doi.org/10.5281/zenodo.24814351
 
-Author’s original English preprint, L2-VARLIK v07. Intended journal: Synthese. Final journal submission has not yet been completed. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation.
+Author’s original English preprint, L2-VARLIK v07. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation.
 
 Copyright © 2026 Veysi yê MALA SAF. Creative Commons Attribution 4.0 International (CC BY 4.0).
 

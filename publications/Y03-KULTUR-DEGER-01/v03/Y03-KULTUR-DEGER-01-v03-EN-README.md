@@ -6,7 +6,7 @@ Y03-KULTUR-DEGER-01 · v03 · Original English author preprint
 
 DOI: https://doi.org/10.5281/zenodo.24764050
 
-Author’s original preprint, v03. Submitted to the Journal of Moral Philosophy. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.
+Author’s original preprint, v03. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.
 
 ## Files
 

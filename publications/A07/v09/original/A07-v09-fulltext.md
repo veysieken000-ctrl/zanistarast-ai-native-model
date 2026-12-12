@@ -8,7 +8,7 @@ Author preprint · A07 v09-p01 · 2026-12-07
 
 Original DOI: https://doi.org/10.5281/zenodo.24938921
 
-License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). This is the author’s preprint, submitted to The Journal of Value Inquiry; journal acceptance and independent external peer review are not claimed. The scientific v09 body is retained, including the truthful AI assistance disclosure. Source Cj (Online Resource 1) is supplied separately in its original Turkish.
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). This is the author’s preprint; journal acceptance and independent external peer review are not claimed. The scientific v09 body is retained, including the truthful AI assistance disclosure. Source Cj (Online Resource 1) is supplied separately in its original Turkish.
 
 ## Abstract
 

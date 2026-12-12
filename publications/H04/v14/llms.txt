@@ -5,9 +5,9 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Licence: CC BY 4.0
 
-H04 v14 · Original English author preprint. Submitted to Sophia on 2 December 2026; last verified status: Technical Check. AI assistance with editing, translation and formal checks is disclosed; the sole human author retains responsibility. Journal acceptance or completed independent external peer review is not claimed.
+H04 v14 · Original English author preprint. AI assistance with editing, translation and formal checks is disclosed; the sole human author retains responsibility. Journal acceptance or completed independent external peer review is not claimed.
 
-H04 v14-ku-t01 · Wergera tam a Kurmancî ji pêşçapa resen a îngilîzî v14. Bi alîkariya AI hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehat qeyd kirin. Gotar di 2ê Kanûna Pêşîn a 2026an de ji Sophia re hatiye şandin; rewşa herî dawî ya piştrastkirî Technical Check e. Ev ne pejirandina kovarê an nirxandina serbixwe ya hakemên derveyî ye. Werger DOI ya cuda nagire.
+H04 v14-ku-t01 · Wergera tam a Kurmancî ji pêşçapa resen a îngilîzî v14. Bi alîkariya AI hatiye amadekirin; pejirandina dawî ya mirovî ya wergerê nehat qeyd kirin. Ev ne pejirandina kovarê an nirxandina serbixwe ya hakemên derveyî ye. Werger DOI ya cuda nagire.
 
 en: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/en.html
 kmr: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H04/v14/ku.html

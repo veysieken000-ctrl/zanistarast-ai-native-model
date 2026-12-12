@@ -12,8 +12,6 @@
   "original_source_record": "https://zenodo.org/records/24814351",
   "licence": "CC BY 4.0",
   "status": "AUTHOR_PREPRINT",
-  "journal_target": "Synthese",
-  "journal_finally_submitted": true,
   "journal_accepted": false,
   "external_peer_review_claimed": false,
   "languages": [
@@ -133,7 +131,6 @@
       "sha256": "d56be4c9839f61084f1f5296b803b4e050cd536d20308ca36875cadbc956ff69"
     }
   ],
-  "journal_submitted_on": "2026-12-04",
-  "journal_status": "Submitted to Synthese; not accepted or independently peer reviewed",
-  "submission_status_updated_on": "2026-12-04"
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

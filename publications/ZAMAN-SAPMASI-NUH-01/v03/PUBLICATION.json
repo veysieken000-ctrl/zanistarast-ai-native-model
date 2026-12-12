@@ -11,12 +11,6 @@
   "source_record": "https://zenodo.org/records/24716766",
   "licence": "CC-BY-4.0",
   "publication_date": "2026-12-01",
-  "journal": {
-    "name": "Zygon: Journal of Religion and Science",
-    "submission_id": "34719",
-    "status": "Unassigned",
-    "decision": "Pending"
-  },
   "translation": {
     "version": "v03-ku-t01",
     "language": "kmr",
@@ -109,5 +103,7 @@
       "git_blob": "a86205a887b7386586fc4656767458c20cb5bad3"
     }
   },
-  "note": "Original-only Zenodo deposit unchanged; English canonical source bytes preserved. Full Kurmanci translation has no separate DOI and no recorded final human acceptance."
+  "note": "Original-only Zenodo deposit unchanged; English canonical source bytes preserved. Full Kurmanci translation has no separate DOI and no recorded final human acceptance.",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

@@ -7,7 +7,7 @@ ORCID: https://orcid.org/0009-0000-8560-6826
 DOI: https://doi.org/10.5281/zenodo.24740320  
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-The English manuscript is the exact version submitted to Sophia on 2 December 2026. Its scientific body, tables, mathematics and references are preserved. The accompanying Source Cj is the original Turkish founder clarification of 17 November 2026, cited in the manuscript; it is source material, not a translation of this article.
+The English manuscript is the exact version. Its scientific body, tables, mathematics and references are preserved. The accompanying Source Cj is the original Turkish founder clarification of 17 November 2026, cited in the manuscript; it is source material, not a translation of this article.
 
 The manuscript distinguishes theological commitments, philosophical arguments, cited empirical findings and constructed formal examples. Its constructed calculations do not constitute new empirical observations. Journal submission and a preprint DOI do not constitute journal acceptance or an independent external peer-review result.
 

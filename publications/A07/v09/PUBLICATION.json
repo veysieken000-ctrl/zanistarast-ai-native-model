@@ -21,13 +21,13 @@
   "original_supplement_languages": [
     "tr"
   ],
-  "journal_target": "The Journal of Value Inquiry",
-  "journal_finally_submitted": true,
   "journal_accepted": false,
   "independent_external_peer_review_claimed": false,
   "translation": "TRANSLATION.json",
   "machine_readable": "MACHINE-READABLE.json",
   "scientific_body_changed": false,
   "original_file_count": 9,
-  "medium": "NOT_REQUESTED_BY_AUTHOR_2026-12-07"
+  "medium": "NOT_REQUESTED_BY_AUTHOR_2026-12-07",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

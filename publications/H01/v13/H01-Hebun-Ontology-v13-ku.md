@@ -6,7 +6,7 @@ ORCID: https://orcid.org/0009-0000-8560-6826
 
 **H01 v13 · Wergera Kurmancî t01 · 30 Mijdar 2026.**
 
-Ev wergera Kurmancî ya tam a metna sereke ya pêşçapa nivîskar e. Çavkaniya wê metna îngilîzî ya li Zenodo ye: https://doi.org/10.5281/zenodo.24664707 . Metna sereke di 29 Mijdar 2026 de ji Erkenntnis re hatiye şandin; biryara kovarê hê li bendê ye. Ev werger ne pejirandina kovarê ye û ne jî encama nirxandina serbixwe ya hakeman e. ChatGPT/Codex di wergerê de hatiye bikaranîn. Pejirandina taybet a dawî ya nivîskar li ser vê wergera nû nehatiye qeydkirin. Di kêşeya şîroveya wergerê de li metna çavkanî binêre.
+Ev wergera Kurmancî ya tam a metna sereke ya pêşçapa nivîskar e. Çavkaniya wê metna îngilîzî ya li Zenodo ye: https://doi.org/10.5281/zenodo.24664707 . Ev werger ne pejirandina kovarê ye û ne jî encama nirxandina serbixwe ya hakeman e. ChatGPT/Codex di wergerê de hatiye bikaranîn. Pejirandina taybet a dawî ya nivîskar li ser vê wergera nû nehatiye qeydkirin. Di kêşeya şîroveya wergerê de li metna çavkanî binêre.
 
 Lîsans: **CC BY 4.0**, https://creativecommons.org/licenses/by/4.0/ . Werger ji metna îngilîzî hatiye çêkirin; guhertina zimên eşkere ye. DOI ya jor nasnameya çavkaniyê ye; ji vê wergerê re DOI ya cuda nehatiye dayîn. Nivîskarê yekane Veysi yê MALA SAF e; alîkariya AI hevnivîskartî nîne.
 

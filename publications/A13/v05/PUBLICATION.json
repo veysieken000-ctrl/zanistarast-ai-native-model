@@ -18,8 +18,6 @@
     "en",
     "kmr"
   ],
-  "journal_target": "Review of Philosophy and Psychology",
-  "journal_finally_submitted": true,
   "journal_accepted": false,
   "independent_external_peer_review_outcome_claimed": false,
   "translation": "TRANSLATION.json",
@@ -47,5 +45,7 @@
     "state": "NOT_STARTED",
     "published": false,
     "scheduled": false
-  }
+  },
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

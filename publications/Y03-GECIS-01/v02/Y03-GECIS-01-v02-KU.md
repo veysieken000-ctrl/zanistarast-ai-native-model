@@ -14,7 +14,7 @@ Di 3 Kanûna Pêşîn 2026 de hat amadekirin
 
 Rewşa weşanê
 
-Pêşçapa orîjînal a nivîskar, v02, ji Philosophia re hatiye şandin. Xebat ji aliyê kovarê ve ne hatiye qebûlkirin û ne jî bi awayekî serbixwe ji aliyê hevparan ve hatiye nirxandin. DOI ya depoyê nirxandina hevparan an piştrastkirina ezmûnî nîşan nade. Ev wergera Kurmancî v02-ku-t01 bi alîkariya AI hatiye amadekirin; qebûlkirina wê ya dawî ji aliyê mirovî ve di tomarê de tune ye.
+Pêşçapa orîjînal a nivîskar, v02 Xebat ji aliyê kovarê ve ne hatiye qebûlkirin û ne jî bi awayekî serbixwe ji aliyê hevparan ve hatiye nirxandin. DOI ya depoyê nirxandina hevparan an piştrastkirina ezmûnî nîşan nade. Ev wergera Kurmancî v02-ku-t01 bi alîkariya AI hatiye amadekirin; qebûlkirina wê ya dawî ji aliyê mirovî ve di tomarê de tune ye.
 
 Beşdariya AI û berpirsiyarî
 

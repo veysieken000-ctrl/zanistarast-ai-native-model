@@ -2,7 +2,7 @@
 
 Author: Veysi yê MALA SAF. ORCID https://orcid.org/0009-0000-8560-6826.
 Original English source DOI: https://doi.org/10.5281/zenodo.24862928
-Licence: CC BY 4.0. Author original preprint, submitted to Philosophical Psychology; no journal acceptance or independent external peer-review outcome claimed.
+Licence: CC BY 4.0. Author original preprint; no journal acceptance or independent external peer-review outcome claimed.
 Kurmancî v08-ku-t01 is an AI-assisted translation with final human acceptance NOT_RECORDED; no separate DOI and no Zenodo translation.
 Complete reading texts and machine-readable sources:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/en.html

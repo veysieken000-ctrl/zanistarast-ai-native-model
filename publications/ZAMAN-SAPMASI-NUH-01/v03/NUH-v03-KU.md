@@ -2,7 +2,7 @@
 
 **Veysi yê MALA SAF**
 
-> **Wergera Kurmancî v03-ku-t01 · 1 Kanûna Pêşîn 2026.** Ev wergera tam bi alîkariya ChatGPT/Codex hatiye amadekirin; pejirandina dawî ya wergerê ji aliyê mirov ve nehatiye tomarkirin. Çavkaniya bingehîn pêşçapa îngilîzî v03 e: https://doi.org/10.5281/zenodo.24716766. Ji wergerê re DOI-yeke cuda nehatiye dayîn. Gotar ji Zygon re hatiye şandin; biryara edîtorê tê hêvîkirin.
+> **Wergera Kurmancî v03-ku-t01 · 1 Kanûna Pêşîn 2026.** Ev wergera tam bi alîkariya ChatGPT/Codex hatiye amadekirin; pejirandina dawî ya wergerê ji aliyê mirov ve nehatiye tomarkirin. Çavkaniya bingehîn pêşçapa îngilîzî v03 e: https://doi.org/10.5281/zenodo.24716766. Ji wergerê re DOI-yeke cuda nehatiye dayîn. 
 
 ## Kurte
 

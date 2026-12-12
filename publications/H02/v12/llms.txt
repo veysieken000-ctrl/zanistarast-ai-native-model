@@ -2,7 +2,7 @@
 
 Author: Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
 Source DOI: https://doi.org/10.5281/zenodo.24668652
-Status: author preprint submitted to Episteme; journal decision pending. License: CC BY 4.0.
+Status: author preprint. License: CC BY 4.0.
 
 - Full structured text in English, Turkish and Kurmancî: MACHINE-READABLE.json
 - ScholarlyArticle JSON-LD: scholarly-article.jsonld

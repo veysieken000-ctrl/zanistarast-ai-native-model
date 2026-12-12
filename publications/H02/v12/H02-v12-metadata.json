@@ -16,13 +16,6 @@
   "licence": "CC-BY-4.0",
   "copyright": "Copyright (c) 2026 Veysi yê MALA SAF",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-  "journal_submission": {
-    "journal": "Episteme",
-    "manuscript_number": "EPI-2026-0451",
-    "portal_displayed_submitted_date": "29-Nov-2026",
-    "verified_on": "2026-11-30",
-    "status_at_preparation": "Awaiting Admin Processing"
-  },
   "status_statement": "Author preprint; journal acceptance and independent external peer review are not claimed.",
   "content": {
     "pdf_pages": 48,
@@ -48,7 +41,6 @@
     }
   ],
   "sharing_policy_urls": [
-    "https://www.cambridge.org/core/journals/episteme/information/journal-policies/open-access-options",
     "https://www.cambridge.org/core/services/open-research-policies/preprint-policy"
   ]
 }

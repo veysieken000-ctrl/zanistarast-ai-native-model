@@ -143,7 +143,7 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Original English source DOI: https://doi.org/10.5281/zenodo.24759830
 Licence: CC BY 4.0
-Status: author preprint; Author preprint. editorial decision pending. Journal acceptance and independent external peer review are not claimed. Substantive AI assistance is disclosed.
+Status: author preprint; Author preprint. Journal acceptance and independent external peer review are not claimed. Substantive AI assistance is disclosed.
 Kurmancî translation v09-ku-t01: AI-assisted; final human translation acceptance not recorded; no separate DOI; not uploaded to Zenodo.
 Complete English HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/en.html
 Complete Kurmancî HTML: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v09/ku.html
@@ -195,7 +195,7 @@ AI-assisted translation v02-ku-t01; final human translation acceptance is not re
 
 ## Current publication: Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis
 
-Original English author preprint, v03. Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. CC BY 4.0. Original source DOI https://doi.org/10.5281/zenodo.24716766. Author preprint. editorial decision pending. AI assistance is disclosed; no completed external peer review is claimed.
+Original English author preprint, v03. Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. CC BY 4.0. Original source DOI https://doi.org/10.5281/zenodo.24716766. Author preprint. AI assistance is disclosed; no completed external peer review is claimed.
 
 Publication: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/
 English full text: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v03/en.html
@@ -211,7 +211,7 @@ The Kurmancî translation is AI-assisted; final human acceptance is not recorded
 
 ## Current publication: A11 v08 — Representation in Rabûn and the Route to a Contestable Decision
 
-Original English author preprint, A11 v08. ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification; this distribution was prepared with AI assistance. This is not independent external peer review. Author preprint. technical checks in progress, editorial decision pending.
+Original English author preprint, A11 v08. ChatGPT/Codex assisted source search, drafting, constructed checks and internal verification; this distribution was prepared with AI assistance. This is not independent external peer review. Author preprint. technical checks in progress,
 
 Author: Veysi yê MALA SAF; ORCID https://orcid.org/0009-0000-8560-6826. Licence CC BY 4.0. Source DOI 10.5281/zenodo.24712241.
 
@@ -233,7 +233,7 @@ Complete machine-readable text: https://veysieken000-ctrl.github.io/zanistarast-
 Kurmanci is AI assisted and has no separate DOI.
 
 ## Earlier publication: H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis
-Original English author preprint, CC BY 4.0; Author preprint. decision pending.
+Original English author preprint, CC BY 4.0; Author preprint.
 Source DOI: https://doi.org/10.5281/zenodo.24687782
 - English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/en.html
 - Kurmancî translation v12-ku-t01: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/ku.html
@@ -246,7 +246,7 @@ ORCID: https://orcid.org/0009-0000-8560-6826
 
 ## Earlier publication: H02 · Zanabûn Epistemology v12
 
-Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge. Author preprint, Author preprint. decision pending. CC BY 4.0.
+Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge. Author preprint, Author preprint. CC BY 4.0.
 The four released source files match the Zenodo deposit. AI assistance is disclosed; the sole human author retains responsibility.
 
 - DOI: https://doi.org/10.5281/zenodo.24668652
@@ -290,7 +290,7 @@ Author: Veysi yê MALA SAF
 ORCID: https://orcid.org/0009-0000-8560-6826
 Source DOI: https://doi.org/10.5281/zenodo.24729959
 Licence: CC BY 4.0
-Status: Author preprint; Author preprint. last observed status Technical Check on 1 December 2026; editorial decision pending. No journal acceptance or independent external peer-review result is claimed.
+Status: Author preprint; Author preprint. last observed status Technical Check on 1 December 2026; No journal acceptance or independent external peer-review result is claimed.
 AI assistance: Formalisation, computation and bilingual writing were developed with AI assistance. ChatGPT/Codex assisted submission, preprint presentation and this separately labelled translation. Internal checks are not independent external review. The sole author retains responsibility.
 
 This directory contains the full English article and complete AI-assisted Kurmancî translation v02-ku-t01, each with 105 aligned body blocks, twelve numbered sections, three tables, nine display equations and four bibliography entries.
@@ -354,7 +354,7 @@ No guaranteed indexing, AI ingestion, model adoption or empirical validation is 
 Author: Veysi yê MALA SAF. ORCID 0009-0000-8560-6826.
 Source DOI: https://doi.org/10.5281/zenodo.24846757
 Licence: CC BY 4.0.
-Author preprint. no acceptance or external peer-review outcome claimed.
+Author preprint. No acceptance or external peer-review outcome claimed.
 Complete English and separately labelled Kurmancî texts, tables, mathematics and bibliography:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/en.html
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/ku.html

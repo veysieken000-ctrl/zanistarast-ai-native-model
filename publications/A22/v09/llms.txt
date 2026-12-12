@@ -3,7 +3,7 @@
 Author: Veysi yê MALA SAF. ORCID 0009-0000-8560-6826.
 Source DOI: https://doi.org/10.5281/zenodo.24846757
 Licence: CC BY 4.0.
-Author preprint submitted to Journal of Social Philosophy; no acceptance or external peer-review outcome claimed.
+Author preprint. No acceptance or external peer-review outcome claimed.
 Complete English and separately labelled Kurmancî texts, tables, mathematics and bibliography:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/en.html
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v09/ku.html

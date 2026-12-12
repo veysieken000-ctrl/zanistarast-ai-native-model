@@ -8,7 +8,7 @@
 **Date:** 4 December 2026  
 **Licence:** CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
-Submitted to Theoria on 4 December 2026 (THEO-26-00360). Not accepted for journal publication or independently peer reviewed.
+Not accepted for journal publication or independently peer reviewed.
 
 
 ## Abstract

@@ -2,7 +2,7 @@
 
 Veysi yê MALA SAF · ORCID https://orcid.org/0009-0000-8560-6826 · Original DOI https://doi.org/10.5281/zenodo.24862928 · CC BY 4.0.
 
-Original author preprint submitted to Philosophical Psychology on 5 December 2026. No journal acceptance or independent external peer-review outcome is claimed.
+Original author preprint. No journal acceptance or independent external peer-review outcome is claimed.
 
 Complete English original and separately labelled Kurmancî translation **v08-ku-t01 — Ji Zanîna Heyî Ber bi Zanîna Nû ve: Nûbûn û Akıl**. AI assistance is disclosed; final human translation acceptance is not recorded. No translation DOI or translation Zenodo record.
 

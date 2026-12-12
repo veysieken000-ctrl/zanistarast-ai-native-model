@@ -6,7 +6,7 @@ Independent Researcher · ORCID: https://orcid.org/0009-0000-8560-6826
 
 Author preprint · A11 v08 · 1 December 2026
 
-Submitted to Ethical Theory and Moral Practice. The submission is undergoing technical checks; this version has not been peer reviewed.
+This version has not been peer reviewed.
 
 ## Abstract
 

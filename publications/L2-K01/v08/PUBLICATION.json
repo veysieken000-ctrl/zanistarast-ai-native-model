@@ -18,8 +18,6 @@
     "en",
     "kmr"
   ],
-  "journal_target": "Philosophy of Management",
-  "journal_finally_submitted": true,
   "journal_accepted": false,
   "independent_external_peer_review_claimed": false,
   "translation": "TRANSLATION.json",
@@ -28,5 +26,7 @@
   "original_file_count": 10,
   "table_count": 4,
   "numbered_equation_count": 5,
-  "medium": "PREPARED_NOT_YET_ADDED"
+  "medium": "PREPARED_NOT_YET_ADDED",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

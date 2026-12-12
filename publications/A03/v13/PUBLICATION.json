@@ -21,9 +21,6 @@
   "original_supplement_languages": [
     "tr"
   ],
-  "journal_target": "Journal for General Philosophy of Science",
-  "journal_submission_id": "JGPS-D-26-00526",
-  "journal_finally_submitted": true,
   "journal_accepted": false,
   "independent_external_peer_review_outcome_claimed": false,
   "translation": "TRANSLATION.json",
@@ -44,5 +41,7 @@
     "original/Source-Cj-original-tr.pdf"
   ],
   "private_contact_or_portal_records_included": false,
-  "new_zip_created": false
+  "new_zip_created": false,
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

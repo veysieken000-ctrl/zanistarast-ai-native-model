@@ -8,7 +8,7 @@ Lêkolînerê Serbixwe · ORCID: https://orcid.org/0009-0000-8560-6826
 
 Pêşçapa nivîskar · A11 v08 · 1 Kanûna Pêşîn 2026
 
-Ji Ethical Theory and Moral Practice re hatiye şandin. Şandin di kontrolên teknîkî de ye; ev guherto hêj di hakemtiya derveyî re derbas nebûye.
+ Ev guherto hêj di hakemtiya derveyî re derbas nebûye.
 
 ## Kurte
 

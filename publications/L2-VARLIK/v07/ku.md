@@ -6,7 +6,7 @@ Ev wergera Kurmancî, v07-ku-t01, ji pêşçapa resen a Îngilîzî ya L2-VARLIK
 
 Çavkaniya resen: “From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace”. DOI ya çavkaniya Îngilîzî: https://doi.org/10.5281/zenodo.24814351. Ev werger DOI ya xwe nîne û li Zenodo nehatiye barkirin.
 
-Rewşa li roja belavkirinê: pêşçapa nivîskarê resen; dergiya armanc Synthese ye. Şandina dawî bo dergiyê hêj temam nebûye. Pejirandina dergiyê an nirxandina serbixwe ya hakeman nayê îdiakirin. DOI bi serê xwe ne nirxandina hakeman û ne jî piştrastkirina ezmûnî ye.
+Rewşa li roja belavkirinê: pêşçapa nivîskarê resen. Pejirandina dergiyê an nirxandina serbixwe ya hakeman nayê îdiakirin. DOI bi serê xwe ne nirxandina hakeman û ne jî piştrastkirina ezmûnî ye.
 
 Copyright © 2026 Veysi yê MALA SAF. Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 

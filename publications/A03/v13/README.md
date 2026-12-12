@@ -10,4 +10,4 @@ Kurmancî **v13-ku-t01 — Têkiliyên Navend–Derûdorê û Encamderxistin di 
 
 The original ten Zenodo files are retained exactly under `original/`. `en.jsonld` and `ku.jsonld` contain complete article bodies. `fulltext-ku.json` includes the complete translated text, sections, tables and native MathML. `TRANSLATION-ALIGNMENT.json` records all 146 source/translation blocks.
 
-Submitted to Journal for General Philosophy of Science as JGPS-D-26-00526. Journal acceptance and independent external peer-review outcome are not claimed. AI assistance, founder association and author responsibility are disclosed in the texts.
+Journal acceptance and independent external peer-review outcome are not claimed. AI assistance, founder association and author responsibility are disclosed in the texts.

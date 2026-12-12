@@ -15,11 +15,6 @@
   "source_record": "https://zenodo.org/records/24668652",
   "license": "CC-BY-4.0",
   "published_on": "2026-11-30",
-  "journal": {
-    "name": "Episteme",
-    "submitted_date_as_displayed": "29-Nov-2026",
-    "decision": "PENDING"
-  },
   "source_files": [
     {
       "filename": "H02-Zanabun-Epistemology-v12-Preprint.pdf",
@@ -99,5 +94,7 @@
       "kmr"
     ],
     "identifies_same_article_doi": true
-  }
+  },
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

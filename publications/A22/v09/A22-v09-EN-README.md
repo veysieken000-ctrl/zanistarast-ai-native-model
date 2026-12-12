@@ -6,7 +6,7 @@ DOI: https://doi.org/10.5281/zenodo.24846757
 ORCID: https://orcid.org/0009-0000-8560-6826
 Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
-Submitted to the Journal of Social Philosophy on 4 December 2026. This deposit is not a journal-accepted manuscript or the publisher's version and does not claim completed independent peer review. The scientific text, five tables and twelve mathematical objects are preserved; masked author/corpus labels are restored for public reading. Current authorship, affiliation, funding, conflict and AI/accountability statements replace historical administrative statements.
+This deposit is not a journal-accepted manuscript or the publisher's version and does not claim completed independent peer review. The scientific text, five tables and twelve mathematical objects are preserved; masked author/corpus labels are restored for public reading. Current authorship, affiliation, funding, conflict and AI/accountability statements replace historical administrative statements.
 
 The PDF and Word file provide the reading copy. Markdown, structured full-text JSON, full-text ScholarlyArticle JSON-LD and HTML with native MathML provide machine-readable complete texts. The model is the exact original finite scheduling program; its numerical examples are stipulated rather than empirical observations. Run it with Python 3.
 

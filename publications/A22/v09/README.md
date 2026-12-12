@@ -2,11 +2,11 @@
 
 Veysi yê MALA SAF · Independent researcher, Diyarbakır, Türkiye · ORCID 0009-0000-8560-6826
 
-Original source DOI: https://doi.org/10.5281/zenodo.24846757 · CC BY 4.0. Submitted to Journal of Social Philosophy; editorial decision pending.
+Original source DOI: https://doi.org/10.5281/zenodo.24846757 · CC BY 4.0.
 
 [English](en.html) · [Kurmancî](ku.html) · [All full texts in JSON](MACHINE-READABLE.json) · [Original PDF](A22-v09-EN.pdf)
 
-The nine original English files are byte-identical to the published Zenodo source manifest. The full AI-assisted Kurmancî translation v09-ku-t01 is separately labelled; final human translation acceptance is not recorded. No translation DOI or Zenodo record. The original model is preserved as an English-language source supplement.
+The reading copies omit journal submission details. The original deposit remains available on Zenodo. The full AI-assisted Kurmancî translation v09-ku-t01 is separately labelled; final human translation acceptance is not recorded. No translation DOI or Zenodo record. The original model is preserved as an English-language source supplement.
 
 - [en.html](en.html)
 - [ku.html](ku.html)

@@ -11,13 +11,6 @@
   "source_record": "https://zenodo.org/records/24862928",
   "original_published_on": "2026-12-05",
   "licence": "CC BY 4.0",
-  "journal": {
-    "name": "Philosophical Psychology",
-    "status": "SUBMITTED",
-    "submitted_on": "2026-12-05",
-    "acceptance_claimed": false,
-    "independent_external_peer_review_outcome_claimed": false
-  },
   "translation": {
     "article_id": "H05",
     "source_version": "v08",
@@ -80,5 +73,7 @@
     },
     "scheduled_on": "2026-12-05",
     "native_saved_schedule_verified": true
-  }
+  },
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

@@ -18,8 +18,6 @@
     "en",
     "kmr"
   ],
-  "journal_target": "Phenomenology and the Cognitive Sciences",
-  "journal_finally_submitted": true,
   "journal_accepted": false,
   "independent_external_peer_review_claimed": false,
   "translation": "TRANSLATION.json",
@@ -29,5 +27,7 @@
   "table_count": 7,
   "numbered_equation_count": 7,
   "reference_count": 9,
-  "medium": "NOT_IN_THIS_TASK"
+  "medium": "NOT_IN_THIS_TASK",
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

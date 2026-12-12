@@ -15,4 +15,4 @@ Licence: https://creativecommons.org/licenses/by/4.0/
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/en.html: Semantic English HTML with 27 native MathML expressions.
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/ku.html: Semantic Kurmancî HTML with 27 native MathML expressions.
 
-Status: author preprint; journal decision pending. Do not infer peer review or empirical validation from a DOI or source hash.
+Status: author preprint. Do not infer peer review or empirical validation from a DOI or source hash.

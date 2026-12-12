@@ -10,8 +10,6 @@
   "date_published": "2026-12-02",
   "licence": "CC-BY-4.0",
   "status": "AUTHOR_PREPRINT",
-  "journal": "Sophia",
-  "journal_status": "Technical Check",
   "journal_acceptance_implied": false,
   "translation": {
     "version": "v14-ku-t01",
@@ -160,5 +158,7 @@
       "size": 18406,
       "sha256": "99093dbd721e84bc5e9b0a869c0f89434861a6a8f9aedead4beb95d56eb99996"
     }
-  ]
+  ],
+  "public_submission_destination_disclosed": false,
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
 }

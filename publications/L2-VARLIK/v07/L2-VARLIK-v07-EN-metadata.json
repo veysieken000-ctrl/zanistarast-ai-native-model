@@ -27,7 +27,6 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "publication_status": "author_original_preprint_journal_draft_not_finally_submitted",
-  "journal_target": "Synthese",
   "journal_submitted": false,
   "journal_accepted": false,
   "independent_peer_review_claimed": false,
@@ -38,5 +37,5 @@
   "tables": 4,
   "displayed_equations": 3,
   "source_body_sha256": "3f8a9a6b9688b0b2f740ff1bb3797e329ff5f837d3a29a3b5f3642fb7b185b31",
-  "status_note": "Author’s original English preprint, L2-VARLIK v07. Intended journal: Synthese. Final journal submission has not yet been completed. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation."
+  "status_note": "Author’s original English preprint, L2-VARLIK v07. This work has not been accepted or independently peer reviewed. A repository DOI does not establish peer review or empirical validation."
 }

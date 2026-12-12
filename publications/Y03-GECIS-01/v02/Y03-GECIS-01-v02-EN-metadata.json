@@ -28,12 +28,8 @@
   },
   "copyright": "Copyright © 2026 Veysi yê MALA SAF.",
   "publication_status": "author_original_preprint_submitted_not_peer_reviewed",
-  "journal_submission": {
-    "journal": "Philosophia",
-    "accepted": false
-  },
   "AI_assistance": "ChatGPT/Codex (OpenAI) assisted conceptual organization, drafting and revision, literature processing, translation, and computational checking. The human author reviewed and approved the canonical manuscript and takes responsibility for the submitted work. AI-assisted checking does not constitute independent peer review or empirical verification.",
-  "limitations": "Author’s original preprint, v02. Submitted to Philosophia. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.",
+  "limitations": "Author’s original preprint, v02. This work has not been independently peer reviewed or accepted by the journal. A repository DOI does not establish peer review or empirical validation.",
   "funding": "None declared.",
   "competing_interests": "None declared.",
   "new_human_data_collected": false,
