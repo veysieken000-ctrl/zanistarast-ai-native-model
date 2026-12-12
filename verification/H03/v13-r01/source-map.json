@@ -1,0 +1,179 @@
+{
+  "article_id": "H03",
+  "version": "v13-r01",
+  "date": "2026-12-12",
+  "scope": "Selected-source verification and current conceptual reconstruction; not an exhaustive literature or priority review.",
+  "sources": [
+    {
+      "id": "F-HEBUN",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+      "type": "FOUNDER_CONCEPTUAL_CONTEXT",
+      "locator": "Öz, Tek/Yek, human measure, Zelal/Delal, responsibility and two directions of inquiry",
+      "access": "READ_CURRENT_GUIDE",
+      "supports": "Faithful reconstruction of founder ontology and normative commitments; not independent empirical confirmation."
+    },
+    {
+      "id": "F-ZANABUN",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",
+      "type": "FOUNDER_CONCEPTUAL_CONTEXT",
+      "locator": "Second knower; minimum wording; science/root and society/trunk",
+      "access": "READ_CURRENT_GUIDE",
+      "supports": "Current meaning supersedes the earlier two-person interpretation. The minimum reading is explicitly editorial."
+    },
+    {
+      "id": "PARKER2020",
+      "url": "https://doi.org/10.1086/708691",
+      "title": "Model Evaluation: An Adequacy-for-Purpose View",
+      "type": "PRIMARY_RESEARCH",
+      "locator": "§§2.2, 4 and Worries and Replies",
+      "access": "READ_RELEVANT_FULLTEXT_PASSAGES",
+      "supports": "Instance/context adequacy; user, method, purpose and circumstances; transfer of evaluation to a receiving use."
+    },
+    {
+      "id": "LEONELLI2023",
+      "url": "https://doi.org/10.1017/9781009416368",
+      "title": "Philosophy of Open Science",
+      "type": "PRIMARY_RESEARCH",
+      "locator": "§§5.1–5.2 and 6",
+      "access": "READ_RELEVANT_FULLTEXT_PASSAGES",
+      "supports": "Sharing research objects versus connections between systems of practice; conditions and means of reuse; feedback."
+    },
+    {
+      "id": "NAS1998",
+      "url": "https://www.nationalacademies.org/read/5787/chapter/6",
+      "title": "Teaching About Evolution and the Nature of Science",
+      "type": "PRIMARY_ACADEMY_PUBLICATION",
+      "locator": "Why is evolution called a theory? Why is it not called a law?",
+      "access": "READ_RELEVANT_CHAPTER",
+      "supports": "Scientific laws and theories are not sequential grades awarded after accumulating evidence."
+    },
+    {
+      "id": "PROV-DM",
+      "url": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/",
+      "title": "PROV-DM: The PROV Data Model",
+      "type": "PRIMARY_SPECIFICATION",
+      "locator": "Components and derivation/revision",
+      "access": "RETRIEVED_PRIMARY_SPECIFICATION",
+      "supports": "Provenance entities, activities, agents and relations; not truth of a domain proposition."
+    },
+    {
+      "id": "PROV-CONSTRAINTS",
+      "url": "https://www.w3.org/TR/2013/REC-prov-constraints-20130430/",
+      "title": "Constraints of the PROV Data Model",
+      "type": "PRIMARY_SPECIFICATION",
+      "locator": "§1.2 and validity of provenance histories",
+      "access": "RETRIEVED_PRIMARY_SPECIFICATION",
+      "supports": "Consistency conditions on histories, distinct from scientific evidence."
+    },
+    {
+      "id": "GREEN2007",
+      "url": "https://www.cs.ucdavis.edu/~green/papers/pods07.pdf",
+      "doi": "10.1145/1265530.1265535",
+      "title": "Provenance Semirings",
+      "type": "PRIMARY_RESEARCH",
+      "locator": "§§3–4",
+      "access": "RETRIEVED_PRIMARY_TEXT",
+      "supports": "Attribution for joint and alternative derivations. The present finite support calculation is conditional on its assessed grounds."
+    },
+    {
+      "id": "DOYLE1979",
+      "url": "https://dspace.mit.edu/entities/publication/5377b306-4ecc-4687-b1f5-78cbb4a0543a",
+      "title": "A Truth Maintenance System",
+      "type": "PRIMARY_AUTHOR_REPOSITORY",
+      "locator": "Repository abstract only",
+      "access": "READ_ABSTRACT_ONLY",
+      "supports": "Recording maintained reasons and dependency-directed belief revision. No uninspected implementation detail is claimed."
+    },
+    {
+      "id": "AGM1985",
+      "url": "https://fitelson.org/piksi/piksi_22/agm.pdf",
+      "doi": "10.2307/2274239",
+      "title": "On the logic of theory change: Partial meet contraction and revision functions",
+      "type": "PRIMARY_RESEARCH",
+      "locator": "§§1–2",
+      "access": "RETRIEVED_PRIMARY_TEXT",
+      "supports": "Contraction and revision; no proof of AGM conformance by Rasterast."
+    },
+    {
+      "id": "DUNG1995",
+      "url": "https://cse-robotics.engr.tamu.edu/dshell/cs631/papers/dung95acceptability.pdf",
+      "doi": "10.1016/0004-3702(94)00041-X",
+      "title": "On the acceptability of arguments and its fundamental role in nonmonotonic reasoning, logic programming and n-person games",
+      "type": "PRIMARY_RESEARCH",
+      "locator": "§2.1",
+      "access": "RETRIEVED_PRIMARY_TEXT",
+      "supports": "Arguments and attack relations; finite positive route union/intersection does not replace attack semantics."
+    },
+    {
+      "id": "POPPER1963",
+      "url": "https://tildesites.bowdoin.edu/~j.knockel/falsification/",
+      "title": "Science as Falsification, selected primary excerpt",
+      "type": "PRIMARY_TEXT_EXCERPT",
+      "locator": "Selected excerpt from Conjectures and Refutations",
+      "access": "READ_PRIMARY_EXCERPT",
+      "supports": "Criticism and empirical tests; not automatic assessment of metaphysical or normative premises."
+    },
+    {
+      "id": "NASEM2019",
+      "url": "https://www.nationalacademies.org/read/25303/chapter/6",
+      "title": "Reproducibility and Replicability in Science",
+      "type": "PRIMARY_ACADEMY_PUBLICATION",
+      "locator": "Chapter 3, definitions and Conclusion 3-1",
+      "access": "READ_RELEVANT_CHAPTER_PASSAGES",
+      "supports": "Reusing inputs versus obtaining new data; a new team or document does not itself define an independent error check."
+    },
+    {
+      "id": "NIST-H",
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable1.htm",
+      "type": "PRIMARY_REFERENCE_DATA",
+      "access": "RETRIEVED_REFERENCE_TABLE",
+      "supports": "Hydrogen atomic number 1."
+    },
+    {
+      "id": "NIST-HE",
+      "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/heliumtable1.htm",
+      "type": "PRIMARY_REFERENCE_DATA",
+      "access": "RETRIEVED_REFERENCE_TABLE",
+      "supports": "Helium atomic number 2."
+    },
+    {
+      "id": "NIDC",
+      "url": "https://isotopes.gov/isotope-basics",
+      "type": "PRIMARY_REFERENCE_DATA",
+      "access": "RETRIEVED_REFERENCE_PAGE",
+      "supports": "Hydrogen-1/protium as a counterexample to universal neutron necessity."
+    },
+    {
+      "id": "RATCLIFF2012",
+      "url": "https://doi.org/10.1073/pnas.1115323109",
+      "title": "Experimental evolution of multicellularity",
+      "type": "PRIMARY_RESEARCH",
+      "locator": "Results, postdivision association",
+      "access": "RETRIEVED_PUBLISHER_FULLTEXT",
+      "supports": "Local organization comparison; not universal proof of a founder ontology."
+    },
+    {
+      "id": "BOECKLE2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34465241/",
+      "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8437238/",
+      "title": "New Caledonian crows’ planning behaviour: a reply to de Mahy et al.",
+      "type": "PRIMARY_AUTHORS_REPLY",
+      "access": "PRIMARY_TEXT_INDEX_EXCERPT_RETRIEVED; DIRECT_PMC_CURRENT_ACCESS_BLOCKED",
+      "supports": "The publication is a reply; observed performance is not direct measurement of the founder concept of akıl."
+    },
+    {
+      "id": "RATCLIFF2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4309424/",
+      "doi": "10.1038/ncomms7102",
+      "title": "Origins of multicellular evolvability in snowflake yeast",
+      "type": "PRIMARY_RESEARCH",
+      "access": "INHERITED_V12_REFERENCE; CURRENT_DIRECT_ACCESS_BLOCKED",
+      "supports": "Retained historical bibliographic record; no new v13 claim relies on newly inspected findings from this paper."
+    }
+  ],
+  "excluded_unverified_reference": {
+    "title": "Many AI analysts, one dataset: Navigating the agentic data science multiverse",
+    "reason": "Inherited citation could not be reverified for this revision and was unnecessary. The comparison and reference were removed in all three languages."
+  },
+  "independent_peer_review_claimed": false
+}

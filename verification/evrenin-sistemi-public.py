@@ -44,13 +44,15 @@ def validate(m):
  description=by_id.get('Varliksi',{}).get('description','')
  check('ölçe' in description and 'yokluk' in description,'Varlıksı ölçeği ve varlık ayrımı')
  gate=m['knowledge_gate']
- check(all(gate[k] is True for k in ['result_id_required','context_id_required','two_distinct_knowers_required']),'İki onay aynı sonuç/bağlam ve ayrı bilen gerektirir')
+ check(gate['result_id_required'] is True and gate['context_id_required'] is True,'Sonuç ve bağlam belirli olmalı')
+ check(gate['two_distinct_knowers_required'] is False and gate['reviewer_count_defines_knowledge'] is False and gate['second_knower_meaning']=='established_truth_counterpart','İkinci bilen kişi sayısı değil kesinleşmiş doğruluk karşılığıdır')
+ check(by_id['B2']['type']=='TruthCounterpart','İkinci bilen ikinci insan olarak türlenmez')
  check(gate['self_review_is_second_knower'] is False and gate['agreement_proves_truth'] is False,'Özdenetim/uzlaşma sınırı')
  h6=m['axes'][1]['slots'][5]
  check(h6['id']=='H6' and h6['name']=='İradî ahlak' and h6['role']=='İnsanın hükmü','H6 insan hükmü kapsamını korur')
  check(len(m['upper_applications'])==m['counts']['upper_applications']==33,'33 alan uygulaması')
  check(all(a['source_id']=='E' and a['return_id']=='E' and a['return_creates_source'] is False and a['equality_claim'] is False for a in m['upper_applications']),'Üst şema aynı kaynak/varış ve özdeşlik sınırı')
- allowed={'schema_version','title','model_version','site_revision','date','author','source','counts','integrity','creator','nodes','edges','axes','stages','binary_pairs','formulas','upper_rule','upper_applications','references','sections','knowledge_gate','source_validation','downloads','hebun_context'}
+ allowed={'schema_version','title','model_version','site_revision','date','author','source','counts','integrity','creator','nodes','edges','axes','stages','binary_pairs','formulas','upper_rule','upper_applications','references','sections','knowledge_gate','source_validation','downloads','hebun_context','zanabun_context'}
  check(m['hebun_context']['version']=='h01-v14-r19-context-2026-12-12','Güncel Hebûn bağlamı')
  check(by_id['O']['label']=='Öz' and by_id['Tek']['type']=='Singularity','Öz ve Tek ayrı kavramlar')
  check('ölçüt' in by_id['Varliksi']['description'] and 'Öz' in by_id['Varliksi']['description'],'Taşın Öz ve ölçüt kapsamı')
@@ -93,9 +95,12 @@ if __name__=='__main__':
    if case==5:next(n for n in bad['nodes'] if n['id']=='BH')['claim_label']='Deneysel olarak kanıtlandı'
    if case==6:bad['stages'].append(dict(bad['stages'][0],id='EXTRA',parent='D6',ordinal=3,name='Araf'))
    if case==7:bad['private_contact']='private@example.org'
+   if case==8:bad['knowledge_gate']['two_distinct_knowers_required']=True
+   if case==9:next(n for n in bad['nodes'] if n['id']=='B2')['type']='Person'
    return bad
-  for case in range(8):
+  for case in range(10):
    if validate(mutate_case(case)):corruptions+=1
    else:errors.append('Bozulma denemesi kaçırıldı: '+str(case))
  result={'scope':'public-export-semantics','status':'PASS' if not errors else 'FAIL','nodes':len(m['nodes']),'edges':len(m['edges']),'source_compared':bool(a.source),'publication_faults_detected':corruptions,'errors':errors}
  print(json.dumps(result,ensure_ascii=False,indent=2));sys.exit(bool(errors))
+

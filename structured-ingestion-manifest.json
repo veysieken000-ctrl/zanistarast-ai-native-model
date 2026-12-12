@@ -93,7 +93,10 @@
     "publications/A12/v04/ku.jsonld",
     "publications/A12/v04/TRANSLATION.json",
     "publications/A12/v04/research-materials-en.html",
-    "publications/A12/v04/research-materials-ku.html"
+    "publications/A12/v04/research-materials-ku.html",
+    "publications/H03/v13-r01/index.html",
+    "publications/H03/v13-r01/MACHINE-READABLE.json",
+    "publications/H03/v13-r01/PUBLICATION.json"
   ],
   "archive": "archive/2026-11-28/snapshot",
   "archive_is_current": false,

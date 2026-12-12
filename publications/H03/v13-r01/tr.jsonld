@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "identifier": "H03 v13-r01",
+  "name": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
+  "version": "v13-r01",
+  "inLanguage": "tr",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-12",
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/tr.html",
+  "isBasedOn": {
+    "@type": "CreativeWork",
+    "version": "v12",
+    "identifier": "https://doi.org/10.5281/zenodo.24687782"
+  },
+  "creativeWorkStatus": "AUTHOR_APPROVED_REVISION",
+  "description": "Rasterast, doğruluğun araştırılmasını bilginin sorumlu kullanımı ve düzeltilmesiyle ilişkilendirir. Hebûn ontolojisi ile Zanabûn epistemolojisine dayanarak bilimde doğrulama filtresi, toplumda yaklaşım olarak işler. Kök–gövde ilişkisi bu bağlantılı görevleri adlandırır: bilimsel değerlendirme savı neyin desteklediğini inceler; toplumsal uygulama savı karara, eyleme ve sonuçlara taşır, ilgili soruları araştırmaya geri getirir. İkinci bilen, onay veren insanların sayısından bağımsız olarak sonucun kesinleşmiş doğruluk karşılığıdır. Matematiksel gösterim, ampirik sınama ve gerekçeli pratik kabul kendi dayanaklarını korur. Beş kanonik işlev—Xwendin, Şopandin, Rexne, Nirxandin ve Sererastkirin—okuma, izleme, eleştiri, değerlendirme ve düzeltmeyi düzenler. Devralınan on iki vaka ve sonlu destek modeli; sağlam kaydı yeterli gerekçeden ve doğruluktan, ortak uyuşmayı belirli hatayı sınayan kontrolden, bir argümanın kaybını sonucun bütün dayanaklarının kaybından ayırır. Kurulmuş sulama örneği, hatalı öncülü, yetersiz karar ölçütünü ve uygulama aksamasını ayrıştırır. Kaynak soyağacı, inanç düzeltme, model değerlendirme ve açık bilim felsefesiyle karşılaştırma önerinin sınırlı katkısını belirler. Argüman kavramsal ve koşulludur; karşılaştırmalı hata bulma başarımı ile toplumsal etkililik ek kanıt gerektirir.",
+  "citation": [
+    "https://doi.org/10.1086/708691",
+    "https://doi.org/10.1017/9781009416368"
+  ],
+  "associatedMedia": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/MACHINE-READABLE.json"
+  }
+}

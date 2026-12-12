@@ -1,0 +1,52 @@
+{
+  "article_id": "H03",
+  "version": "v13-r01",
+  "previous_version": "v12",
+  "previous_doi": "10.5281/zenodo.24687782",
+  "new_doi": null,
+  "date": "2026-12-12",
+  "sha256": {
+    "en": "c112d664cc72799cba6a187fc989b9b22a97960c7e3bbcf3eb0a2e3ff67ca80c",
+    "tr": "4441188fc6cf4530569a0305a3d8edef9d2197694a020fddf91da64127261281",
+    "ku": "6278a2ce7023898840659f7e5743ba81c6eea357cc906e2894d8e8dffbd25da9"
+  },
+  "numbered_heading_alignment": 68,
+  "retained_case_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12"
+  ],
+  "added_sections": [
+    "11.5",
+    "12.5"
+  ],
+  "changed_definitions": [
+    "Second knower as established truth counterpart; old two-person requirement removed",
+    "Science/root/verification filter and society/trunk/approach on one Hebûn–Zanabûn foundation",
+    "Updated Öz, Tek/Yek, Zelal/Delal and responsibility context"
+  ],
+  "author_approval": {
+    "recorded": true,
+    "source": "Explicit approval in current conversation, 12 December 2026",
+    "full_human_reading_observed": false,
+    "release_approved": true,
+    "journal_submission_authorized": false
+  },
+  "translation": {
+    "version": "v13-r01-ku-t01",
+    "ai_assisted": true,
+    "author_release_approval": true,
+    "independent_linguistic_review_claimed": false,
+    "separate_doi": null
+  },
+  "verification_is_not_independent_peer_review": true
+}

@@ -40,7 +40,7 @@ Bu modelde evren, kendi kapsamında bütünlük taşıyan Yek olarak tanımlanı
 
 Her atom, her insan, her boyutun alan bütünlüğü ve örgütlü birleşik bütünler kendi kapsamlarında Yek olarak izlenir. Aynı varlık, daha geniş bir bütündeki göreviyle ve kendi bütünlüğüyle ayrı bağlamlarda okunabilir.
 
-Ehad, yaratılmamış Tek ve Yek; bütün yaratılmışların yaratıcısı olarak hepsinin üstündedir. Yaratılmış boyutların toplamından oluşan bir ürün olarak gösterilmez. Fiziksel nesneler için kullanılan merkez-katman ölçütü Ehad'a uygulanmaz.
+Ehad, yaratılmamış kurucu kaynak; bütün yaratılmışların yaratıcısı olarak hepsinin üstündedir. Yaratılmış boyutların toplamından oluşan bir ürün olarak gösterilmez. Fiziksel nesneler için kullanılan merkez-katman ölçütü Ehad'a uygulanmaz.
 
 Zâriyât 51:47, kurucunun genişleme ve gelişim okumasının dinî referansıdır. Fidanın ve bebeğin büyümesi ile kozmolojik genişleme, alanlarına göre farklı gözlenebilirler ve ölçütlerle ele alınır.
 
@@ -72,15 +72,17 @@ Varlıksı, seçilen nesne ölçeğinde merkez–katman bütünlüğü oluşmam�
 
 Hebûn’da ölçü insandır; insan iradî ahlakıyla hükme en yakın varlık olarak yaptığı ayrımın ölçütünü ve gerekçesini açıklama sorumluluğu taşır. Ölçü insan, ölçüt ise incelenen ayrımın gerekçesidir. İnsan Öz yaratmaz; kişisel kanaat nesnel gerçeği yaratmaz. Bu ilke insanları verimliliklerine veya bir yetiye göre değer sırasına koymaz.
 
-## Zanabûn: iki bilenin onayı
+## Zanabûn: ikinci bilen ve kesinleşmiş doğruluk
 
-Bilen öznenin bilinen nesneye yöneliminden bir sonuç doğar; aynı sonuç ve bağlam için iki bilenin onayı bilgi kaydını oluşturur.
+İkinci bilen, birinci bilenin bilinen nesneye yöneliminden çıkan sonucun doğruluk karşılığının kesinleşmesini ve bu nedenle kabul edilmesini anlatır. Kurucu, kesinleşmiş durumu her sınamada aynı sonucu veren, inkâr olanağının kalmadığı ve kanunlaşmış bilgi olarak açıklar. İkinci bilenin tanımı insan veya değerlendirici sayısına dayanmaz.
 
-İlk ve ikinci bilen iki ayrı kimlik olarak tutulur. Aynı kişinin veya aynı asistanın ikinci turu yeni bir bilen kimliği oluşturmaz. Özdenetim ayrı bir inceleme işlemidir.
+İkinci bilen ikinci insan, hakem veya model değildir. İnsanların kaynak incelemesi ve hakemliği kendi görev adıyla yazılır; değerleri neyi sınadıklarına bağlıdır.
 
-Sonuç kimliği ve bağlamı açık olmalı; iki onay da aynı sonuca ve bağlama ait olmalıdır. Ret, farklı sonucun onayı veya eksik kayıt açık inceleme gerektirir.
+Kurucunun örnekleri 2 kere 2’nin 4 etmesi ve yerçekimidir. Matematiksel gösterim ile doğa savlarının ampirik sınanması aynı işlem değildir; bilimsel teori yeterince tekrarlandığı için otomatik yasaya dönüşmez.
 
-İki onay kayıt koşuludur; uzlaşma tek başına doğruluğu yaratmaz. İlgili dayanak, çıkarım, bağımlılıklar, itirazlar ve düzeltme sorumluluğu ayrıca değerlendirilir.
+Kurucunun asgari ifadesi: 2. Bilen en düşük ihtimali bir zaman diliminde daha iyisinin görülememesi. Bunu belirli zaman diliminde daha iyi doğruluk karşılığının görülememesi olarak okumak asistanın yorumudur. Sayısal süre veya olasılık eşiği eklenmez.
+
+Rasterast’ın bilimdeki doğrulama filtresi/kök ve toplumdaki yaklaşım/gövde işlevleri aynı Hebûn–Zanabûn temelinde ilişkilidir. Toplumsal tecrübe ilgili bilgi, normatif geçiş veya uygulama bağını yeniden açabilir.
 
 ## Altıncı boyut: yargılama ve hüküm
 

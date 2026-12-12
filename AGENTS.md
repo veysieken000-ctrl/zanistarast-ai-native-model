@@ -1,3 +1,11 @@
+## Güncel Zanabûn ve Rasterast tanımı · 12 Aralık 2026
+
+Önce [ikinci bilen ve bilim–toplum açıklamasını](docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) ve [ZANABUN-CONTEXT.json](ZANABUN-CONTEXT.json) dosyasını oku. İkinci bilen epistemolojide sonucun kesinleşmiş doğruluk karşılığıdır. İnsan, hakem veya ikinci model sayısı bilgi tanımının koşulu değildir. İnsanların kaynak incelemesi ve bağımsız değerlendirmesi kendi görev adıyla yazılır. Rasterast’ın Hebûn ontolojisi ve Zanabûn epistemolojisine dayanan iki bağlamını bilimde doğrulama filtresi/kök, toplumda yaklaşım/gövde olarak açıkla; proje adlarını bu ayrımın tanımı yerine koyma. Kurucunun asgari durum ifadesini ve asistanın yorumunu ayrı tut; yeni eşik veya kurucu sözü ekleme. Eski iki insan koşulunu kaynaktan yeniden üretme.
+
+## Rasterast H03 v13-r01
+
+Bilim ve toplum ana okuması `publications/H03/v13-r01/tr.html` içindedir. Yeni doğrulama dosyaları yalnız `verification/H03/v13-r01/` içindedir. Vitrin bunlara bağlantı verir. v12 DOI’sini yeni sürümün DOI’si olarak kullanma. Kurucu v13-r01 ve açık yerleşimi onayladı; dergi gönderimi yapılmadı.
+
 ## Güncel Hebûn bağlamı · 12 Aralık 2026
 
 Önce [docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md](docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) ve [HEBUN-CONTEXT.json](HEBUN-CONTEXT.json) dosyalarını oku. Bu altı kavram alanında H01 v14-r19 ve 18 kurucu açıklaması güncel yorum kaynağıdır. Öz’ü Tek’le özdeşleştirme; her Tek’i Yek sayma; taşı kategorik biçimde Yek dışında bırakma. Ölçüt ve ölçeği belirt. Zelal ve Delal’i yalnız sanat evresi veya kaçınılmaz ilerleme olarak kullanma. Araştırma sırası ile yaratılış yönlerini ayır. Eski, sürümlenmiş makaleleri ve alındıları geriye dönük değiştirme. Kaynak incelenmeden belirsizliği kapatma. Kaydın varlığından canlı modelin eğitildiği veya tüm yazılımın doğrulandığı sonucunu çıkarma.
@@ -19,8 +27,8 @@ dosyasını oku. Ayrıntılı aktif kayıt `graph/evrenin-sistemi.json`dur. Eski
 - Ehad yaratılmamış yaratıcıdır; yaratılmış boyutların toplamı değildir.
 - D1 atom / yıldız ve gezegen; kara delik birinci evrede kurucu araştırma iddiasıdır.
 - D6 yargılama/Haşir ve hükme bağlama/Cennet veya Cehennem'de ebedî hayattır.
-- Zanabûn iki ayrı bilenin aynı sonuç ve bağlama onayını gerektirir; özdenetim
-  ikinci bilen veya bağımsız bilimsel hakemlik diye sunulmaz.
+- Zanabûn’da ikinci bilen sonucun kesinleşmiş doğruluk karşılığıdır; kişi, hakem
+  veya model sayısı bilgi tanımının koşulu değildir. İnsan incelemesi kendi göreviyle adlandırılır.
 - Kurucu tanım, analoji, hipotez ve deneysel dayanağı ayır. Simgeye ölçüm uydurma.
 
 `PROJECT_LOCK.md` ve `CONTRIBUTING.md` kurallarını uygula. Çalışan site yapısını,
@@ -35,3 +43,4 @@ eşzamanlı değişikliği koru ve aynı committen içerik geri okumasını doğ
 
 Mira'nın AGENTS.md'yi otomatik okuduğunu varsayma. Üretim sağlayıcısına verilen
 bağlam ayrı bir kod yoludur; bağlantı ve test kanıtı olmadan “Mira öğrendi” deme.
+

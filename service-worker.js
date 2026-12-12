@@ -1,7 +1,8 @@
 /* Public static files only. HTML and model data prefer the current published version. */
 const CACHE_PREFIX = 'zanistarast-ai-native-model-';
-const CACHE_NAME = CACHE_PREFIX + 'hebun-context-20261212-v1';
+const CACHE_NAME = CACHE_PREFIX + 'rasterast-20261212-v13-r01';
 const CORE_ASSETS = [
+  './publications/H03/v13-r01/tr.html', './publications/H03/v13-r01/en.html', './publications/H03/v13-r01/ku.html', './ZANABUN-CONTEXT.json', './docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md',
   './publications/ANA-SENTEZ-01/index.html',
   './', './index.html', './paper.html', './graph.html', './speech.html',
   './current-publication.html', './publications/H01/v13/index.html', './publications/H01/v13/en.html', './publications/H01/v13/ku.html', './CURRENT.json', './AUTHORSHIP.json', './repositories.html', './announcements.html', './css/style.css',
@@ -44,3 +45,4 @@ self.addEventListener('fetch', event => {
     return await cache.match(request) || network();
   }));
 });
+

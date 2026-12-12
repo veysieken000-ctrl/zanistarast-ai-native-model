@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "identifier": "H03 v13-r01",
+  "name": "Rasterast di Zanist û Civakê de: Piştrastkirin, Rastî û Sererastkirina Berpirsiyar",
+  "version": "v13-r01",
+  "inLanguage": "kmr",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-12",
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/ku.html",
+  "isBasedOn": {
+    "@type": "CreativeWork",
+    "version": "v12",
+    "identifier": "https://doi.org/10.5281/zenodo.24687782"
+  },
+  "creativeWorkStatus": "AUTHOR_APPROVED_REVISION",
+  "description": "Rasterast lêkolîna rastiyê bi bikaranîn û sererastkirina berpirsiyar a zanînê ve girê dide. Li ser bingehê ontolojiya Hebûn û epîstemolojiya Zanabûn, ew di zanistê de wek parzûna piştrastkirinê û di civakê de wek nêzîkatî dixebite. Têkiliya kok–qurm van erkên girêdayî bi nav dike: nirxandina zanistî lêkolîn dike ka çi îdiayê piştgirî dike; pratîka civakî îdiayê dixe nav biryar, kiryar û encaman û pirsên têkildar vedigerîne lêkolînê. Zanêrê duyemîn, ji hejmara mirovên razî cuda, hevtaya rastiyê ya encamê ye ku rastbûna wê piştrast bûye. Nîşandana matematîkî, ceribandina empirîk û pejirandina pratîk a bi sedem bingehên xwe yên cuda diparêzin. Pênc fonksiyonên kanonî—Xwendin, Şopandin, Rexne, Nirxandin û Sererastkirin—xwendin, şopandin, rexne, nirxandin û sererastkirinê rêxistin dikin. Diwanzdeh rewşên berê û modeleke dawîdar a piştgiriyê tomara sax ji sedema têr û rastiyê, lihevhatina hevpar ji kontrola şaşiyeke diyar, û windabûna argûmanekê ji windabûna hemû bingehên encamê cuda dikin. Mînakeke avdanê ya çêkirî pêşmerca şaş, pîvana biryarê ya netêr û kêmasiya sepandinê ji hev cuda dike. Berawirdkirin bi nesebnameya çavkaniyan, sererastkirina baweriyan, nirxandina modelan û felsefeya zanista vekirî beşdariya bisînor a pêşniyarê diyar dike. Argûman têgehî û şertî ye; performansa berawirdî ya dîtina şaşiyan û bandordariya civakî delîlên din dixwazin.",
+  "citation": [
+    "https://doi.org/10.1086/708691",
+    "https://doi.org/10.1017/9781009416368"
+  ],
+  "associatedMedia": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/MACHINE-READABLE.json"
+  }
+}

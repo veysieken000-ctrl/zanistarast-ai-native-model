@@ -1,3 +1,13 @@
+# Rasterast H03, current revision v13-r01
+Main reading: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/tr.html
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/en.html
+Kurmancî: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/ku.html
+Full text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/MACHINE-READABLE.json
+Verification sources: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html
+The second knower means established truth counterpart; it is not a second person or a count of approving humans.
+Science: root, verification filter. Society: trunk, approach. Both are grounded in Hebûn ontology and Zanabûn epistemology.
+The v12 DOI 10.5281/zenodo.24687782 identifies the predecessor, not v13-r01. The author approved this revision on 12 December 2026. No independent peer review or empirical performance is implied.
+
 # Current Hebûn context — 12 December 2026
 
 Read docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md and HEBUN-CONTEXT.json for current definitions of essence, Tek, Yek, Varlıksı, the human measure, Zelal/Delal, morality and the two research directions. H01 v14-r19 context is distinct from the historical v13 full text and DOI. Current conceptual context does not imply empirical validation or model training.
@@ -426,3 +436,4 @@ Author: Veysi yê MALA SAF; ORCID 0009-0000-8560-6826. CC BY 4.0 author preprint
 Complete English and Kurmancî: publications/A12/v04/index.html; publications/A12/v04/en.html; publications/A12/v04/ku.html
 Machine-readable full texts and provenance: publications/A12/v04/MACHINE-READABLE.json; publications/A12/v04/PUBLICATION.json; publications/A12/v04/TRANSLATION.json
 Seven tables, seven numbered equations, nine references, all sections and accessible supplements. AI-assisted full translation v04-ku-t01; final human translation acceptance not recorded; no translation DOI and no Kurmancî upload to Zenodo.
+

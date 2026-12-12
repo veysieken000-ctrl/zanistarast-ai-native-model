@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "identifier": "H03 v13-r01",
+  "name": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
+  "version": "v13-r01",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-12",
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/en.html",
+  "isBasedOn": {
+    "@type": "CreativeWork",
+    "version": "v12",
+    "identifier": "https://doi.org/10.5281/zenodo.24687782"
+  },
+  "creativeWorkStatus": "AUTHOR_APPROVED_REVISION",
+  "description": "Rasterast connects the investigation of truth with the responsible use and correction of knowledge. Grounded in Hebûn ontology and Zanabûn epistemology, it operates as a verification filter in science and an approach in society. The root–trunk relation names these connected functions: scientific assessment examines what supports a claim, while social practice brings that claim into decisions, actions and consequences that can return relevant questions to inquiry. The second knower denotes a result's established truth counterpart, independently of the number of approving people. Mathematical demonstration, empirical testing and justified practical acceptance retain their different grounds. Five canonical functions—Xwendin, Şopandin, Rexne, Nirxandin and Sererastkirin—organize reading, tracing, criticism, assessment and correction. Twelve inherited cases and a finite support model distinguish an intact record from adequate warrant and truth, shared agreement from an error-sensitive check, and the loss of an argument from the loss of every ground for its conclusion. A constructed irrigation example distinguishes a faulty premise, an inadequate decision criterion and failed implementation. Comparison with provenance, belief revision, model evaluation and open-science philosophy identifies the proposal's bounded contribution. The argument is conceptual and conditional; comparative error-detection performance and social effectiveness require further evidence.",
+  "citation": [
+    "https://doi.org/10.1086/708691",
+    "https://doi.org/10.1017/9781009416368"
+  ],
+  "associatedMedia": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/MACHINE-READABLE.json"
+  }
+}

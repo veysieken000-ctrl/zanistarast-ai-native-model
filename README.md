@@ -1,3 +1,9 @@
+## Rasterast, bilim ve toplum
+
+H03 v13-r01: [Türkçe tam metin](publications/H03/v13-r01/tr.html), [English](publications/H03/v13-r01/en.html), [Kurmancî](publications/H03/v13-r01/ku.html).
+Bilimde kök/doğrulama filtresi, toplumda gövde/yaklaşım; temel Hebûn ontolojisi ile Zanabûn epistemolojisidir. İkinci bilen kesinleşmiş doğruluk karşılığıdır.
+[Doğrulama kaynakları](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html) yalnız AI-native model deposundadır. Yeni sürüm yazar tarafından onaylandı; v12 DOI’si önceki metni tanımlar.
+
 ## Güncel Hebûn ontolojisi · 12 Aralık 2026
 
 [Güncel kavramlar ve iki yönlü araştırma yöntemi](docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) · [Makine kaydı](HEBUN-CONTEXT.json). Öz’ün zamansızlığı ve değişmezliği; Öz–Tek–Yek–Varlıksı ayrımı; insanın ölçü oluşu; Zelal–Delal; fıtrî ve iradî ahlak bu ortak kayıttan okunur. İlgili eski özetler bu kapsamda güncel tanım sayılmaz. Yayımlanmış metinler kendi sürümleriyle korunur.
@@ -211,3 +217,4 @@ Veysi yê MALA SAF · [Original source DOI 10.5281/zenodo.24833498](https://doi.
 [English full article](publications/VARLIK-TARIHI-01/v08/en.html) · [Kurmancî full translation](publications/VARLIK-TARIHI-01/v08/ku.html) · [Complete machine-readable texts](publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json) · [Publication metadata](publications/VARLIK-TARIHI-01/v08/PUBLICATION.json).
 
 Kurmancî v08-ku-t01 is an AI-assisted, separately labelled translation; final human translation acceptance is not recorded. It has no separate DOI or Zenodo upload. Both languages retain five tables, 109 mathematical expressions and the bibliography.
+

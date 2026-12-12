@@ -8,6 +8,7 @@ PDF generation requires ReportLab. No network access or model training occurs.
 from pathlib import Path
 import argparse,hashlib,html,json,re,textwrap
 from apply_hebun_context import apply_context
+from apply_zanabun_context import apply_zanabun_context
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE_COMMIT='f937ba0b2a8fd4035d2c1d9bed8daab26d096f1b'
@@ -61,7 +62,7 @@ def export(source):
    'paragraphs':["Merkez, yalnız geometrik bir nokta değil seçilen bütündeki yapısal/işlevsel örgütlenme odağıdır. Katmanlar bu merkezle ilişkili örgütlü çevre ve kuruluşları ifade eder. Bu terimler her alanda aynı maddi kabuğu veya aynı mekanizmayı göstermez.",
     "Merkez-katman bütünlüğü oluşmamış taşsı parça makro ölçekte varlıksı sayılırken, onu oluşturan atomlar kendi ölçeklerinde Yek olabilir. Bileşenin niteliği üst bütüne otomatik aktarılmaz. Varlıksı fiziksel yokluk demek değildir; bilinmeyen yapı da yok sayılmaz.",
     "Meteor/taş örneği yapısal koşula bağlıdır; bütün taşların aynı iç yapıda olduğu varsayılmaz. Teknik astronomide uzaydaki parça meteoroid, atmosferdeki ışık olayı meteor, yere ulaşan parça meteorit diye ayrılır."]},
-  {'id':'bilgi','title':'Zanabûn: iki bilenin onayı','lead':'Bilen öznenin bilinen nesneye yöneliminden bir sonuç doğar; aynı sonuç ve bağlam için iki bilenin onayı bilgi kaydını oluşturur.',
+  {'id':'bilgi','title':'Zanabûn: kesinleşmiş doğruluk karşılığı','lead':'Bilen öznenin bilinen nesneye yöneliminden bir sonuç doğar; aynı sonuç ve bağlam için iki bilenin onayı bilgi kaydını oluşturur.',
    'paragraphs':["İlk ve ikinci bilen iki ayrı kimlik olarak tutulur. Aynı kişinin veya aynı asistanın ikinci turu yeni bir bilen kimliği oluşturmaz. Özdenetim ayrı bir inceleme işlemidir.",
     "Sonuç kimliği ve bağlamı açık olmalı; iki onay da aynı sonuca ve bağlama ait olmalıdır. Ret, farklı sonucun onayı veya eksik kayıt açık inceleme gerektirir.",
     "İki onay kayıt koşuludur; uzlaşma tek başına doğruluğu yaratmaz. İlgili dayanak, çıkarım, bağımlılıklar, itirazlar ve düzeltme sorumluluğu ayrıca değerlendirilir."]},
@@ -78,10 +79,10 @@ def export(source):
   'counts':{'nodes':len(nodes),'edges':len(edges),'binary_pairs':len(pairs),'formulas':len(formulas),'upper_applications':len(applications),'cosmic_dimensions':6,'cosmic_stages':12},
   'integrity':{'source_node_ids_sha256':ids_hash(nodes),'source_edge_ids_sha256':ids_hash(edges),'source_stage_ids_sha256':ids_hash(stages)},
   'creator':{'node_id':'E','uncreated':True,'created_aggregate':False},'nodes':nodes,'edges':edges,'axes':axes,'stages':stages,'binary_pairs':pairs,'formulas':formulas,'upper_rule':upper,'upper_applications':applications,'references':refs,'sections':sections,
-  'knowledge_gate':{'result_id_required':True,'context_id_required':True,'two_distinct_knowers_required':True,'self_review_is_second_knower':False,'agreement_proves_truth':False},
+  'knowledge_gate':{'result_id_required':True,'context_id_required':True,'two_distinct_knowers_required':False,'self_review_is_second_knower':False,'agreement_proves_truth':False},
   'source_validation':{k:v for k,v in raw['stage_compatibility']['summary'].items()},
   'downloads':{'model':MODEL_PATH,'guide':'docs/evrenin-sistemi.md','pdf':'docs/evrenin-sistemi-v04.pdf','svg':'graph/evrenin-sistemi.svg'}}
- data=apply_context(data)
+ data=apply_zanabun_context(apply_context(data))
  save_json(ROOT/MODEL_PATH,data);return data
 
 def make_svg(data):
@@ -91,7 +92,7 @@ def make_svg(data):
  def box(x,y,w,h,fill='#e4eef4'):
   out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{fill}" stroke="#c2d5df"/>')
  txt(42,47,'Evrenin sistemi',29,'bold');txt(42,77,'Zanistarast bilimsel sentezi - kavramsal model v04',16)
- box(200,105,700,102,'#d9eee9');txt(550,143,'EHAD - TEK VE YEK',24,'bold','middle');txt(550,177,'Her şeyin yaratıcısı; bütün yaratılmışların üstünde',18,'normal','middle')
+ box(200,105,700,102,'#d9eee9');txt(550,143,'EHAD - YARATILMAMIŞ KAYNAK',24,'bold','middle');txt(550,177,'Her şeyin yaratıcısı; bütün yaratılmışların üstünde',18,'normal','middle')
  txt(280,257,'Yaratılmış Yek / evren kapsamları',18,'bold','middle')
  for i,r in enumerate([225,191,157,123,89,55]):
   out.append(f'<circle cx="280" cy="535" r="{r}" fill="{["#eaf1f6","#dfebf0","#d0e3e9","#c2dce3","#b0ceda","#97bfce"][i]}" stroke="#fff" stroke-width="2"/>')
@@ -104,7 +105,7 @@ def make_svg(data):
    for j,line in enumerate(textwrap.wrap(s,width=width)):txt(x,y+23+j*19,line,13)
  txt(545,857,'Kara delikler: birinci evrede kurucu araştırma iddiası.',13)
  txt(545,884,'Evre sırası, evrensel bir zaman veya büyüklük sırası değildir.',13)
- box(42,931,1016,117,'#d9eee9');txt(62,963,'İnsan katmanları H1-H6; araştırma katmanları L1-L6 ayrı sayımlardır.',16,'bold');txt(62,994,'Taş kendi Öz’ünü taşır; Yek oluşu ölçüte bağlıdır. Her Tek Yek değildir.',14);txt(62,1024,'Zanabûn: aynı sonuç ve bağlam için iki ayrı bilenin onayı.',15)
+ box(42,931,1016,117,'#d9eee9');txt(62,963,'İnsan katmanları H1-H6; araştırma katmanları L1-L6 ayrı sayımlardır.',16,'bold');txt(62,994,'Taş kendi Öz’ünü taşır; Yek oluşu ölçüte bağlıdır. Her Tek Yek değildir.',14);txt(62,1024,'Zanabûn: ikinci bilen, kesinleşmiş doğruluk karşılığıdır.',15)
  txt(42,1080,'Daireler simgeseldir; uzaklık veya dalga boyu ölçeği değildir.',14)
  txt(42,1113,'Veysi yê MALA SAF - v04 / Hebûn bağlamı 12 Aralık 2026',14)
  out.append('</g></svg>');(ROOT/'graph/evrenin-sistemi.svg').write_text('\n'.join(out)+'\n',encoding='utf-8')
@@ -152,6 +153,7 @@ def make_pdf(data):
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--source',type=Path);a=p.parse_args()
  data=export(a.source) if a.source else json.loads((ROOT/MODEL_PATH).read_text(encoding='utf-8'))
- data=apply_context(data);save_json(ROOT/MODEL_PATH,data)
+ data=apply_zanabun_context(apply_context(data));save_json(ROOT/MODEL_PATH,data)
  make_svg(data);make_guide(data);make_pdf(data)
  print(json.dumps({'model':data['model_version'],'nodes':len(data['nodes']),'edges':len(data['edges']),'source_commit':data['source']['commit']},ensure_ascii=False))
+

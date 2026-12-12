@@ -1,0 +1,65 @@
+{
+  "schema": "zanistarast.zanabun-rasterast-context.v1",
+  "version": "zanabun-rasterast-2026-12-12-r01",
+  "updated_on": "2026-12-12",
+  "timezone": "Europe/Istanbul",
+  "author": "Veysi yê MALA SAF",
+  "source": {
+    "kind": "DIRECT_FOUNDER_CLARIFICATION",
+    "date": "2026-12-12",
+    "record": "01-kanonik-denetim/ZANABUN-IKINCI-BILEN-BILIM-TOPLUM-KURUCU-2026-12-12.md",
+    "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+    "branch": "research/chatgpt-academic-2026-10-20"
+  },
+  "foundation": [
+    "Hebûn ontolojisi",
+    "Zanabûn epistemolojisi"
+  ],
+  "second_knower": {
+    "meaning": "truth_counterpart",
+    "is_second_person": false,
+    "requires_two_human_approvals": false,
+    "text_tr": "İkinci bilen, birinci bilenin bilinen nesneye yöneliminden çıkan sonucun doğruluk karşılığının kesinleşmesini ve bu nedenle kabul edilmesini anlatır. Kurucu, kesinleşmiş durumu her sınamada aynı sonucu veren, inkâr olanağının kalmadığı ve kanunlaşmış bilgi olarak açıklar. İkinci bilenin tanımı insan veya değerlendirici sayısına dayanmaz.",
+    "text_en": "The second knower names the established truth counterpart of the result reached by the first knower and its consequent acceptance. In the founder's terminology the fully established case gives the same result under every relevant test and has the standing of settled knowledge. It is not a second person or a requirement for two human approvals.",
+    "founder_examples": [
+      "yerçekimi",
+      "2 kere 2’nin 4 etmesi"
+    ],
+    "minimum_statement_verbatim": "2. Bilen en düşük ihtimali bir zaman diliminde daha iyisinin görülememesi.",
+    "minimum_reading": {
+      "status": "ASSISTANT_INTERPRETATION_OF_FOUNDER_WORDING",
+      "text_tr": "Asgari durumda, belirli bir zaman diliminde daha iyi bir doğruluk karşılığının görülememiş olması.",
+      "text_en": "At minimum, no better truth counterpart has been found over a specified period.",
+      "numeric_probability_threshold": null,
+      "time_threshold": null
+    }
+  },
+  "rasterast": {
+    "science": {
+      "metaphor": "kök",
+      "role_tr": "Hebûn ontolojisi ve Zanabûn epistemolojisine göre savın doğruluk karşılığını araştıran; kaynak, gerekçe, sınama, eleştiri ve düzeltmeyi işleten doğrulama filtresi."
+    },
+    "society": {
+      "metaphor": "gövde",
+      "role_tr": "Aynı temelin insanın, toplumun ve kurumların düşünce, karar, uygulama ve gelişiminde işleyen Rasterast yaklaşımı."
+    },
+    "feedback_tr": "Toplumsal uygulamada ortaya çıkan sonuç ve sorun, ilgili bilgiye, varsayıma veya karara geri döner; hangi bağın yeniden inceleneceği gerekçelendirilir.",
+    "explanatory_labels": [
+      "bilim",
+      "toplum"
+    ],
+    "project_names_are_not_the_definition": true
+  },
+  "precedence": {
+    "supersedes": "Earlier interpretations identifying the epistemological second knower with another human, reviewer or reviewing model; earlier two-person approval gates.",
+    "applies_to": [
+      "current definitions",
+      "current prompts and generators",
+      "current maps and guides",
+      "future manuscript revisions"
+    ],
+    "human_review": "İnsanların kaynak incelemesi ve hakemlik ayrı araştırma faaliyetleridir. Bu faaliyetler ikinci bilen teriminin tanımı olarak kullanılmaz."
+  },
+  "guide": "docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md"
+}
+

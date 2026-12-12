@@ -85,10 +85,9 @@ olmadan bu kavramlara fiziksel frekans, enerji, uzaklık veya dalga boyu atanmaz
 
 ## Zanabûn, hüküm–ahlak ve kurumlar
 
-**Bilen özne → bilinen nesne → sonuç → aynı sonuç ve bağlam için iki ayrı bilenin
-onayı → bilgi kaydı.** Sonuç ve bağlam kimlikleri korunur; tek kişinin/asistanın
-ikinci turu ikinci bilen sayılmaz. İki onay tek başına doğruluğu yaratmaz.
-Dayanak, çıkarım, bağımlılıklar, karşı örnek ve düzeltme yükü ayrıca değerlendirilir.
+**Bilen özne → bilinen nesne → sonuç → kesinleşmiş doğruluk karşılığı → bu nedenle kabul.** İkinci bilen ikinci insan, hakem veya model değildir. Sonuç ve bağlam açıklanır; insanların incelemesi kendi göreviyle adlandırılır. Matematiksel gösterim, ampirik sınama ve gerekçeli pratik kabul kendi dayanaklarıyla değerlendirilir. Kurucunun asgari ifadesi ve asistanın yorumu [güncel açıklamada](ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) ayrı tutulur. Sayısal süre veya olasılık eşiği eklenmez.
+
+Rasterast Hebûn ontolojisi ve Zanabûn epistemolojisi temelinde bilimde kök/doğrulama filtresi, toplumda gövde/yaklaşımdır. Toplumsal sonuçlar ilgili bilgi, karar ölçütü veya uygulama bağını yeniden incelemeye getirebilir.
 
 Üst şema: **Hüküm → Ahlak → Hüküm.** Kaynak ve varış aynı Ehad; ahlak ortak
 kavram, fıtrî ve iradî ahlak onun iki türüdür. Kurucu tümdengelim/tümevarım
@@ -119,3 +118,4 @@ bilimsel hafıza korunur. Yeni bağlamın eklenmesi eski çıktıları yeniden d
 iki bilen onayını tamamlamış veya modeli yeniden eğitmiş sayılmaz.
 
 [/CANONICAL_EVRENIN_SISTEMI_V04]
+

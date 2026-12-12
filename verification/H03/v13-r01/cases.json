@@ -1,0 +1,118 @@
+{
+  "article_id": "H03",
+  "version": "v13-r01",
+  "predecessor": "H03 v12, §9.2",
+  "predecessor_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/en.html",
+  "scope": "Inherited internal scoped assessments, not independent blinded labels or a new empirical dataset.",
+  "cases": [
+    {
+      "id": "R01",
+      "target": "Corrected hydrogen/helium atomic numbers",
+      "decision": "1 and 2, respectively; supported by reference tables",
+      "sources": [
+        "NIST-H",
+        "NIST-HE"
+      ],
+      "status": "PRIMARY_REFERENCE_CHECK"
+    },
+    {
+      "id": "R02",
+      "target": "Historical reversed atomic numbers",
+      "decision": "Contradicted; retained only as historical example",
+      "sources": [
+        "NIST-H",
+        "NIST-HE"
+      ],
+      "status": "HISTORICAL_TARGET"
+    },
+    {
+      "id": "R03",
+      "target": "Every atom needs a neutron",
+      "decision": "Hydrogen-1 defeats that universal",
+      "sources": [
+        "NIDC"
+      ],
+      "status": "SCOPED_COUNTEREXAMPLE"
+    },
+    {
+      "id": "R04",
+      "target": "Cell association as a Komel comparison",
+      "decision": "The reported association supports a local organizational comparison, not a universal ontological conclusion",
+      "sources": [
+        "RATCLIFF2012"
+      ],
+      "status": "LIMITED_TRANSFER"
+    },
+    {
+      "id": "R05",
+      "target": "Agreement suffices for accuracy",
+      "decision": "Target 0, four reports 5: exact agreement, error 5",
+      "sources": [],
+      "status": "CONSTRUCTED_COUNTERMODEL"
+    },
+    {
+      "id": "R06",
+      "target": "Common bias is removed by averaging",
+      "decision": "Under the declared common-bias model it remains; only the private variance term decreases",
+      "sources": [],
+      "status": "CONDITIONAL_CALCULATION"
+    },
+    {
+      "id": "R07",
+      "target": "The 120 mm example is a real measurement",
+      "decision": "The inherited fixed passage is a thought example; no new measurement is claimed",
+      "sources": [],
+      "status": "INHERITED_V12_ATTRIBUTION"
+    },
+    {
+      "id": "R08",
+      "target": "Pair-valued output can be directly compared to a scalar threshold",
+      "decision": "Projection or an ordering is required; the inherited displayed signature did not supply it",
+      "sources": [],
+      "status": "INHERITED_SPECIFICATION_FINDING"
+    },
+    {
+      "id": "R09",
+      "target": "Rasterast has superior error-detection performance",
+      "decision": "Unresolved; no comparative experiment reported",
+      "sources": [],
+      "status": "OPEN_RESEARCH_QUESTION"
+    },
+    {
+      "id": "R10",
+      "target": "Existing equipment implies individual access",
+      "decision": "An existing but inaccessible instrument defeats the unconditional implication",
+      "sources": [],
+      "status": "CONSTRUCTED_COUNTEREXAMPLE"
+    },
+    {
+      "id": "R11",
+      "target": "An authors’ reply is an independent replication",
+      "decision": "Its publication role is a reply; evaluate its reasons as such",
+      "sources": [
+        "BOECKLE2021"
+      ],
+      "status": "PUBLICATION_ROLE"
+    },
+    {
+      "id": "R12",
+      "target": "Crow-task performance directly measures founder akıl",
+      "decision": "Limited; requires an argued bridge from behavior to the philosophical concept",
+      "sources": [
+        "BOECKLE2021"
+      ],
+      "status": "LIMITED_INTERPRETATION"
+    }
+  ],
+  "new_worked_example": {
+    "section": "11.5",
+    "kind": "CONSTRUCTED_IRRIGATION_SCENARIO",
+    "empirical_data": false,
+    "contrasted_diagnoses": [
+      "Factual premise or calibration inapplicable",
+      "Normative decision criterion inadequate despite adequate factual estimate",
+      "Implementation failure despite adequate estimate and justified plan"
+    ],
+    "inference": "Adverse outcome alone does not identify which link failed."
+  }
+}
