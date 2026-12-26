@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "public-media-series-policy",
-  "version": "2026-12-26-v3-hebun2",
+  "version": "2026-12-26-v4-hebun3-private-preview",
   "status": "ACTIVE_FOUNDER_RULE",
   "decisionDate": "2026-12-26",
   "canonicalBranch": "main",
@@ -139,7 +139,29 @@
       "independentHumanListening": "PENDING",
       "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
     },
-    "nextProductionPrerequisite": "Yeni üç dil medya paketinden önce ölçeklenebilir medya depolamasını kur; mevcut tamamlanan medya korunur."
+    "nextProductionPrerequisite": "Yeni üç dil medya paketinden önce ölçeklenebilir medya depolamasını kur; mevcut tamamlanan medya korunur.",
+    "activeStage": "REVIEW_PREVIEWS_AVAILABLE_OPEN_REVIEWS",
+    "nextPlannedArticleId": "A03",
+    "nextPlannedSeriesNumber": 4,
+    "privateReviewPreviewStatus": {
+      "articleId": "H04",
+      "sourceVersion": "v15-r01",
+      "seriesNumber": 3,
+      "state": "OWNER_ONLY_REVIEW_PREVIEWS_AVAILABLE",
+      "languages": [
+        "tr",
+        "en",
+        "ku"
+      ],
+      "durationSeconds": {
+        "tr": 436.72,
+        "en": 508,
+        "ku": 570.72
+      },
+      "finalAcceptance": "PENDING_RASTERAST_REVIEWS",
+      "publicWatchLinksAuthorized": false,
+      "priorMediaRegenerated": false
+    }
   },
   "site": {
     "navigation": [
@@ -282,6 +304,9 @@
       "publishedPrimaryArticleIds": [
         "H01",
         "VAROLMA-DUZEN-SISTEM-01"
+      ],
+      "privateReviewPreviewArticleIds": [
+        "H04"
       ]
     },
     {
