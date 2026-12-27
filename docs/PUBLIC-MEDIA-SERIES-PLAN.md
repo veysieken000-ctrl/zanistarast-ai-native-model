@@ -4,6 +4,26 @@
 
 Bu, sıradan insanlara yönelik site ve video üretiminin ortak çalışma kuralıdır. Yeni bir medya sohbeti önce bu planı, makine kaydını ve güncel üretim durumunu okur; kullanıcıya planı yeniden anlattırmaz. Başka bir sohbetin depoya veya özel kaynaklara kendiliğinden eriştiği varsayılmaz.
 
+## Her seri için zorunlu yapım düzeni · 27 Aralık 2026
+
+Bu karar mevcut ve gelecek bütün serilerde, Türkçe, İngilizce ve Kurmancî sürümlerde, site ve sonraki YouTube yayınında geçerlidir. Eski üretim notları geçmişi belgeler. Devam ederken son doğrulanmış alındıları esas al.
+
+1. **Tanıtım filmi.** Konuyu ilk kez duyan birinin gündelik sorusuyla başla. Serinin neyi araştırdığını, hangi kavramların nasıl bir düzen oluşturduğunu ve bölümlerin birbirine nasıl bağlandığını bir olay üzerinden göster. İlk bölüme aynı dilde geçiş ver.
+2. **Numaralı ana bölümler.** Her bölüm tek başına anlaşılabilsin. Girişte somut bir sorun kur. Gelişmede izleyiciye tahmin fırsatı ver, gözlemle yorumu ayır, özgün katkıyı ve güçlü bir itirazı göster. Sonuçta ilk soruyu yanıtla ve yeni bir örneğe uygulat. Makaleyi sesli okuma. Kaynak kimliği, sürümü, sahne ve iddia bağlantısını koru.
+3. **Sonuç filmi.** Tanıtımdaki olaya dön. Her bölümün cevaba ne kattığını ilişkilendir. Yeni bir olayda izleyiciye karar vermesi için zaman bırak, ardından gerekçeyi ve hangi bilginin kararı değiştireceğini göster. Bir kalıcı fikir, bir açık soru ve ilgili bölüme dönüş bağlantısıyla bitir.
+
+Tanıtım ve sonuç ayrı filmlerdir. Makale sayısını ve kalıcı bölüm numaralarını değiştirmezler. Yeni bölüm eklendiğinde iki filmin kapsamını ve geçişlerini yeniden kontrol et. Doğrulanmış çalışmayı koru, yalnız etkilenen kısmı düzelt.
+
+### Rasterast kabulü
+
+Her film ve dil için senaryo ve bitmiş kurgu ayrı incelenir. Her aşamada bilimsel doğruluk, sadelik, senaryo, görüntü, ses, öğretim ve teknik koşullar için mevcut 30 ölçüt uygulanır. Her puanın kaynak veya zaman kodu, bulgusu ve tekrar kontrol kaydı bulunur. Açık satırda toplam verilmez. Her formda ham toplam en az 143/150 olmalı. Yuvarlamayla 95/100 eşiği geçilemez. Bir dilin veya aşamanın puanı diğerinin eksiğini kapatmaz. Engelleyici hata kabulü durdurur.
+
+Ana dilde tam dinleme, ses ve terim tutarlılığı, kaynak ve görsel hakları, erişilebilirlik, gerçek izleyicinin kendi sözleriyle anlatımı ve yeni örneğe uygulaması kaydedilir. Yeni ana teslim hedefi 1920×1080 veya üzeri, 16:9. Gerçek telefonda tek çubuk, ±10 saniye, iki yönde sürükleme, seçili konumdan devam, hız, tam ekran ve çıkışta konum koruma denenir. Otomatik test ve insan incelemesi ayrı tutulur.
+
+Her dilde tanıtım → ana bölümler → sonuç sırası, bağlantılar ve son ekran doğrulanır. Eksik film, açık zorunlu kontrol veya eksik yayın alındısı varken seri kapanmaz. Özel inceleme, nihai kabul ve kamuya yayın ayrı kaydedilir. Onay ve erişim sınırları korunur.
+
+**Güncel durum · 27 Aralık 2026.** Hebûn tanıtımı ve sekiz ana bölüm üç dilde özel sitede izlenebilir. Sonuç filminin sahne taslağı hazır. Dil, izleyici, gerçek telefon ve nihai Rasterast incelemeleri açık. Önceki tarihli sıra bilgileri geçmişi gösterir.
+
 ## Kapsam ve sayım
 
 | Ana bölüm | Başlangıç makale sayısı |
@@ -23,7 +43,7 @@ Bilimsel makale, video bölümü ve dil sürümü ayrı sayılır. Hebûn, 36 Za
 
 ## Üretim ve yayın sırası
 
-1. Aktif **Hebûn** serisini tamamla. H01 ve Varolmanın Düzeni ve Sistem Haritası (Hebûn 2) üç dilde aynı sahibe özel sitede yayımlandı; bunları yeniden üretme. Sıradaki ana makale **H04 — 6+Tek: İmkândan Sorumluluğa (Hebûn 3)**. Yeni üç dil video paketinden önce ölçeklenebilir medya depolamasını kur.
+1. Aktif **Hebûn** serisini tamamla. Mevcut tanıtımı ve sekiz ana bölümü koru. Sonuç filmini ve açık incelemeleri tamamla.
 2. **Zanistarast'ın kalan alt serilerini** sırayla tamamla. Ana sentez, Zanabûn, bilimsel Rasterast, doğanın işleyişi, zaman, insan ve bilgi, tarih, yöntem ve kabul başlıkları ortak yol haritasında izlenir. Hazır H02/H03 gibi yapımlar tekrar oluşturulmaz; yalnız açık aşamaları ele alınır.
 3. **Newroza Kawa** alt serilerine sırayla geç: uygarlığın temeli, Rabûn, Mabûn, ahlak, eğitim/sağlık/aile/toplum, sanat, ekoloji/altyapı, toplumsal Rasterast ve tarih bağlantıları.
 4. İki genel çerçeve kaynağını kimlikleriyle doğrula ve site girişinde sun. Bu eşleme, sürmekte olan Hebûn işinin yeniden başlatılma koşulu değildir. Site programının tamamlanması bu iki kaynağın kapsamını da içerir.
