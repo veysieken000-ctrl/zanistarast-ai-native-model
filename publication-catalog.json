@@ -1,14 +1,14 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
-  "version": "publication-navigation-2026-12-20-v3",
-  "updated_on": "2026-12-24",
+  "version": "publication-catalog-2026-12-27-kurdistan-v01-r02",
+  "updated_on": "2026-12-27",
   "author": "Veysi yê MALA SAF",
   "counts": {
-    "total": 75,
+    "total": 76,
     "ZS": 36,
-    "NK": 39
+    "NK": 40
   },
-  "ordering_note": "Zanistarast 1–36 ve Newroza Kawa Uygarlığı 37–75 Corpus bilimsel sırasını izler. Kalıcı kimlikler, özgün katalog numaraları ve açık okuma sürümleri korunur.",
+  "ordering_note": "Zanistarast 1–36 ve Newroza Kawa Uygarlığı 37–75 Corpus bilimsel sırasını izler. Kalıcı kimlikler, özgün katalog numaraları ve açık okuma sürümleri korunur. Existing source order identities 1–75 are preserved; KURDISTAN-01 retains source order 77. Public catalogue cardinality is 76; source order is not catalogue cardinality.",
   "homepage_topics": [
     "hebun",
     "zanabun",
@@ -3795,6 +3795,56 @@
       ],
       "corpus_order": 75,
       "doi": "10.5281/zenodo.25522089"
+    },
+    {
+      "key": "KURDISTAN-01",
+      "code": "KURDISTAN-01",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "NK-SOC",
+      "primary_topic": "toplum",
+      "related_topics": [
+        "ahlak",
+        "uygarlik-temeli"
+      ],
+      "science_order": null,
+      "science_section": null,
+      "title": "Kürdistan: Fıtrat, Dil ve Birlik",
+      "title_en": "Kurdistan: Fitrah, Language and Unity",
+      "question": "Dağ–ova yaşamı ve özgürlük hafızası, dilde devamlılık, gerekçeli katılım ve sürdürülebilir ortak hizmete hangi koşullarda dönüşebilir?",
+      "route": "makaleler/KURDISTAN-01.html",
+      "reading_status": "public_full_text",
+      "public_version": "v01-r02",
+      "prepared_version": null,
+      "full_text": [
+        {
+          "language": "tr",
+          "path": "publications/KURDISTAN-01/v01-r02/tr.html"
+        },
+        {
+          "language": "en",
+          "path": "publications/KURDISTAN-01/v01-r02/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/KURDISTAN-01/v01-r02/ku.html"
+        }
+      ],
+      "files_path": "publications/KURDISTAN-01/v01-r02/index.html",
+      "machine_path": "publications/KURDISTAN-01/v01-r02/MACHINE-READABLE.json",
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "H01",
+        "H02",
+        "H03",
+        "A10",
+        "A25"
+      ],
+      "doi": "10.5281/zenodo.25690580",
+      "reserved_doi": null,
+      "publication_state": "AUTHOR_PREPRINT_PUBLISHED_AND_VERIFIED",
+      "title_ku": "Kurdistan: Fîtret, Ziman û Yekîtî",
+      "corpus_order": 77
     }
   ],
   "navigation_groups": {
@@ -3932,6 +3982,13 @@
         "first": 75,
         "last": 75,
         "topic": "uygarlik-tarihi"
+      },
+      {
+        "key": "kurdistan",
+        "label": "Kürdistan",
+        "first": 77,
+        "last": 77,
+        "topic": "toplum"
       }
     ]
   }

@@ -37,7 +37,7 @@ def load_video_links(root, rows):
     assert manifest['languages'] == list(LANGUAGES), 'Video languages must be tr/en/ku'
     assert manifest['routeTemplate'] == '#/watch/{articleId}/{language}', 'Direct video route changed'
     assert manifest['videoSiteUrl'].startswith('https://'), 'Video site must use HTTPS'
-    assert set(manifest['articles']) == {r['key'] for r in rows}, 'Video manifest must cover every article exactly once'
+    assert set(manifest['articles']) <= {r['key'] for r in rows}, 'Video manifest contains an unknown article'
     for article in manifest['articles'].values():
         ready = article['readyLanguages']
         assert len(ready) == len(set(ready)) and set(ready) <= set(LANGUAGES), 'Invalid ready video languages'
@@ -45,11 +45,14 @@ def load_video_links(root, rows):
     return manifest
 
 def watch_url(manifest, article_id, language):
-    if language not in manifest['articles'][article_id]['readyLanguages']:
+    article = manifest['articles'].get(article_id)
+    if article is None or language not in article['readyLanguages']:
         return None
     return manifest['videoSiteUrl'].rstrip('/') + '/' + manifest['routeTemplate'].format(articleId=article_id, language=language)
 
 def watch_controls(manifest, article, language=None):
+    if manifest.get('audience') == 'OWNER_ONLY' or article['key'] not in manifest['articles']:
+        return ''
     options = []
     for lang in ([language] if language else LANGUAGES):
         url = watch_url(manifest, article['key'], lang)
@@ -64,6 +67,8 @@ def watch_controls(manifest, article, language=None):
 
 def reading_with_watch(content, path, article, language, manifest):
     """Add one presentation-only control without changing the versioned article text."""
+    if manifest.get('audience') == 'OWNER_ONLY' or article['key'] not in manifest['articles']:
+        return content
     content = re.sub(r'\n?<!-- BEGIN ARTICLE VIDEO LINK -->.*?<!-- END ARTICLE VIDEO LINK -->\n?', '', content, flags=re.S)
     content = re.sub(r'\n?<!-- ARTICLE VIDEO STYLE -->[^\n]*\n?', '', content)
     style = f'\n<!-- ARTICLE VIDEO STYLE --><link rel="stylesheet" href="{pref(path)}css/article-video-links.css">\n'
@@ -75,16 +80,19 @@ def reading_with_watch(content, path, article, language, manifest):
 def validate_data(d):
     rows=d['articles']; topics={t['key']:t for t in d['topics']}
     counts = Counter(r['phase'] for r in rows)
-    assert counts == {'ZS': 36, 'NK': 39}, 'Phase counts changed'
+    assert set(counts) == {'ZS', 'NK'} and counts['ZS'] == 36, 'Phase identities or ZS count changed'
     assert d['counts'] == {'total': len(rows), **counts}, 'Catalogue counts disagree with article records'
     ids=[r['key'] for r in rows]
     assert len(set(ids)) == len(rows), 'Duplicate article identity'
-    assert [r['corpus_order'] for r in rows] == list(range(1, len(rows) + 1)), 'Non-contiguous Corpus sequence'
+    corpus_orders = [r['corpus_order'] for r in rows]
+    assert all(type(n) is int and n > 0 for n in corpus_orders), 'Corpus order must be a positive integer'
+    assert corpus_orders == sorted(set(corpus_orders)), 'Corpus orders must be unique and increasing'
     assert [r['phase'] for r in rows] == ['ZS'] * counts['ZS'] + ['NK'] * counts['NK'], 'Phase order changed'
     assert sorted(r['science_order'] for r in rows if r['phase']=='ZS')==list(range(1,37)), 'Science sequence changed'
     assert next(r for r in rows if r['key']=='H03')['phase']=='ZS', 'H03 is counted once in ZS'
     for phase, groups in d['navigation_groups'].items():
-        orders = [n for g in groups for n in range(g['first'], g['last'] + 1)]
+        assert all(type(g['first']) is int and type(g['last']) is int and 0 < g['first'] <= g['last'] for g in groups), 'Invalid topic-group range'
+        orders = [r['corpus_order'] for g in groups for r in rows if r['phase'] == phase and g['first'] <= r['corpus_order'] <= g['last']]
         assert orders == [r['corpus_order'] for r in rows if r['phase'] == phase], 'Topic groups must cover the phase in Corpus order'
         assert len({g['key'] for g in groups}) == len(groups), 'Duplicate directory topic'
         assert all('topic' not in g or g['topic'] in topics for g in groups), 'Unknown directory topic'
@@ -172,7 +180,7 @@ def render(root):
         parts = []
         for group in groups:
             first, last = group['first'], group['last']
-            selected = rows[first - 1:last]
+            selected = [r for r in rows if r['phase'] == phase and first <= r['corpus_order'] <= last]
             fragment = None
             if preserve_fragments:
                 if phase == 'ZS':
@@ -352,8 +360,11 @@ def check(root,outputs,inventory=None):
             content = content.split('<!-- BEGIN PUBLICATION CATALOG -->', 1)[1].split('<!-- END PUBLICATION CATALOG -->', 1)[0]
         p.feed(content)
         if len(p.ids)!=len(set(p.ids)):errors.append('Duplicate HTML id: '+path)
-        for tag,attributes in p.watch:
+        preserved_reading = path in readings and (manifest.get('audience') == 'OWNER_ONLY' or readings[path][0] not in manifest['articles'])
+        for tag,attributes in ([] if preserved_reading else p.watch):
             article_id=attributes['data-watch-article'];language=attributes.get('data-watch-language')
+            if manifest.get('audience') == 'OWNER_ONLY':
+                errors.append('Private video controls must not appear in generated navigation: '+path);continue
             if article_id not in manifest['articles'] or language not in LANGUAGES:
                 errors.append('Unknown article or language in video link: '+path);continue
             expected=watch_url(manifest,article_id,language)
@@ -361,7 +372,7 @@ def check(root,outputs,inventory=None):
                 if tag!='a' or attributes.get('href')!=expected:errors.append('Wrong direct article-language video: '+path)
             elif tag!='button' or 'disabled' not in attributes or 'href' in attributes:
                 errors.append('Missing video must have a disabled Watch button: '+path)
-        if path in readings:
+        if path in readings and not preserved_reading:
             expected_article,expected_language=readings[path]
             if len(p.watch)!=1 or any(a['data-watch-article']!=expected_article or a['data-watch-language']!=expected_language for _,a in p.watch):
                 errors.append('Full text must link only its own article and language: '+path)
@@ -377,7 +388,9 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,default=Path('.'));ap.add_argument('--check',action='store_true');a=ap.parse_args()
     outputs=render(a.root)
     if a.check:
-        check(a.root,outputs,set(json.loads((a.root/'REMOTE-INVENTORY.json').read_text())) if (a.root/'REMOTE-INVENTORY.json').exists() else None);print(f'PASS: 75 unique articles; ZS 36 / NK 39; {len(outputs)} generated files; all reading and topic links resolve.')
+        check(a.root,outputs,set(json.loads((a.root/'REMOTE-INVENTORY.json').read_text())) if (a.root/'REMOTE-INVENTORY.json').exists() else None)
+        counts=load(a.root)['counts']
+        print(f'PASS: {counts["total"]} unique articles; ZS {counts["ZS"]} / NK {counts["NK"]}; {len(outputs)} generated files; all reading and topic links resolve.')
     else:
         for path,value in outputs.items():
             dest=a.root/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(value)

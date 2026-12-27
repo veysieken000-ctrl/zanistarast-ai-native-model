@@ -1,11 +1,11 @@
 {
   "schema": "zanistarast.publication-navigation-lock.v1",
-  "version": "publication-navigation-2026-12-20-v3",
-  "founder_instruction_date": "2026-12-20",
+  "version": "publication-navigation-2026-12-27-kurdistan-v01-r02",
+  "founder_instruction_date": "2026-12-27",
   "counts": {
-    "total": 75,
+    "total": 76,
     "ZS": 36,
-    "NK": 39
+    "NK": 40
   },
   "catalog": "publication-catalog.json",
   "rule": "docs/YAYIN-YERLESIM-KURALI.md",
@@ -28,7 +28,18 @@
   "unpublished_full_text_implied": false,
   "build_command": "python3 scripts/build-publication-navigation.py",
   "check_command": "python3 scripts/build-publication-navigation.py --check",
-  "order_note": "Zanistarast 1–36 and Newroza Kawa Uygarlığı 37–75 follow the Corpus directory order. Stable article codes, legacy numbers and historical releases are preserved.",
-  "order_change_scope": "Public HTML catalogue and topic navigation.",
-  "research_resource_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json"
+  "order_note": "The existing 1–75 source order identities are preserved. KURDISTAN-01 retains source order 77; the public catalogue contains 76 entries. Source order is not catalogue cardinality.",
+  "order_change_scope": "Add KURDISTAN-01 and public article navigation; preserve earlier identifiers, scientific versions and journal records.",
+  "research_resource_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
+  "catalogue_extension": {
+    "article_id": "KURDISTAN-01",
+    "version": "v01-r02",
+    "corpus_order": 77,
+    "existing_1_to_75_preserved": true,
+    "public_catalogue_cardinality": 76,
+    "doi": "10.5281/zenodo.25690580",
+    "zenodo_state": "PUBLISHED_AND_VERIFIED",
+    "role_state": "LIVE_PUBLICATION_VERIFIED",
+    "catalogue_state": "RELEASE_PREPARED"
+  }
 }
