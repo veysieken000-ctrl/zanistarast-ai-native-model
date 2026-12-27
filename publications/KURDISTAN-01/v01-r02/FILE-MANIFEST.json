@@ -27,17 +27,24 @@
     },
     {
       "path": "MACHINE-READABLE.json",
-      "bytes": 178796,
-      "sha256": "ec714c2bf83175f2351df312a4dbda012cce35532cc54af0e23c3588fd834e81",
-      "md5": "05b6347eca2177dc175f8be401c7332a",
-      "git_blob": "50bea95f1a8e5a617318116b442be3cbdccfc6f7"
+      "bytes": 178985,
+      "sha256": "7b5d03e50e512d2537a2429d7531485dcc52dc7d72ef348b3a6a10e9c52fb3eb",
+      "md5": "261523ad3e67591dff9ea86c31336b1f",
+      "git_blob": "0169046780877171777b60cea83f77f168adfcff"
+    },
+    {
+      "path": "PUBLICATION-RECEIPT.json",
+      "bytes": 1243,
+      "sha256": "99180db3563ca56416b216b59b798211ddd859c04f1dc383fa9b6bf169c50b73",
+      "md5": "4574b1c96b120d167771de873fab97d7",
+      "git_blob": "e262a3a4cd3c86eee690ca32670e9843fe915624"
     },
     {
       "path": "PUBLICATION.json",
-      "bytes": 7417,
-      "sha256": "5f5c1165b5d7e9c8f1963ad28a6e459e06d20760733c646e3ca2f52fc72b67f0",
-      "md5": "f5839cccd35287f36646cf8dc96892aa",
-      "git_blob": "714265c26fba511c61b8e77862c458e6941b3a16"
+      "bytes": 7606,
+      "sha256": "32faccd70fe9ccb74c6340348bd9e712419289d19086ef3d1e6948183010f990",
+      "md5": "aa29d1a94cb27341aaa518530f40bb21",
+      "git_blob": "639a7900ee3c82e1b7c0c0415b721c91e27c1e55"
     },
     {
       "path": "article/KURDISTAN-01-EN-v01-r02.docx",
@@ -181,10 +188,10 @@
     },
     {
       "path": "index.html",
-      "bytes": 3814,
-      "sha256": "3bb690a94419d52b2e2809491b066f1782f599c929378c47a673b4608887c098",
-      "md5": "adc691c870d9c2644252dcbb5131e9c1",
-      "git_blob": "f3d07c67843becef5acdc670aefae5eed33ed538"
+      "bytes": 3876,
+      "sha256": "334d9d32191e0480a9387f350c9cfb26ae67218000330b0299ddc29eb1475bbc",
+      "md5": "c7a1381881e7f70b6ee21ba6606f0dee",
+      "git_blob": "ee3b9f5e762a23f02c91cbf3b70b2108fba136e8"
     },
     {
       "path": "ku.html",

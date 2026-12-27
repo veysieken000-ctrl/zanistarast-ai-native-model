@@ -1,0 +1,40 @@
+{
+  "schema": "zanistarast.publication-receipt.v1",
+  "article_id": "KURDISTAN-01",
+  "version": "v01-r02",
+  "publication_commit": "12835ba16eb4ea35e7ec6f04cc34ba8b6276c32b",
+  "pages_workflow_run": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/52154322567",
+  "workflow_conclusion": "success",
+  "verified_date": "2026-12-27",
+  "timezone": "Europe/Istanbul",
+  "doi": "10.5281/zenodo.25690580",
+  "zenodo_record_url": "https://zenodo.org/records/25690580",
+  "live_reading_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/KURDISTAN-01/v01-r02/index.html",
+  "verified_languages": [
+    "tr",
+    "en",
+    "kmr"
+  ],
+  "live_checks": {
+    "tr": {
+      "numbered_sections": 16,
+      "footnotes": 32,
+      "characters": 48229
+    },
+    "en": {
+      "numbered_sections": 16,
+      "footnotes": 32,
+      "characters": 58808
+    },
+    "kmr": {
+      "numbered_sections": 16,
+      "footnotes": 32,
+      "characters": 53344
+    }
+  },
+  "approved_article_package_files": 31,
+  "previous_repository_files_preserved": 5161,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "scientific_final_author_review_complete": false
+}
