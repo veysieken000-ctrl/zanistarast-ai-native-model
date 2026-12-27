@@ -117,8 +117,8 @@
     "reuseCompletedOutputs": true,
     "silentSeriesSkipping": false,
     "sourceAndMediaVersionsSeparate": true,
-    "nextProductionPrerequisite": "Tanıtım senaryosunu üç dilde Rasterast ile incele. Hebûn açık denetimlerini koru.",
-    "activeStage": "INTRO_SCRIPT_DRAFT_TR_EN_KU",
+    "nextProductionPrerequisite": "ANA-SENTEZ-01 ana bölüm senaryosunu hazırla. Tanıtımın açık Rasterast incelemelerini koru.",
+    "activeStage": "INTRO_OWNER_REVIEW_MAIN_SCRIPT_NEXT",
     "nextPlannedArticleId": "ANA-SENTEZ-01",
     "nextPlannedSeriesNumber": 1,
     "previousSeriesOpenReview": {
@@ -177,7 +177,12 @@
       "id": "zs-hebun",
       "accepted": false,
       "advanceByUserInstruction": true
-    }
+    },
+    "introLanguages": [
+      "tr",
+      "en",
+      "ku"
+    ]
   },
   "site": {
     "navigation": [
