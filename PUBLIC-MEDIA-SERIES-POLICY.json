@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "public-media-series-policy",
-  "version": "2026-12-26-v4-hebun3-private-preview",
+  "version": "2026-12-27-v5-series-structure",
   "status": "ACTIVE_FOUNDER_RULE",
-  "decisionDate": "2026-12-26",
+  "decisionDate": "2026-12-27",
   "canonicalBranch": "main",
   "canonicalPolicyUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json",
   "canonicalPlanUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md",
@@ -86,7 +86,7 @@
   },
   "production": {
     "activeSeriesId": "zs-hebun",
-    "activeArticleId": "H04",
+    "activeArticleId": null,
     "firstRequiredCompletion": "zs-hebun",
     "remainingGroupOrder": [
       "ZS",
@@ -139,10 +139,10 @@
       "independentHumanListening": "PENDING",
       "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
     },
-    "nextProductionPrerequisite": "Yeni üç dil medya paketinden önce ölçeklenebilir medya depolamasını kur; mevcut tamamlanan medya korunur.",
-    "activeStage": "REVIEW_PREVIEWS_AVAILABLE_OPEN_REVIEWS",
-    "nextPlannedArticleId": "A03",
-    "nextPlannedSeriesNumber": 4,
+    "nextProductionPrerequisite": "Hebûn sonuç filminin kaynaklarını ve üç dilde senaryosunu doğrula. Açık Rasterast incelemelerini tamamla.",
+    "activeStage": "CONCLUSION_OUTLINE_AND_OPEN_REVIEWS",
+    "nextPlannedArticleId": null,
+    "nextPlannedSeriesNumber": null,
     "privateReviewPreviewStatus": {
       "articleId": "H04",
       "sourceVersion": "v15-r01",
@@ -161,7 +161,13 @@
       "finalAcceptance": "PENDING_RASTERAST_REVIEWS",
       "publicWatchLinksAuthorized": false,
       "priorMediaRegenerated": false
-    }
+    },
+    "introLanguages": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "conclusionState": "OUTLINE_ONLY"
   },
   "site": {
     "navigation": [
@@ -231,7 +237,9 @@
       "technical_checks_recorded",
       "site_order_links_and_end_screen_verified",
       "applicable_required_reviews_accepted_or_reasoned_not_applicable",
-      "existing_final_authority_requirements_satisfied"
+      "existing_final_authority_requirements_satisfied",
+      "intro_numbered_episodes_conclusion_each_language",
+      "rasterast_each_language_each_stage_passed"
     ],
     "planIsCompletion": false,
     "privateSitePublishedEqualsPublicRelease": false,
@@ -306,7 +314,12 @@
         "VAROLMA-DUZEN-SISTEM-01"
       ],
       "privateReviewPreviewArticleIds": [
-        "H04"
+        "H04",
+        "A03",
+        "Y03-GECIS-01",
+        "A15",
+        "L2-VARLIK",
+        "ZS-HEB-C06"
       ]
     },
     {
@@ -593,5 +606,36 @@
     "relatedLinksDisplayPrimarySeriesNumber": true,
     "multipartTemplate": "Makale adı (Hebûn 2) · Bölüm 1/2",
     "topicRouting": "Kesin kaynak birincil konusu tek seriyle eşleşiyorsa doğrudan ekle; belirsizlikte yanlış seri seçme."
+  },
+  "seriesStructure": {
+    "order": [
+      "intro",
+      "numbered_episodes",
+      "conclusion"
+    ],
+    "languages": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "bookendsReceiveArticleNumbers": false,
+    "appliesToAllSeries": true,
+    "reviewStages": [
+      "script",
+      "finished_film"
+    ],
+    "criteriaPerStagePerLanguage": 30,
+    "maxPerCriterion": 5,
+    "minPercentUnrounded": 95,
+    "openCriteriaBlockTotal": true,
+    "blockingErrorOverridesScore": true,
+    "checks": [
+      "source_trace",
+      "native_listening",
+      "viewer_transfer",
+      "physical_phone_playback",
+      "same_language_navigation",
+      "release_receipt"
+    ]
   }
 }
