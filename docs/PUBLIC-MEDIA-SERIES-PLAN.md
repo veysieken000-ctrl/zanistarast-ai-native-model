@@ -43,7 +43,7 @@ Bilimsel makale, video bölümü ve dil sürümü ayrı sayılır. Hebûn, 36 Za
 
 ## Üretim ve yayın sırası
 
-1. Kurucu talimatıyla **Zanistarast Sentezi** aktif seridir. ANA-SENTEZ-01 v08-r01 için üç dilde tanıtım senaryosu taslağı hazır. Sırada senaryo denetimi var. Hebûn’un açık kontrolleri ayrı izlenir. Seri geçişi nihai kabul anlamına gelmez.
+1. Kurucu talimatıyla **Zanistarast Sentezi** aktif seridir. ANA-SENTEZ-01 v08-r01 için tanıtım filmi üç dilde yalnız site sahibinin incelemesine açıldı. Sırada ana bölüm senaryosu var. Tanıtımın Rasterast kabulü açık. Hebûn’un açık kontrolleri ayrı izlenir. Seri geçişi nihai kabul anlamına gelmez.
 2. **Zanistarast'ın kalan alt serilerini** sırayla tamamla. Ana sentez, Zanabûn, bilimsel Rasterast, doğanın işleyişi, zaman, insan ve bilgi, tarih, yöntem ve kabul başlıkları ortak yol haritasında izlenir. Hazır H02/H03 gibi yapımlar tekrar oluşturulmaz; yalnız açık aşamaları ele alınır.
 3. **Newroza Kawa** alt serilerine sırayla geç: uygarlığın temeli, Rabûn, Mabûn, ahlak, eğitim/sağlık/aile/toplum, sanat, ekoloji/altyapı, toplumsal Rasterast ve tarih bağlantıları.
 4. İki genel çerçeve kaynağını kimlikleriyle doğrula ve site girişinde sun. Bu eşleme, sürmekte olan Hebûn işinin yeniden başlatılma koşulu değildir. Site programının tamamlanması bu iki kaynağın kapsamını da içerir.
