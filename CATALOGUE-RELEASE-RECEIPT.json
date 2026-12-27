@@ -1,0 +1,34 @@
+{
+  "schema": "zanistarast.catalogue-navigation-release.v1",
+  "article_id": "KURDISTAN-01",
+  "version": "v01-r02",
+  "doi": "10.5281/zenodo.25690580",
+  "catalogue_counts": {
+    "total": 76,
+    "ZS": 36,
+    "NK": 40
+  },
+  "source_order": 77,
+  "existing_75_catalogue_objects_unchanged": true,
+  "all_32_article_package_files_unchanged": true,
+  "scientific_versions_unchanged": true,
+  "video_manifest_unchanged": true,
+  "publication_commit": "dee7a4584cf99f99f059963dd37331f761d0bbdc",
+  "pages_workflow_run": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/52163779136",
+  "workflow_conclusion": "success",
+  "live_verification_complete": true,
+  "live_catalogue": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+  "live_article": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/KURDISTAN-01.html",
+  "live_catalogue_unique_article_links": 76,
+  "navigation_path": [
+    "Makale dizini",
+    "Newroza Kawa Uygarlığı",
+    "Kürdistan",
+    "KURDISTAN-01"
+  ],
+  "full_text_languages": [
+    "tr",
+    "en",
+    "kmr"
+  ]
+}

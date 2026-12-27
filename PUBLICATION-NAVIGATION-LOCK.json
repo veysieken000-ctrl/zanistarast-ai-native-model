@@ -40,6 +40,7 @@
     "doi": "10.5281/zenodo.25690580",
     "zenodo_state": "PUBLISHED_AND_VERIFIED",
     "role_state": "LIVE_PUBLICATION_VERIFIED",
-    "catalogue_state": "RELEASE_PREPARED"
+    "catalogue_state": "LIVE_NAVIGATION_VERIFIED",
+    "catalogue_receipt": "CATALOGUE-RELEASE-RECEIPT.json"
   }
 }
