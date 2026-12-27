@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "public-media-series-policy",
-  "version": "2026-12-27-v5-series-structure",
+  "version": "2026-12-27-v6-sentez",
   "status": "ACTIVE_FOUNDER_RULE",
   "decisionDate": "2026-12-27",
   "canonicalBranch": "main",
@@ -85,8 +85,8 @@
     ]
   },
   "production": {
-    "activeSeriesId": "zs-hebun",
-    "activeArticleId": null,
+    "activeSeriesId": "zs-sentez",
+    "activeArticleId": "ANA-SENTEZ-01",
     "firstRequiredCompletion": "zs-hebun",
     "remainingGroupOrder": [
       "ZS",
@@ -117,62 +117,67 @@
     "reuseCompletedOutputs": true,
     "silentSeriesSkipping": false,
     "sourceAndMediaVersionsSeparate": true,
-    "lastCompletedArticle": {
-      "articleId": "VAROLMA-DUZEN-SISTEM-01",
-      "sourceVersion": "v02-r01",
-      "seriesNumber": 2,
-      "state": "PUBLISHED_OWNER_ONLY_TR_EN_KU",
-      "publishedDate": "2026-12-26",
-      "watchUrls": {
-        "tr": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/tr",
-        "en": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/en",
-        "ku": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/ku"
+    "nextProductionPrerequisite": "Tanıtım senaryosunu üç dilde Rasterast ile incele. Hebûn açık denetimlerini koru.",
+    "activeStage": "INTRO_SCRIPT_DRAFT_TR_EN_KU",
+    "nextPlannedArticleId": "ANA-SENTEZ-01",
+    "nextPlannedSeriesNumber": 1,
+    "previousSeriesOpenReview": {
+      "lastCompletedArticle": {
+        "articleId": "VAROLMA-DUZEN-SISTEM-01",
+        "sourceVersion": "v02-r01",
+        "seriesNumber": 2,
+        "state": "PUBLISHED_OWNER_ONLY_TR_EN_KU",
+        "publishedDate": "2026-12-26",
+        "watchUrls": {
+          "tr": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/tr",
+          "en": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/en",
+          "ku": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/ku"
+        },
+        "durationSeconds": {
+          "tr": 537.44,
+          "en": 587.12,
+          "ku": 659.16
+        },
+        "newAudioGenerations": 0,
+        "originalRecordingsPerLanguage": 15,
+        "scenes": 9,
+        "independentHumanListening": "PENDING",
+        "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
       },
-      "durationSeconds": {
-        "tr": 537.44,
-        "en": 587.12,
-        "ku": 659.16
+      "privateReviewPreviewStatus": {
+        "articleId": "H04",
+        "sourceVersion": "v15-r01",
+        "seriesNumber": 3,
+        "state": "OWNER_ONLY_REVIEW_PREVIEWS_AVAILABLE",
+        "languages": [
+          "tr",
+          "en",
+          "ku"
+        ],
+        "durationSeconds": {
+          "tr": 436.72,
+          "en": 508,
+          "ku": 570.72
+        },
+        "finalAcceptance": "PENDING_RASTERAST_REVIEWS",
+        "publicWatchLinksAuthorized": false,
+        "priorMediaRegenerated": false
       },
-      "newAudioGenerations": 0,
-      "originalRecordingsPerLanguage": 15,
-      "scenes": 9,
-      "independentHumanListening": "PENDING",
-      "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
-    },
-    "nextProductionPrerequisite": "Hebûn kaynak, dil, dinleme, erişilebilirlik, izleyici, cihaz ve Rasterast incelemelerini tamamla.",
-    "activeStage": "OPEN_RASTERAST_REVIEWS",
-    "nextPlannedArticleId": null,
-    "nextPlannedSeriesNumber": null,
-    "privateReviewPreviewStatus": {
-      "articleId": "H04",
-      "sourceVersion": "v15-r01",
-      "seriesNumber": 3,
-      "state": "OWNER_ONLY_REVIEW_PREVIEWS_AVAILABLE",
-      "languages": [
+      "introLanguages": [
         "tr",
         "en",
         "ku"
       ],
-      "durationSeconds": {
-        "tr": 436.72,
-        "en": 508,
-        "ku": 570.72
-      },
-      "finalAcceptance": "PENDING_RASTERAST_REVIEWS",
-      "publicWatchLinksAuthorized": false,
-      "priorMediaRegenerated": false
-    },
-    "introLanguages": [
-      "tr",
-      "en",
-      "ku"
-    ],
-    "conclusionState": "OWNER_ONLY_REVIEW_PREVIEWS",
-    "conclusionLanguages": [
-      "tr",
-      "en",
-      "ku"
-    ]
+      "conclusionState": "OWNER_ONLY_REVIEW_PREVIEWS",
+      "conclusionLanguages": [
+        "tr",
+        "en",
+        "ku"
+      ],
+      "id": "zs-hebun",
+      "accepted": false,
+      "advanceByUserInstruction": true
+    }
   },
   "site": {
     "navigation": [
@@ -305,7 +310,7 @@
         "ZS-HEB-C06"
       ],
       "verifiedMemberCount": 8,
-      "state": "ACTIVE_INCOMPLETE",
+      "state": "OPEN_RASTERAST_REVIEWS",
       "relatedArticleIds": [
         "ANA-SENTEZ-01",
         "ZS-PHY-C01",
@@ -337,7 +342,7 @@
         "ANA-SENTEZ-01"
       ],
       "verifiedMemberCount": 1,
-      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "state": "ACTIVE_INCOMPLETE",
       "relatedArticleIds": []
     },
     {
