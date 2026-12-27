@@ -22,7 +22,7 @@ Ana dilde tam dinleme, ses ve terim tutarlılığı, kaynak ve görsel hakları,
 
 Her dilde tanıtım → ana bölümler → sonuç sırası, bağlantılar ve son ekran doğrulanır. Eksik film, açık zorunlu kontrol veya eksik yayın alındısı varken seri kapanmaz. Özel inceleme, nihai kabul ve kamuya yayın ayrı kaydedilir. Onay ve erişim sınırları korunur.
 
-**Güncel durum · 27 Aralık 2026.** Hebûn tanıtımı ve sekiz ana bölüm üç dilde özel sitede izlenebilir. Sonuç filminin sahne taslağı hazır. Dil, izleyici, gerçek telefon ve nihai Rasterast incelemeleri açık. Önceki tarihli sıra bilgileri geçmişi gösterir.
+**Güncel durum · 27 Aralık 2026.** Hebûn tanıtımı ve sekiz ana bölüm üç dilde özel sitede izlenebilir. Sonuç filmi de üç dilde özel incelemeye açıldı. Dil, izleyici, gerçek telefon ve nihai Rasterast incelemeleri açık. Önceki tarihli sıra bilgileri geçmişi gösterir.
 
 ## Kapsam ve sayım
 
@@ -43,7 +43,7 @@ Bilimsel makale, video bölümü ve dil sürümü ayrı sayılır. Hebûn, 36 Za
 
 ## Üretim ve yayın sırası
 
-1. Aktif **Hebûn** serisini tamamla. Mevcut tanıtımı ve sekiz ana bölümü koru. Sonuç filmini ve açık incelemeleri tamamla.
+1. Aktif **Hebûn** serisini tamamla. Mevcut tanıtımı ve sekiz ana bölümü koru. Sonuç filmini koru ve açık incelemeleri tamamla.
 2. **Zanistarast'ın kalan alt serilerini** sırayla tamamla. Ana sentez, Zanabûn, bilimsel Rasterast, doğanın işleyişi, zaman, insan ve bilgi, tarih, yöntem ve kabul başlıkları ortak yol haritasında izlenir. Hazır H02/H03 gibi yapımlar tekrar oluşturulmaz; yalnız açık aşamaları ele alınır.
 3. **Newroza Kawa** alt serilerine sırayla geç: uygarlığın temeli, Rabûn, Mabûn, ahlak, eğitim/sağlık/aile/toplum, sanat, ekoloji/altyapı, toplumsal Rasterast ve tarih bağlantıları.
 4. İki genel çerçeve kaynağını kimlikleriyle doğrula ve site girişinde sun. Bu eşleme, sürmekte olan Hebûn işinin yeniden başlatılma koşulu değildir. Site programının tamamlanması bu iki kaynağın kapsamını da içerir.
