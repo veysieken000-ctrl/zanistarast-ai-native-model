@@ -117,10 +117,10 @@
     "reuseCompletedOutputs": true,
     "silentSeriesSkipping": false,
     "sourceAndMediaVersionsSeparate": true,
-    "nextProductionPrerequisite": "ANA-SENTEZ-01 ana bölüm senaryosunu hazırla. Tanıtımın açık Rasterast incelemelerini koru.",
-    "activeStage": "INTRO_OWNER_REVIEW_MAIN_SCRIPT_NEXT",
-    "nextPlannedArticleId": "ANA-SENTEZ-01",
-    "nextPlannedSeriesNumber": 1,
+    "nextProductionPrerequisite": "Zanistarast Sentezi sonuç filmi senaryosunu hazırla. Tanıtım ve ana belgeselin açık Rasterast incelemelerini koru.",
+    "activeStage": "MAIN_OWNER_REVIEW_CONCLUSION_NEXT",
+    "nextPlannedArticleId": null,
+    "nextPlannedSeriesNumber": null,
     "previousSeriesOpenReview": {
       "lastCompletedArticle": {
         "articleId": "VAROLMA-DUZEN-SISTEM-01",
@@ -179,6 +179,11 @@
       "advanceByUserInstruction": true
     },
     "introLanguages": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "mainLanguages": [
       "tr",
       "en",
       "ku"
