@@ -139,8 +139,8 @@
       "independentHumanListening": "PENDING",
       "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
     },
-    "nextProductionPrerequisite": "Hebûn sonuç filminin kaynaklarını ve üç dilde senaryosunu doğrula. Açık Rasterast incelemelerini tamamla.",
-    "activeStage": "CONCLUSION_OUTLINE_AND_OPEN_REVIEWS",
+    "nextProductionPrerequisite": "Hebûn kaynak, dil, dinleme, erişilebilirlik, izleyici, cihaz ve Rasterast incelemelerini tamamla.",
+    "activeStage": "OPEN_RASTERAST_REVIEWS",
     "nextPlannedArticleId": null,
     "nextPlannedSeriesNumber": null,
     "privateReviewPreviewStatus": {
@@ -167,7 +167,12 @@
       "en",
       "ku"
     ],
-    "conclusionState": "OUTLINE_ONLY"
+    "conclusionState": "OWNER_ONLY_REVIEW_PREVIEWS",
+    "conclusionLanguages": [
+      "tr",
+      "en",
+      "ku"
+    ]
   },
   "site": {
     "navigation": [
