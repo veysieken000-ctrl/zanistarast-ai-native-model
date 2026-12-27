@@ -1,0 +1,208 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "KURDISTAN-01",
+  "queue_position": null,
+  "corpus_order": 77,
+  "scientific_version": "v01-r02",
+  "version": "v01-r02",
+  "titles": {
+    "tr": "Kürdistan: Fıtrat, Dil ve Birlik",
+    "en": "Kurdistan: Fitrah, Language and Unity",
+    "kmr": "Kurdistan: Fîtret, Ziman û Yekîtî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "CC-BY-4.0",
+  "status": "AUTHOR_PREPRINT_PUBLISHED_AND_VERIFIED",
+  "doi": "10.5281/zenodo.25690580",
+  "reserved_doi": null,
+  "concept_doi": null,
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "zenodo_record_url": "https://zenodo.org/records/25690580",
+  "date_published": "2026-12-27",
+  "doi_bearing_publication_language": "en",
+  "drafting_source_language": "tr",
+  "languages": [
+    "tr",
+    "en",
+    "kmr"
+  ],
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "files": [
+    {
+      "path": "article/KURDISTAN-01-EN-v01-r02.docx",
+      "bytes": 62678,
+      "sha256": "8e6707c939385406d8d017d5a05410398ffea445c80763ca3b8265d9b8d02e8f",
+      "md5": "09f9826f6ff621a73e5cd3614b78500c",
+      "git_blob": "e4407e798d7702889f6f94bd93c8d760ae8ebf0a",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "path": "article/KURDISTAN-01-EN-v01-r02.fulltext.json",
+      "bytes": 60805,
+      "sha256": "f600953f25dd98da2cc0fdedba24d5f663309af7bad6e406817d8ea92a92aae1",
+      "md5": "d7189bd3df5bd8b0dafcd2e1f0962eef",
+      "git_blob": "8d11dcdf7c93c3d791faa89d93ddc7220c9c9ad1",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "path": "article/KURDISTAN-01-EN-v01-r02.html",
+      "bytes": 70327,
+      "sha256": "adac80d299db237e6b1d9db1c26b3e2c01036cc0e37e298920da816950eb9f9f",
+      "md5": "9fc51b66f00e7f7dcc638c25a5905d3d",
+      "git_blob": "5c70e095fff99458f278d31182e286861e77041c",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "path": "article/KURDISTAN-01-EN-v01-r02.jsonld",
+      "bytes": 60862,
+      "sha256": "9b07016477331d185ec0bd148d9f2bbfb5385028d270c93d97d291fdd87acbcd",
+      "md5": "fccc239311a82177294d56206c5efedc",
+      "git_blob": "12a9c12b1105dce81f3ed0b91c364efe378bb006",
+      "language": "en",
+      "format": "jsonld"
+    },
+    {
+      "path": "article/KURDISTAN-01-EN-v01-r02.md",
+      "bytes": 59965,
+      "sha256": "f1ecd4f036533014760377077edeafbfdb14bbecb3d92606ec29fddcc7c40e20",
+      "md5": "2b206913bb41056d2b0609f883dd1bc0",
+      "git_blob": "26fafedb73b23672f255ae5d49901c14632a6669",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "path": "article/KURDISTAN-01-EN-v01-r02.pdf",
+      "bytes": 254334,
+      "sha256": "ace0551160acf04e7cd3a2ef9d48d3acad2404a3b22d64f3d545218291910e62",
+      "md5": "4a823f4cd9d8dee63e4e55895e010290",
+      "git_blob": "b7adbfaec408f1c498f9db30baebf6c20ce7c155",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "path": "article/KURDISTAN-01-EN-v01-r02.sources.zip",
+      "bytes": 22934,
+      "sha256": "9596343ddc70abdca438ddf4a5b09b1fc3d8691fe828fb775e0a098d235ceb78",
+      "md5": "2513add66758014f16c3c6c4be655720",
+      "git_blob": "5e6516812fe756292ead1a2136ac0019330a9033",
+      "language": "en",
+      "format": "sources.zip"
+    },
+    {
+      "path": "article/KURDISTAN-01-KU-v01-r02.docx",
+      "bytes": 62350,
+      "sha256": "f0d3d820003e7e40dfb94db1aea200f1f40950cf698150c32134fd745ec7d64a",
+      "md5": "817102312c9dfac74bf4cc0df3a78994",
+      "git_blob": "bf4254888ae1c0f36d58678712f83711d8ae0f21",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "path": "article/KURDISTAN-01-KU-v01-r02.fulltext.json",
+      "bytes": 59500,
+      "sha256": "76a86c85168fdbf11c5a2fb7419db0b96d89f230358aa049bf7b4ab1cf43f5b8",
+      "md5": "3258ad4e18f607d2a90ca23708ce61a3",
+      "git_blob": "597caba00b32282bb9addd877c72b70a73f7ae9e",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "path": "article/KURDISTAN-01-KU-v01-r02.html",
+      "bytes": 69131,
+      "sha256": "d4b2881949c34a7db8f860428b91f39dd009fa49003d970ac3c301438bc1d7ca",
+      "md5": "31b640e2ed8fc53205bde94533cdc89f",
+      "git_blob": "eedee7d020f1cf4857a0d30202474a580820ebd5",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "path": "article/KURDISTAN-01-KU-v01-r02.jsonld",
+      "bytes": 59685,
+      "sha256": "7104b9bf42508eb6444212dfbf181a3178709703525c5d09fa15ddd851a67008",
+      "md5": "3fd260ec0f4555979fed864ae4097086",
+      "git_blob": "86c1451b68bbc0a5afa42ffd1baf827e1b58a189",
+      "language": "kmr",
+      "format": "jsonld"
+    },
+    {
+      "path": "article/KURDISTAN-01-KU-v01-r02.md",
+      "bytes": 58637,
+      "sha256": "4f7fa539c56be8440f7178255c466473d2270ede9c9ca9fa7a8993e6308be0a1",
+      "md5": "d242425e9b6008a01e5f90b5e912c473",
+      "git_blob": "1d411f95a3cb43111ad8ba0278a2e623305747b2",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "path": "article/KURDISTAN-01-KU-v01-r02.pdf",
+      "bytes": 275016,
+      "sha256": "28961567ad392b31a54e75984c70162542ddf1cb6a78cb4569e01c2e07f7d83e",
+      "md5": "8efde5abd507163bba57a0ab93ed09c3",
+      "git_blob": "274c184879047367d98274edbee8c5de2905b3d3",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "path": "article/KURDISTAN-01-TR-v01-r02.docx",
+      "bytes": 61748,
+      "sha256": "590d508fe04e0953fed0c1a40e673176e7ef3bb30f7d5ce3ea2175d4ae78c064",
+      "md5": "33dd94e56fb1fb33324ade8ae7e42184",
+      "git_blob": "31f6d353a839c8358d88d541f5bd5ba26d08e242",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "path": "article/KURDISTAN-01-TR-v01-r02.fulltext.json",
+      "bytes": 57993,
+      "sha256": "4ca96f809ee5e6c3eaa34f570b59d3661fd0b106712cd1ffb640a9f4e345cb70",
+      "md5": "671aaf36065c861ababe7dc598571024",
+      "git_blob": "1ae641e8c0ec52b9cfe49f7aa5e482b6050b2d21",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "path": "article/KURDISTAN-01-TR-v01-r02.html",
+      "bytes": 64709,
+      "sha256": "62b8860460388bb2960b698410e22b7f076da443bb92a49e1e71d54e7f771185",
+      "md5": "4079f93cd5c7114333aaebfa0bc68163",
+      "git_blob": "1e534286726ab957c59d533bc982a1b931797c5a",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "path": "article/KURDISTAN-01-TR-v01-r02.jsonld",
+      "bytes": 58178,
+      "sha256": "40224f1f577ec2b1227e5e40ff36b957a6ee0c8e9d3f093de029f0382dd78af2",
+      "md5": "016d33d58d3e227e2794b879f2d0f1d2",
+      "git_blob": "b0246caa9160e777cdd13bafcc796b234302399e",
+      "language": "tr",
+      "format": "jsonld"
+    },
+    {
+      "path": "article/KURDISTAN-01-TR-v01-r02.md",
+      "bytes": 57103,
+      "sha256": "c3f556a53d617c0b988c6d1213d02603f0d52333e8f3a4aba4a982352466caca",
+      "md5": "0db949f7bee0e4bcc316f96f0682c9b0",
+      "git_blob": "7e862967e20e63718d0c0a079e3a8a12ed758089",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "path": "article/KURDISTAN-01-TR-v01-r02.pdf",
+      "bytes": 269369,
+      "sha256": "bb2cb16462b26cc1f4d915961bc7630e34545d4e8df437d67be6a82d5337394c",
+      "md5": "6f255524791ff1b5cce8d9067a52b3ea",
+      "git_blob": "aee5916118ea8506eb39cf19da86b509254418a8",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ]
+}
