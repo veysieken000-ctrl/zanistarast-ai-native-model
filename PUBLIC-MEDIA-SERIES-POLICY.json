@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "public-media-series-policy",
-  "version": "2026-12-27-v6-sentez",
+  "version": "2026-12-27-v7-zanabun",
   "status": "ACTIVE_FOUNDER_RULE",
   "decisionDate": "2026-12-27",
   "canonicalBranch": "main",
@@ -85,8 +85,8 @@
     ]
   },
   "production": {
-    "activeSeriesId": "zs-sentez",
-    "activeArticleId": "ANA-SENTEZ-01",
+    "activeSeriesId": "zs-zanabun",
+    "activeArticleId": "H02",
     "firstRequiredCompletion": "zs-hebun",
     "remainingGroupOrder": [
       "ZS",
@@ -117,66 +117,76 @@
     "reuseCompletedOutputs": true,
     "silentSeriesSkipping": false,
     "sourceAndMediaVersionsSeparate": true,
-    "nextProductionPrerequisite": "Zanistarast Sentezi sonuç filmi senaryosunu hazırla. Tanıtım ve ana belgeselin açık Rasterast incelemelerini koru.",
-    "activeStage": "MAIN_OWNER_REVIEW_CONCLUSION_NEXT",
+    "nextProductionPrerequisite": "Zanabûn dinleme, izleyici, erişilebilirlik ve cihaz kontrollerini tamamla. Sentez ve Hebûn açık denetimlerini koru.",
+    "activeStage": "OPEN_RASTERAST_REVIEWS",
     "nextPlannedArticleId": null,
     "nextPlannedSeriesNumber": null,
     "previousSeriesOpenReview": {
-      "lastCompletedArticle": {
-        "articleId": "VAROLMA-DUZEN-SISTEM-01",
-        "sourceVersion": "v02-r01",
-        "seriesNumber": 2,
-        "state": "PUBLISHED_OWNER_ONLY_TR_EN_KU",
-        "publishedDate": "2026-12-26",
-        "watchUrls": {
-          "tr": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/tr",
-          "en": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/en",
-          "ku": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/ku"
+      "id": "zs-sentez",
+      "accepted": false,
+      "previous": {
+        "lastCompletedArticle": {
+          "articleId": "VAROLMA-DUZEN-SISTEM-01",
+          "sourceVersion": "v02-r01",
+          "seriesNumber": 2,
+          "state": "PUBLISHED_OWNER_ONLY_TR_EN_KU",
+          "publishedDate": "2026-12-26",
+          "watchUrls": {
+            "tr": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/tr",
+            "en": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/en",
+            "ku": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/ku"
+          },
+          "durationSeconds": {
+            "tr": 537.44,
+            "en": 587.12,
+            "ku": 659.16
+          },
+          "newAudioGenerations": 0,
+          "originalRecordingsPerLanguage": 15,
+          "scenes": 9,
+          "independentHumanListening": "PENDING",
+          "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
         },
-        "durationSeconds": {
-          "tr": 537.44,
-          "en": 587.12,
-          "ku": 659.16
+        "privateReviewPreviewStatus": {
+          "articleId": "H04",
+          "sourceVersion": "v15-r01",
+          "seriesNumber": 3,
+          "state": "OWNER_ONLY_REVIEW_PREVIEWS_AVAILABLE",
+          "languages": [
+            "tr",
+            "en",
+            "ku"
+          ],
+          "durationSeconds": {
+            "tr": 436.72,
+            "en": 508,
+            "ku": 570.72
+          },
+          "finalAcceptance": "PENDING_RASTERAST_REVIEWS",
+          "publicWatchLinksAuthorized": false,
+          "priorMediaRegenerated": false
         },
-        "newAudioGenerations": 0,
-        "originalRecordingsPerLanguage": 15,
-        "scenes": 9,
-        "independentHumanListening": "PENDING",
-        "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
-      },
-      "privateReviewPreviewStatus": {
-        "articleId": "H04",
-        "sourceVersion": "v15-r01",
-        "seriesNumber": 3,
-        "state": "OWNER_ONLY_REVIEW_PREVIEWS_AVAILABLE",
-        "languages": [
+        "introLanguages": [
           "tr",
           "en",
           "ku"
         ],
-        "durationSeconds": {
-          "tr": 436.72,
-          "en": 508,
-          "ku": 570.72
-        },
-        "finalAcceptance": "PENDING_RASTERAST_REVIEWS",
-        "publicWatchLinksAuthorized": false,
-        "priorMediaRegenerated": false
+        "conclusionState": "OWNER_ONLY_REVIEW_PREVIEWS",
+        "conclusionLanguages": [
+          "tr",
+          "en",
+          "ku"
+        ],
+        "id": "zs-hebun",
+        "accepted": false,
+        "advanceByUserInstruction": true
       },
-      "introLanguages": [
-        "tr",
-        "en",
-        "ku"
-      ],
       "conclusionState": "OWNER_ONLY_REVIEW_PREVIEWS",
-      "conclusionLanguages": [
+      "languages": [
         "tr",
         "en",
         "ku"
-      ],
-      "id": "zs-hebun",
-      "accepted": false,
-      "advanceByUserInstruction": true
+      ]
     },
     "introLanguages": [
       "tr",
@@ -187,7 +197,13 @@
       "tr",
       "en",
       "ku"
-    ]
+    ],
+    "conclusionLanguages": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "mainReused": true
   },
   "site": {
     "navigation": [
@@ -352,7 +368,7 @@
         "ANA-SENTEZ-01"
       ],
       "verifiedMemberCount": 1,
-      "state": "ACTIVE_INCOMPLETE",
+      "state": "OPEN_RASTERAST_REVIEWS",
       "relatedArticleIds": []
     },
     {
@@ -365,7 +381,7 @@
         "H02"
       ],
       "verifiedMemberCount": 1,
-      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "state": "ACTIVE_OPEN_RASTERAST_REVIEWS",
       "relatedArticleIds": []
     },
     {
