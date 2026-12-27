@@ -1105,49 +1105,71 @@
       ],
       "science_order": 17,
       "science_section": 4,
-      "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
-      "title_en": "Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment",
-      "question": "D4’teki kuruluş birliği, entropik çözülme, aynı ruhun devamı ve iki ahlak yakasının D6 hükme varışı nasıl birlikte modellenir?",
+      "title": "Zeman: Kozmos, Ahlak ve Hüküm Zamanı",
+      "title_en": "Zeman: Cosmic Time, Moral Time and Judgment Time",
+      "question": "Ontolojik kapsama, Yek’in bireysel zamanı ve aynı öznenin devamı üç evrensel zaman içinde nasıl birlikte açıklanır; saat kaydı bu açıklamanın neresinde yeterli veya yetersiz kalır?",
       "route": "makaleler/ZAMAN-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v18-r01",
+      "public_version": "v20-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZAMAN-01/v18-r01/en.html"
+          "path": "publications/ZAMAN-01/v20-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ZAMAN-01/v18-r01/tr.html"
+          "path": "publications/ZAMAN-01/v20-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZAMAN-01/v18-r01/ku.html"
+          "path": "publications/ZAMAN-01/v20-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZAMAN-01/v18-r01/index.html",
-      "machine_path": "publications/ZAMAN-01/v18-r01/MACHINE-READABLE.json",
+      "files_path": "publications/ZAMAN-01/v20-r01/index.html",
+      "machine_path": "publications/ZAMAN-01/v20-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
       ],
       "publication_language": "en",
       "presentation": "p01",
-      "scientific_status": "AUTHOR_PREPRINT_WITH_FOUR_CONDITIONAL_MATHEMATICAL_PROOFS",
+      "scientific_status": "AUTHOR_PREPRINT_WITH_FIVE_CONDITIONAL_FORMAL_PROPOSITIONS",
       "scientific_final_author_review_complete": false,
       "independent_language_review_complete": false,
       "independent_peer_review_complete": false,
-      "conditional_theorem_count": 4,
-      "doi": "10.5281/zenodo.25330035",
+      "doi": "10.5281/zenodo.25677163",
       "zenodo_state": "published",
-      "publication_date": "2026-12-14",
-      "zenodo_record_url": "https://zenodo.org/records/25176905",
-      "title_ku": "Zeman: Zemana Yekê, zemana aleman û zemana hukumê",
+      "publication_date": "2026-12-27",
+      "zenodo_record_url": "https://zenodo.org/records/25677163",
+      "title_ku": "Zeman: Zemana Kozmosê, Exlaqê û Hukumê",
       "doi_language": "en",
-      "zenodo_url": "https://zenodo.org/records/25330035",
+      "zenodo_url": "https://zenodo.org/records/25677163",
       "zenodo_status": "published",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v18-r01/index.html",
-      "corpus_order": 17
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v20-r01/index.html",
+      "corpus_order": 17,
+      "publication_history": [
+        {
+          "public_version": "v18-r01",
+          "doi": "10.5281/zenodo.25330035",
+          "full_text": [
+            {
+              "language": "en",
+              "path": "publications/ZAMAN-01/v18-r01/en.html"
+            },
+            {
+              "language": "tr",
+              "path": "publications/ZAMAN-01/v18-r01/tr.html"
+            },
+            {
+              "language": "ku",
+              "path": "publications/ZAMAN-01/v18-r01/ku.html"
+            }
+          ],
+          "files_path": "publications/ZAMAN-01/v18-r01/index.html"
+        }
+      ],
+      "doi_state": "REGISTERED",
+      "formal_proposition_count": 5
     },
     {
       "key": "L2-K04",
@@ -1159,49 +1181,71 @@
       "related_topics": [],
       "science_order": 18,
       "science_section": 4,
-      "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
-      "title_en": "Time, Entropy and Maturation: Sustaining Constitution with Finite Resources",
-      "question": "Kuruluşun sürmesi, hedefe varma ve kesintisiz hizmet için kaynak ile süre koşulları nasıl birlikte kurulur?",
+      "title": "Zaman, Entropi ve Olgunlaşma",
+      "title_en": "Time, Entropy and Maturation",
+      "question": "Bir Yek’in hazırlanması, kesintisiz işlevi ve ihtiyaç penceresi için kaynak miktarı, kaynağa erişim vakti ve destek süresi hangi ortak koşulları gerektirir?",
       "route": "makaleler/L2-K04.html",
       "reading_status": "public_full_text",
-      "public_version": "v16-r01",
+      "public_version": "v18-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/L2-K04/v16-r01/en.html"
+          "path": "publications/L2-K04/v18-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/L2-K04/v16-r01/tr.html"
+          "path": "publications/L2-K04/v18-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-K04/v16-r01/ku.html"
+          "path": "publications/L2-K04/v18-r01/ku.html"
         }
       ],
-      "files_path": "publications/L2-K04/v16-r01/index.html",
-      "machine_path": "publications/L2-K04/v16-r01/MACHINE-READABLE.json",
+      "files_path": "publications/L2-K04/v18-r01/index.html",
+      "machine_path": "publications/L2-K04/v18-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
       ],
       "publication_language": "en",
       "presentation": "p01",
-      "scientific_status": "AUTHOR_PREPRINT_WITH_CONDITIONAL_MATHEMATICAL_RESULTS",
+      "scientific_status": "AUTHOR_PREPRINT_WITH_ONE_CONDITIONAL_FEASIBILITY_THEOREM",
       "scientific_final_author_review_complete": false,
       "independent_language_review_complete": false,
       "independent_peer_review_complete": false,
       "conditional_theorem_count": 1,
-      "doi": "10.5281/zenodo.25336772",
+      "doi": "10.5281/zenodo.25677203",
       "zenodo_state": "published",
-      "publication_date": "2026-12-14",
-      "zenodo_record_url": "https://zenodo.org/records/25177269",
-      "title_ku": "Dem, Entropî û Pêgihîştin: Domandina Avabûnê bi Çavkaniyên Sînorkirî",
+      "publication_date": "2026-12-27",
+      "zenodo_record_url": "https://zenodo.org/records/25677203",
+      "title_ku": "Dem, Entropî û Pêgihîştin",
       "doi_language": "en",
-      "zenodo_url": "https://zenodo.org/records/25336772",
+      "zenodo_url": "https://zenodo.org/records/25677203",
       "zenodo_status": "published",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v16-r01/index.html",
-      "corpus_order": 18
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v18-r01/index.html",
+      "corpus_order": 18,
+      "publication_history": [
+        {
+          "public_version": "v16-r01",
+          "doi": "10.5281/zenodo.25336772",
+          "full_text": [
+            {
+              "language": "en",
+              "path": "publications/L2-K04/v16-r01/en.html"
+            },
+            {
+              "language": "tr",
+              "path": "publications/L2-K04/v16-r01/tr.html"
+            },
+            {
+              "language": "ku",
+              "path": "publications/L2-K04/v16-r01/ku.html"
+            }
+          ],
+          "files_path": "publications/L2-K04/v16-r01/index.html"
+        }
+      ],
+      "doi_state": "REGISTERED"
     },
     {
       "key": "L2-RUH-ZAMAN-01",
@@ -1213,39 +1257,68 @@
       "related_topics": [],
       "science_order": 19,
       "science_section": 4,
-      "title": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman",
-      "title_en": "Ruh, Dark Matter, Dark Energy, and Time in Quantum Physics",
-      "question": "Farklı zaman ve görünmezlik kavramları hangi çıkarımlara izin verir?",
+      "title": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman: Taşıyıcı, Saat ve Aynı Öznenin Devamı",
+      "title_en": "Soul, Dark Matter, Dark Energy and Time in Quantum Physics: Carrier, Clock and Continuity of the Same Subject",
+      "question": "Fiziksel saatler ve karanlık sektör hangi çıkarımlara izin verir; ölçülen etki, varsayılan taşıyıcı ve aynı öznenin devamı nasıl ayrılır?",
       "route": "makaleler/L2-RUH-ZAMAN-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v06-r02",
+      "public_version": "v08-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/L2-RUH-ZAMAN-01/v06-r02/en.html"
+          "path": "publications/L2-RUH-ZAMAN-01/v08-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/L2-RUH-ZAMAN-01/v06-r02/tr.html"
+          "path": "publications/L2-RUH-ZAMAN-01/v08-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-RUH-ZAMAN-01/v06-r02/ku.html"
+          "path": "publications/L2-RUH-ZAMAN-01/v08-r01/ku.html"
         }
       ],
-      "files_path": "publications/L2-RUH-ZAMAN-01/v06-r02/index.html",
-      "machine_path": "publications/L2-RUH-ZAMAN-01/v06-r02/MACHINE-READABLE.json",
+      "files_path": "publications/L2-RUH-ZAMAN-01/v08-r01/index.html",
+      "machine_path": "publications/L2-RUH-ZAMAN-01/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
       ],
-      "doi": "10.5281/zenodo.25339788",
+      "doi": "10.5281/zenodo.25677231",
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
-      "title_ku": "Ruh, Madeya Tarî, Enerjiya Tarî û Zeman di Fîzîka Kuantumê de",
+      "title_ku": "Ruh, Madeya Tarî, Enerjiya Tarî û Dem di Fîzîka Kuantûmê de: Hilgir, Saet û Berdewamiya Heman Kirdeyê",
       "doi_language": "en",
-      "zenodo_url": "https://zenodo.org/records/25339788",
+      "zenodo_url": "https://zenodo.org/records/25677231",
       "publication_status": "AUTHOR_PREPRINT",
-      "corpus_order": 19
+      "corpus_order": 19,
+      "publication_history": [
+        {
+          "public_version": "v06-r02",
+          "doi": "10.5281/zenodo.25339788",
+          "full_text": [
+            {
+              "language": "en",
+              "path": "publications/L2-RUH-ZAMAN-01/v06-r02/en.html"
+            },
+            {
+              "language": "tr",
+              "path": "publications/L2-RUH-ZAMAN-01/v06-r02/tr.html"
+            },
+            {
+              "language": "ku",
+              "path": "publications/L2-RUH-ZAMAN-01/v06-r02/ku.html"
+            }
+          ],
+          "files_path": "publications/L2-RUH-ZAMAN-01/v06-r02/index.html"
+        }
+      ],
+      "zenodo_status": "published",
+      "publication_date": "2026-12-27",
+      "zenodo_record_url": "https://zenodo.org/records/25677231",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-RUH-ZAMAN-01/v08-r01/index.html",
+      "scientific_final_author_review_complete": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "scientific_status": "AUTHOR_PREPRINT_WITH_ANALYTICAL_COUNTERMODELS_AND_CONDITIONAL_CLOCK_HYPOTHESIS"
     },
     {
       "key": "EKOSISTEM-TOPARLANMA-01",

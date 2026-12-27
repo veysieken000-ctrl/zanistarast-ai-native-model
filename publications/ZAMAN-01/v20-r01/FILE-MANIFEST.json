@@ -1,0 +1,198 @@
+[
+  {
+    "path": "CITATION.bib",
+    "bytes": 382,
+    "sha256": "976bf7e5691605aa46a93646f8cb61a68c209372dacce37c218b8cea2b259b7f",
+    "md5": "be5df0351fb9449d2a7c02e00f200463",
+    "git_blob": "c28d08d367b31847dddd4c7fd5458897e06a0795"
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 468,
+    "sha256": "6b53282d4089e927a8c0c8f66aaebf46ae5771f46b10650d2bcf92e9889fc74d",
+    "md5": "a36b62d2f5dcdbe5b96fbbf626df740c",
+    "git_blob": "9bd4427a73cb565a81eeda1652cc31419157729c"
+  },
+  {
+    "path": "LICENSE-CC-BY-4.0.txt",
+    "bytes": 210,
+    "sha256": "fca2cfa66fef9ba1375a0f6ffd51a2b68a93e34477c07d8143e44cd72b8da0ae",
+    "md5": "cdafe0a5757542652e8affef3bcd78e6",
+    "git_blob": "763ca4e2598d067f3618f2e464bb3f895d32fb37"
+  },
+  {
+    "path": "MACHINE-READABLE.json",
+    "bytes": 129855,
+    "sha256": "8bfa8026f6727390c48c085219c2f207080d89d54aca901dcbd2b7e0b9252f71",
+    "md5": "01523e1afc0e0b4c0367b23e33ecb484",
+    "git_blob": "7895c2179e001f1656963e7a6938b7f169899b8c"
+  },
+  {
+    "path": "PUBLICATION.json",
+    "bytes": 7286,
+    "sha256": "e2bdfdd376ddf94697432b99bf5d4092922cdf75d478540ac01f6e87ab806556",
+    "md5": "695f4ef621a1f15404231cb7425e8296",
+    "git_blob": "56addd81dbc07c24271a3c8ba804ab26f69fedf5"
+  },
+  {
+    "path": "article/ZAMAN-01-EN-v20-r01.docx",
+    "bytes": 28511,
+    "sha256": "feb064e1b83fb4e1fdeb775aa425233ccbab40139a6b475bf95742cb09551a77",
+    "md5": "26751ec63bae713cc9c96a1145684d1a",
+    "git_blob": "f749a4fd4f58dba9eeed37599cd935af62c98cd5"
+  },
+  {
+    "path": "article/ZAMAN-01-EN-v20-r01.fulltext.json",
+    "bytes": 43182,
+    "sha256": "788df72e9396de3882ae2f4f5d0231d03a9e2edc835f226fd99bab7d5d72a80f",
+    "md5": "3fc5aaba6e8e781446a17c6d8f8fd3a8",
+    "git_blob": "870bff2e44741bdf4f55fc3fb7345b7ba1e16083"
+  },
+  {
+    "path": "article/ZAMAN-01-EN-v20-r01.html",
+    "bytes": 90942,
+    "sha256": "2c9620cb16d6f98540c4fbb2de05729a6fb806599b7340f57bd01a7bf5f11c71",
+    "md5": "90cd331eea326e155e483ad5c8944f66",
+    "git_blob": "e39b10c14607559875c0c912f1cfa3d09c517231"
+  },
+  {
+    "path": "article/ZAMAN-01-EN-v20-r01.jsonld",
+    "bytes": 40845,
+    "sha256": "d8b99c1ab85cf9d6c31a39836463ef11ad41844ed32766d85c6411a9033b3829",
+    "md5": "0d008b86a457dbfd45dea3a4da1f9de8",
+    "git_blob": "2bb9333eb0d5726862b2d5edaafe6323a33e9c79"
+  },
+  {
+    "path": "article/ZAMAN-01-EN-v20-r01.md",
+    "bytes": 40046,
+    "sha256": "21396577f19dccabb4f76321932bb2f7f2e7edbe3cc167848b7d44c31a6b2d67",
+    "md5": "8f524ba3a3f69c66f0213f228ccfb993",
+    "git_blob": "9d6cdad5bf34749f94a5a85f6e0e5ca525135437"
+  },
+  {
+    "path": "article/ZAMAN-01-EN-v20-r01.pdf",
+    "bytes": 262567,
+    "sha256": "5a8b190a0dd755e384e4f0bbaf6409778665e7ef91a40f47630144790bc2aa9c",
+    "md5": "ba0c145770c02de88ed6b855fd85fa01",
+    "git_blob": "24f83072427d5b5b1266fffe14f3b1506cb75e3f"
+  },
+  {
+    "path": "article/ZAMAN-01-KU-v20-r01.docx",
+    "bytes": 28249,
+    "sha256": "94156856092b94027bf5e6ab13ce83c92297137656e6d21470f3686b00c07efd",
+    "md5": "5a0bc45f2edbf4abd3d923685150a267",
+    "git_blob": "bbd2871d01e8e486b9ec3c56d6600cae715d53f1"
+  },
+  {
+    "path": "article/ZAMAN-01-KU-v20-r01.fulltext.json",
+    "bytes": 43344,
+    "sha256": "326ab8ab9bd26112d9412eab9c490301786a60e8e9e3420069d863169182086c",
+    "md5": "8ca46952c72c2305d7916e97762cd4f2",
+    "git_blob": "12abe965c71117d5b8158cb1e66f6990c124f726"
+  },
+  {
+    "path": "article/ZAMAN-01-KU-v20-r01.html",
+    "bytes": 91270,
+    "sha256": "d6aabfa7e73dec9ae17c48da897d3c863525781bd16f47ba5500fd492379c121",
+    "md5": "02068d2bfa00a0b97c1a2583e702caac",
+    "git_blob": "bd80e9b838bceb61662b04289133772e9da0a11c"
+  },
+  {
+    "path": "article/ZAMAN-01-KU-v20-r01.jsonld",
+    "bytes": 41131,
+    "sha256": "6141b3cf08c04dce106c7d648040f6fa491fc30d1d4524e9525d6f28dcf3a794",
+    "md5": "b3f3ce395a6f92b840fbfffa6e91c495",
+    "git_blob": "5b10d86dc977d40a38bd1eda631e1aa2152f7fb1"
+  },
+  {
+    "path": "article/ZAMAN-01-KU-v20-r01.md",
+    "bytes": 40337,
+    "sha256": "0440453bcc4cb2b999ec0c9de204103358c4e724ca37f4afec98f00b281bab74",
+    "md5": "bd4b7112be75dad2e6970ec4a17e744d",
+    "git_blob": "522a7328db3a8dd7e81575faa47292fdabf35f7a"
+  },
+  {
+    "path": "article/ZAMAN-01-KU-v20-r01.pdf",
+    "bytes": 259661,
+    "sha256": "a98c63d7f323b7a01ad2d418ef8919cb47027c815ed4f6ab01cb1091a31bbe7b",
+    "md5": "a3605d2b7e24a7c4594c4ec93ef2743a",
+    "git_blob": "8b86821c5fc70272eb9b6c50f35b68be32a3d48f"
+  },
+  {
+    "path": "article/ZAMAN-01-TR-v20-r01.docx",
+    "bytes": 28571,
+    "sha256": "70c30717fb23a7feacf05ab5268610e2f011b415f05df34fc974c9b0e53016bd",
+    "md5": "c8bf480f321ce238ac20283174939653",
+    "git_blob": "967f413037ff1126dd1026c0b2cf5217c54d99b3"
+  },
+  {
+    "path": "article/ZAMAN-01-TR-v20-r01.fulltext.json",
+    "bytes": 42961,
+    "sha256": "145f55fac59f6ea77ab62f7cf4b20b63952bf263db0754f25f9cc775953f7075",
+    "md5": "998e83a37f2641bc7c40646d71d3cbcb",
+    "git_blob": "478f656ed50747d84e7c0fe83dcdbf58a90abcf3"
+  },
+  {
+    "path": "article/ZAMAN-01-TR-v20-r01.html",
+    "bytes": 90579,
+    "sha256": "d098dad30097e7177e79f746ba341d660f735d537556e26c3e18d18c098353c1",
+    "md5": "b0c24f92ecf7b2354fc7ac2ab003d6c5",
+    "git_blob": "ac2136085d6cb8f6e65cb3f42622736bb7573da6"
+  },
+  {
+    "path": "article/ZAMAN-01-TR-v20-r01.jsonld",
+    "bytes": 40727,
+    "sha256": "a9e5d334f6d2e246ef16bbd6229230377ad0c19c3fa0c72decc9ef1dbef611b8",
+    "md5": "1f7cd9c1cc22baea8e343c1c2c2fc3b3",
+    "git_blob": "f47597cddba6aeac3087c16bb58b49996fde433f"
+  },
+  {
+    "path": "article/ZAMAN-01-TR-v20-r01.md",
+    "bytes": 39936,
+    "sha256": "ff57a89e4c4f02e32dc61adc5f9069fcb8d523a0cd6dc76cd2326df33a014a25",
+    "md5": "8f9bccf5e6b2399146ece833105e2fac",
+    "git_blob": "485a46368547a597306c6df7758c55a203321016"
+  },
+  {
+    "path": "article/ZAMAN-01-TR-v20-r01.pdf",
+    "bytes": 256438,
+    "sha256": "cf83b14a89b65c5f5f335bb06dc213e874514450380166033c138cf66f5deaa2",
+    "md5": "d9e1283443ba7f0dea410af01827a9d7",
+    "git_blob": "876c3bf493a4cbf1429f2cc513dcfd9cbaaf1f1a"
+  },
+  {
+    "path": "en.html",
+    "bytes": 94712,
+    "sha256": "8cdfcfbbfaab3c05bf3218014ff58bd78a3e7b4701b9d7bf2726f56a2dcab61f",
+    "md5": "053b831eba59e340b090bb6ed0ebb8eb",
+    "git_blob": "e4a4bcee2b676b67d57d95d2832e79f61c429806"
+  },
+  {
+    "path": "index.html",
+    "bytes": 5366,
+    "sha256": "d496de7b9d5822e3086f489d8dd99d6717dbbed1c70f5220fd62ce06366a4873",
+    "md5": "c1309a364cb4f88a2ac697d39e7e1ac3",
+    "git_blob": "a5fa1b70d59b12afafa888eb3d3a41a72f9d42f7"
+  },
+  {
+    "path": "ku.html",
+    "bytes": 94917,
+    "sha256": "572b1dce67e7cb64611238a83fb839e4e9af45b24ee84981dafabf300783b257",
+    "md5": "06644f02c88517fa67c589f8f9e3dff5",
+    "git_blob": "f90e5f90572042ff5055dd76cbbe9528ddf015af"
+  },
+  {
+    "path": "style.css",
+    "bytes": 1388,
+    "sha256": "d7390fdbb9ecd047aa2bc29ce22786209ce02cf286a4ad182b0c224d7f66cc74",
+    "md5": "35edd064f6e4e754f4c633b857831dbc",
+    "git_blob": "0dd4d0dbcb9900a88683a407bf96d423f178f43f"
+  },
+  {
+    "path": "tr.html",
+    "bytes": 94403,
+    "sha256": "75e5766c38d0a45fbe1926eb8b6f31deda4fdc520d35c0f1ea79b503ad39219d",
+    "md5": "583bb9208f8e67e4278975340dc7354a",
+    "git_blob": "6976abc5c5753764f990a6c3cab858f565dc7130"
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "L2-RUH-ZAMAN-01",
+  "queue_position": 19,
+  "scientific_version": "v08-r01",
+  "version": "v08-r01",
+  "titles": {
+    "tr": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman: Taşıyıcı, Saat ve Aynı Öznenin Devamı",
+    "en": "Soul, Dark Matter, Dark Energy and Time in Quantum Physics: Carrier, Clock and Continuity of the Same Subject",
+    "kmr": "Ruh, Madeya Tarî, Enerjiya Tarî û Dem di Fîzîka Kuantûmê de: Hilgir, Saet û Berdewamiya Heman Kirdeyê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "CC-BY-4.0",
+  "status": "AUTHOR_PREPRINT_PUBLISHED_AND_VERIFIED",
+  "doi": "10.5281/zenodo.25677231",
+  "reserved_doi": null,
+  "concept_doi": "10.5281/zenodo.25178828",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "zenodo_record_url": "https://zenodo.org/records/25677231",
+  "date_published": "2026-12-27",
+  "doi_bearing_publication_language": "en",
+  "drafting_source_language": "tr",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "previous_published_version": {
+    "version": "v06-r02",
+    "doi": "10.5281/zenodo.25339788",
+    "reading": "../v06-r02/index.html"
+  },
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-RUH-ZAMAN-01/v08-r01/index.html",
+  "files": [
+    {
+      "path": "article/L2-RUH-ZAMAN-01-EN-v08-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 37956,
+      "sha256": "95437e16c3ae91877824ce5f9b28d19dcc8b4e270e242dcdbda26b3e529589b6",
+      "md5": "985841db1532d3d603df3dec1c567226",
+      "git_blob": "7904a2d8ada9016b0850364e66fe18379f98ccf1"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-EN-v08-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 29095,
+      "sha256": "bf0c605a08b54620c758a35e32a72301f7706203a8a2f70f5a3a7d3f90754e8f",
+      "md5": "641fc0bdf6d9723935ddcbf8c2cfcdc7",
+      "git_blob": "05f61702f0b675c3f91221f6b0f8c8ff34248461"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-EN-v08-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 241956,
+      "sha256": "99c1cb8e506d65ba022cbe8dcae0204aff83ac249f4b337573eee7353f64e088",
+      "md5": "aaddce4b0672339d96c8af06ccf1b169",
+      "git_blob": "bdcff239d8b1263349bc432fe6b67ebb8c1f8dbb"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-EN-v08-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 93292,
+      "sha256": "5916cec6c6ab779a7933eaf9410a6d17cbe51d517338587d39013312f3c07b70",
+      "md5": "9ca34dabccb7b2062bfc0a12fc7cf3e0",
+      "git_blob": "2eebfcd39415a4da2ca3cf33cb2cd29451b61929"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-EN-v08-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 40641,
+      "sha256": "611a52a9cdd650b3ef691f4f08be5bd2cbefd4bfb2de8db3532a37b090cfeb48",
+      "md5": "dd4f8cc2b0eb0bb01bd33dcb8d15a964",
+      "git_blob": "ac8a58336fafa15c1e5668ff8e3a5d7da1189393"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-EN-v08-r01.jsonld",
+      "language": "en",
+      "format": "jsonld",
+      "bytes": 38895,
+      "sha256": "f8d8c0809cc153ad1851c2642163b8631da532e4098887e08c8cace1fbf51993",
+      "md5": "8be732f53322865ce68549bc69b8bcf2",
+      "git_blob": "36c8042d3b16f71dfa106e8e13b10b77b57baabb"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-TR-v08-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 39537,
+      "sha256": "52fade1ceaaacdfd4d3648435e4c20862f3972befe7a207800e80aa59e8f0f74",
+      "md5": "0781f4371fbdde9f90c021899eee9635",
+      "git_blob": "a5537a1e6a757d67ab10a6e86cbdcce718889502"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-TR-v08-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 29488,
+      "sha256": "7330c484b1552500068c1018c6111716caa20a39c7af4b5426ef16f968ef0559",
+      "md5": "81a7f1c2996200f55174180c814fdb69",
+      "git_blob": "265595fe160d2c4dbd5ab6294d49d9fb99e2ab7a"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-TR-v08-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 240415,
+      "sha256": "1eb73eeaa25925a86993db9b42b829618023b03b4d17a9001bd04164caa73134",
+      "md5": "a52835335628513c7f7d633328a8d542",
+      "git_blob": "0700606a8f46e5f46583c43443de5251314a2d00"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-TR-v08-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 96422,
+      "sha256": "5776e9d02ffd22860ba100a14bd0e0d26331a63a69455a47fd3425116c4399fb",
+      "md5": "c7baf4380619ee75d084cec284ae2576",
+      "git_blob": "141e3bed43646cc06883fa004d66454b0bfee78e"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-TR-v08-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 42268,
+      "sha256": "8d7c33181391d83df11d872ca90f0578f5f4df653e73841c12e38069c4427898",
+      "md5": "e9387a7902830c7974d1cc49d4c63c5e",
+      "git_blob": "8328c708aef8966e62541f52c8dc70792aa82300"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-TR-v08-r01.jsonld",
+      "language": "tr",
+      "format": "jsonld",
+      "bytes": 40479,
+      "sha256": "60c3c35966453cf2e5aa9b9c29412216ce960613e5ec17e64182419768d2141f",
+      "md5": "d8d973cb79bd8c40d2ced0768d09f3c5",
+      "git_blob": "a4bf1b7c2be55a0f73c8505cb22ace258561e130"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-KU-v08-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 38300,
+      "sha256": "55240ab07f9817ac5a201a8bc0f0a1492972871a6299d26f4a6e3ef4d423dedf",
+      "md5": "c1febef104f9cca0d6847caee63cab34",
+      "git_blob": "1bc36320f36f05dedf73cf680fafa76c9eeca9b9"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-KU-v08-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 28884,
+      "sha256": "8e5a5d1b9727b362ef0e5f6b53c4089b4f2c4f930a778f26a64c8082f7424266",
+      "md5": "eabb9a7f4562caa8bf218aa385d8ceeb",
+      "git_blob": "7a3aa1ddc7a36f5d56e2667e1bf03fc6e5937985"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-KU-v08-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 239598,
+      "sha256": "a773d1f72fa9a13b3ed7cf98ea667f6413a0d4a28fca12812568b316ae12578d",
+      "md5": "7eabafbfe689d1722f1b02d3e8b09ba1",
+      "git_blob": "47f01c6c0e42b2176825b988359421f08a311b6b"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-KU-v08-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 93845,
+      "sha256": "e6887dfc2b0eaaf4a99e9110154a59e9a31e685661ab501cdde262ecab0d49cc",
+      "md5": "15a06e8a5c5936a0dd870cf39cd8e833",
+      "git_blob": "81908260d13a9780ef2175adc24f1d1c3a531314"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-KU-v08-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 41018,
+      "sha256": "08a14e82a6b2c0649c64b09ef1d4cfe5d435c00a7a19e0d254033d886fac9b49",
+      "md5": "d9abbfa7271ff00141875d1a4dfd4b25",
+      "git_blob": "3783a44e38d4b4d1cff912b0735727db3f88bb46"
+    },
+    {
+      "path": "article/L2-RUH-ZAMAN-01-KU-v08-r01.jsonld",
+      "language": "kmr",
+      "format": "jsonld",
+      "bytes": 39241,
+      "sha256": "24f1fd6cd9b82da480fe0cc55dca90f156315d4af01a3f648b734c312ac52d0f",
+      "md5": "d5e01a5460250ff8ae28cb2f6b8af3e8",
+      "git_blob": "497696ed239a4587e2a4ca46dd4bbe0dff86581a"
+    }
+  ]
+}

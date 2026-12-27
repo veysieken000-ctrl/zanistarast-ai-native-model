@@ -1,0 +1,165 @@
+{
+  "article_id": "L2-RUH-ZAMAN-01",
+  "scientific_version": "v06-r02",
+  "scope": "Analytic examples and synthetic exercises. No new data fit, observation, or measurement.",
+  "display_equations_checked": 6,
+  "dust_flrw": {
+    "display_equation": 1,
+    "sections": [
+      "5.2",
+      "6.1"
+    ],
+    "normalized_times": [
+      0.25,
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "relative_derivative_residual_limit": 1e-08,
+    "friedmann_and_continuity_within_limit": true,
+    "deceleration_at_every_sample": true,
+    "comoving_proper_time_over_sample_span": 4.75
+  },
+  "dark_sector_background": {
+    "section": "5.2",
+    "matter_density_at_a_equal_one": 0.3,
+    "constant_density": 0.7,
+    "scale_factors": [
+      0.2,
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "alpha_values": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "decompositions_checked": 25,
+    "shared_density_pressure_and_hubble": true,
+    "varying_w_for_positive_alpha": true,
+    "tolerance": 1e-12
+  },
+  "relative_progression": {
+    "display_equation": 2,
+    "section": "6.2",
+    "synthetic_event_counts": [
+      20,
+      30
+    ],
+    "common_interval_seconds": 10,
+    "relative_rates_with_baselines_1_and_1": [
+      2.0,
+      3.0
+    ],
+    "relative_rates_with_baselines_0p5_and_3": [
+      4.0,
+      1.0
+    ],
+    "same_result_in_minutes": true,
+    "h4_measurement_or_rank_inferred": false
+  },
+  "quantum_clock": {
+    "display_equations": [
+      3,
+      4
+    ],
+    "section": "6.7",
+    "dimensionless_omega": 2,
+    "clock_projector_period": 3.14159265359,
+    "phase_samples_per_coherence": 33,
+    "coherence_samples": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "conditional_checks": 165,
+    "binary_selected_probability": 0.5,
+    "conditional_plus_x_at_quarter_cycles_for_bell_state": [
+      1.0,
+      0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "quarter_cycle_overlap_squared": 0.5,
+    "stationarity_marginal_period_and_conditioning_within_tolerance": true,
+    "coherence_interpolation_is_an_analytic_companion_example": true,
+    "tolerance": 1e-12
+  },
+  "joint_predictive_laws": {
+    "display_equation": 5,
+    "section": "7.2",
+    "binary_state_order": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "marginal_distribution_for_each_variable_and_model": [
+      0.5,
+      0.5
+    ],
+    "equal_outcome_probability_correlated_then_anticorrelated": [
+      1,
+      0
+    ],
+    "same_law_bayes_factors_null_denotes_zero_over_zero": [
+      1,
+      null,
+      null,
+      1
+    ],
+    "distinct_bernoulli_priors_same_joint_predictive_example": {
+      "point_mass_at_half": 0.5,
+      "equal_mass_at_zero_and_one": 0.5
+    }
+  },
+  "joint_parameter_constraints": {
+    "display_equation": 6,
+    "section": "7.3",
+    "inequalities_treated_as_closed": true,
+    "disjoint_case": {
+      "structure": [
+        0,
+        0.4
+      ],
+      "expansion": [
+        0.6,
+        1
+      ],
+      "early": [
+        0,
+        1
+      ],
+      "joint": null
+    },
+    "touching_case_joint": [
+      0.4,
+      0.4
+    ],
+    "comparison_note": "The third channel uses the whole reference interval in these constructed examples."
+  },
+  "archived_scalar_companion": {
+    "doi": "10.5281/zenodo.25178829",
+    "scope": "Previously published conditional scalar constraints and numerical checks, §5.3; not rerun here."
+  }
+}

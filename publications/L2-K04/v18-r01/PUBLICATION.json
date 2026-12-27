@@ -1,0 +1,204 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "L2-K04",
+  "queue_position": 18,
+  "scientific_version": "v18-r01",
+  "version": "v18-r01",
+  "titles": {
+    "tr": "Zaman, Entropi ve Olgunlaşma",
+    "en": "Time, Entropy and Maturation",
+    "kmr": "Dem, Entropî û Pêgihîştin"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "CC-BY-4.0",
+  "status": "AUTHOR_PREPRINT_PUBLISHED_AND_VERIFIED",
+  "doi": "10.5281/zenodo.25677203",
+  "reserved_doi": null,
+  "concept_doi": "10.5281/zenodo.25177268",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "zenodo_record_url": "https://zenodo.org/records/25677203",
+  "date_published": "2026-12-27",
+  "doi_bearing_publication_language": "en",
+  "drafting_source_language": "tr",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "previous_published_version": {
+    "version": "v16-r01",
+    "doi": "10.5281/zenodo.25336772",
+    "reading": "../v16-r01/index.html"
+  },
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v18-r01/index.html",
+  "files": [
+    {
+      "path": "article/L2-K04-EN-v18-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 37469,
+      "sha256": "06ccc65c175d09dc7856a35664b63006c063a6dca6cec402ca7ff980dff1d82d",
+      "md5": "7acdecdd2f199280aade734cac83c64e",
+      "git_blob": "3acdf0e45b34e32963bfbf267e85edd0093cc6ed"
+    },
+    {
+      "path": "article/L2-K04-EN-v18-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 35888,
+      "sha256": "f4a193dea34cc1c46965c285faae13c3b21938f1c04321bcc2bea438b1a80839",
+      "md5": "2c98b7a220613afc36ba4866446bd08a",
+      "git_blob": "71e0bad71c3cf1b0f1219e5cd56275c907cc6b01"
+    },
+    {
+      "path": "article/L2-K04-EN-v18-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 279849,
+      "sha256": "92abdb33ea7ba905c83b0af31a80cdff8c35f3174773adbccd2a4e7ba3f3da42",
+      "md5": "a7af00d98c4a2d8eadcb2d17952a1441",
+      "git_blob": "0ac3c436fa7dd3b2893452ad033a93f5eb28d700"
+    },
+    {
+      "path": "article/L2-K04-EN-v18-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 157080,
+      "sha256": "fb436e2e05005de17a624b339e0f1a7cb8d482bc90c5b92741718df312ce0c86",
+      "md5": "60ce3730cf20be1df9c0a3c81e29678f",
+      "git_blob": "2028b8eb039e65593743ad8b45cded68ddd2b2c6"
+    },
+    {
+      "path": "article/L2-K04-EN-v18-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 40407,
+      "sha256": "113ec366ab51c12121acdc736cf5862cd8547a6ddf83a65961b796d4166266e4",
+      "md5": "dc3d9d33caaf3793a60543d4ede33471",
+      "git_blob": "2d63c5abe7c5798ea4683d32351ed226d2ca25be"
+    },
+    {
+      "path": "article/L2-K04-EN-v18-r01.jsonld",
+      "language": "en",
+      "format": "jsonld",
+      "bytes": 38428,
+      "sha256": "6ab31e54d2b3944a64bd72554988f6435cda01e74a2efe5ecc44169b8fe08b7f",
+      "md5": "bec2dea9a46768a34518cb0eb6d8f61d",
+      "git_blob": "c7ad1e47d0b4a7875f4e16f906c33e8f99b62b9b"
+    },
+    {
+      "path": "article/L2-K04-TR-v18-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 37898,
+      "sha256": "22f4fb8cf8741b1fa97a1f53f041ae94422693d4f146fb018317224adab99e74",
+      "md5": "6dbcc26fe077ef2ddde9205bed188634",
+      "git_blob": "39d0f670a7645dbeb8f26bdb40ebced5b5bd705b"
+    },
+    {
+      "path": "article/L2-K04-TR-v18-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 36372,
+      "sha256": "0fed8cb851f552d923ae2f9d8c70bdb06ae99899f329a22aefa921dd843dd7ec",
+      "md5": "c4fa2be4d31a6a6ab7bdfe5c91e4e335",
+      "git_blob": "4f0d78f31a9a3ba1e8e3b67c8d79e06819a5691f"
+    },
+    {
+      "path": "article/L2-K04-TR-v18-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 280039,
+      "sha256": "0e0013244f4e91fc703ab0d9a49219476fca2e4c073dc0d46fa9a44dfa6c7f3a",
+      "md5": "0ba3c494e1cc963039c3ac1c5984e8bd",
+      "git_blob": "4e904d7021514692679d1457698e5606365db59e"
+    },
+    {
+      "path": "article/L2-K04-TR-v18-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 157971,
+      "sha256": "5ec4e9296b2faecf03b81be3eac7756dcdd44cb3b211b95c1c3290dcb0e98ec3",
+      "md5": "e5b2a4f88a112d54cc0a9a6ec4b9e999",
+      "git_blob": "30f3fd750132e1ae61527c69cdaceca00195ff5b"
+    },
+    {
+      "path": "article/L2-K04-TR-v18-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 40930,
+      "sha256": "385f9f8a964cc03f355b7b1950d60cfc3ec670a5039cdd33aa48497d32aed93a",
+      "md5": "49e22822ae7434d9be3020ec139762f3",
+      "git_blob": "d71284b6acb58be3e8e4e2b2ec38d064557b0358"
+    },
+    {
+      "path": "article/L2-K04-TR-v18-r01.jsonld",
+      "language": "tr",
+      "format": "jsonld",
+      "bytes": 38857,
+      "sha256": "2750de276bd83c2ec1778f71191fecd77bb70dd42062c74b7b06485e3e455993",
+      "md5": "9707f4e289f09cb1b80d7477e76edf59",
+      "git_blob": "a44e44b027790aad690ad9e81132dbc9c222fca8"
+    },
+    {
+      "path": "article/L2-K04-KU-v18-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 38562,
+      "sha256": "435f29786a2d49b0f44b49f6c7cc2afbb0157c60657e230a72ddb252170dd500",
+      "md5": "f5547de4b7f9d8c9df2bca43336a0f94",
+      "git_blob": "030b45481eade3d86df9f823e4d311e48db08169"
+    },
+    {
+      "path": "article/L2-K04-KU-v18-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 36140,
+      "sha256": "a74b417c5c2ed66bdf5dc4bc5e678f1f68272410b980937e325c1c3b136bb287",
+      "md5": "1d68056fbab8f034c81c5625a7009aa4",
+      "git_blob": "bdbe1a2f6a23beb575835abc7ee468cfc1c025ff"
+    },
+    {
+      "path": "article/L2-K04-KU-v18-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 283065,
+      "sha256": "69709905299c6e804f3e3e102b45dd36d7d500c041b08e16b45135bfaababa71",
+      "md5": "20e10a059ea61a409206b9d00e43b224",
+      "git_blob": "75a9b15e8eb9e14a7773f202c9e5ae108a716eff"
+    },
+    {
+      "path": "article/L2-K04-KU-v18-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 159337,
+      "sha256": "1c747fc848891175a3a8dc5b39e61070d697ce7dc04345a8e560d0e4211748b3",
+      "md5": "8695db9057cac59496ed34640a0626c1",
+      "git_blob": "7c7c71aa3f57d5fd87eee974696b965e881bd980"
+    },
+    {
+      "path": "article/L2-K04-KU-v18-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 41635,
+      "sha256": "5cd93bd375d040c66c96ee33abe6dd27a98814e5c277c18c6e5d6dbe2d5b0aa5",
+      "md5": "456faabea56aabe17afd45ee3b2e2822",
+      "git_blob": "e44387050ec1ccbc45b7e7b0e6b6b0d23128178e"
+    },
+    {
+      "path": "article/L2-K04-KU-v18-r01.jsonld",
+      "language": "kmr",
+      "format": "jsonld",
+      "bytes": 39524,
+      "sha256": "f08346f6d5d929cca73bdfa94741ed89a8ad542a25e2cdc15fbda4bc2edd5534",
+      "md5": "163da0291146cf70ab9d10c0034ed635",
+      "git_blob": "3265d9ed2a597154ff46bb7210edfb1c9e16719e"
+    }
+  ]
+}

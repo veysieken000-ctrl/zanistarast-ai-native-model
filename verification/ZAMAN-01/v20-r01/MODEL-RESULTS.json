@@ -1,0 +1,137 @@
+{
+  "schema": "zanistarast.zaman01.finite-model-checks.v1",
+  "article": "ZAMAN-01",
+  "version": "v20-r01",
+  "status": "PASS",
+  "inputs": "Declared finite mathematical objects; no empirical data",
+  "randomness": false,
+  "hierarchy": {
+    "ontological_scopes": 6,
+    "transitive_pairs": 15,
+    "universal_times": 3,
+    "individual_time": "Yek, not a fourth universal"
+  },
+  "clock_countermodel": {
+    "base": [
+      0,
+      1,
+      2
+    ],
+    "other": [
+      0,
+      2,
+      4
+    ],
+    "same_order": true,
+    "different_span": true
+  },
+  "pullback": {
+    "base_map_pairs": 16,
+    "tested_a_b_map_combinations": 256,
+    "compatible_pairs_with_unique_factorization": 80,
+    "empty_pullbacks": 2
+  },
+  "constructed_repair_histories": {
+    "A": {
+      "diagnosis_days": 1,
+      "repair_days": 1,
+      "target_days": 2
+    },
+    "B": {
+      "avoidable_detour_days": 3,
+      "work_days": 2,
+      "target_days": 5
+    },
+    "C": {
+      "external_delay_days": 3,
+      "work_days": 2,
+      "target_days": 5
+    },
+    "D": {
+      "record_closed_days": 1,
+      "target_days": null
+    }
+  },
+  "margin_examples": {
+    "constant_loss_bound": "6",
+    "asymptotic_exact_rational_samples": [
+      {
+        "t": 0,
+        "R": "1",
+        "N": "0"
+      },
+      {
+        "t": 1,
+        "R": "1/2",
+        "N": "1/2"
+      },
+      {
+        "t": 2,
+        "R": "1/3",
+        "N": "2/3"
+      },
+      {
+        "t": 10,
+        "R": "1/11",
+        "N": "10/11"
+      },
+      {
+        "t": 100,
+        "R": "1/101",
+        "N": "100/101"
+      },
+      {
+        "t": 1000,
+        "R": "1/1001",
+        "N": "1000/1001"
+      }
+    ],
+    "analytic_result": "R(t)=1/(1+t)>0 for every finite t>=0; proved algebraically in manuscript"
+  },
+  "finite_graph_iff": {
+    "graphs": 66066,
+    "arrival_guaranteed": 5494,
+    "by_size": [
+      {
+        "states": 1,
+        "directed_graphs": 2,
+        "arrival_guaranteed": 2
+      },
+      {
+        "states": 2,
+        "directed_graphs": 16,
+        "arrival_guaranteed": 4
+      },
+      {
+        "states": 3,
+        "directed_graphs": 512,
+        "arrival_guaranteed": 80
+      },
+      {
+        "states": 4,
+        "directed_graphs": 65536,
+        "arrival_guaranteed": 5408
+      }
+    ],
+    "mismatches": 0,
+    "scope": "All directed relations on labeled sets with1–4 states, start0 and goal n-1; loops allowed, first-arrival semantics"
+  },
+  "explicit_countermodels": {
+    "arrival": true,
+    "deadlock_before_goal": false,
+    "self_loop_before_goal": false
+  },
+  "zeno": {
+    "checked_partial_steps": 32,
+    "partial_sum": "4294967295/4294967296",
+    "limit_sum": "1",
+    "arrival_not_implied": true
+  },
+  "preservation": {
+    "states_checked": 6,
+    "fixed_subject_and_past": true,
+    "eternal_phase_examples_distinct": true
+  },
+  "interpretation_limit": "Finite consistency checks are neither new observations nor proofs of spirit persistence or final divine judgment.",
+  "script_sha256": "4c12e28bc719a102c2e7f4505af4a1b9d371dd8f264cf6d7f55d5cbe01d19450"
+}

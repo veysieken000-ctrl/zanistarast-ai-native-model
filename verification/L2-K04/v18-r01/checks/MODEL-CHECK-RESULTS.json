@@ -1,0 +1,56 @@
+{
+  "article_id": "L2-K04",
+  "scientific_version": "v18-r01",
+  "method": "Analytical proofs plus finite enumeration of integer constant-per-slot flows and nondecreasing stock profiles.",
+  "scope": "H=1..4, qmax=1..3, qmin=1..qmax, W=1..H, D=0..4, available stock 0..7; no experiment or inference to all organisms.",
+  "budget_convention": "Budget b[k] is available at the start of slot k; stock arriving at its end cannot pay for earlier consumption.",
+  "counts": {
+    "thermodynamic_cases": 216,
+    "finite_access_comparisons": 52800,
+    "finite_access_mismatches": 0,
+    "envelope_dominance_checks": 5234,
+    "need_window_comparisons": 715680,
+    "need_window_mismatches": 0
+  },
+  "examples": {
+    "preparation_mass_kg": 29.957322735539908,
+    "earliest_completion_s": 179.78661367769953,
+    "minimum_total_mass_kg": 32.957322735539904,
+    "stationary_entropy_production_W_per_K": 0.4171017517338137,
+    "equal_total_entropy_J_per_K": 50.052210208057645,
+    "remaining_original_material_fraction": 0.09071795328941251,
+    "robust_preparation_mass_kg": 31.96748559609594,
+    "table_2_independent_enumeration": {
+      "A": true,
+      "B": false,
+      "C": true
+    },
+    "same_stock_access": {
+      "D": 2,
+      "qmax": 2,
+      "qmin": 1,
+      "W": 2,
+      "H": 4,
+      "release_at": 3,
+      "required_before_release": 3,
+      "initial_two_feasible": false,
+      "initial_three_feasible": true
+    },
+    "need_window": {
+      "service_restored_at": 4,
+      "eligible_window": [
+        0,
+        3
+      ],
+      "late_restoration_counted_as_timely": false
+    },
+    "repair_paths": {
+      "correct_path_days": 2,
+      "avoidable_detour_days": 5,
+      "external_delay_days": 5,
+      "equal_duration_does_not_fix_culpability": true
+    }
+  },
+  "all_checks_passed": true,
+  "script_sha256": "94b18f920ff32abb2bdfc610a1c54f3c71a5047cc70ac531b24cbc6b2ffe0433"
+}

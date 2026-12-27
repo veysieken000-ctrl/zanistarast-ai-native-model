@@ -1,0 +1,413 @@
+{
+  "article_id": "L2-RUH-ZAMAN-01",
+  "scientific_version": "v08-r01",
+  "verification_provenance": "Equivalent verification regenerated after runtime reset; fresh actual execution, no measurement or fit.",
+  "archived_v06_checks": {
+    "dust_flrw": {
+      "display_equation": 1,
+      "sections": [
+        "5.2",
+        "6.1"
+      ],
+      "normalized_times": [
+        0.25,
+        0.5,
+        1,
+        2,
+        5
+      ],
+      "relative_derivative_residual_limit": 1e-08,
+      "friedmann_and_continuity_within_limit": true,
+      "deceleration_at_every_sample": true,
+      "comoving_proper_time_over_sample_span": 4.75
+    },
+    "check_dark_sector": {
+      "section": "5.2",
+      "matter_density_at_a_equal_one": 0.3,
+      "constant_density": 0.7,
+      "scale_factors": [
+        0.2,
+        0.5,
+        1,
+        2,
+        5
+      ],
+      "alpha_values": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "decompositions_checked": 25,
+      "shared_density_pressure_and_hubble": true,
+      "varying_w_for_positive_alpha": true,
+      "tolerance": 1e-12
+    },
+    "check_relative_progression": {
+      "display_equation": 2,
+      "section": "6.2",
+      "synthetic_event_counts": [
+        20,
+        30
+      ],
+      "common_interval_seconds": 10,
+      "relative_rates_with_baselines_1_and_1": [
+        2.0,
+        3.0
+      ],
+      "relative_rates_with_baselines_0p5_and_3": [
+        4.0,
+        1.0
+      ],
+      "same_result_in_minutes": true,
+      "h4_measurement_or_rank_inferred": false
+    },
+    "check_quantum_clock": {
+      "display_equations": [
+        3,
+        4
+      ],
+      "section": "6.7",
+      "dimensionless_omega": 2,
+      "clock_projector_period": 3.14159265359,
+      "phase_samples_per_coherence": 33,
+      "coherence_samples": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "conditional_checks": 165,
+      "binary_selected_probability": 0.5,
+      "conditional_plus_x_at_quarter_cycles_for_bell_state": [
+        1.0,
+        0.5,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "quarter_cycle_overlap_squared": 0.5,
+      "stationarity_marginal_period_and_conditioning_within_tolerance": true,
+      "coherence_interpolation_is_an_analytic_companion_example": true,
+      "tolerance": 1e-12
+    },
+    "check_joint_laws": {
+      "display_equation": 5,
+      "section": "7.2",
+      "binary_state_order": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "marginal_distribution_for_each_variable_and_model": [
+        0.5,
+        0.5
+      ],
+      "equal_outcome_probability_correlated_then_anticorrelated": [
+        1,
+        0
+      ],
+      "same_law_bayes_factors_null_denotes_zero_over_zero": [
+        1,
+        null,
+        null,
+        1
+      ],
+      "distinct_bernoulli_priors_same_joint_predictive_example": {
+        "point_mass_at_half": 0.5,
+        "equal_mass_at_zero_and_one": 0.5
+      }
+    },
+    "check_joint_constraints": {
+      "display_equation": 6,
+      "section": "7.3",
+      "inequalities_treated_as_closed": true,
+      "disjoint_case": {
+        "structure": [
+          0,
+          0.4
+        ],
+        "expansion": [
+          0.6,
+          1
+        ],
+        "early": [
+          0,
+          1
+        ],
+        "joint": null
+      },
+      "touching_case_joint": [
+        0.4,
+        0.4
+      ],
+      "comparison_note": "The third channel uses the whole reference interval in these constructed examples."
+    }
+  },
+  "exact_background_cases": 25,
+  "background_rows": [
+    {
+      "a": "1/5",
+      "alpha": "0",
+      "rho_total": "191/5",
+      "w_X": "-1"
+    },
+    {
+      "a": "1/5",
+      "alpha": "1/4",
+      "rho_total": "191/5",
+      "w_X": "-28/403"
+    },
+    {
+      "a": "1/5",
+      "alpha": "1/2",
+      "rho_total": "191/5",
+      "w_X": "-14/389"
+    },
+    {
+      "a": "1/5",
+      "alpha": "3/4",
+      "rho_total": "191/5",
+      "w_X": "-28/1153"
+    },
+    {
+      "a": "1/5",
+      "alpha": "1",
+      "rho_total": "191/5",
+      "w_X": "-7/382"
+    },
+    {
+      "a": "1/2",
+      "alpha": "0",
+      "rho_total": "31/10",
+      "w_X": "-1"
+    },
+    {
+      "a": "1/2",
+      "alpha": "1/4",
+      "rho_total": "31/10",
+      "w_X": "-7/13"
+    },
+    {
+      "a": "1/2",
+      "alpha": "1/2",
+      "rho_total": "31/10",
+      "w_X": "-7/19"
+    },
+    {
+      "a": "1/2",
+      "alpha": "3/4",
+      "rho_total": "31/10",
+      "w_X": "-7/25"
+    },
+    {
+      "a": "1/2",
+      "alpha": "1",
+      "rho_total": "31/10",
+      "w_X": "-7/31"
+    },
+    {
+      "a": "1",
+      "alpha": "0",
+      "rho_total": "1",
+      "w_X": "-1"
+    },
+    {
+      "a": "1",
+      "alpha": "1/4",
+      "rho_total": "1",
+      "w_X": "-28/31"
+    },
+    {
+      "a": "1",
+      "alpha": "1/2",
+      "rho_total": "1",
+      "w_X": "-14/17"
+    },
+    {
+      "a": "1",
+      "alpha": "3/4",
+      "rho_total": "1",
+      "w_X": "-28/37"
+    },
+    {
+      "a": "1",
+      "alpha": "1",
+      "rho_total": "1",
+      "w_X": "-7/10"
+    },
+    {
+      "a": "2",
+      "alpha": "0",
+      "rho_total": "59/80",
+      "w_X": "-1"
+    },
+    {
+      "a": "2",
+      "alpha": "1/4",
+      "rho_total": "59/80",
+      "w_X": "-224/227"
+    },
+    {
+      "a": "2",
+      "alpha": "1/2",
+      "rho_total": "59/80",
+      "w_X": "-112/115"
+    },
+    {
+      "a": "2",
+      "alpha": "3/4",
+      "rho_total": "59/80",
+      "w_X": "-224/233"
+    },
+    {
+      "a": "2",
+      "alpha": "1",
+      "rho_total": "59/80",
+      "w_X": "-56/59"
+    },
+    {
+      "a": "5",
+      "alpha": "0",
+      "rho_total": "439/625",
+      "w_X": "-1"
+    },
+    {
+      "a": "5",
+      "alpha": "1/4",
+      "rho_total": "439/625",
+      "w_X": "-3500/3503"
+    },
+    {
+      "a": "5",
+      "alpha": "1/2",
+      "rho_total": "439/625",
+      "w_X": "-1750/1753"
+    },
+    {
+      "a": "5",
+      "alpha": "3/4",
+      "rho_total": "439/625",
+      "w_X": "-3500/3509"
+    },
+    {
+      "a": "5",
+      "alpha": "1",
+      "rho_total": "439/625",
+      "w_X": "-875/878"
+    }
+  ],
+  "quantum_conditional_cases": 165,
+  "differential_clock_ratio": {
+    "exact_rational_cases": 12,
+    "common_factor_checks": 36,
+    "rows": [
+      {
+        "chi": "-1/100",
+        "d_A": "2",
+        "d_B": "1",
+        "R": "98/99",
+        "linear_remainder": "-1/9900"
+      },
+      {
+        "chi": "-1/100",
+        "d_A": "1",
+        "d_B": "1",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "-1/100",
+        "d_A": "0",
+        "d_B": "0",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "0",
+        "d_A": "2",
+        "d_B": "1",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "0",
+        "d_A": "1",
+        "d_B": "1",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "0",
+        "d_A": "0",
+        "d_B": "0",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "1/1000",
+        "d_A": "2",
+        "d_B": "1",
+        "R": "1002/1001",
+        "linear_remainder": "-1/1001000"
+      },
+      {
+        "chi": "1/1000",
+        "d_A": "1",
+        "d_B": "1",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "1/1000",
+        "d_A": "0",
+        "d_B": "0",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "1/100",
+        "d_A": "2",
+        "d_B": "1",
+        "R": "102/101",
+        "linear_remainder": "-1/10100"
+      },
+      {
+        "chi": "1/100",
+        "d_A": "1",
+        "d_B": "1",
+        "R": "1",
+        "linear_remainder": "0"
+      },
+      {
+        "chi": "1/100",
+        "d_A": "0",
+        "d_B": "0",
+        "R": "1",
+        "linear_remainder": "0"
+      }
+    ],
+    "example_epsilon": "1/1000000",
+    "assumed_eta": "1/10",
+    "conditional_bound": "11/10000000",
+    "all_inputs_synthetic": true
+  },
+  "different_parameter_priors_can_have_same_single_Bernoulli_trial_prediction": true,
+  "no_arbitrary_repeated_dataset_equivalence_claim": true,
+  "archived_v03_scalar_constraints_rerun": false
+}
