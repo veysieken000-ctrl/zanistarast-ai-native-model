@@ -1,0 +1,11 @@
+# Hebûn Ontology · The Knowing Subject, the Known Object and the Being That Emerges
+Veysi yê MALA SAF · H01 · v16-r01 · CC BY 4.0
+[Zenodo](https://doi.org/10.5281/zenodo.25770116) · [v15-r01](https://doi.org/10.5281/zenodo.25207847)
+## English
+[Hebûn Ontology · The Knowing Subject, the Known Object and the Being That Emerges](en.html)
+## Kurmancî
+[Ontolojiya Hebûnê · Sujeya ku dizane, objeya ku tê zanîn û heyîna ku derdikeve holê](ku.html)
+## Türkçe
+[Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık](tr.html)
+https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/MACHINE-READABLE.json
+AI-assisted editing and translation. Independent peer review and independent language review remain open.

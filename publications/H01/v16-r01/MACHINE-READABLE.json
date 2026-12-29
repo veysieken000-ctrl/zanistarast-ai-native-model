@@ -1,0 +1,178 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "H01",
+  "scientific_version": "v16-r01",
+  "presentation": "p01",
+  "title": "Hebûn Ontology · The Knowing Subject, the Known Object and the Being That Emerges",
+  "titles": {
+    "tr": "Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık",
+    "en": "Hebûn Ontology · The Knowing Subject, the Known Object and the Being That Emerges",
+    "ku": "Ontolojiya Hebûnê · Sujeya ku dizane, objeya ku tê zanîn û heyîna ku derdikeve holê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "0009-0000-8560-6826",
+    "single_human_author": true
+  },
+  "date": "2026-12-30",
+  "doi": "10.5281/zenodo.25770116",
+  "concept_doi": "10.5281/zenodo.24664706",
+  "doi_url": "https://doi.org/10.5281/zenodo.25770116",
+  "zenodo_record_id": "25770116",
+  "zenodo_state": "PUBLISHED",
+  "zenodo_english_only": true,
+  "zenodo_expected_file_count": 4,
+  "license": "CC-BY-4.0",
+  "status": "AUTHOR_PREPRINT",
+  "previous_publication": {
+    "version": "v15-r01",
+    "doi": "10.5281/zenodo.25207847",
+    "preserved": true
+  },
+  "languages": [
+    "en",
+    "kmr",
+    "tr"
+  ],
+  "files": [
+    {
+      "filename": "H01-EN-v16-r01.docx",
+      "bytes": 63301,
+      "sha256": "7c12eb6af05cbc43877aa1ca4aceeaf5b98ce8962c1c46dcf97ce1488df7327f",
+      "md5": "6f8e0844a654e27005817c2ed60f4795",
+      "git_blob": "6a1362700a26a7ee8bbe331fdcb5ea308b652b36"
+    },
+    {
+      "filename": "H01-EN-v16-r01.fulltext.json",
+      "bytes": 119287,
+      "sha256": "92b88dc630f5ebbd4732e9315014a11cd2bf0422885f30218eb2791c8627db06",
+      "md5": "a99812c7b1ee209b4924c4dd34ee9a1d",
+      "git_blob": "51362ecf79bbcd5de7fd4bfbdba5299124f4ebef"
+    },
+    {
+      "filename": "H01-EN-v16-r01.html",
+      "bytes": 132408,
+      "sha256": "ef17a10cf3fa88e9d3b4177183aa66d0e6b3e23cd211843dd37f67969d35b81d",
+      "md5": "f3d68b84062ed5ba5ddf4f208d6a75cf",
+      "git_blob": "88488a79fc98f683e8a8ce6dff4906799a5c8a6d"
+    },
+    {
+      "filename": "H01-EN-v16-r01.md",
+      "bytes": 118106,
+      "sha256": "fba857f56bf410fe733311ba6fc1a9f9da32c9289e06e55c22f7b5bde1211e9d",
+      "md5": "07dd400c5520c80901e262dfe2474d6e",
+      "git_blob": "da1e80d128697b13c9c705f3ccdacf6615b064ed"
+    },
+    {
+      "filename": "H01-EN-v16-r01.pdf",
+      "bytes": 587773,
+      "sha256": "5d8ad3b92c3d2ccd64a37cb920303b7018e15591077fc38039f615ff7ddc80e6",
+      "md5": "cd5a0f1eb72b68c12534c61437702b9e",
+      "git_blob": "d5b520e6e17e3b00899f7fa1d9ce3134fbce4735"
+    },
+    {
+      "filename": "H01-KU-v16-r01.docx",
+      "bytes": 61408,
+      "sha256": "fa84112fdc5a38baaa29800698df0c99960f91e4e0ad6d8abaa2619377ee5e70",
+      "md5": "708a3005d4bc12092e1dbf4ce9b22985",
+      "git_blob": "ef47de16eaff8114591d0277623dea78803b2f09"
+    },
+    {
+      "filename": "H01-KU-v16-r01.fulltext.json",
+      "bytes": 115395,
+      "sha256": "14f4d20147e33c48e62565da8e6bcc4b2978d7b421539f98f525041193f3d97f",
+      "md5": "a7b203710a611494cb661bee2d4e1a18",
+      "git_blob": "b7679512a3f9d3117f878a24aed35a688eb7b668"
+    },
+    {
+      "filename": "H01-KU-v16-r01.html",
+      "bytes": 128766,
+      "sha256": "247ebe8ac8b0219b8dcb559cde0851e108e482001f67d8cad5e8886278b22ad3",
+      "md5": "aff414ae442d81bb919f8a85cb40c6f6",
+      "git_blob": "7170acce63217eb2d55f921ec7ad824bf749ba14"
+    },
+    {
+      "filename": "H01-KU-v16-r01.md",
+      "bytes": 114205,
+      "sha256": "b09cbb4292d9cd762cc6997533c1da93bdcc6c0b9bda319700147f23c76e6ba0",
+      "md5": "cacb20f48cdbd7d4c5b791b8d3435243",
+      "git_blob": "c196244410f35cff7608799732518808b9c18e3d"
+    },
+    {
+      "filename": "H01-KU-v16-r01.pdf",
+      "bytes": 572972,
+      "sha256": "590a7230a25b85cde888b10a88dbc132bc1c6ef810fc1d1e7b939dfa84b54c90",
+      "md5": "6a5331b4187311974f237cde1742ff57",
+      "git_blob": "cf60e4ed38b7d40ba84f1a7f159ec7ee6fb4018d"
+    },
+    {
+      "filename": "H01-TR-v16-r01.docx",
+      "bytes": 65856,
+      "sha256": "322b76dbc196c3364d8de0fec8440a4f5076f8b594e9b0beef9ea0eb918f51a5",
+      "md5": "748a5787a53ee6f2eecc04c6783b2957",
+      "git_blob": "276fb51ebb96e974dccd7ae76928c17bbf92b44e"
+    },
+    {
+      "filename": "H01-TR-v16-r01.fulltext.json",
+      "bytes": 132744,
+      "sha256": "e8c1491f548e4205748b38c643aacaafa805fcaa50fb3cc0ab1d0df81a843288",
+      "md5": "69218a92a4fc02e80cd8641ae88507af",
+      "git_blob": "5474fb480ca943b9d9ef34e14a77488ae7011c6f"
+    },
+    {
+      "filename": "H01-TR-v16-r01.html",
+      "bytes": 146257,
+      "sha256": "07a22d58d154fbc22ffdfe6c30e9b38ae65030623dc8cdb06d42403c8b074f1e",
+      "md5": "fc67de1a1ff280127325dd03c1337cb6",
+      "git_blob": "3940d77540ff1897826448b05e16f84f0f3da10f"
+    },
+    {
+      "filename": "H01-TR-v16-r01.md",
+      "bytes": 131573,
+      "sha256": "955f9cffd065b4f6d34311d46a9f5568f28a561402e3d4524a468a4372fe3da8",
+      "md5": "766f1d635e08a35fc268d1611a81536d",
+      "git_blob": "a6f22bd87c9cf25f74ba3b8a05571a860b27a001"
+    },
+    {
+      "filename": "H01-TR-v16-r01.pdf",
+      "bytes": 588821,
+      "sha256": "74c0b73572d2bd3d8f7ec6fde0e3ec68e8b654b70e995cddd236f97ecb0a449e",
+      "md5": "185cc77c1e89847dadfac8af8d5221b2",
+      "git_blob": "ec4054f772fc483f734f364e2c4aab9a10bf1fa7"
+    }
+  ],
+  "counts_each_language": {
+    "main_sections": 16,
+    "display_equations": 2,
+    "tables": 9
+  },
+  "pdf_pages": {
+    "EN": 35,
+    "KU": 33,
+    "TR": 36
+  },
+  "ai_assisted": true,
+  "translation_ai_assisted": true,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "journal_acceptance_claimed": false,
+  "separate_translation_doi": false,
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v16-r01/index.html",
+  "full_text": [
+    {
+      "language": "en",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/en.html",
+      "json": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/H01-EN-v16-r01.fulltext.json"
+    },
+    {
+      "language": "kmr",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/ku.html",
+      "json": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/H01-KU-v16-r01.fulltext.json"
+    },
+    {
+      "language": "tr",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/tr.html",
+      "json": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/H01-TR-v16-r01.fulltext.json"
+    }
+  ]
+}

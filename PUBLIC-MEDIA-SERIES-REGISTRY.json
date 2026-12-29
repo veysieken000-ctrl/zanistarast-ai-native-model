@@ -54,18 +54,18 @@
         {
           "articleId": "H01",
           "number": 1,
-          "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
+          "title": "Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık",
           "titles": {
-            "tr": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
-            "en": "Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness",
-            "ku": "Ontolojiya Hebûnê: Çavkaniya Sazker, Tekîtî û Yekparebûna Qatdar"
+            "tr": "Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık",
+            "en": "Hebûn Ontology · The Knowing Subject, the Known Object and the Being That Emerges",
+            "ku": "Ontolojiya Hebûnê · Sujeya ku dizane, objeya ku tê zanîn û heyîna ku derdikeve holê"
           },
-          "sourceVersion": "v15-r01",
+          "sourceVersion": "v16-r01",
           "articleUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H01.html",
           "fullTextUrls": {
-            "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/en.html",
-            "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/tr.html",
-            "ku": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/ku.html"
+            "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/en.html",
+            "ku": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/ku.html",
+            "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/tr.html"
           },
           "topic": "hebun",
           "status": "active"

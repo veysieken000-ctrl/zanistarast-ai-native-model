@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
-  "version": "publication-catalog-2026-12-27-kurdistan-v01-r02",
-  "updated_on": "2026-12-27",
+  "version": "publication-catalog-2026-12-30-h01-v16-r01",
+  "updated_on": "2026-12-30",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 76,
@@ -312,36 +312,36 @@
       ],
       "science_order": 2,
       "science_section": 1,
-      "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
-      "title_en": "Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness",
-      "question": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?",
+      "title": "Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık",
+      "title_en": "Hebûn Ontology · The Knowing Subject, the Known Object and the Being That Emerges",
+      "question": "Bilen, karar veren ve geçmişteki kararlarının sorumluluğunu taşıyan kişi, değişim boyunca birliğini nasıl korur?",
       "route": "makaleler/H01.html",
       "reading_status": "public_full_text",
-      "public_version": "v15-r01",
+      "public_version": "v16-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/H01/v15-r01/en.html"
+          "path": "publications/H01/v16-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/H01/v15-r01/tr.html"
+          "path": "publications/H01/v16-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/H01/v15-r01/ku.html"
+          "path": "publications/H01/v16-r01/ku.html"
         }
       ],
-      "files_path": "publications/H01/v15-r01/index.html",
-      "machine_path": "publications/H01/v15-r01/MACHINE-READABLE.json",
+      "files_path": "publications/H01/v16-r01/index.html",
+      "machine_path": "publications/H01/v16-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
       ],
-      "title_ku": "Ontolojiya Hebûnê: Çavkaniya Sazker, Tekîtî û Yekparebûna Qatdar",
-      "doi": "10.5281/zenodo.25207847",
+      "title_ku": "Ontolojiya Hebûnê · Sujeya ku dizane, objeya ku tê zanîn û heyîna ku derdikeve holê",
+      "doi": "10.5281/zenodo.25770116",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v16-r01/index.html",
       "corpus_order": 2
     },
     {
