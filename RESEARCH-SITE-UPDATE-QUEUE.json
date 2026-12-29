@@ -23,7 +23,7 @@
     ]
   },
   "downstream_queue": null,
-  "updated_on": "2026-12-24",
+  "updated_on": "2026-12-30",
   "timezone": "Europe/Istanbul",
   "protocol": "PUBLICATION-PIPELINE.json",
   "authoritative_rows": "ordered_items",
@@ -399,9 +399,9 @@
       "code": "ZS-HEB-01",
       "legacy_number": 1,
       "phase": "ZS",
-      "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
-      "scientific_version": "v15-r01",
-      "queue_key": "H01@v15-r01",
+      "title": "Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık",
+      "scientific_version": "v16-r01",
+      "queue_key": "H01@v16-r01",
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
@@ -411,18 +411,41 @@
         "tr",
         "kmr"
       ],
-      "published_version_doi": "10.5281/zenodo.25207847",
-      "current_public_version": "v15-r01",
-      "current_reading_route": "publications/H01/v15-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25770116",
+      "current_public_version": "v16-r01",
+      "current_reading_route": "publications/H01/v16-r01/index.html",
       "completion_evidence": {
         "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
-        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/index.html",
-        "published_version_doi": "10.5281/zenodo.25207847",
-        "checked_at": "2026-12-14T23:18:03.115535+00:00"
+        "commit": "d387d96173eb3f768a39bee4af29136e27ae7cff",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/index.html",
+        "article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H01.html",
+        "published_version_doi": "10.5281/zenodo.25770116",
+        "checked_at": "2026-12-30T00:53:32+03:00",
+        "verification_scope": "GitHub Pages deployment, live article and language pages, repository file identities and catalogue readback.",
+        "languages": [
+          "en",
+          "kmr",
+          "tr"
+        ],
+        "publication_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v16-r01/PUBLICATION.json"
       },
       "handoff_state": "TERMINAL_STAGE",
-      "site_publication_commit": "c8e604a12c39b441eb791d00fb81290cffd38692"
+      "site_publication_commit": "d387d96173eb3f768a39bee4af29136e27ae7cff",
+      "history": [
+        {
+          "scientific_version": "v15-r01",
+          "queue_key": "H01@v15-r01",
+          "completion_evidence": {
+            "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+            "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+            "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/index.html",
+            "published_version_doi": "10.5281/zenodo.25207847",
+            "checked_at": "2026-12-14T23:18:03.115535+00:00"
+          },
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "checked": true
+        }
+      ]
     },
     {
       "queue_position": 3,
@@ -17498,9 +17521,9 @@
     {
       "queue_position": 2,
       "article_id": "H01",
-      "scientific_version": "v15-r01",
-      "version": "v15-r01",
-      "queue_key": "H01@v15-r01",
+      "scientific_version": "v16-r01",
+      "version": "v16-r01",
+      "queue_key": "H01@v16-r01",
       "checked": true,
       "completion_evidence_reference": {
         "collection": "ordered_items",
